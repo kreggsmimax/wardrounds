@@ -3186,6 +3186,301 @@
         "date": "2026-11-29",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "cardiology",
+      "topic": "Infective Endocarditis: Embolic Phenomena",
+      "difficulty": 3,
+      "hook": "Do my new stroke symptoms mean endocarditis is unlikely?",
+      "key_finding": "Osler nodes with embolic stroke",
+      "vignette": "A 62-year-old man with fever for 10 days and intermittent chills presents with sudden right-sided weakness. T 39.1 C (102.4 F), BP 128/72 mmHg, HR 106/min, RR 18/min, SpO2 98% on room air. Exam shows painful nodules on the fingertips and a new holosystolic murmur. Labs show WBC 15,800/mm3 and CRP 12.6 mg/dL. Brain MRI demonstrates an acute ischemic infarct in the left middle cerebral artery territory. Blood cultures are pending. What diagnosis best explains both the fever and the neurologic deficit?",
+      "short_vignette": "Febrile 62-year-old with fingertip Osler nodes, new murmur, and acute ischemic stroke: what process ties them together?",
+      "stem": "Which diagnosis best explains his fever and acute ischemic stroke?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Infective endocarditis causing septic embolization",
+          "correct": true,
+          "why": "Fever with peripheral stigmata (eg, Osler nodes) plus an acute ischemic infarct is classic for embolization from infected endocardial vegetation.",
+          "would_make_right": "Keep the same vignette, but specify a transthoracic echocardiogram shows a mobile valvular vegetation."
+        },
+        {
+          "letter": "B",
+          "text": "Cardiogenic embolism from atrial fibrillation without infection",
+          "correct": false,
+          "why": "Atrial fibrillation emboli can cause stroke, but the vignette includes painful fingertip nodules and systemic inflammatory signs consistent with infection.",
+          "would_make_right": "Change fingertip nodules to painless temporal artery tenderness absent, remove fever/chills, and add an ECG showing atrial fibrillation with controlled ventricular rate."
+        },
+        {
+          "letter": "C",
+          "text": "Nonbacterial thrombotic endocarditis (marantic) from malignancy",
+          "correct": false,
+          "why": "Marantic endocarditis is associated with hypercoagulability and often lacks infectious features like prolonged fever and marked inflammatory response.",
+          "would_make_right": "Replace fever/chills and Osler nodes with subacute weight loss and cancer history, and make CRP/fever absent while maintaining embolic stroke findings."
+        },
+        {
+          "letter": "D",
+          "text": "Vasculitis causing brain infarction",
+          "correct": false,
+          "why": "Vasculitis can cause strokes, but the presence of Osler nodes and a new murmur points toward endocardial infection and embolization rather than primary vessel inflammation.",
+          "would_make_right": "Add renal findings (eg, hematuria with red cell casts) and drop the peripheral stigmata of endocarditis while describing palpable purpura."
+        },
+        {
+          "letter": "E",
+          "text": "Ischemic stroke due to carotid atherosclerosis",
+          "correct": false,
+          "why": "Atherosclerotic plaque can cause stroke, but it does not explain fever with peripheral findings such as Osler nodes and elevated inflammatory markers.",
+          "would_make_right": "Remove fever/chills and fingertip nodules, add carotid bruit, and provide imaging showing high-grade carotid stenosis."
+        }
+      ],
+      "rule": "Fever plus peripheral stigmata and embolic ischemia should trigger concern for infective endocarditis.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiovascular Infections",
+        "Modified Duke criteria for infective endocarditis"
+      ],
+      "id": "cardiology-infective-endocarditis-embolic-phenomena-do-my-new-stroke-s",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-11-29",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "renal",
+      "topic": "Focal Segmental Glomerulosclerosis",
+      "difficulty": 3,
+      "hook": "Nephrotic syndrome from focal segmental glomerulosclerosis is not driven by immune-complex deposition.",
+      "key_finding": "Segmental glomerular sclerosis on biopsy",
+      "vignette": "A 34-year-old man presents with 2 months of progressive bilateral leg swelling and foamy urine. Vitals are normal: BP 118/74 mmHg, HR 86/min, afebrile. Labs show albumin 2.3 g/dL, total protein 4.9 g/dL, and urine protein 6.8 g/day. Serum creatinine is 0.9 mg/dL. Urinalysis shows 3+ protein and no red blood cell casts. Glomeruli on kidney biopsy demonstrate focal segmental scarring with segmental podocyte effacement; there is no granular immune-complex pattern on immunofluorescence.",
+      "short_vignette": "Adult nephrotic syndrome; biopsy shows focal segmental scarring without immune-complex deposits—what mechanism drives the disease?",
+      "stem": "Which mechanism best explains his focal segmental glomerulosclerosis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Podocyte injury causing increased glomerular permeability and massive proteinuria",
+          "correct": true,
+          "why": "FSGS is characterized by podocyte dysfunction leading to foot process effacement and segmental sclerosis, producing nephrotic-range proteinuria without immune-complex deposition.",
+          "would_make_right": "Add immunofluorescence explicitly showing no immune complex “granular” staining, and describe podocyte foot process effacement."
+        },
+        {
+          "letter": "B",
+          "text": "C3 deposition from immune-complex activation of the complement cascade",
+          "correct": false,
+          "why": "Immune-complex diseases (eg, post-streptococcal GN) show complement/immune deposition and often hematuria or RBC casts, which are not present here.",
+          "would_make_right": "Change urine to show dysmorphic RBCs and RBC casts, and add biopsy immunofluorescence with granular C3 deposition."
+        },
+        {
+          "letter": "C",
+          "text": "Antineutrophil cytoplasmic antibody–mediated necrotizing crescentic glomerulonephritis",
+          "correct": false,
+          "why": "ANCA-associated GN typically presents with rapidly progressive renal failure and hematuria rather than isolated nephrotic syndrome with normal creatinine.",
+          "would_make_right": "Add rapidly rising creatinine and urinalysis with hematuria and red blood cell casts, plus crescent formation on biopsy."
+        },
+        {
+          "letter": "D",
+          "text": "Linear IgG deposition along the glomerular basement membrane",
+          "correct": false,
+          "why": "Linear IgG deposition is characteristic of anti-GBM disease and presents with severe nephritic features, not focal segmental scarring pattern.",
+          "would_make_right": "Modify biopsy immunofluorescence to show linear IgG along GBM and add hematuria with RBC casts."
+        },
+        {
+          "letter": "E",
+          "text": "Obstruction of glomerular outflow leading to back pressure and secondary sclerosing nephropathy",
+          "correct": false,
+          "why": "FSGS is not defined by outflow obstruction; the stem lacks evidence of hydronephrosis or reflux, and biopsy describes primary focal segmental glomerular sclerosis.",
+          "would_make_right": "Add imaging showing urinary tract obstruction or reflux with hydronephrosis, and describe secondary effects rather than podocyte foot process effacement."
+        }
+      ],
+      "rule": "Nephrotic syndrome with focal segmental glomerular sclerosis is driven by podocyte injury, not immune-complex deposition.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Renal Pathology (Nephrotic Syndrome; Focal Segmental Glomerulosclerosis)",
+        "KDIGO glomerular diseases overview"
+      ],
+      "id": "renal-focal-segmental-glomerulosclerosis-nephrotic-syndrome",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-11-29",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "renal",
+      "topic": "Membranous Nephropathy",
+      "difficulty": 3,
+      "hook": "This patient’s nephrotic syndrome is not due to anti-GBM disease—what antibody pattern fits membranous nephropathy?",
+      "key_finding": "Subepithelial immune complex deposits",
+      "vignette": "A 58-year-old man presents with 2 months of progressive bilateral leg swelling and frothy urine. Vitals: BP 138/86 mmHg, HR 78/min, afebrile. Labs show serum creatinine 1.0 mg/dL, albumin 2.2 g/dL, total cholesterol 310 mg/dL. Urinalysis: protein 4+ with 24-hour urine protein 8.5 g. Serum tests for hepatitis B and HIV are negative. Kidney biopsy is performed: immunofluorescence demonstrates granular staining along the glomerular basement membrane with complement (C3) and immunoglobulin G.",
+      "short_vignette": "58M nephrotic syndrome; biopsy shows granular IgG and C3 along GBM. Which antibody pattern causes membranous nephropathy?",
+      "stem": "Which antibody-mediated mechanism best explains this patient’s membranous nephropathy?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Circulating anti-PLA2R antibodies form subepithelial immune complexes",
+          "correct": true,
+          "why": "Membranous nephropathy is classically driven by autoantibodies (often anti-PLA2R) that form immune complexes on the epithelial side of the GBM, producing granular IgG/C3 deposition.",
+          "would_make_right": "Add that immunofluorescence shows PLA2R-associated immune deposits, and serum anti-PLA2R is positive."
+        },
+        {
+          "letter": "B",
+          "text": "Linear IgG deposition along the GBM from anti-GBM antibodies",
+          "correct": false,
+          "why": "Anti-GBM disease produces linear, smooth IgG staining rather than granular subepithelial immune complex deposition, and it typically presents with rapidly progressive glomerulonephritis rather than isolated nephrotic syndrome.",
+          "would_make_right": "Change biopsy immunofluorescence to linear IgG along the GBM and add rapidly progressive hematuria with rising creatinine."
+        },
+        {
+          "letter": "C",
+          "text": "Granular IgA deposition in mesangium after mucosal infection",
+          "correct": false,
+          "why": "IgA nephropathy shows mesangial predominance with granular IgA deposition and often follows an upper respiratory infection with recurrent hematuria, not classic nephrotic syndrome with IgG/C3 along the GBM.",
+          "would_make_right": "Replace IgG/C3 along the GBM with dominant mesangial IgA on immunofluorescence and add gross hematuria after an infection."
+        },
+        {
+          "letter": "D",
+          "text": "Anti–GBM antibodies causing pauci-immune crescentic glomerulonephritis",
+          "correct": false,
+          "why": "Pauci-immune crescentic GN is associated with ANCA-associated vasculitis and shows little or no immune complex staining; anti-GBM disease is linear IgG and usually causes rapidly progressive renal failure.",
+          "would_make_right": "Add ANCA positivity and biopsy showing crescents with minimal immune staining."
+        },
+        {
+          "letter": "E",
+          "text": "Complement-independent podocyte injury producing minimal proteinuria response",
+          "correct": false,
+          "why": "Minimal change disease is not characterized by immune complex deposition with C3/IgG along the GBM; it usually has nephrotic syndrome with normal light microscopy and diffuse effacement on EM.",
+          "would_make_right": "Change biopsy to normal light microscopy with diffuse podocyte foot process effacement on electron microscopy and absence of C3/IgG immune complex staining."
+        }
+      ],
+      "rule": "Membranous nephropathy shows granular IgG/C3 along the GBM from immune complexes, often targeting PLA2R.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Renal (Glomerular diseases)",
+        "KDIGO glomerular diseases review (membranous nephropathy overview)"
+      ],
+      "id": "renal-membranous-nephropathy-this-patient-s-nep",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-11-29",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "renal",
+      "topic": "Goodpasture Syndrome",
+      "difficulty": 3,
+      "hook": "Dry cough and hemoptysis aren’t always infection—think anti-GBM disease causing both lungs and kidneys.",
+      "key_finding": "Anti-GBM antibodies with pauci-immune GN",
+      "vignette": "A 27-year-old man presents with 2 weeks of worsening dyspnea and dry cough that became productive of blood. He also has progressive fatigue and decreased urine output. Vitals: T 37.8°C, HR 112/min, BP 156/92 mmHg, RR 24/min, SpO2 92% on room air. Labs show creatinine 3.2 mg/dL and urinalysis with proteinuria and numerous dysmorphic RBCs. Chest radiograph reveals bilateral patchy infiltrates. Serology returns positive anti–glomerular basement membrane antibodies. A kidney biopsy demonstrates linear IgG deposition along the glomerular basement membrane.",
+      "short_vignette": "Young man hemoptysis + AKI + dysmorphic RBCs. Anti-GBM positive with linear IgG on biopsy.",
+      "stem": "Which pathologic pattern best explains his anti-GBM disease?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Linear IgG deposition along glomerular basement membrane",
+          "correct": true,
+          "why": "Anti-GBM antibody targets type IV collagen in basement membranes, producing a linear IgG staining pattern and rapidly progressive glomerulonephritis with diffuse alveolar hemorrhage.",
+          "would_make_right": "Keep anti-GBM positive and biopsy finding, and ask for immunofluorescence pattern—would directly confirm linear IgG."
+        },
+        {
+          "letter": "B",
+          "text": "Granular “lumpy bumpy” IgA deposition in mesangium",
+          "correct": false,
+          "why": "IgA nephropathy classically shows mesangial granular IgA deposition, typically presenting with hematuria after upper respiratory infections rather than anti-GBM–associated pulmonary hemorrhage.",
+          "would_make_right": "Change serology to IgA-dominant findings and biopsy to mesangial granular IgA, removing anti-GBM positivity."
+        },
+        {
+          "letter": "C",
+          "text": "Crescent formation with no immune deposits on immunofluorescence",
+          "correct": false,
+          "why": "Pauci-immune crescentic GN is associated with ANCA vasculitis (e.g., MPO/PR3) and does not produce linear IgG along basement membranes.",
+          "would_make_right": "Replace anti-GBM positivity with positive ANCA and specify pauci-immune immunofluorescence."
+        },
+        {
+          "letter": "D",
+          "text": "Complement-mediated C3 deposition in a rim around capillary loops",
+          "correct": false,
+          "why": "Membranoproliferative processes or post-infectious etiologies often show strong complement/C3 patterns, not anti-GBM linear IgG, and they are not typically linked to diffuse alveolar hemorrhage.",
+          "would_make_right": "Change biopsy to show dominant C3 along the glomerular capillary walls and remove anti-GBM antibodies."
+        },
+        {
+          "letter": "E",
+          "text": "Thickened basement membrane without immunofluorescence staining",
+          "correct": false,
+          "why": "Diabetic nephropathy and other metabolic basement membrane changes can thicken membranes but do not explain anti-GBM antibodies or lung hemorrhage, and would not match the linear immune deposition described.",
+          "would_make_right": "Add long-standing diabetes and remove hemoptysis/anti-GBM positivity, replacing biopsy with basement membrane thickening only."
+        }
+      ],
+      "rule": "Anti-GBM disease causes rapidly progressive GN plus diffuse alveolar hemorrhage with linear IgG on basement membranes.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Renal Pathology",
+        "First Aid for the USMLE Step 1 - Goodpasture syndrome / Immunofluorescence patterns"
+      ],
+      "id": "renal-goodpasture-syndrome-dry-cough-and-hemo",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-11-29",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "renal",
+      "topic": "Autosomal Dominant Polycystic Kidney Disease",
+      "difficulty": 3,
+      "hook": "A family history of kidney cysts often misleads people into thinking UTIs cause all cystic findings—what actually is it?",
+      "key_finding": "Bilateral enlarged kidneys with cysts",
+      "vignette": "A 42-year-old woman has recurrent flank discomfort and increasing abdominal fullness. Her brother developed kidney failure at 55. She reports no dysuria. Vitals: BP 158/94 mmHg, HR 78/min. Labs: creatinine 1.6 mg/dL, urinalysis shows trace blood and no leukocyte esterase, WBC 7,200/mm3. Renal ultrasound demonstrates enlarged kidneys with numerous bilateral fluid-filled cysts; no single dominant obstruction is seen. She asks about the inheritance pattern and whether this explains her kidney findings.",
+      "short_vignette": "42F with flank discomfort, family history of renal failure; bilateral enlarged kidneys with many cysts; UA without infection markers.",
+      "stem": "Which genetic pattern most directly explains her adult-onset bilateral kidney cysts?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Autosomal dominant mutation of polycystin proteins",
+          "correct": true,
+          "why": "ADPKD is classically caused by mutations affecting polycystin-1 or polycystin-2, leading to bilateral renal cyst formation in adulthood and progressive CKD.",
+          "would_make_right": "Keep the same vignette and add that her father had cerebral aneurysm or ADPKD diagnosis; the inheritance explanation remains autosomal dominant polycystin pathway."
+        },
+        {
+          "letter": "B",
+          "text": "Autosomal recessive defect causing ductal cysts in infancy",
+          "correct": false,
+          "why": "Autosomal recessive polycystic kidney disease typically presents in infancy or childhood, often with severe congenital hepatic fibrosis and less common adult presentations.",
+          "would_make_right": "Change the onset to infancy with a severely affected sibling and include early growth failure; then ARPKD would become the best explanation."
+        },
+        {
+          "letter": "C",
+          "text": "X-linked inheritance leading to renal cysts only in males",
+          "correct": false,
+          "why": "X-linked disorders are not the classic cause of bilateral adult renal cysts; ADPKD affects both sexes.",
+          "would_make_right": "Modify the history so that only maternal-uncle–to–son transmission occurs with no affected female relatives; that would support an X-linked pattern."
+        },
+        {
+          "letter": "D",
+          "text": "Mitochondrial inheritance causing cystic kidneys across generations",
+          "correct": false,
+          "why": "Mitochondrial inheritance follows maternal transmission and is not a typical mechanism for ADPKD renal cysts.",
+          "would_make_right": "Alter the family history to show disease transmission exclusively from affected mothers to all children, with variable severity; then mitochondrial patterns would fit better."
+        },
+        {
+          "letter": "E",
+          "text": "Somatic mutations confined to renal tubules with no family clustering",
+          "correct": false,
+          "why": "While cysts can occur sporadically, the vignette includes a sibling with later renal failure, which strongly indicates a hereditary pattern rather than purely sporadic somatic events.",
+          "would_make_right": "Remove all family history and add that cysts are limited to one kidney; then sporadic mechanisms would be more plausible."
+        }
+      ],
+      "rule": "Bilateral enlarged kidneys with numerous cysts in an adult plus family history points to autosomal dominant polycystic kidney disease.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Renal Pathology / Polycystic Kidney Disease",
+        "KDIGO Clinical Practice Guideline for ADPKD (inheritance and clinical features)"
+      ],
+      "id": "renal-autosomal-dominant-polycystic-kidney-dis-a-family-history-o",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-11-29",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

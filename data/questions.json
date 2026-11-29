@@ -3009,6 +3009,183 @@
         "date": "2026-11-29",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "cardiology",
+      "topic": "Atrial Fibrillation",
+      "difficulty": 3,
+      "hook": "Is this patient’s dizziness from ventricular fibrillation instead of atrial fibrillation?",
+      "key_finding": "Irregularly irregular rhythm; no P waves",
+      "vignette": "A 68-year-old man presents with palpitations and lightheadedness that started suddenly 3 hours ago. He denies chest pain or syncope. Vitals: BP 128/76 mmHg, HR 142/min, RR 18/min, SpO2 98% on room air, T 36.8°C. ECG shows an irregularly irregular rhythm with narrow QRS complexes and no discrete P waves; the baseline has fibrillatory waves. Troponin is mildly elevated but stable on repeat. Labs: K+ 4.1 mEq/L, Mg2+ 2.0 mg/dL, creatinine 1.0 mg/dL. What is the most likely rhythm diagnosis?",
+      "short_vignette": "ECG shows irregularly irregular narrow-complex rhythm without P waves; fibrillatory baseline.",
+      "stem": "Which ECG rhythm diagnosis best explains his presentation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Atrial fibrillation",
+          "correct": true,
+          "why": "Atrial fibrillation produces an irregularly irregular rhythm with absent discrete P waves and fibrillatory baseline activity.",
+          "would_make_right": "Change the ECG description to explicitly state “fibrillatory baseline with no P waves” while keeping narrow QRS complexes."
+        },
+        {
+          "letter": "B",
+          "text": "Ventricular fibrillation",
+          "correct": false,
+          "why": "Ventricular fibrillation is characterized by chaotic, disorganized ventricular electrical activity without organized QRS complexes and typically causes immediate collapse.",
+          "would_make_right": "Replace the ECG with “no identifiable QRS complexes and patient is unresponsive” rather than stable vitals."
+        },
+        {
+          "letter": "C",
+          "text": "Atrial flutter",
+          "correct": false,
+          "why": "Atrial flutter typically shows organized atrial activity with sawtooth flutter waves rather than an irregularly irregular rhythm.",
+          "would_make_right": "Change ECG to show regular sawtooth flutter waves with a consistent atrioventricular conduction pattern."
+        },
+        {
+          "letter": "D",
+          "text": "Multifocal atrial tachycardia",
+          "correct": false,
+          "why": "Multifocal atrial tachycardia shows at least three distinct P-wave morphologies and variable PR intervals, not absent P waves.",
+          "would_make_right": "Modify the ECG to show multiple distinct P-wave shapes and varying PR intervals while maintaining a tachycardic rhythm."
+        },
+        {
+          "letter": "E",
+          "text": "Sinus rhythm with premature ventricular contractions",
+          "correct": false,
+          "why": "Sinus rhythm with premature ventricular contractions would show identifiable P waves preceding regular sinus beats with intermittent premature wide QRS complexes.",
+          "would_make_right": "Alter the ECG to show P waves before most beats with occasional premature wide QRS complexes and otherwise regular rhythm."
+        }
+      ],
+      "rule": "Atrial fibrillation shows an irregularly irregular rhythm with absent discrete P waves and a fibrillatory baseline.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiac Arrhythmias",
+        "ACC/AHA/HRS guideline summaries (AF ECG characteristics)"
+      ],
+      "id": "cardiology-atrial-fibrillation-is-this-patient-s-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-11-29",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "renal",
+      "topic": "Nephritic Syndrome",
+      "difficulty": 3,
+      "hook": "These symptoms are called nephritic, but the hook is asking about hematuria pattern.",
+      "key_finding": "Dysmorphic RBCs and RBC casts",
+      "vignette": "A 12-year-old boy presents with 2 days of periorbital swelling and cola-colored urine after a sore throat 3 weeks ago. Vitals show BP 156/96 mmHg, HR 98/min, RR 18/min, and T 37.0°C. Labs: serum creatinine 1.2 mg/dL, BUN 28 mg/dL, potassium 4.6 mEq/L. Urinalysis shows 3+ blood on dipstick with protein 1+, and microscopy demonstrates red blood cell casts and dysmorphic erythrocytes. Which cause best explains the glomerular injury pattern?",
+      "short_vignette": "Teen after sore throat: hypertension, cola urine, dysmorphic RBCs and RBC casts.",
+      "stem": "Which mechanism best explains the glomerular injury in nephritic syndrome?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Immune complex deposition activates complement, injuring glomeruli",
+          "correct": true,
+          "why": "Nephritic syndromes are caused by glomerular inflammation with hematuria from capillary injury. Immune complex deposition with complement activation drives this pattern.",
+          "would_make_right": "Add a recent infection history and show low complement levels on serum testing."
+        },
+        {
+          "letter": "B",
+          "text": "Tubular epithelial injury causing impaired urine concentration",
+          "correct": false,
+          "why": "Tubular injury primarily causes inability to concentrate urine and does not produce dysmorphic RBCs with RBC casts. The vignette localizes pathology to glomeruli.",
+          "would_make_right": "Change urine microscopy to muddy brown granular casts with no dysmorphic RBCs."
+        },
+        {
+          "letter": "C",
+          "text": "Podocyte effacement from anti–PLA2R autoantibodies",
+          "correct": false,
+          "why": "Anti–PLA2R podocyte injury causes nephrotic syndrome with heavy proteinuria and typically no RBC casts. The vignette shows nephritic features.",
+          "would_make_right": "Replace RBC casts with bland urine and change proteinuria to >3.5 g/day."
+        },
+        {
+          "letter": "D",
+          "text": "Bacterial invasion of the kidneys without glomerular immune activation",
+          "correct": false,
+          "why": "Infection causing pyelonephritis leads to pyuria and systemic infection signs. It does not explain RBC casts from glomerular hemorrhage.",
+          "would_make_right": "Add fever, flank pain, and urinalysis with abundant neutrophils but no RBC casts."
+        },
+        {
+          "letter": "E",
+          "text": "Renal hypoperfusion decreasing glomerular filtration rate",
+          "correct": false,
+          "why": "Prerenal azotemia is characterized by dehydration physiology and does not cause dysmorphic RBCs or RBC casts. Nephritic syndrome implies intrinsic glomerular injury.",
+          "would_make_right": "Change microscopy to bland urine and add signs of dehydration with low urine sodium."
+        }
+      ],
+      "rule": "Nephritic syndrome causes hematuria from glomerular capillary injury, often with RBC casts and complement-mediated inflammation.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Renal: Nephritic vs Nephrotic Syndrome",
+        "Optional guideline name: KDIGO Glomerular Disease classification overview"
+      ],
+      "id": "renal-nephritic-syndrome-these-symptoms-are",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-11-29",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "renal",
+      "topic": "Alport Syndrome",
+      "difficulty": 3,
+      "hook": "This patient’s kidney disease is from a basement membrane defect—don’t confuse it with post-infectious GN?",
+      "key_finding": "Anterior lenticonus on slit lamp",
+      "vignette": "A 14-year-old boy is evaluated for progressive hematuria since age 8. He has hearing difficulties and blames it on “frequent ear infections.” Physical exam is normal. Urinalysis shows 3+ blood and 2+ protein; microscopy reveals dysmorphic RBCs and mild RBC casts. Serum creatinine is 1.0 mg/dL. Complement levels are normal. A slit-lamp exam shows anterior lenticonus. Family history reveals similar kidney disease in his maternal uncle.",
+      "short_vignette": "Teen with hematuria, hearing loss, normal complement, dysmorphic RBCs; slit lamp shows anterior lenticonus.",
+      "stem": "Which finding most directly supports Alport syndrome as the cause of his hematuria?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Anterior lenticonus",
+          "correct": true,
+          "why": "Alport syndrome results from mutations affecting type IV collagen in the glomerular basement membrane and also involves ocular structures. Anterior lenticonus is a characteristic eye finding.",
+          "would_make_right": "Keep the same vignette but specify the slit-lamp exam shows anterior lenticonus with ocular findings attributed to type IV collagen defects."
+        },
+        {
+          "letter": "B",
+          "text": "Elevated ASO titer with low complement",
+          "correct": false,
+          "why": "Post-streptococcal glomerulonephritis is strongly associated with recent streptococcal infection and typically causes low complement levels. This contradicts the normal complement in the vignette.",
+          "would_make_right": "Change complement to low and add recent streptococcal pharyngitis with an elevated ASO titer."
+        },
+        {
+          "letter": "C",
+          "text": "Detection of anti-GBM antibodies",
+          "correct": false,
+          "why": "Anti-GBM disease causes rapidly progressive glomerulonephritis and is driven by circulating autoantibodies against the glomerular basement membrane. The vignette emphasizes ocular and auditory clues rather than anti-GBM serology.",
+          "would_make_right": "Add serum testing demonstrating anti-GBM antibodies and remove the ocular finding (anterior lenticonus)."
+        },
+        {
+          "letter": "D",
+          "text": "Granular “lumpy-bumpy” IgA deposition on immunofluorescence",
+          "correct": false,
+          "why": "IgA nephropathy is characterized by mesangial IgA deposition and often follows mucosal infections. The vignette’s ocular finding and hearing loss point to Alport rather than IgA nephropathy.",
+          "would_make_right": "Replace the ocular/auditory features with recurrent gross hematuria after mucosal infections and add IgA-dominant mesangial deposition."
+        },
+        {
+          "letter": "E",
+          "text": "P-ANCA positivity with necrotizing crescentic glomerulonephritis",
+          "correct": false,
+          "why": "ANCA-associated vasculitides typically present with necrotizing crescentic GN and ANCA positivity. The vignette instead supports a hereditary type IV collagen disorder.",
+          "would_make_right": "Add ANCA positivity (e.g., p-ANCA) and describe rapidly progressive renal failure with crescentic GN on biopsy."
+        }
+      ],
+      "rule": "In Alport syndrome, type IV collagen defects cause hematuria plus hearing and characteristic eye findings like anterior lenticonus.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Renal System/Glomerular Diseases",
+        "Kidney disease: Alport syndrome (type IV collagen) clinical features"
+      ],
+      "id": "renal-alport-syndrome-this-patient-s-kid",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-11-29",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

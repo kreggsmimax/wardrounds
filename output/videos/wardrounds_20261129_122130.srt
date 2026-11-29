@@ -1,0 +1,915 @@
+1
+00:00:00,100 --> 00:00:01,434
+This is Ward Rounds.
+
+2
+00:00:01,668 --> 00:00:03,713
+Step 1, question by question.
+
+3
+00:00:03,945 --> 00:00:05,845
+Today's set has 3 questions.
+
+4
+00:00:06,076 --> 00:00:08,201
+Pause whenever you need to, and commit to
+
+5
+00:00:08,221 --> 00:00:10,161
+an answer before the explanation.
+
+6
+00:00:11,267 --> 00:00:13,943
+She has hyperkalemia and low sodium—don't
+
+7
+00:00:14,306 --> 00:00:17,141
+confuse Addison disease with adrenal crisis from
+
+8
+00:00:17,161 --> 00:00:20,182
+secondary causes. This one is endocrine.
+
+9
+00:00:20,414 --> 00:00:21,643
+Question 1 of 3.
+
+10
+00:00:22,800 --> 00:00:25,701
+A 42-year-old woman with progressive fatigue and
+
+11
+00:00:25,721 --> 00:00:28,068
+weight loss reports dizziness when standing.
+
+12
+00:00:28,303 --> 00:00:30,716
+She also has nausea and craving salt.
+
+13
+00:00:30,947 --> 00:00:33,375
+Exam shows mild hyperpigmentation of the
+
+14
+00:00:33,395 --> 00:00:34,058
+knuckles.
+
+15
+00:00:35,100 --> 00:00:41,000
+Vitals: BP 86/54 mmHg, HR 102/min.
+
+16
+00:00:41,350 --> 00:00:48,804
+Labs: Na 128 mEq/L, K 6.1 mEq/L, glucose
+
+17
+00:00:48,824 --> 00:00:50,883
+68 mg/dL. Morning serum cortisol is 4.2 µg/dL.
+
+18
+00:00:50,903 --> 00:00:51,453
+Plasma ACTH is 860 pg/mL.
+
+19
+00:01:00,733 --> 00:01:02,502
+Here is the finding that decides it.
+
+20
+00:01:02,736 --> 00:01:05,333
+ACTH elevated with low cortisol
+
+21
+00:01:06,029 --> 00:01:08,483
+Which endocrine diagnosis best explains her
+
+22
+00:01:08,503 --> 00:01:09,798
+laboratory pattern?
+
+23
+00:01:10,489 --> 00:01:12,946
+Pause here. Commit to an answer before the
+
+24
+00:01:12,966 --> 00:01:13,892
+explanation.
+
+25
+00:01:18,456 --> 00:01:19,830
+The answer is A.
+
+26
+00:01:19,877 --> 00:01:23,198
+Primary adrenal insufficiency (Addison disease).
+
+27
+00:01:23,914 --> 00:01:27,342
+Option A. Primary adrenal insufficiency (Addison
+
+28
+00:01:27,362 --> 00:01:30,226
+disease). Primary adrenal failure lowers
+
+29
+00:01:30,246 --> 00:01:33,305
+cortisol, removing negative feedback and causing
+
+30
+00:01:33,325 --> 00:01:37,844
+markedly elevated ACTH. High ACTH also drives
+
+31
+00:01:37,864 --> 00:01:40,647
+increased melanocyte stimulation, explaining
+
+32
+00:01:40,667 --> 00:01:41,909
+hyperpigmentation.
+
+33
+00:01:43,048 --> 00:01:46,409
+Option B. Secondary adrenal insufficiency due to
+
+34
+00:01:46,429 --> 00:01:49,636
+pituitary failure. Secondary causes reduce
+
+35
+00:01:49,656 --> 00:01:53,148
+cortisol but do not significantly increase ACTH,
+
+36
+00:01:53,353 --> 00:01:55,557
+so hyperpigmentation would be absent and
+
+37
+00:01:55,577 --> 00:01:57,871
+hyperkalemia would be less prominent.
+
+38
+00:01:58,103 --> 00:01:59,807
+For B to be the answer, you would
+
+39
+00:01:59,827 --> 00:02:03,333
+need this: Replace the ACTH result with low
+
+40
+00:02:03,353 --> 00:02:08,780
+or normal ACTH (e.g., ACTH 10 pg/mL) while
+
+41
+00:02:08,800 --> 00:02:10,095
+keeping low cortisol.
+
+42
+00:02:11,148 --> 00:02:13,232
+Option C. Thyroid storm.
+
+43
+00:02:13,466 --> 00:02:16,971
+Thyroid storm causes hyperthermia, tachycardia,
+
+44
+00:02:17,098 --> 00:02:19,841
+and agitation; it does not cause the specific
+
+45
+00:02:19,861 --> 00:02:23,328
+cortisol–ACTH pattern or hyperkalemia from
+
+46
+00:02:23,348 --> 00:02:26,642
+aldosterone deficiency. For C to be the answer,
+
+47
+00:02:26,729 --> 00:02:28,801
+you would need this: Change the vignette to
+
+48
+00:02:28,821 --> 00:02:31,512
+include fever and severe tachyarrhythmia with
+
+49
+00:02:31,532 --> 00:02:34,090
+normal electrolytes and a normal cortisol/ACTH
+
+50
+00:02:35,374 --> 00:02:35,971
+pattern.
+
+51
+00:02:36,981 --> 00:02:40,977
+Option D. Pheochromocytoma. Pheochromocytoma
+
+52
+00:02:40,997 --> 00:02:43,107
+presents with episodic hypertension,
+
+53
+00:02:43,194 --> 00:02:46,214
+palpitations, and diaphoresis; it does not
+
+54
+00:02:46,234 --> 00:02:49,516
+produce low cortisol with elevated ACTH or
+
+55
+00:02:49,536 --> 00:02:52,595
+hyperpigmentation. For D to be the answer, you
+
+56
+00:02:52,615 --> 00:02:55,174
+would need this: Add paroxysmal headaches and
+
+57
+00:02:55,194 --> 00:02:57,977
+sustained hypertension with normal sodium and
+
+58
+00:02:57,997 --> 00:03:00,265
+potassium and remove cortisol/ACTH
+
+59
+00:03:01,563 --> 00:03:02,673
+abnormalities.
+
+60
+00:03:03,848 --> 00:03:06,828
+Option E. Congenital adrenal hyperplasia due to
+
+61
+00:03:06,848 --> 00:03:09,975
+21-hydroxylase deficiency. Classic
+
+62
+00:03:09,995 --> 00:03:13,567
+21-hydroxylase deficiency often causes androgen
+
+63
+00:03:13,587 --> 00:03:16,211
+excess and typically presents earlier in life;
+
+64
+00:03:16,324 --> 00:03:18,593
+the vignette describes adult-onset symptoms
+
+65
+00:03:18,613 --> 00:03:20,949
+without virilization or androgen-related
+
+66
+00:03:20,969 --> 00:03:23,593
+findings. For E to be the answer, you
+
+67
+00:03:23,613 --> 00:03:25,975
+would need this: Add a history of childhood
+
+68
+00:03:25,995 --> 00:03:29,370
+onset with signs of androgen excess (eg, early
+
+69
+00:03:29,390 --> 00:03:32,672
+pubarche/virilization) while keeping cortisol
+
+70
+00:03:32,692 --> 00:03:34,487
+low and ACTH high.
+
+71
+00:03:35,548 --> 00:03:38,001
+Low cortisol with high ACTH and
+
+72
+00:03:38,021 --> 00:03:40,765
+hyperpigmentation indicates primary adrenal
+
+73
+00:03:40,785 --> 00:03:41,803
+insufficiency.
+
+74
+00:03:42,515 --> 00:03:45,087
+Nephrotic syndrome patients don’t develop edema
+
+75
+00:03:45,107 --> 00:03:47,666
+from inflammation—what mechanism causes their
+
+76
+00:03:47,686 --> 00:03:50,470
+urine findings? This one is nephrology.
+
+77
+00:03:50,702 --> 00:03:51,996
+Question 2 of 3.
+
+78
+00:03:53,415 --> 00:03:55,921
+A 6-year-old boy presents with 3 weeks of
+
+79
+00:03:55,941 --> 00:03:59,170
+progressive periorbital swelling and leg edema.
+
+80
+00:03:59,404 --> 00:04:01,988
+He is afebrile and has normal blood pressure.
+
+81
+00:04:02,220 --> 00:04:05,095
+Physical exam shows pitting edema and frothy
+
+82
+00:04:05,115 --> 00:04:06,949
+urine reported by his parents.
+
+83
+00:04:07,180 --> 00:04:15,686
+Vitals: T 36.8°C, HR 92/min, BP 98/60 mmHg.
+
+84
+00:04:16,748 --> 00:04:19,201
+Urinalysis shows 4+ protein.
+
+85
+00:04:19,435 --> 00:04:22,637
+24-hour urine protein is 4.5 g/day.
+
+86
+00:04:23,606 --> 00:04:28,481
+Serum albumin is 2.1 g/dL, total cholesterol is
+
+87
+00:04:28,501 --> 00:04:31,323
+325 mg/dL. Serum creatinine is 0.4 mg/dL.
+
+88
+00:04:31,343 --> 00:04:31,643
+What is the most likely underlying
+
+89
+00:04:31,343 --> 00:04:31,893
+pathophysiology causing his findings?
+
+90
+00:04:41,231 --> 00:04:43,000
+Here is the finding that decides it.
+
+91
+00:04:43,231 --> 00:04:44,868
+Loss of albumin in urine
+
+92
+00:04:45,528 --> 00:04:47,758
+Which mechanism best explains his nephrotic
+
+93
+00:04:47,778 --> 00:04:49,613
+syndrome urine protein loss?
+
+94
+00:04:50,316 --> 00:04:52,773
+Pause here. Commit to an answer before the
+
+95
+00:04:52,793 --> 00:04:53,719
+explanation.
+
+96
+00:04:58,233 --> 00:04:59,607
+The answer is A.
+
+97
+00:04:59,707 --> 00:05:02,332
+Glomerular basement membrane barrier failure to
+
+98
+00:05:02,352 --> 00:05:03,462
+retain albumin.
+
+99
+00:05:04,159 --> 00:05:07,087
+Option A. Glomerular basement membrane barrier
+
+100
+00:05:07,107 --> 00:05:08,823
+failure to retain albumin.
+
+101
+00:05:09,057 --> 00:05:11,287
+Nephrotic syndrome results from increased
+
+102
+00:05:11,307 --> 00:05:14,418
+glomerular permeability to albumin, producing
+
+103
+00:05:14,438 --> 00:05:17,707
+heavy proteinuria and secondary hypoalbuminemia,
+
+104
+00:05:18,004 --> 00:05:19,128
+leading to edema.
+
+105
+00:05:20,126 --> 00:05:23,080
+Option B. Immune complex deposition causing
+
+106
+00:05:23,100 --> 00:05:26,030
+crescent formation. Immune complex diseases with
+
+107
+00:05:26,050 --> 00:05:28,502
+crescent formation cause nephritic syndrome,
+
+108
+00:05:28,694 --> 00:05:32,188
+typically with hematuria, RBC casts, and often
+
+109
+00:05:32,208 --> 00:05:35,201
+hypertension—not isolated heavy proteinuria with
+
+110
+00:05:35,221 --> 00:05:37,897
+normal BP. For B to be the answer,
+
+111
+00:05:38,010 --> 00:05:40,806
+you would need this: Add microscopic hematuria
+
+112
+00:05:40,826 --> 00:05:44,503
+with dysmorphic RBCs and RBC casts plus rising
+
+113
+00:05:44,523 --> 00:05:47,359
+creatinine and elevated BP to shift toward
+
+114
+00:05:47,379 --> 00:05:48,423
+nephritic syndrome.
+
+115
+00:05:49,609 --> 00:05:52,905
+Option C. Tubular inability to concentrate urine
+
+116
+00:05:52,925 --> 00:05:54,746
+due to ADH resistance.
+
+117
+00:05:54,978 --> 00:05:57,432
+ADH resistance causes impaired urine
+
+118
+00:05:57,452 --> 00:06:00,509
+concentration and polyuria with dilute urine,
+
+119
+00:06:00,728 --> 00:06:02,655
+not nephrotic-range proteinuria or
+
+120
+00:06:02,675 --> 00:06:06,208
+hypoalbuminemia with hyperlipidemia. For C to be
+
+121
+00:06:06,228 --> 00:06:08,721
+the answer, you would need this: Replace
+
+122
+00:06:08,741 --> 00:06:11,116
+proteinuria measurements with high-volume dilute
+
+123
+00:06:11,136 --> 00:06:14,471
+urine and low urine osmolality, removing heavy
+
+124
+00:06:14,491 --> 00:06:18,116
+protein loss (proteinuria would no longer be 4.5
+
+125
+00:06:18,136 --> 00:06:18,686
+g/day).
+
+126
+00:06:20,693 --> 00:06:23,660
+Option D. Renal hypoperfusion leading to
+
+127
+00:06:23,680 --> 00:06:26,330
+decreased GFR and mild proteinuria.
+
+128
+00:06:26,564 --> 00:06:28,991
+Prerenal causes lead to azotemia from low
+
+129
+00:06:29,011 --> 00:06:31,689
+perfusion and typically cause little to no heavy
+
+130
+00:06:31,709 --> 00:06:34,596
+proteinuria; nephrotic syndrome requires nephron
+
+131
+00:06:34,616 --> 00:06:37,464
+barrier dysfunction. For D to be the answer,
+
+132
+00:06:37,669 --> 00:06:40,727
+you would need this: Add signs of hypoperfusion
+
+133
+00:06:40,774 --> 00:06:44,320
+(e.g., hypotension or dehydration) and increase
+
+134
+00:06:44,340 --> 00:06:46,833
+creatinine with only trace proteinuria rather
+
+135
+00:06:46,853 --> 00:06:49,924
+than 4+ protein and 4.5 g/day.
+
+136
+00:06:51,959 --> 00:06:55,334
+Option E. Erythrocyte lysis from microvascular
+
+137
+00:06:55,354 --> 00:06:57,846
+thrombi releasing hemoglobin into urine.
+
+138
+00:06:58,080 --> 00:07:00,389
+Microvascular hemolysis can cause
+
+139
+00:07:00,409 --> 00:07:02,955
+hemoglobinuria, but it does not explain
+
+140
+00:07:02,975 --> 00:07:05,350
+nephrotic-range albumin proteinuria with
+
+141
+00:07:05,370 --> 00:07:08,468
+hypoalbuminemia and hypercholesterolemia in the
+
+142
+00:07:08,488 --> 00:07:12,389
+absence of thrombocytopenia/hemolysis. For E to
+
+143
+00:07:12,409 --> 00:07:15,100
+be the answer, you would need this: Introduce
+
+144
+00:07:15,120 --> 00:07:18,033
+thrombocytopenia and evidence of hemolysis
+
+145
+00:07:18,146 --> 00:07:21,613
+(elevated LDH, schistocytes) and replace heavy
+
+146
+00:07:21,633 --> 00:07:24,113
+proteinuria with hemoglobin-positive dipstick
+
+147
+00:07:24,133 --> 00:07:25,151
+urinalysis.
+
+148
+00:07:26,159 --> 00:07:29,074
+In nephrotic syndrome, heavy albuminuria from a
+
+149
+00:07:29,094 --> 00:07:31,639
+glomerular filtration barrier defect drives
+
+150
+00:07:31,659 --> 00:07:33,796
+hypoalbuminemia and edema.
+
+151
+00:07:34,520 --> 00:07:36,908
+He asks why his tachycardia is treated with
+
+152
+00:07:36,928 --> 00:07:39,368
+beta-blockers despite low blood pressure—what
+
+153
+00:07:39,731 --> 00:07:42,765
+mechanism matters? This one is cardiology.
+
+154
+00:07:42,997 --> 00:07:44,357
+Question 3 of 3.
+
+155
+00:07:45,554 --> 00:07:48,494
+A 62-year-old man presents with 2 months of
+
+156
+00:07:48,514 --> 00:07:51,506
+progressive dyspnea on exertion and orthopnea.
+
+157
+00:07:51,741 --> 00:07:56,076
+Exam shows elevated JVP, bibasilar crackles, and
+
+158
+00:07:56,096 --> 00:08:01,457
+an S3 gallop. Vitals: BP 92/58 mmHg, HR
+
+159
+00:08:01,477 --> 00:08:01,777
+116/min, RR 22/min, O2 sat 94% on room
+
+160
+00:08:01,477 --> 00:08:02,027
+air.
+
+161
+00:08:09,470 --> 00:08:16,082
+Labs show BNP 980 pg/mL and creatinine 1.2
+
+162
+00:08:16,102 --> 00:08:16,402
+mg/dL. Transthoracic echocardiography
+
+163
+00:08:16,102 --> 00:08:16,402
+demonstrates an ejection fraction of 28%.
+
+164
+00:08:16,102 --> 00:08:16,402
+Electrolytes are normal. He asks why his new
+
+165
+00:08:16,102 --> 00:08:16,402
+medication slows his heart rate given his low
+
+166
+00:08:16,102 --> 00:08:16,652
+blood pressure.
+
+167
+00:08:29,554 --> 00:08:31,322
+Here is the finding that decides it.
+
+168
+00:08:31,556 --> 00:08:34,693
+Low EF with elevated BNP and JVP
+
+169
+00:08:35,384 --> 00:08:37,890
+Which medication effect best explains improved
+
+170
+00:08:37,910 --> 00:08:40,482
+survival in heart failure with reduced ejection
+
+171
+00:08:40,502 --> 00:08:41,165
+fraction?
+
+172
+00:08:41,864 --> 00:08:44,320
+Pause here. Commit to an answer before the
+
+173
+00:08:44,340 --> 00:08:45,266
+explanation.
+
+174
+00:08:49,831 --> 00:08:51,270
+The answer is A.
+
+175
+00:08:51,568 --> 00:08:54,521
+Decreases sympathetic tone by blocking beta1
+
+176
+00:08:54,541 --> 00:08:55,797
+receptors in the heart.
+
+177
+00:08:56,497 --> 00:09:00,121
+Option A. Decreases sympathetic tone by blocking
+
+178
+00:09:00,141 --> 00:09:01,963
+beta1 receptors in the heart.
+
+179
+00:09:02,197 --> 00:09:05,558
+In HFrEF, chronic sympathetic activation worsens
+
+180
+00:09:05,578 --> 00:09:09,702
+disease (increased HR, myocardial oxygen demand,
+
+181
+00:09:09,947 --> 00:09:13,466
+arrhythmias). Beta1 blockade reduces maladaptive
+
+182
+00:09:13,486 --> 00:09:16,176
+adrenergic signaling and improves survival.
+
+183
+00:09:17,463 --> 00:09:20,720
+Option B. Increases afterload by stimulating
+
+184
+00:09:20,740 --> 00:09:23,667
+alpha1 receptors to raise systemic vascular
+
+185
+00:09:23,687 --> 00:09:26,709
+resistance. Increasing afterload would further
+
+186
+00:09:26,729 --> 00:09:29,538
+reduce forward flow in a failing left ventricle
+
+187
+00:09:29,558 --> 00:09:31,722
+and typically worsens symptoms rather than
+
+188
+00:09:31,742 --> 00:09:34,642
+improves survival. For B to be the answer,
+
+189
+00:09:34,769 --> 00:09:37,393
+you would need this: Include ventricular assist
+
+190
+00:09:37,413 --> 00:09:40,143
+device dependence and ask about hemodynamics
+
+191
+00:09:40,163 --> 00:09:43,367
+only, not survival improvement; otherwise this
+
+192
+00:09:43,387 --> 00:09:45,392
+would remain wrong for HFrEF.
+
+193
+00:09:46,630 --> 00:09:50,413
+Option C. Causes reflex tachycardia by blocking
+
+194
+00:09:50,433 --> 00:09:53,280
+baroreceptor-mediated sympathetic inhibition.
+
+195
+00:09:53,514 --> 00:09:56,350
+HFrEF treatment targets excessive sympathetic
+
+196
+00:09:56,370 --> 00:09:58,915
+drive; a therapy that promotes reflex
+
+197
+00:09:58,935 --> 00:10:01,100
+tachycardia would counteract the needed
+
+198
+00:10:01,120 --> 00:10:04,191
+physiologic correction. For C to be the answer,
+
+199
+00:10:04,330 --> 00:10:06,415
+you would need this: Alter the vignette to
+
+200
+00:10:06,435 --> 00:10:09,284
+describe a medication effect that increases HR
+
+201
+00:10:09,304 --> 00:10:12,205
+despite appropriate therapy; then survival would
+
+202
+00:10:12,225 --> 00:10:14,927
+not improve, making this still incorrect.
+
+203
+00:10:15,997 --> 00:10:19,266
+Option D. Reduces preload by blocking renal
+
+204
+00:10:19,286 --> 00:10:22,187
+sodium reabsorption through beta1-independent
+
+205
+00:10:22,207 --> 00:10:24,993
+pathways. Reducing preload can improve
+
+206
+00:10:25,013 --> 00:10:27,479
+congestion, but it does not explain the core
+
+207
+00:10:27,499 --> 00:10:30,518
+survival benefit of beta-blockers in HFrEF.
+
+208
+00:10:30,749 --> 00:10:32,993
+The question asks for improved survival
+
+209
+00:10:33,013 --> 00:10:35,637
+mechanism. For D to be the answer, you
+
+210
+00:10:35,657 --> 00:10:38,124
+would need this: Replace the question to ask
+
+211
+00:10:38,144 --> 00:10:40,637
+about short-term symptom relief mechanism of a
+
+212
+00:10:40,657 --> 00:10:43,149
+diuretic; keep everything else the same.
+
+213
+00:10:44,197 --> 00:10:47,479
+Option E. Promotes ventricular contractility by
+
+214
+00:10:47,499 --> 00:10:50,506
+increasing intracellular calcium via cAMP
+
+215
+00:10:50,526 --> 00:10:54,469
+activation. Positive inotropy via increased cAMP
+
+216
+00:10:54,489 --> 00:10:57,389
+can increase oxygen demand and arrhythmia risk;
+
+217
+00:10:57,568 --> 00:10:59,653
+it does not provide the survival benefit
+
+218
+00:10:59,673 --> 00:11:02,389
+expected from beta-blockade in HFrEF.
+
+219
+00:11:02,620 --> 00:11:04,258
+For E to be the answer, you would
+
+220
+00:11:04,278 --> 00:11:07,087
+need this: Change the medication being discussed
+
+221
+00:11:07,107 --> 00:11:10,021
+to an inotrope and ask about acute hemodynamic
+
+222
+00:11:10,041 --> 00:11:12,363
+improvement only, not survival.
+
+223
+00:11:13,363 --> 00:11:16,607
+In HFrEF, chronic sympathetic overactivation
+
+224
+00:11:16,627 --> 00:11:19,186
+drives progression, so therapies that blunt
+
+225
+00:11:19,206 --> 00:11:21,514
+maladaptive adrenergic signaling improve
+
+226
+00:11:21,534 --> 00:11:22,277
+survival.
+
+227
+00:11:22,977 --> 00:11:27,315
+Next: Aortic stenosis. Same format, same honesty
+
+228
+00:11:27,335 --> 00:11:28,670
+about the wrong answers.
+
+229
+00:11:28,901 --> 00:11:30,709
+Subscribe so you don't miss it.

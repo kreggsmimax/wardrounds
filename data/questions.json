@@ -2714,6 +2714,301 @@
         "date": "2026-11-28",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "cardiology",
+      "topic": "Atrial Fibrillation Stroke Risk and Anticoagulation",
+      "difficulty": 3,
+      "hook": "He says, “Since he’s in atrial fibrillation, aspirin alone is enough,” what’s wrong?",
+      "key_finding": "Chaotic atrial activity: no P waves",
+      "vignette": "A 72-year-old man with long-standing hypertension presents with palpitations and mild shortness of breath. Vitals: HR 132/min, BP 148/86 mmHg, RR 18/min, O2 saturation 98% on room air. ECG shows an irregularly irregular rhythm with no visible P waves. He has a history of ischemic stroke 2 years ago. Labs show creatinine 1.0 mg/dL. He is not currently taking anticoagulation. Which medication strategy best reduces risk of thromboembolism?",
+      "short_vignette": "72M with irregularly irregular ECG and prior stroke asks for aspirin only; which anticoagulation approach best prevents thromboembolism?",
+      "stem": "Which medication strategy best reduces thromboembolism risk in this patient with atrial fibrillation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Aspirin monotherapy",
+          "correct": false,
+          "why": "Aspirin is not sufficient for stroke prevention in atrial fibrillation for high-risk patients. His prior ischemic stroke places him at high thromboembolic risk.",
+          "would_make_right": "Change the vignette to a CHA2DS2-VASc score of 0 (eg, remove hypertension and prior stroke) so low-risk status makes aspirin reasonable."
+        },
+        {
+          "letter": "B",
+          "text": "Warfarin anticoagulation",
+          "correct": true,
+          "why": "Atrial fibrillation causes atrial stasis, promoting thrombus formation in the left atrium that can embolize to the brain. Prior ischemic stroke makes systemic anticoagulation indicated to reduce stroke risk.",
+          "would_make_right": "If you changed the vignette to document a new absolute contraindication to anticoagulation (eg, active major bleeding), this option would no longer be correct."
+        },
+        {
+          "letter": "C",
+          "text": "Unfractionated heparin for long-term outpatient prophylaxis only",
+          "correct": false,
+          "why": "Unfractionated heparin is used for immediate anticoagulation in specific settings and is not the standard long-term strategy for outpatient stroke prevention in atrial fibrillation.",
+          "would_make_right": "Change the vignette to an acute inpatient scenario needing rapid anticoagulation (eg, peri-procedural bridging) where heparin would be appropriate."
+        },
+        {
+          "letter": "D",
+          "text": "No antithrombotic therapy because ventricular rate is controlled",
+          "correct": false,
+          "why": "Stroke risk in atrial fibrillation is driven by thromboembolism from atrial thrombi, not by how well the ventricular rate is controlled. Even with rate control, anticoagulation may be required based on risk.",
+          "would_make_right": "Add documentation that he has a true low CHA2DS2-VASc score (0) and no additional risk factors, making omission potentially appropriate."
+        },
+        {
+          "letter": "E",
+          "text": "Clopidogrel monotherapy",
+          "correct": false,
+          "why": "Antiplatelet therapy alone (including clopidogrel) is not an effective substitute for anticoagulation for stroke prevention in high-risk atrial fibrillation.",
+          "would_make_right": "Change the vignette to a scenario where anticoagulation is absolutely contraindicated, and then specify an alternative antiplatelet-only plan is being considered."
+        }
+      ],
+      "rule": "In atrial fibrillation, stroke prevention depends on thromboembolic risk from atrial thrombi, so anticoagulation (not rate control alone) is guided by risk factors.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiovascular System (Atrial fibrillation: stroke prevention/anticoagulation)",
+        "ACC/AHA/HRS guideline recommendations for AF stroke prevention"
+      ],
+      "id": "cardiology-atrial-fibrillation-stroke-risk-and-anti-he-says-since-he-s",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-11-29",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "cardiology",
+      "topic": "Infective Endocarditis: Embolic vs Immune Findings",
+      "difficulty": 3,
+      "hook": "These findings are from vasculitis—not embolization from infective endocarditis.",
+      "key_finding": "Splinter hemorrhages and new neurologic deficit",
+      "vignette": "A 62-year-old man with a history of chronic hemodialysis presents with 3 days of fever and chills. Exam shows a systolic murmur and tender fingertip lesions. Blood pressure is 138/76 mmHg, heart rate 112/min, respiratory rate 18/min, and temperature 39.2°C (102.6°F). He is alert but develops sudden right-sided weakness. Labs show WBC 15,800/mm3 and hemoglobin 10.2 g/dL; urinalysis has microscopic hematuria. Transthoracic echocardiography demonstrates a new mitral valve vegetation.",
+      "short_vignette": "Fever with splinter hemorrhages then sudden focal weakness; echo shows new vegetation. What mechanism explains the neurologic deficit?",
+      "stem": "Which mechanism best explains his sudden focal neurologic deficit?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Immune complex deposition causing small-vessel vasculitis",
+          "correct": false,
+          "why": "Immune complex vasculitis can contribute to findings like Osler nodes or Roth spots, but sudden focal deficits are more directly explained by embolic occlusion from vegetation fragments.",
+          "would_make_right": "Change the neurologic event to persistent diffuse headache with retinal hemorrhages and omit focal weakness; keep fever and vegetation."
+        },
+        {
+          "letter": "B",
+          "text": "Thrombotic microangiopathy from ADAMTS13 deficiency",
+          "correct": false,
+          "why": "Thrombotic thrombocytopenic purpura would typically present with thrombocytopenia and microangiopathic hemolytic anemia, not vegetations on echocardiography.",
+          "would_make_right": "Add a platelet count of 28,000/mm3 and elevated LDH with schistocytes, and remove the echocardiographic vegetation."
+        },
+        {
+          "letter": "C",
+          "text": "Embolization of infected vegetation to cerebral arteries",
+          "correct": true,
+          "why": "In infective endocarditis, vegetation fragments (often septic emboli) can travel via arterial circulation to the brain, causing sudden focal neurologic deficits.",
+          "would_make_right": "Keep sudden right-sided weakness, include splinter hemorrhages, and retain echo evidence of a new mitral vegetation."
+        },
+        {
+          "letter": "D",
+          "text": "Coronary artery spasm leading to transient ischemic symptoms",
+          "correct": false,
+          "why": "Coronary spasm would cause chest pain and ischemic ECG changes, not a focal neurologic deficit with endocardial vegetation.",
+          "would_make_right": "Replace the neurologic deficit with exertional chest pain and add ischemic ECG changes; remove the vegetation finding."
+        },
+        {
+          "letter": "E",
+          "text": "Left-to-right shunting causing paradoxical embolization",
+          "correct": false,
+          "why": "Paradoxical embolization requires an intracardiac shunt (e.g., patent foramen ovale) and typically explains systemic emboli from venous thrombi, not emboli seeded from a valvular vegetation.",
+          "would_make_right": "Add imaging evidence of a large intracardiac shunt and remove echo evidence of a mitral vegetation; present emboli without endocarditis signs."
+        }
+      ],
+      "rule": "Infective endocarditis causes septic emboli from vegetations, producing sudden focal ischemic findings rather than purely immune-mediated symptoms.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocarditis and Cardiac Infections",
+        "AHA/ACC guideline summary (infective endocarditis clinical manifestations)"
+      ],
+      "id": "cardiology-infective-endocarditis-embolic-vs-immune-these-findings-are",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-11-29",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "cardiology",
+      "topic": "Kawasaki Disease",
+      "difficulty": 3,
+      "hook": "Mucocutaneous rash and fever—don’t mistake Kawasaki for scarlet fever.",
+      "key_finding": "Sterile pyuria and conjunctivitis",
+      "vignette": "A 4-year-old boy presents with 6 days of persistent fever, irritability, and a red, cracked tongue. He has bilateral nonpurulent conjunctival injection, diffuse polymorphous rash, and erythema of palms and soles with periungual peeling. Vitals show T 39.6°C, HR 132/min. Labs reveal WBC 18,500/mm3, ESR 92 mm/hr, and CRP 10.2 mg/dL. Urinalysis shows 18 WBCs/hpf with no bacteria on microscopy. Blood cultures are pending. Which additional complication most specifically increases later cardiovascular risk?",
+      "short_vignette": "Child with prolonged fever, conjunctivitis, oral changes, rash, and sterile pyuria—risk is coronary artery aneurysms.",
+      "stem": "In Kawasaki disease, which complication best predicts long-term morbidity?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Coronary artery aneurysm formation",
+          "correct": true,
+          "why": "Kawasaki disease is a medium-vessel vasculitis that can cause coronary arteritis and aneurysms, leading to long-term ischemic risk.",
+          "would_make_right": "Add coronary artery dilation/aneurysm on echocardiography 2 weeks after fever onset."
+        },
+        {
+          "letter": "B",
+          "text": "Rheumatic mitral valve stenosis years later",
+          "correct": false,
+          "why": "Rheumatic fever follows group A streptococcal pharyngitis and classically targets the heart valves, not coronary arteries.",
+          "would_make_right": "Change the story to sore throat with positive rapid strep test and migrate to migratory polyarthritis."
+        },
+        {
+          "letter": "C",
+          "text": "Subacute endocardial vegetations on valves",
+          "correct": false,
+          "why": "Infective endocarditis causes bacteremia and positive blood cultures; Kawasaki disease does not require bacteremia and cultures are not diagnostic.",
+          "would_make_right": "Make blood cultures positive for Staphylococcus aureus and add a new regurgitant murmur."
+        },
+        {
+          "letter": "D",
+          "text": "Myocardial thinning with dilated cardiomyopathy",
+          "correct": false,
+          "why": "Dilated cardiomyopathy is not a typical defining late complication of Kawasaki disease; the key late risk is coronary involvement (aneurysms/stenosis).",
+          "would_make_right": "Replace the vasculitic features with persistent myocarditis and show global LV dilation without coronary findings."
+        },
+        {
+          "letter": "E",
+          "text": "Cerebral vasculitis causing focal neurologic deficits",
+          "correct": false,
+          "why": "CNS vasculitis is not the classic predictive complication for long-term morbidity in Kawasaki disease; coronary artery disease is the hallmark concern.",
+          "would_make_right": "Add seizures or focal deficits plus MRI evidence of CNS vasculitis as the primary complication."
+        }
+      ],
+      "rule": "Kawasaki disease is diagnosed by mucocutaneous fever features and threatens the coronaries, not the heart valves.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiovascular Infections and Vasculitis/Kawasaki disease",
+        "American Heart Association scientific statement on Kawasaki disease (diagnosis and management)"
+      ],
+      "id": "cardiology-kawasaki-disease-mucocutaneous-rash",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-11-29",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "renal",
+      "topic": "Nephrotic Syndrome",
+      "difficulty": 2,
+      "hook": "Nephrotic syndrome patients don’t develop edema from inflammation—what mechanism causes their urine findings?",
+      "key_finding": "Loss of albumin in urine",
+      "vignette": "A 6-year-old boy presents with 3 weeks of progressive periorbital swelling and leg edema. He is afebrile and has normal blood pressure. Physical exam shows pitting edema and frothy urine reported by his parents. Vitals: T 36.8°C, HR 92/min, BP 98/60 mmHg. Urinalysis shows 4+ protein. 24-hour urine protein is 4.5 g/day. Serum albumin is 2.1 g/dL, total cholesterol is 325 mg/dL. Serum creatinine is 0.4 mg/dL. What is the most likely underlying pathophysiology causing his findings?",
+      "short_vignette": "Child has normal BP, 4+ proteinuria (4.5 g/day), hypoalbuminemia, hyperlipidemia, edema. Which mechanism drives nephrotic syndrome?",
+      "stem": "Which mechanism best explains his nephrotic syndrome urine protein loss?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Glomerular basement membrane barrier failure to retain albumin",
+          "correct": true,
+          "why": "Nephrotic syndrome results from increased glomerular permeability to albumin, producing heavy proteinuria and secondary hypoalbuminemia, leading to edema.",
+          "would_make_right": "Change the vignette to show persistent heavy albuminuria (4+ protein, 4.5 g/day) with normal creatinine and normal complement levels, without hematuria or RBC casts."
+        },
+        {
+          "letter": "B",
+          "text": "Immune complex deposition causing crescent formation",
+          "correct": false,
+          "why": "Immune complex diseases with crescent formation cause nephritic syndrome, typically with hematuria, RBC casts, and often hypertension—not isolated heavy proteinuria with normal BP.",
+          "would_make_right": "Add microscopic hematuria with dysmorphic RBCs and RBC casts plus rising creatinine and elevated BP to shift toward nephritic syndrome."
+        },
+        {
+          "letter": "C",
+          "text": "Tubular inability to concentrate urine due to ADH resistance",
+          "correct": false,
+          "why": "ADH resistance causes impaired urine concentration and polyuria with dilute urine, not nephrotic-range proteinuria or hypoalbuminemia with hyperlipidemia.",
+          "would_make_right": "Replace proteinuria measurements with high-volume dilute urine and low urine osmolality, removing heavy protein loss (proteinuria would no longer be 4.5 g/day)."
+        },
+        {
+          "letter": "D",
+          "text": "Renal hypoperfusion leading to decreased GFR and mild proteinuria",
+          "correct": false,
+          "why": "Prerenal causes lead to azotemia from low perfusion and typically cause little to no heavy proteinuria; nephrotic syndrome requires nephron barrier dysfunction.",
+          "would_make_right": "Add signs of hypoperfusion (e.g., hypotension or dehydration) and increase creatinine with only trace proteinuria rather than 4+ protein and 4.5 g/day."
+        },
+        {
+          "letter": "E",
+          "text": "Erythrocyte lysis from microvascular thrombi releasing hemoglobin into urine",
+          "correct": false,
+          "why": "Microvascular hemolysis can cause hemoglobinuria, but it does not explain nephrotic-range albumin proteinuria with hypoalbuminemia and hypercholesterolemia in the absence of thrombocytopenia/hemolysis.",
+          "would_make_right": "Introduce thrombocytopenia and evidence of hemolysis (elevated LDH, schistocytes) and replace heavy proteinuria with hemoglobin-positive dipstick urinalysis."
+        }
+      ],
+      "rule": "In nephrotic syndrome, heavy albuminuria from a glomerular filtration barrier defect drives hypoalbuminemia and edema.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Renal: Nephrotic Syndrome",
+        "KDIGO guideline overview (nephrotic syndrome concepts)"
+      ],
+      "id": "renal-nephrotic-syndrome-nephrotic-syndrome",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-11-29",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "renal",
+      "topic": "Minimal Change Disease",
+      "difficulty": 3,
+      "hook": "Don’t assume nephrotic syndrome always causes hypertension or persistent renal dysfunction—what’s the biopsy finding?",
+      "key_finding": "Effacement of podocyte foot processes",
+      "vignette": "A 6-year-old boy presents with periorbital edema and worsening generalized swelling after a recent viral illness. Vitals are: BP 98/62 mmHg, HR 96/min, afebrile. Exam shows pitting edema of the ankles and eyelids. Urinalysis shows 4+ protein; serum albumin is 2.1 g/dL; total cholesterol is 310 mg/dL. Serum creatinine is 0.4 mg/dL. A renal biopsy is performed. Light microscopy shows minimal glomerular abnormalities.",
+      "short_vignette": "Child with edema, massive proteinuria, hypoalbuminemia, normal creatinine; biopsy shows minimal changes on LM—what would EM show?",
+      "stem": "Which renal biopsy finding is most consistent with this patient’s minimal change disease?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Podocyte foot process effacement on electron microscopy",
+          "correct": true,
+          "why": "Minimal change disease classically shows podocyte foot process effacement on electron microscopy, despite minimal light-microscopy changes. This explains heavy albuminuria in nephrotic syndrome.",
+          "would_make_right": "If electron microscopy images showed diffuse podocyte foot process effacement, Option A would be correct."
+        },
+        {
+          "letter": "B",
+          "text": "Crescent formation from rapidly progressive glomerulonephritis",
+          "correct": false,
+          "why": "Crescents indicate severe inflammatory injury with rapid decline in renal function, which is inconsistent with the normal creatinine and nephrotic presentation without hematuria.",
+          "would_make_right": "If the vignette included new hematuria with rising creatinine over days, Option B could become correct."
+        },
+        {
+          "letter": "C",
+          "text": "Congo red–positive amyloid deposits in glomeruli",
+          "correct": false,
+          "why": "Amyloidosis produces nephrotic syndrome but typically has amyloid deposits visible on special staining, not minimal glomerular abnormalities on light microscopy.",
+          "would_make_right": "If biopsy showed amyloid deposition with Congo red positivity, Option C would be correct."
+        },
+        {
+          "letter": "D",
+          "text": "Segmental sclerosis with hyaline arteriolosclerosis",
+          "correct": false,
+          "why": "Focal segmental glomerulosclerosis shows segmental scarring on light microscopy and is less likely to present with normal renal function and minimal changes described here.",
+          "would_make_right": "If light microscopy revealed segmental glomerular sclerosis, Option D would be correct."
+        },
+        {
+          "letter": "E",
+          "text": "Granular IgA deposition with mesangial proliferation",
+          "correct": false,
+          "why": "IgA nephropathy features mesangial proliferation and IgA-dominant immunofluorescence, usually presenting with hematuria rather than pure nephrotic syndrome.",
+          "would_make_right": "If the vignette reported recurrent gross hematuria after URIs and biopsy showed mesangial IgA deposition, Option E would be correct."
+        }
+      ],
+      "rule": "In minimal change disease, heavy proteinuria with minimal light-microscopy findings is explained by podocyte foot process effacement on EM.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Renal Disorders (Nephrotic Syndrome)",
+        "KDIGO Glomerular Diseases (general diagnostic pathology principles)"
+      ],
+      "id": "renal-minimal-change-disease-don-t-assume-nephr",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-11-29",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

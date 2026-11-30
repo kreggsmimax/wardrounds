@@ -3776,6 +3776,183 @@
         "date": "2026-11-30",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "renal",
+      "topic": "Renal Tubular Acidosis Type 1",
+      "difficulty": 3,
+      "hook": "A patient’s kidneys can’t acidify urine—do not assume it’s diarrhea causing acidosis.",
+      "key_finding": "Urine pH persistently >5.5",
+      "vignette": "A 34-year-old woman presents with fatigue, nausea, and rapid breathing. She has no diarrhea or vomiting. Vitals: T 37.0°C, HR 98/min, BP 118/74 mmHg, RR 26/min. Labs show metabolic acidosis: serum bicarbonate 16 mEq/L and anion gap 10 mEq/L. Urine studies show inappropriately alkaline urine despite systemic acidosis: urine pH 6.2. Serum potassium is 3.0 mEq/L. Urinalysis shows no infection. She is not taking carbonic anhydrase inhibitors.",
+      "short_vignette": "Metabolic acidosis with normal anion gap; serum HCO3 16, urine pH 6.2, hypokalemia—acidification defect.",
+      "stem": "Which defect best explains her persistently alkaline urine during metabolic acidosis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Failure of alpha-intercalated cells to secrete H+ into the tubular lumen",
+          "correct": true,
+          "why": "Renal tubular acidosis type 1 is due to impaired distal H+ secretion, so urine remains inappropriately alkaline. Non-anion-gap metabolic acidosis with hypokalemia supports this mechanism.",
+          "would_make_right": "Change the urine pH to remain >5.5 even after bicarbonate therapy, and specify distal tubule acidification failure."
+        },
+        {
+          "letter": "B",
+          "text": "Inability to reabsorb filtered bicarbonate in the proximal tubule",
+          "correct": false,
+          "why": "Proximal RTA causes bicarbonate wasting with urine pH that can become acidic after serum bicarbonate is lowered. It does not typically maintain a persistently alkaline urine pH at the degree of acidosis shown.",
+          "would_make_right": "Include that urine pH drops below 5.5 once plasma bicarbonate decreases and specify proximal bicarbonate wasting."
+        },
+        {
+          "letter": "C",
+          "text": "Excess loss of bicarbonate from the gastrointestinal tract",
+          "correct": false,
+          "why": "Diarrhea would lower urine pH because the kidney can acidify normally. The vignette explicitly denies GI losses and shows urine pH 6.2.",
+          "would_make_right": "Add several days of profuse diarrhea and set urine pH to <5.5."
+        },
+        {
+          "letter": "D",
+          "text": "Reduced aldosterone synthesis causing impaired Na+ reabsorption and H+ secretion",
+          "correct": false,
+          "why": "Hypoaldosteronism typically causes hyperkalemic metabolic acidosis due to reduced K+ excretion. This patient is hypokalemic (K+ 3.0 mEq/L).",
+          "would_make_right": "Change potassium to be elevated (e.g., 5.8 mEq/L) and include signs of hypoaldosteronism."
+        },
+        {
+          "letter": "E",
+          "text": "Renal failure causing accumulation of uremic acids with an elevated anion gap",
+          "correct": false,
+          "why": "Chronic or acute kidney failure usually produces an elevated anion gap metabolic acidosis. Here the anion gap is 10 mEq/L.",
+          "would_make_right": "Increase the anion gap (e.g., 20 mEq/L) and add abnormal creatinine to suggest renal insufficiency."
+        }
+      ],
+      "rule": "In distal (type 1) renal tubular acidosis, systemic acidosis is paired with inappropriately alkaline urine that stays >5.5.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Renal Tubular Acidosis",
+        "KDIGO Clinical Practice Guideline for Acute Kidney Injury (general urine acidification principles)"
+      ],
+      "id": "renal-renal-tubular-acidosis-type-1-a-patient-s-kidney",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-11-30",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "renal",
+      "topic": "Metabolic Alkalosis",
+      "difficulty": 3,
+      "hook": "Low chloride urine is not proof of contraction alkalosis—what does it indicate instead?",
+      "key_finding": "Urine chloride low with ECF contraction",
+      "vignette": "A 54-year-old man presents with 3 days of persistent vomiting and weakness. He is dizzy when standing. Vitals: T 37.0°C, HR 108/min, BP 92/60 mmHg, RR 18/min. Labs: Na 138 mEq/L, K 2.9 mEq/L, Cl 86 mEq/L, HCO3− 38 mEq/L. Venous blood gas shows pH 7.50 and PaCO2 44 mmHg. His urine chloride is 12 mEq/L. Which acid-base diagnosis best explains his findings?",
+      "short_vignette": "Vomiting with hypochloremia: pH 7.50, HCO3− 38. Urine Cl 12 mEq/L—what metabolic alkalosis mechanism?",
+      "stem": "Which diagnosis best explains the acid-base disturbance and urine chemistry?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Chloride-responsive metabolic alkalosis from volume contraction",
+          "correct": true,
+          "why": "Vomiting causes loss of gastric H+ leading to metabolic alkalosis with ECF volume contraction. Low urine chloride (typically <20 mEq/L) indicates kidney avidly reabsorbing sodium and chloride to maintain volume.",
+          "would_make_right": "Keep vomiting history and current pH/HCO3−, and specify low urine chloride as in the vignette (e.g., 12 mEq/L) to confirm chloride-responsive alkalosis."
+        },
+        {
+          "letter": "B",
+          "text": "Chloride-resistant metabolic alkalosis from mineralocorticoid excess",
+          "correct": false,
+          "why": "Mineralocorticoid excess (eg, hyperaldosteronism) produces metabolic alkalosis with hypokalemia but urine chloride is usually high because kidneys cannot conserve chloride effectively.",
+          "would_make_right": "Change urine chloride from 12 mEq/L to a clearly higher value (eg, >30 mEq/L) and add signs of mineralocorticoid effect (e.g., hypertension) to make this correct."
+        },
+        {
+          "letter": "C",
+          "text": "Metabolic alkalosis from excessive bicarbonate administration",
+          "correct": false,
+          "why": "Exogenous bicarbonate would not be classically associated with hypochloremia from vomiting or low urine chloride. The urine chloride pattern would be expected to differ if volume contraction is not the driver.",
+          "would_make_right": "Replace the vomiting history with IV bicarbonate administration and adjust the vignette so urine chloride is not low, aligning with non–chloride-responsive alkalosis."
+        },
+        {
+          "letter": "D",
+          "text": "Respiratory acidosis with renal compensation",
+          "correct": false,
+          "why": "Respiratory acidosis would cause low pH with elevated PaCO2. Here pH is alkalemic (7.50), so the primary disorder is not respiratory acidosis.",
+          "would_make_right": "Change the ABG to pH <7.35 and PaCO2 >45 mmHg (eg, pH 7.28, PaCO2 60) while keeping HCO3− elevated for compensation."
+        },
+        {
+          "letter": "E",
+          "text": "Metabolic acidosis due to diarrhea with increased anion gap",
+          "correct": false,
+          "why": "Diarrhea causes metabolic acidosis with low HCO3−, not metabolic alkalosis with high HCO3−. An increased anion gap is also inconsistent with the provided electrolytes.",
+          "would_make_right": "Swap vomiting for diarrhea and change pH to acidic with decreased HCO3− (and specify an elevated anion gap) to match metabolic acidosis."
+        }
+      ],
+      "rule": "In metabolic alkalosis, urine chloride helps: low suggests volume contraction and chloride-responsive alkalosis; high suggests chloride-resistant causes.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Renal Physiology: Acid-Base Disorders",
+        "Kidney/acid-base review: urine chloride differentiates chloride-responsive vs chloride-resistant metabolic alkalosis"
+      ],
+      "id": "renal-metabolic-alkalosis-low-chloride-urine",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-11-30",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Hashimoto Thyroiditis",
+      "difficulty": 3,
+      "hook": "The trap is confusing Hashimoto thyroiditis with Graves disease causing hyperthyroidism.",
+      "key_finding": "High TSH with low free T4",
+      "vignette": "A 42-year-old woman presents with progressive fatigue, weight gain, constipation, and cold intolerance over 6 months. She also notes diffuse anterior neck fullness. Vitals show BP 102/68 mmHg and pulse 58/min. Exam reveals dry skin and delayed relaxation of reflexes. Labs show TSH 18.5 mIU/L (reference 0.4–4.0) and free T4 0.7 ng/dL (reference 0.8–1.8). Thyroid peroxidase antibodies are elevated. Thyroid ultrasound demonstrates a heterogeneous gland with increased echogenicity.",
+      "short_vignette": "42F with fatigue, cold intolerance, bradycardia; TSH high, free T4 low; elevated TPO antibodies; heterogeneous thyroid ultrasound.",
+      "stem": "Which additional finding best supports autoimmune Hashimoto thyroiditis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Anti–TSH receptor antibodies with increased thyroid hormone production",
+          "correct": false,
+          "why": "Anti–TSH receptor antibodies are characteristic of Graves disease. They stimulate the receptor and cause hyperthyroidism with low TSH.",
+          "would_make_right": "Change the labs to low TSH with high free T4 and add symptoms of hyperthyroidism (eg, heat intolerance, palpitations)."
+        },
+        {
+          "letter": "B",
+          "text": "Diffuse goiter with lymphocytic infiltration and Hürthle cells",
+          "correct": true,
+          "why": "Hashimoto thyroiditis is autoimmune and typically shows lymphocytic (T-cell–predominant) infiltration and Hürthle (oxyphilic) cells on pathology, leading to hypothyroidism.",
+          "would_make_right": "Add a thyroid biopsy showing Hürthle cells with lymphocytic infiltration in the vignette."
+        },
+        {
+          "letter": "C",
+          "text": "Euthyroid labs despite elevated thyroglobulin autoantibodies",
+          "correct": false,
+          "why": "Euthyroid labs would argue against clinically significant Hashimoto-related hypothyroidism. The vignette already shows biochemical hypothyroidism.",
+          "would_make_right": "Change TSH to near-normal and free T4 to normal, while describing no hypothyroid symptoms."
+        },
+        {
+          "letter": "D",
+          "text": "Thyrotoxicosis from release of preformed hormone after viral thyroiditis",
+          "correct": false,
+          "why": "Viral thyroiditis causes transient hyperthyroidism from follicular damage and typically resolves. Hashimoto causes progressive autoimmune destruction leading to persistent hypothyroidism.",
+          "would_make_right": "Replace the chronic course with an acute illness followed by transient low TSH and high free T4 that resolves."
+        },
+        {
+          "letter": "E",
+          "text": "Decreased thyroid hormone production due to iodine deficiency",
+          "correct": false,
+          "why": "Iodine deficiency leads to reduced synthesis, not autoimmune antibodies with TPO elevation and characteristic histology.",
+          "would_make_right": "Remove TPO antibodies and instead include poor dietary iodine intake with low iodine availability."
+        }
+      ],
+      "rule": "In Hashimoto thyroiditis, thyroid autoimmunity destroys follicles, causing elevated TSH with low free T4.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine (Thyroid Disorders)",
+        "American Thyroid Association (overview of Hashimoto thyroiditis features)"
+      ],
+      "id": "endocrine-hashimoto-thyroiditis-the-trap-is-confus",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-11-30",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

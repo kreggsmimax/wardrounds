@@ -44,6 +44,21 @@
       "id": "cardiology-hfref-neurohormonal-activation-he-asks-why-his-ta",
       "date": "2026-11-29",
       "topic": "HFrEF Neurohormonal Activation"
+    },
+    {
+      "id": "cardiology-rheumatic-fever-these-symptoms-app",
+      "date": "2026-11-30",
+      "topic": "Rheumatic Fever"
+    },
+    {
+      "id": "renal-renal-tubular-acidosis-type-1-a-patient-s-kidney",
+      "date": "2026-11-30",
+      "topic": "Renal Tubular Acidosis Type 1"
+    },
+    {
+      "id": "pharm-mechanism-of-proton-pump-inhibitors-this-patient-s-sym",
+      "date": "2026-11-30",
+      "topic": "Mechanism of Proton Pump Inhibitors"
     }
   ]
 }

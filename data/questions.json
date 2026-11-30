@@ -3481,6 +3481,301 @@
         "date": "2026-11-29",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "cardiology",
+      "topic": "Rheumatic Fever",
+      "difficulty": 2,
+      "hook": "These symptoms appear after sore throat, but the key is the heart finding, not strep alone.",
+      "key_finding": "Antistreptolysin O positive",
+      "vignette": "An 8-year-old girl presents with worsening involuntary jerking movements and painful, swollen knees and elbows. One month ago, she had a febrile sore throat that resolved without treatment. Today, her temperature is 38.2 C (100.8 F), heart rate 112/min, and blood pressure 96/62 mmHg. Her knee is tender and warm with limited range of motion. Cardiac auscultation reveals a new, soft, blowing early diastolic murmur at the left lower sternal border. Labs show mild leukocytosis. Antistreptolysin O titer is elevated; C3 is normal.",
+      "short_vignette": "Child with chorea and migratory arthritis weeks after strep pharyngitis; elevated ASO supports rheumatic fever.",
+      "stem": "Which test result most strongly supports the diagnosis of rheumatic fever?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Elevated antistreptolysin O (ASO) titer",
+          "correct": true,
+          "why": "Rheumatic fever is an immune-mediated complication of group A streptococcal pharyngitis, so evidence of prior streptococcal exposure (e.g., elevated ASO) supports the diagnosis.",
+          "would_make_right": "Keep the 1-month post–sore throat timing, add elevated ASO as the decisive lab already listed."
+        },
+        {
+          "letter": "B",
+          "text": "Low antistreptolysin O (ASO) titer",
+          "correct": false,
+          "why": "Low ASO argues against recent group A streptococcal exposure, contradicting the required antecedent infection for rheumatic fever.",
+          "would_make_right": "Change ASO from elevated to low."
+        },
+        {
+          "letter": "C",
+          "text": "Isolated hematuria with low complement C3",
+          "correct": false,
+          "why": "Low complement and hematuria suggest a glomerulonephritis process rather than rheumatic fever’s typical post-strep immune targeting of joints, CNS, and heart.",
+          "would_make_right": "Replace the vignette’s normal C3 and heart findings with hematuria plus low C3."
+        },
+        {
+          "letter": "D",
+          "text": "Positive stool culture for Salmonella",
+          "correct": false,
+          "why": "Salmonella infection is not the classic antecedent of acute rheumatic fever, so it does not support the immunologic link to group A strep pharyngitis.",
+          "would_make_right": "Replace the sore throat history with a gastroenteritis preceding symptoms and keep Salmonella positive."
+        },
+        {
+          "letter": "E",
+          "text": "Negative throat culture and negative antistreptococcal antibody titers",
+          "correct": false,
+          "why": "Rheumatic fever occurs after the infection has resolved; throat culture can be negative, but antibody titers should reflect prior exposure. Negative titers weaken the diagnosis.",
+          "would_make_right": "Change ASO from elevated to negative and keep throat culture negative."
+        }
+      ],
+      "rule": "Rheumatic fever follows group A strep pharyngitis, so supporting evidence of prior streptococcal infection is key.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiovascular: Rheumatic Fever",
+        "Jones criteria"
+      ],
+      "id": "cardiology-rheumatic-fever-these-symptoms-app",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-11-30",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "renal",
+      "topic": "Renal Artery Stenosis",
+      "difficulty": 3,
+      "hook": "“I heard you can’t have kidney disease without abnormal urinalysis.”",
+      "key_finding": "ACE inhibitor raises creatinine",
+      "vignette": "A 62-year-old woman with long-standing smoking history has new severe hypertension. She reports episodes of lightheadedness and worsening fatigue. Vitals: BP 178/104 mmHg, HR 86/min. Physical exam shows no murmurs. Serum creatinine is 1.0 mg/dL. Urinalysis shows 1+ protein, no hematuria, and no casts. A trial of an ACE inhibitor is started for BP control, and her creatinine increases to 1.8 mg/dL within 5 days. What is the most likely underlying cause of this reaction?",
+      "short_vignette": "62F smoker with new severe HTN; minimal UA findings; after ACE inhibitor, creatinine rises from 1.0 to 1.8 in 5 days.",
+      "stem": "In this patient, what mechanism best explains the creatinine rise after ACE inhibitor therapy?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Reduced angiotensin II lowers efferent arteriolar tone",
+          "correct": true,
+          "why": "In renal artery stenosis, angiotensin II maintains glomerular filtration by constricting the efferent arteriole. Blocking ACE reduces efferent tone, causing a fall in GFR and a creatinine rise.",
+          "would_make_right": "Add that Doppler or angiography shows unilateral renal artery stenosis and keep UA without active sediment."
+        },
+        {
+          "letter": "B",
+          "text": "ACE inhibition directly damages glomerular basement membrane",
+          "correct": false,
+          "why": "Creatinine rise is hemodynamic and occurs quickly after ACE inhibition; it is not due to structural glomerular injury with abnormal urine sediment.",
+          "would_make_right": "Include microscopy with dysmorphic RBCs/casts and add persistent proteinuria before ACE inhibition."
+        },
+        {
+          "letter": "C",
+          "text": "RAAS blockade increases proximal tubular sodium reabsorption",
+          "correct": false,
+          "why": "Sodium reabsorption changes do not explain the abrupt GFR drop from loss of efferent arteriole constriction in stenotic kidneys.",
+          "would_make_right": "Replace the scenario with established prerenal dehydration without stenosis and show improvement in creatinine after fluids."
+        },
+        {
+          "letter": "D",
+          "text": "The rise is from osmotic diuresis due to glucosuria",
+          "correct": false,
+          "why": "The stem provides no evidence of hyperglycemia or glucosuria; osmotic diuresis would not be specifically linked to ACE inhibitor exposure.",
+          "would_make_right": "Add new diabetes with serum glucose 350 mg/dL and urine glucose strongly positive, before ACE inhibition."
+        },
+        {
+          "letter": "E",
+          "text": "ACE inhibition increases renin-independent aldosterone secretion",
+          "correct": false,
+          "why": "Aldosterone changes would not explain the acute hemodynamic GFR decline characteristic of renal artery stenosis after ACE blockade.",
+          "would_make_right": "Add a primary adrenal disorder causing low aldosterone and then show ACE inhibitor has no temporal hemodynamic effect on creatinine."
+        }
+      ],
+      "rule": "In renal artery stenosis, ACE inhibitors can cause an acute creatinine rise by removing angiotensin II–mediated efferent vasoconstriction.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Renal Physiology / Hypertension",
+        "UpToDate/major review discussions on ACE inhibitors in renal artery stenosis (hemodynamic effect)"
+      ],
+      "id": "renal-renal-artery-stenosis-i-heard-you-can-t-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-11-30",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Hypocalcemia ECG Changes",
+      "difficulty": 2,
+      "hook": "Is the prolonged QT interval from low calcium or something else?",
+      "key_finding": "Prolonged QT with paresthesias",
+      "vignette": "A 27-year-old woman presents with perioral tingling and hand cramping after vomiting for 2 days. Vitals are T 36.8 C, HR 102/min, BP 118/74 mmHg, RR 18/min, SpO2 99% on room air. Exam shows mild positive Chvostek sign. Labs: serum calcium 7.2 mg/dL (normal 8.6-10.2), magnesium 1.8 mg/dL (normal 1.7-2.2), and albumin 4.2 g/dL. ECG shows a QTc of 520 ms. Which primary ECG abnormality is expected in hypocalcemia?",
+      "short_vignette": "After vomiting, tingling and Chvostek sign with Ca 7.2 mg/dL; ECG QTc 520 ms. What ECG feature is expected?",
+      "stem": "Which primary ECG abnormality is expected in hypocalcemia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Prolonged QT interval due to delayed ventricular repolarization",
+          "correct": true,
+          "why": "Low extracellular calcium prolongs phase 2/plateau currents, delaying ventricular repolarization. This increases QT interval.",
+          "would_make_right": "Keep hypocalcemia (calcium 7.2 mg/dL) and ECG QTc 520 ms; the answer stays correct."
+        },
+        {
+          "letter": "B",
+          "text": "Shortened QT interval due to accelerated ventricular repolarization",
+          "correct": false,
+          "why": "Short QT is associated with increased repolarization (classically hypercalcemia or certain channelopathies). Hypocalcemia instead slows repolarization.",
+          "would_make_right": "Change the calcium to a clearly high value (e.g., 11.5 mg/dL) and ECG to a short QTc."
+        },
+        {
+          "letter": "C",
+          "text": "Widened QRS complex from impaired ventricular conduction",
+          "correct": false,
+          "why": "Hypocalcemia primarily affects repolarization (QT), not ventricular depolarization conduction width. Widened QRS points to intraventricular conduction delay.",
+          "would_make_right": "Add ECG data showing widened QRS (e.g., QRS duration 130 ms) while calcium normalizes or remains low; then test conduction pathology instead."
+        },
+        {
+          "letter": "D",
+          "text": "Peaked T waves caused by hyperkalemia",
+          "correct": false,
+          "why": "Peaked T waves are a hyperkalemia hallmark and relate to altered depolarization/repolarization from high potassium, not low calcium.",
+          "would_make_right": "Include a potassium level elevated (e.g., 6.5 mEq/L) and ECG with peaked T waves; then this option would fit."
+        },
+        {
+          "letter": "E",
+          "text": "ST-segment elevation from transmural myocardial ischemia",
+          "correct": false,
+          "why": "ST-segment elevation indicates acute myocardial injury/ischemia patterns, not electrolyte-driven QT prolongation from hypocalcemia.",
+          "would_make_right": "Replace the ECG description with ST-segment elevation and include ischemic symptoms/labs; then this option could become correct."
+        }
+      ],
+      "rule": "Hypocalcemia prolongs the QT interval; think delayed ventricular repolarization and neuromuscular irritability.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrinology (Calcium Disorders) / ECG changes",
+        "USMLE Step 1 ECG electrolyte association review"
+      ],
+      "id": "endocrine-hypocalcemia-ecg-changes-is-the-prolonged-q",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-11-30",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Diabetic Ketoacidosis",
+      "difficulty": 3,
+      "hook": "The trap is confusing ketone production with hypovolemia as the cause of acidosis—what’s the primary driver?",
+      "key_finding": "High anion gap metabolic acidosis",
+      "vignette": "A 19-year-old man with known type 1 diabetes stops taking insulin for 2 days. He presents with nausea, abdominal pain, and deep, rapid breathing. Vitals are T 37.0°C, HR 118/min, BP 96/60 mmHg, RR 28/min, and SpO2 99% on room air. Labs show glucose 410 mg/dL, pH 7.12, bicarbonate 12 mEq/L, serum sodium 132 mEq/L, chloride 96 mEq/L, BUN 22 mg/dL, creatinine 1.0 mg/dL, and serum ketones positive. Anion gap is elevated at 24. What mechanism best explains his acidosis?",
+      "short_vignette": "Type 1 diabetic stopped insulin: pH 7.12, HCO3 12, AG 24, positive ketones—mechanism of acidosis?",
+      "stem": "Which mechanism most directly produces his high anion gap metabolic acidosis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hepatic fatty acid oxidation forms ketone bodies",
+          "correct": true,
+          "why": "Insulin deficiency increases lipolysis, providing free fatty acids to the liver. Ketogenesis generates ketoacids, lowering serum bicarbonate and increasing the anion gap.",
+          "would_make_right": "Change the vignette to explicitly note serum ketones causing AG acidosis (eg, positive ketones with unchanged glucose and pH 7.12)."
+        },
+        {
+          "letter": "B",
+          "text": "Renal failure decreases hydrogen ion excretion",
+          "correct": false,
+          "why": "Although DKA can cause prerenal azotemia, his creatinine is normal and the primary abnormality is ketone-induced ketoacidosis, not impaired renal clearance of acid.",
+          "would_make_right": "Increase creatinine substantially (eg, 4 mg/dL) and show minimal ketones, making renal acid retention the dominant process."
+        },
+        {
+          "letter": "C",
+          "text": "Lactic acid accumulation from impaired tissue perfusion",
+          "correct": false,
+          "why": "He is mildly hypotensive, but DKA classically features ketones driving a high anion gap acidosis. Lactic acidosis would be expected with markedly elevated lactate.",
+          "would_make_right": "Add a lactate value markedly elevated (eg, >5 mmol/L) with absent ketones, shifting the cause to lactic acidosis."
+        },
+        {
+          "letter": "D",
+          "text": "Hyperventilation causing respiratory alkalosis that lowers pH",
+          "correct": false,
+          "why": "Hyperventilation in DKA is a compensatory response to metabolic acidosis, which would raise pH, not produce acidemia (pH is low here).",
+          "would_make_right": "Change vitals to show normal or low RR and provide an arterial CO2 consistent with primary respiratory alkalosis, not acidemia."
+        },
+        {
+          "letter": "E",
+          "text": "Decreased aldosterone causing sodium loss and metabolic alkalosis",
+          "correct": false,
+          "why": "Aldosterone deficiency would not directly generate ketoacids, and metabolic alkalosis would be expected rather than severe acidemia with positive ketones.",
+          "would_make_right": "Add findings of adrenal insufficiency with hyperkalemia, low cortisol, and absent ketones, leading to metabolic acidosis from different mechanisms."
+        }
+      ],
+      "rule": "In diabetic ketoacidosis, insulin deficiency increases lipolysis and hepatic ketogenesis, producing ketoacids that cause high anion gap metabolic acidosis.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine: Diabetes Mellitus",
+        "ADA Standards of Medical Care in Diabetes (DKA overview)"
+      ],
+      "id": "endocrine-diabetic-ketoacidosis-the-trap-is-confus",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-11-30",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Hyperosmolar Hyperglycemic State",
+      "difficulty": 3,
+      "hook": "He has severe hyperglycemia—will you treat for DKA instead of HHS?",
+      "key_finding": "Marked hyperosmolarity without acidosis",
+      "vignette": "A 72-year-old man is brought to the ED for 2 days of increasing confusion and profound thirst. He is somnolent but arousable. Vitals: T 37.2°C (afebrile), BP 96/60 mmHg, HR 118/min, RR 16/min. Labs: serum glucose 820 mg/dL, serum sodium 156 mEq/L, serum osmolality 350 mOsm/kg, venous pH 7.36, bicarbonate 22 mEq/L. Urinalysis shows glucose and minimal ketones. He has no abdominal pain.",
+      "short_vignette": "Elderly with glucose 820, osmolality 350, Na 156, pH 7.36, bicarbonate 22, minimal ketones—HHS.",
+      "stem": "Which finding in this patient most specifically supports hyperosmolar hyperglycemic state rather than DKA?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Venous pH 7.36 with bicarbonate 22 mEq/L",
+          "correct": true,
+          "why": "HHS is characterized by minimal/no ketoacidosis, so blood pH and bicarbonate are near normal. DKA typically has metabolic acidosis from ketone production.",
+          "would_make_right": "If venous pH were 7.10 and bicarbonate 12 mEq/L with moderate ketones, the correct answer would switch toward DKA."
+        },
+        {
+          "letter": "B",
+          "text": "Serum glucose 820 mg/dL",
+          "correct": false,
+          "why": "Both HHS and DKA can present with very high glucose. Glucose level alone does not distinguish the two.",
+          "would_make_right": "Changing only glucose (e.g., 820 to 500) would not specifically identify HHS vs DKA."
+        },
+        {
+          "letter": "C",
+          "text": "Serum osmolality 350 mOsm/kg",
+          "correct": false,
+          "why": "High osmolality is common in HHS, but the question asks for the finding most specific rather than supportive. Normal pH/bicarbonate demonstrates absence of ketoacidosis, which is the distinguishing feature.",
+          "would_make_right": "If osmolality remained high but pH/bicarbonate became markedly acidotic with significant ketones, the answer would no longer be A."
+        },
+        {
+          "letter": "D",
+          "text": "Serum sodium 156 mEq/L",
+          "correct": false,
+          "why": "Hypernatremia can occur in HHS due to water loss. However, it is not as specific as the lack of acidosis for separating HHS from DKA.",
+          "would_make_right": "Keeping sodium 156 but making pH 7.10 and bicarbonate 12 with ketones would make a DKA-focused distinction necessary."
+        },
+        {
+          "letter": "E",
+          "text": "Minimal ketones in urine",
+          "correct": false,
+          "why": "Minimal ketones favors HHS over DKA, but the prompt asks for the most specific finding, and the strongest discriminator is the absence of metabolic acidosis (pH/bicarbonate).",
+          "would_make_right": "If urine ketones were moderate-to-large and pH were acidotic, the correct answer would shift away from A."
+        }
+      ],
+      "rule": "In HHS, profound hyperglycemia causes hyperosmolarity without significant ketoacidosis—pH and bicarbonate stay near normal.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine (Diabetes Mellitus; DKA/HHS)",
+        "ADA Standards of Care / consensus descriptions of DKA vs HHS"
+      ],
+      "id": "endocrine-hyperosmolar-hyperglycemic-state-he-has-severe-hype",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-11-30",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

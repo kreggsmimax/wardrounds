@@ -3953,6 +3953,301 @@
         "date": "2026-11-30",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "renal",
+      "topic": "Diabetes Insipidus",
+      "difficulty": 3,
+      "hook": "A patient with polyuria is treated with fluids, but the key is ADH deficiency or resistance—what test distinguishes them?",
+      "key_finding": "High serum osmolality, dilute urine",
+      "vignette": "A 33-year-old man presents with 2 weeks of extreme thirst and passing large volumes of clear urine. He drinks continuously but still feels fatigued. Vitals: T 37.0°C, HR 98/min, BP 122/76 mmHg. Labs show serum sodium 150 mEq/L, serum osmolality 305 mOsm/kg, and urine osmolality 90 mOsm/kg with urine specific gravity 1.002. After controlled water deprivation, serum osmolality increases further to 312 mOsm/kg while urine osmolality remains low at 95 mOsm/kg. Administration of desmopressin increases urine osmolality to 320 mOsm/kg.",
+      "short_vignette": "Hypernatremia + inappropriately dilute urine; water deprivation doesn’t concentrate; desmopressin restores urine concentration.",
+      "stem": "Which diagnosis best explains the response pattern to desmopressin?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Central diabetes insipidus due to ADH deficiency",
+          "correct": true,
+          "why": "In central DI, water deprivation fails to concentrate urine, but desmopressin (a V2 agonist) increases urine osmolality by replacing missing ADH effects at the collecting duct.",
+          "would_make_right": "Add a history of pituitary injury (e.g., neurosurgery or head trauma) and keep the same urine/plasma osmolality response to desmopressin."
+        },
+        {
+          "letter": "B",
+          "text": "Nephrogenic diabetes insipidus due to V2 receptor resistance",
+          "correct": false,
+          "why": "In nephrogenic DI, desmopressin does not significantly increase urine osmolality because collecting duct responsiveness to ADH is impaired.",
+          "would_make_right": "Change the vignette so desmopressin produces little or no rise in urine osmolality after water deprivation."
+        },
+        {
+          "letter": "C",
+          "text": "Osmotic diuresis from uncontrolled diabetes mellitus",
+          "correct": false,
+          "why": "Osmotic diuresis from hyperglycemia would cause glucosuria and urine that is not maximally dilute, and desmopressin would not correct the underlying osmotic drive.",
+          "would_make_right": "Include urine glucose/ketones and a markedly elevated serum glucose consistent with osmotic diuresis."
+        },
+        {
+          "letter": "D",
+          "text": "Primary polydipsia causing normal ADH physiology",
+          "correct": false,
+          "why": "Primary polydipsia leads to appropriately suppressed ADH and diluted urine, but desmopressin response would not be characterized by a diagnostic replacement effect after deprivation.",
+          "would_make_right": "Set baseline serum osmolality to low (not high) and show normalization of urine concentration with water deprivation prior to any desmopressin."
+        },
+        {
+          "letter": "E",
+          "text": "SIADH with water restriction-resistant hyponatremia",
+          "correct": false,
+          "why": "SIADH causes hyponatremia with inappropriately concentrated urine, the opposite of hypernatremia with dilute urine and a strong desmopressin concentration response.",
+          "would_make_right": "Replace hypernatremia (e.g., sodium 118 mEq/L) and make urine osmolality high, then show no benefit from desmopressin."
+        }
+      ],
+      "rule": "If urine stays dilute after water deprivation but concentrates after desmopressin, the problem is central ADH deficiency.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine (Diabetes Insipidus)",
+        "Endocrine Society guideline summaries on diabetes insipidus evaluation/testing"
+      ],
+      "id": "renal-diabetes-insipidus-a-patient-with-pol",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-01",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "renal",
+      "topic": "Nephrolithiasis and Hematuria",
+      "difficulty": 2,
+      "hook": "He has flank pain and hematuria—don’t assume infection or glomerulonephritis without clues.",
+      "key_finding": "RBCs with no red cell casts",
+      "vignette": "A 35-year-old man presents with sudden right-sided flank pain radiating to the groin for 6 hours. He is afebrile and reports nausea but no dysuria. Vitals: T 36.8°C, HR 92/min, BP 132/78 mmHg, RR 16/min. Urinalysis shows 3+ blood, 10–25 RBCs/high-power field, and no bacteria on microscopy. Leukocyte esterase is negative. Serum creatinine is 0.9 mg/dL. Which diagnosis best explains his presentation?",
+      "short_vignette": "Sudden flank pain radiating to groin; afebrile; UA: hematuria, no bacteria, no leukocyte esterase. What diagnosis?",
+      "stem": "Which finding in this patient most directly supports nephrolithiasis rather than glomerulonephritis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Urinalysis shows RBCs but no red cell casts",
+          "correct": true,
+          "why": "Nephrolithiasis commonly causes gross or microscopic hematuria without a glomerular pattern. Red cell casts suggest glomerular inflammation, which is not expected with stones.",
+          "would_make_right": "Change urinalysis to show RBCs (e.g., 10–25 RBCs/hpf) with explicitly 'no red cell casts' while keeping afebrile status and negative leukocyte esterase."
+        },
+        {
+          "letter": "B",
+          "text": "Elevated anti–double-stranded DNA antibodies in serum",
+          "correct": false,
+          "why": "Those antibodies point to lupus nephritis, a glomerular disease, not a stone. The vignette lacks systemic or serologic evidence of autoimmune disease.",
+          "would_make_right": "Add a history of rash or arthritis and include markedly positive anti–dsDNA with proteinuria to support lupus nephritis as the diagnosis."
+        },
+        {
+          "letter": "C",
+          "text": "Urinalysis with red cell casts and heavy proteinuria",
+          "correct": false,
+          "why": "Red cell casts and heavy proteinuria are classic for glomerulonephritis. The prompt’s key features are afebrile flank pain with hematuria but no infection markers.",
+          "would_make_right": "Change urinalysis to show red cell casts and proteinuria (e.g., 3+ protein) while keeping flank pain to shift toward glomerulonephritis."
+        },
+        {
+          "letter": "D",
+          "text": "Positive nitrites and many bacteria on microscopy",
+          "correct": false,
+          "why": "Nitrites and bacteria suggest a urinary tract infection. Pyelonephritis typically includes fever and leukocytosis and is not the mechanism for isolated colicky flank pain.",
+          "would_make_right": "Add fever (e.g., 39°C), leukocyte esterase/nitrites positivity, and many bacteria on microscopy to make pyelonephritis the best explanation."
+        },
+        {
+          "letter": "E",
+          "text": "Urinalysis with uniformly dysmorphic RBCs",
+          "correct": false,
+          "why": "Uniform dysmorphic RBCs suggest a glomerular source of bleeding. Nephrolithiasis typically produces hematuria from mucosal injury along the urinary tract without a specific glomerular RBC morphology pattern.",
+          "would_make_right": "Alter urinalysis to emphasize dysmorphic RBCs plus red cell casts and proteinuria, indicating a glomerular process rather than a stone."
+        }
+      ],
+      "rule": "Hematuria with red cell casts and significant protein suggests glomerular disease; hematuria without casts favors nephrolithiasis.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Renal (Urinalysis: hematuria and casts)",
+        "USMLE-Rx / Standard pathology review (urinary casts and hematuria patterns)"
+      ],
+      "id": "renal-nephrolithiasis-and-hematuria-he-has-flank-pain-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-01",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Hypocalcemia Clinical Signs",
+      "difficulty": 2,
+      "hook": "This patient’s tingling is from low calcium, not low magnesium, right?",
+      "key_finding": "Prolonged QT interval",
+      "vignette": "A 42-year-old woman presents with perioral numbness and intermittent hand cramping after influenza. Vitals are T 36.8°C, BP 118/70 mmHg, HR 102/min, RR 16/min, SpO2 99% on room air. Exam shows positive Chvostek sign. Labs show serum calcium 7.4 mg/dL (normal 8.5-10.5), magnesium 1.9 mg/dL, and albumin 4.2 g/dL. ECG demonstrates a prolonged QT interval. Which mechanism best explains her ECG finding?",
+      "short_vignette": "Perioral numbness, Chvostek sign, Ca 7.4 mg/dL with normal Mg, and prolonged QT. What mechanism causes the QT prolongation?",
+      "stem": "How does hypocalcemia lead to her prolonged QT interval?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Decreased extracellular Ca2+ increases Na+ influx during phase 2",
+          "correct": false,
+          "why": "QT prolongation in hypocalcemia reflects slowed ventricular repolarization due to reduced Ca2+-dependent currents, not increased Na+ influx during phase 2.",
+          "would_make_right": "Change the ECG to show widening QRS without QT prolongation and add a history of sodium-channel–affecting drug exposure."
+        },
+        {
+          "letter": "B",
+          "text": "Reduced Ca2+ slows phase 2 repolarization",
+          "correct": true,
+          "why": "Lower extracellular calcium decreases the function of L-type Ca2+ channels, prolonging the plateau phase (phase 2) and thus the QT interval.",
+          "would_make_right": "Keep hypocalcemia as calcium 7.4 mg/dL with normal Mg, and specify ECG shows a prolonged ST-segment consistent with slowed phase 2."
+        },
+        {
+          "letter": "C",
+          "text": "Increased Ca2+ causes early termination of phase 3 repolarization",
+          "correct": false,
+          "why": "This option contradicts the diagnosis because early termination would shorten QT, and it requires increased extracellular calcium.",
+          "would_make_right": "Change serum calcium to 11.2 mg/dL and revise the ECG to show a shortened QT interval."
+        },
+        {
+          "letter": "D",
+          "text": "Low calcium activates K+ efflux, shortening phase 3",
+          "correct": false,
+          "why": "Hypocalcemia is associated with QT prolongation, not increased K+ efflux that would shorten the QT interval.",
+          "would_make_right": "Change calcium to a low value but add ECG evidence of shortened QT and severe hyperkalemia to support increased K+ efflux."
+        },
+        {
+          "letter": "E",
+          "text": "Hypocalcemia primarily prolongs the AV nodal conduction time",
+          "correct": false,
+          "why": "The AV node conduction delay would affect PR interval, not QT. Her key ECG abnormality is QT prolongation.",
+          "would_make_right": "Change the ECG finding to prolonged PR interval with normal QT, and remove the QT-prolongation description."
+        }
+      ],
+      "rule": "Hypocalcemia prolongs the QT interval by slowing ventricular repolarization (especially phase 2).",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine (Calcium Disorders)",
+        "First Aid for the USMLE Step 1 - Cardiac Electrophysiology (ECG Changes)"
+      ],
+      "id": "endocrine-hypocalcemia-clinical-signs-this-patient-s-tin",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-01",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Graves Disease Mechanism",
+      "difficulty": 2,
+      "hook": "This sounds like thyroiditis, but what autoantibody receptor signal drives Graves disease?",
+      "key_finding": "TSH receptor-stimulating IgG",
+      "vignette": "A 32-year-old woman presents with 3 months of heat intolerance, palpitations, and weight loss. Exam shows a diffuse, non-tender goiter and mild proptosis. Vitals: HR 118/min, BP 128/72 mmHg. Thyroid function tests show TSH 0.01 mIU/L (0.4-4.0) and free T4 3.2 ng/dL (0.8-1.8). Thyroid ultrasound demonstrates increased vascularity. Serum thyroid-stimulating immunoglobulins are positive.",
+      "short_vignette": "Hyperthyroid symptoms with diffuse goiter, positive thyroid-stimulating immunoglobulins, TSH low, T4 high. Which receptor does the antibody activate?",
+      "stem": "Which receptor does the patient’s thyroid-stimulating immunoglobulin activate to cause hyperthyroidism?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "TSH receptor to increase cAMP",
+          "correct": true,
+          "why": "Graves disease is caused by IgG that binds and stimulates the TSH (TSHR) receptor on thyroid follicular cells, increasing thyroid hormone synthesis via the cAMP pathway.",
+          "would_make_right": "Change the stem to mention an IgG that stimulates the TSH receptor and increases intracellular cAMP; the answer would still be TSHR activation."
+        },
+        {
+          "letter": "B",
+          "text": "TPO enzyme to increase iodination",
+          "correct": false,
+          "why": "Thyroid peroxidase (TPO) antibodies are associated with Hashimoto thyroiditis and autoimmune thyroid disease, but they do not directly mimic TSH to drive hormone synthesis in Graves.",
+          "would_make_right": "Replace the lab result with anti-TPO positivity without thyroid-stimulating immunoglobulins and add elevated TSH with low free T4."
+        },
+        {
+          "letter": "C",
+          "text": "TSH receptor to inhibit cAMP",
+          "correct": false,
+          "why": "An inhibitory effect on TSHR would reduce thyroid hormone production, causing hypothyroidism rather than the patient’s low TSH and high free T4.",
+          "would_make_right": "Change free T4 to low with elevated TSH and describe an antibody that blocks TSHR signaling."
+        },
+        {
+          "letter": "D",
+          "text": "IGF-1 receptor to increase thyrocyte proliferation",
+          "correct": false,
+          "why": "IGF-1 receptor signaling is implicated in Graves orbitopathy, but the defining mechanism of hyperthyroidism is TSHR stimulation by thyroid-stimulating immunoglobulins.",
+          "would_make_right": "Alter the vignette to focus on orbital symptoms without hyperthyroidism and present normal thyroid labs."
+        },
+        {
+          "letter": "E",
+          "text": "Adrenergic beta-2 receptor to directly increase thyroid hormone release",
+          "correct": false,
+          "why": "Beta-adrenergic agonism can cause symptoms like tachycardia, but it does not replicate the autoimmune receptor stimulation that increases thyroid hormone synthesis.",
+          "would_make_right": "Include a history of beta-agonist exposure with normal thyroid autoantibodies and normal thyroid antibody testing."
+        }
+      ],
+      "rule": "Graves disease results from IgG that stimulates the TSH receptor on thyroid cells, driving thyroid hormone production.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrinology: Hyperthyroidism and Thyroid Autoimmunity",
+        "ATA (American Thyroid Association) guidelines on Graves disease"
+      ],
+      "id": "endocrine-graves-disease-mechanism-this-sounds-like-t",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-01",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "renal",
+      "topic": "Primary Hyperaldosteronism",
+      "difficulty": 3,
+      "hook": "A patient with hypokalemia and hypertension—don’t confuse hyperaldosteronism with primary adrenal insufficiency, right?",
+      "key_finding": "Suppressed renin with high aldosterone",
+      "vignette": "A 42-year-old man is brought for weakness and muscle cramps. His blood pressure is 168/96 mmHg. He has persistent thirst but denies weight loss or abdominal pain. Vitals: HR 78/min, RR 14/min. Labs show Na 142 mEq/L, K 2.7 mEq/L, HCO3− 31 mEq/L, creatinine 1.0 mg/dL. Plasma aldosterone is 22 ng/dL (high), and plasma renin activity is 0.2 ng/mL/hr (suppressed). Which diagnosis best explains these findings?",
+      "short_vignette": "42M with severe HTN and hypokalemia; alkalosis; aldosterone high and renin suppressed—what disorder fits best?",
+      "stem": "Which diagnosis best explains high aldosterone with suppressed renin and hypokalemic hypertension?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Primary hyperaldosteronism (Conn syndrome)",
+          "correct": true,
+          "why": "Excess aldosterone from the adrenal gland causes sodium retention, potassium wasting, and metabolic alkalosis. Primary hyperaldosteronism features high aldosterone with low renin due to negative feedback.",
+          "would_make_right": "If you add a unilateral adrenal adenoma on imaging (eg, left adrenal nodule) while keeping renin suppressed and aldosterone high, this remains correct."
+        },
+        {
+          "letter": "B",
+          "text": "Primary adrenal insufficiency",
+          "correct": false,
+          "why": "Adrenal insufficiency causes low aldosterone and low cortisol, leading to hypotension and hyperkalemia rather than hypertension with hypokalemia. It is not consistent with high aldosterone and suppressed renin.",
+          "would_make_right": "Change aldosterone to low and renin to high, and make BP low (eg, 88/54 mmHg) with hyperkalemia; then this would fit."
+        },
+        {
+          "letter": "C",
+          "text": "Renovascular hypertension from renal artery stenosis",
+          "correct": false,
+          "why": "Renovascular disease causes increased renin due to reduced renal perfusion, which then increases aldosterone. Renin would be elevated, not suppressed, in this case.",
+          "would_make_right": "If you change renin activity from 0.2 to markedly elevated (and keep aldosterone elevated), then renovascular hypertension becomes the best answer."
+        },
+        {
+          "letter": "D",
+          "text": "Cushing syndrome",
+          "correct": false,
+          "why": "Excess cortisol can cause hypertension and hypokalemia via mineralocorticoid effects, but aldosterone is typically not elevated in a way that would suppress renin as primary hyperaldosteronism does. The key endocrine pattern here is high aldosterone with low renin.",
+          "would_make_right": "If you specify cortisol excess with low aldosterone and elevated ACTH or adrenal imaging consistent with Cushing, this would become correct."
+        },
+        {
+          "letter": "E",
+          "text": "Liddle syndrome",
+          "correct": false,
+          "why": "Liddle syndrome causes hypertension and hypokalemia due to increased ENaC activity, leading to low aldosterone and low renin. It would not present with high aldosterone and suppressed renin.",
+          "would_make_right": "If aldosterone were low (eg, below reference) with suppressed renin while maintaining hypokalemic hypertension, Liddle syndrome would fit."
+        }
+      ],
+      "rule": "Primary hyperaldosteronism causes hypertension, hypokalemic metabolic alkalosis, high aldosterone, and suppressed renin.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Renal/F&E Disorders",
+        "Endocrine approach to primary hyperaldosteronism: aldosterone-renin pattern"
+      ],
+      "id": "renal-primary-hyperaldosteronism-a-patient-with-hyp",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-01",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

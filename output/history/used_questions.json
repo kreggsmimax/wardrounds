@@ -59,6 +59,21 @@
       "id": "pharm-mechanism-of-proton-pump-inhibitors-this-patient-s-sym",
       "date": "2026-11-30",
       "topic": "Mechanism of Proton Pump Inhibitors"
+    },
+    {
+      "id": "cardiology-mitral-stenosis-why-does-this-pati",
+      "date": "2026-12-01",
+      "topic": "Mitral Stenosis"
+    },
+    {
+      "id": "endocrine-hashimoto-thyroiditis-the-trap-is-confus",
+      "date": "2026-12-01",
+      "topic": "Hashimoto Thyroiditis"
+    },
+    {
+      "id": "cardiology-complete-heart-block-if-the-pr-interval",
+      "date": "2026-12-01",
+      "topic": "Complete Heart Block"
     }
   ]
 }

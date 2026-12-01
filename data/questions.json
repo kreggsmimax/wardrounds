@@ -4248,6 +4248,183 @@
         "date": "2026-12-01",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "renal",
+      "topic": "Nephrolithiasis: Urinary pH Effect",
+      "difficulty": 2,
+      "hook": "The trap is confusing urine pH with stone formation site or imaging appearance, not crystallization.",
+      "key_finding": "Alkaline urine favors calcium phosphate stones",
+      "vignette": "A 37-year-old man presents with sudden, severe left flank pain radiating to the groin. He is afebrile and has no dysuria. Vitals are: T 37.0°C (98.6°F), HR 92/min, BP 132/78 mmHg, RR 16/min. Urinalysis shows 2+ blood and no leukocyte esterase. Urine pH is 8.5. Serum creatinine is 0.9 mg/dL. Noncontrast CT shows a 4-mm radiopaque ureteral stone at the left UVJ. What stone type is most likely?",
+      "short_vignette": "Afebrile flank pain, hematuria, alkaline urine pH 8.5, radiopaque 4-mm ureteral stone—most likely calcium phosphate.",
+      "stem": "Which stone type is most likely given urine pH 8.5 in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Calcium phosphate stone",
+          "correct": true,
+          "why": "Calcium phosphate stones form preferentially in alkaline urine where phosphate is more available for crystallization. Their detection on noncontrast CT is commonly radiopaque.",
+          "would_make_right": "Change the vignette urine pH to 8.0–9.0 while keeping hematuria and afebrile status."
+        },
+        {
+          "letter": "B",
+          "text": "Uric acid stone",
+          "correct": false,
+          "why": "Uric acid stones form in acidic urine due to reduced solubility of uric acid at low pH. The vignette specifically shows alkaline urine (pH 8.5).",
+          "would_make_right": "Change urine pH to 5.0–5.5 and describe a uric acid–appearing stone on imaging."
+        },
+        {
+          "letter": "C",
+          "text": "Cystine stone",
+          "correct": false,
+          "why": "Cystine stones are associated with cystinuria and typically involve a specific inherited defect leading to hexagonal crystals. Urine pH alone in this vignette does not indicate cystinuria.",
+          "would_make_right": "Add a history of recurrent stones since childhood or family history, and include elevated urinary cystine."
+        },
+        {
+          "letter": "D",
+          "text": "Struvite (magnesium ammonium phosphate) stone",
+          "correct": false,
+          "why": "Struvite stones are linked to urease-producing infections (eg, Proteus) causing alkaline urine, usually with signs of infection. The patient is afebrile and has no leukocyte esterase.",
+          "would_make_right": "Add fever and positive leukocyte esterase with bacteriuria, indicating a urease-producing UTI."
+        },
+        {
+          "letter": "E",
+          "text": "Calcium oxalate stone",
+          "correct": false,
+          "why": "Calcium oxalate can occur over a range of urine pH values and is not preferentially favored by high urine pH the way calcium phosphate is. The decisive clue is the strongly alkaline urine.",
+          "would_make_right": "Change urine pH to neutral or mildly acidic (eg 6.0–7.0) and add hyperoxaluria risk factors."
+        }
+      ],
+      "rule": "Nephrolithiasis stone type is strongly influenced by urine pH: alkaline favors calcium phosphate, acidic favors uric acid.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Renal (Nephrolithiasis/Urolithiasis)",
+        "AUA guideline (Nephrolithiasis evaluation and stone composition principles)"
+      ],
+      "id": "renal-nephrolithiasis-urinary-ph-effect-the-trap-is-confus",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-01",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Hypocalcemia Neuromuscular Findings",
+      "difficulty": 2,
+      "hook": "“He’s only having tingling—does that rule out symptomatic hypocalcemia?”",
+      "key_finding": "Chvostek sign with low ionized calcium",
+      "vignette": "A 46-year-old woman presents with perioral tingling and finger cramps for 2 days. She reports no weakness and no fever. Vitals: T 36.8°C, HR 98/min, BP 124/76 mmHg, RR 16/min, SpO2 99% on room air. Exam shows facial twitching when tapping her cheek. Serum labs: total calcium 7.2 mg/dL (8.5–10.5), ionized calcium 3.8 mg/dL (1.12–1.32), magnesium 1.9 mg/dL (1.7–2.2), and albumin 4.0 g/dL. Her ECG shows a prolonged QT interval.",
+      "short_vignette": "46F with perioral tingling, facial twitching on tapping, ionized Ca 3.8 mg/dL, prolonged QT—what mechanism explains symptoms?",
+      "stem": "Which mechanism best explains her symptoms in this setting?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Decreased threshold for neuronal firing due to reduced extracellular calcium",
+          "correct": true,
+          "why": "Lower extracellular calcium increases neuronal membrane excitability, predisposing to neuromuscular irritability. This produces signs such as Chvostek and tetany in symptomatic hypocalcemia.",
+          "would_make_right": "Keep ionized calcium low and the same exam findings, but specify “reduced extracellular calcium lowers the threshold for sodium channel–mediated action potentials”."
+        },
+        {
+          "letter": "B",
+          "text": "Hyperkalemia causing depolarization block of skeletal muscle",
+          "correct": false,
+          "why": "Hyperkalemia-related weakness typically involves membrane potential effects leading to impaired conduction, not the classic neuromuscular hyperexcitability signs of hypocalcemia. The vignette also provides no high potassium.",
+          "would_make_right": "Change the labs to elevated potassium and remove Chvostek; replace symptoms with flaccid weakness rather than twitching."
+        },
+        {
+          "letter": "C",
+          "text": "Increased extracellular calcium stabilizing neuronal membranes",
+          "correct": false,
+          "why": "High calcium would increase membrane stability, generally reducing excitability rather than causing tetany. Her ionized calcium is low.",
+          "would_make_right": "Raise ionized calcium into the high-normal range and change her presentation to decreased reflexes/weakness."
+        },
+        {
+          "letter": "D",
+          "text": "Direct blockade of calcium channels causing reduced neurotransmitter release",
+          "correct": false,
+          "why": "Calcium channel blockade would typically mimic medication effects and doesn’t match the physiology of true hypocalcemia with low ionized calcium. The question asks for the mechanism of hypocalcemia symptoms here.",
+          "would_make_right": "Add a history of a calcium channel blocker overdose and make ionized calcium normal while focusing on conduction abnormalities without hypocalcemia."
+        },
+        {
+          "letter": "E",
+          "text": "Thiamine deficiency impairing neuronal energy metabolism",
+          "correct": false,
+          "why": "Thiamine deficiency causes neurologic dysfunction via impaired carbohydrate metabolism, not acute neuromuscular irritability from low extracellular calcium. The vignette emphasizes low ionized calcium and Chvostek.",
+          "would_make_right": "Include malnutrition with normal ionized calcium and add signs consistent with thiamine deficiency rather than hypocalcemic tetany."
+        }
+      ],
+      "rule": "Symptomatic hypocalcemia causes neuromuscular irritability because reduced extracellular calcium increases neuronal excitability.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine (Calcium, Parathyroid Hormone and Vitamin D) / Nervous system effects of electrolyte abnormalities",
+        "UWorld/Step 1 internal medicine review: Hypocalcemia clinical manifestations"
+      ],
+      "id": "endocrine-hypocalcemia-neuromuscular-findings-he-s-only-having-t",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-01",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Thyroid Storm",
+      "difficulty": 4,
+      "hook": "“Is this just panic from anxiety, or thyroid storm from medication nonadherence?”",
+      "key_finding": "Fever with tachyarrhythmia and confusion",
+      "vignette": "A 32-year-old woman with known Graves disease stops her antithyroid medication 5 days ago. Her family reports worsening agitation, profuse sweating, and severe tremor since last night. On arrival she is confused and appears acutely ill. Vitals: T 40.1 C (104.2 F), HR 162/min, BP 96/58 mmHg, RR 26/min, O2 sat 97% on room air. ECG shows atrial fibrillation with rapid ventricular response. Labs: free T4 is markedly elevated; WBC is 18,000/mm3. She has no focal neurologic deficit.",
+      "short_vignette": "Graves patient stops meds: fever 40.1 C, confusion, tachycardia/atrial fibrillation, hypotension, markedly high free T4—thyroid storm.",
+      "stem": "Which single change to her management would best address the underlying cause of thyroid storm?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Administer an antithyroid drug to inhibit new thyroid hormone synthesis",
+          "correct": true,
+          "why": "Thyroid storm is due to excessive circulating thyroid hormone, typically from increased synthesis and release. Restoring control of hormone production addresses the pathophysiology driving ongoing decompensation.",
+          "would_make_right": "Add to the vignette that she has been taking no antithyroid medication and note free T4 is very elevated; option A then becomes the best single underlying-cause step."
+        },
+        {
+          "letter": "B",
+          "text": "Give broad-spectrum antibiotics immediately for presumed sepsis",
+          "correct": false,
+          "why": "Infection can trigger thyroid storm, but empiric antibiotics do not treat the hormone-driven mechanism. The question asks for a change addressing the underlying cause.",
+          "would_make_right": "Change the vignette to show clear infectious source (e.g., hypotension with positive blood cultures and focal exam); then antibiotics would be best for the primary cause."
+        },
+        {
+          "letter": "C",
+          "text": "Perform urgent thyroidectomy during the acute crisis",
+          "correct": false,
+          "why": "Definitive surgery is not the immediate best management for acute thyroid storm; it’s typically reserved for refractory or special circumstances after stabilization. Acute control focuses on medical therapy.",
+          "would_make_right": "Modify the vignette to indicate contraindications or failure of medical management and persistent instability despite stabilization; then surgery could become the best next step."
+        },
+        {
+          "letter": "D",
+          "text": "Start levothyroxine replacement to correct suspected hypothyroidism",
+          "correct": false,
+          "why": "Thyroid storm occurs with hyperthyroidism and markedly elevated free T4. Giving levothyroxine would worsen the underlying hormone excess.",
+          "would_make_right": "Change labs to low free T4 with elevated TSH and replace the fever/tachyarrhythmia narrative; then levothyroxine would become appropriate."
+        },
+        {
+          "letter": "E",
+          "text": "Administer desmopressin for suspected central diabetes insipidus",
+          "correct": false,
+          "why": "Central diabetes insipidus causes polyuria and hypernatremia, not fever, atrial fibrillation, or markedly elevated thyroid hormones. This misunderstands the syndrome.",
+          "would_make_right": "Add polyuria with hypernatremia and low urine osmolality while thyroid labs are normal; then desmopressin would fit."
+        }
+      ],
+      "rule": "Thyroid storm presents with hyperthyroid decompensation (fever, tachyarrhythmia, CNS changes) and is treated by quickly stopping excess thyroid hormone effects and production.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine (Hyperthyroidism/Thyroid Storm)",
+        "American Thyroid Association guidelines (Thyroid storm management principles)"
+      ],
+      "id": "endocrine-thyroid-storm-is-this-just-panic",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-01",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

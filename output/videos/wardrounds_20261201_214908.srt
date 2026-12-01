@@ -1,0 +1,871 @@
+1
+00:00:00,100 --> 00:00:01,434
+This is Ward Rounds.
+
+2
+00:00:01,668 --> 00:00:03,713
+Step 1, question by question.
+
+3
+00:00:03,945 --> 00:00:05,845
+Today's set has 3 questions.
+
+4
+00:00:06,076 --> 00:00:08,201
+Pause whenever you need to, and commit to
+
+5
+00:00:08,221 --> 00:00:10,161
+an answer before the explanation.
+
+6
+00:00:11,200 --> 00:00:13,680
+“Why does this patient have a diastolic murmur
+
+7
+00:00:13,700 --> 00:00:16,021
+that gets louder when the heart rate slows?”
+
+8
+00:00:16,255 --> 00:00:17,879
+This one is cardiology.
+
+9
+00:00:18,111 --> 00:00:19,339
+Question 1 of 3.
+
+10
+00:00:20,025 --> 00:00:22,821
+A 68-year-old woman presents with progressive
+
+11
+00:00:22,841 --> 00:00:26,346
+dyspnea on exertion and orthopnea for 6 months.
+
+12
+00:00:26,580 --> 00:00:29,283
+She reports palpitations but no chest pain.
+
+13
+00:00:29,514 --> 00:00:37,704
+Vitals: BP 128/76 mmHg, HR 86/min, RR 18/min,
+
+14
+00:00:37,988 --> 00:00:40,559
+SpO2 94% on room air.
+
+15
+00:00:40,791 --> 00:00:43,718
+Cardiac exam shows an irregularly irregular
+
+16
+00:00:43,738 --> 00:00:44,288
+rhythm.
+
+17
+00:00:45,458 --> 00:00:48,254
+A low-pitched, mid-diastolic murmur is heard
+
+18
+00:00:48,274 --> 00:00:50,794
+best at the cardiac apex with the patient
+
+19
+00:00:50,814 --> 00:00:52,490
+in the left lateral position.
+
+20
+00:00:52,724 --> 00:00:55,637
+An additional high-frequency sound follows S2.
+
+21
+00:00:55,869 --> 00:00:58,915
+Transthoracic echocardiography shows thickened
+
+22
+00:00:58,935 --> 00:01:01,611
+mitral valve leaflets with restricted opening.
+
+23
+00:01:01,843 --> 00:01:03,928
+What maneuver will most increase the murmur’s
+
+24
+00:01:03,948 --> 00:01:04,690
+intensity?
+
+25
+00:01:05,725 --> 00:01:07,493
+Here is the finding that decides it.
+
+26
+00:01:07,728 --> 00:01:09,957
+Opening snap with diastolic rumble
+
+27
+00:01:10,672 --> 00:01:13,007
+Which maneuver would most increase the intensity
+
+28
+00:01:13,027 --> 00:01:13,835
+of her murmur?
+
+29
+00:01:14,528 --> 00:01:16,984
+Pause here. Commit to an answer before the
+
+30
+00:01:17,004 --> 00:01:17,931
+explanation.
+
+31
+00:01:22,495 --> 00:01:23,935
+The answer is A.
+
+32
+00:01:24,258 --> 00:01:24,895
+Squatting.
+
+33
+00:01:25,585 --> 00:01:28,778
+Option A. Squatting. Squatting increases
+
+34
+00:01:28,798 --> 00:01:31,449
+systemic vascular resistance and increases
+
+35
+00:01:31,469 --> 00:01:34,673
+venous return, raising left atrial pressure and
+
+36
+00:01:34,693 --> 00:01:37,501
+transmit flow across a stenotic mitral valve,
+
+37
+00:01:37,732 --> 00:01:39,698
+making the diastolic murmur louder.
+
+38
+00:01:40,952 --> 00:01:42,931
+Option B. Standing quickly.
+
+39
+00:01:43,165 --> 00:01:46,421
+Standing decreases venous return, lowering left
+
+40
+00:01:46,441 --> 00:01:48,908
+atrial pressure and reducing flow across the
+
+41
+00:01:48,928 --> 00:01:51,237
+stenotic mitral valve, so the murmur would
+
+42
+00:01:51,257 --> 00:01:53,724
+lessen. For B to be the answer, you
+
+43
+00:01:53,744 --> 00:01:56,763
+would need this: If squatting (A) were replaced
+
+44
+00:01:56,783 --> 00:01:59,053
+by standing (B) in the question with the
+
+45
+00:01:59,073 --> 00:02:01,552
+same vignette, B would become correct.
+
+46
+00:02:02,618 --> 00:02:05,677
+Option C. Instructing her to perform a Valsalva
+
+47
+00:02:05,697 --> 00:02:09,008
+maneuver. Valsalva decreases venous return
+
+48
+00:02:09,200 --> 00:02:12,481
+(especially with strain), reducing mitral flow
+
+49
+00:02:12,595 --> 00:02:15,075
+and diminishing the intensity of the diastolic
+
+50
+00:02:15,095 --> 00:02:17,601
+murmur. For C to be the answer, you
+
+51
+00:02:17,621 --> 00:02:19,640
+would need this: If the vignette’s question
+
+52
+00:02:19,660 --> 00:02:21,904
+instead asked for a maneuver that decreases
+
+53
+00:02:21,924 --> 00:02:24,390
+venous return, then Valsalva would be the
+
+54
+00:02:24,410 --> 00:02:25,468
+correct choice.
+
+55
+00:02:26,552 --> 00:02:29,413
+Option D. Administering a beta-agonist that
+
+56
+00:02:29,433 --> 00:02:32,454
+increases heart rate. In mitral stenosis,
+
+57
+00:02:32,541 --> 00:02:35,719
+tachycardia shortens diastole, reducing time for
+
+58
+00:02:35,739 --> 00:02:38,271
+blood to flow across the stenotic valve, so
+
+59
+00:02:38,291 --> 00:02:39,823
+the murmur becomes softer.
+
+60
+00:02:40,054 --> 00:02:41,850
+For D to be the answer, you would
+
+61
+00:02:41,870 --> 00:02:43,863
+need this: If the vignette asked which
+
+62
+00:02:43,883 --> 00:02:46,232
+intervention decreases murmur intensity in
+
+63
+00:02:46,252 --> 00:02:48,955
+mitral stenosis, then increasing heart rate
+
+64
+00:02:48,975 --> 00:02:49,862
+would be correct.
+
+65
+00:02:50,885 --> 00:02:53,654
+Option E. Administering nitrates to reduce
+
+66
+00:02:53,674 --> 00:02:57,157
+preload. Reducing preload lowers left atrial
+
+67
+00:02:57,177 --> 00:03:00,289
+pressure and mitral transvalvular flow, which
+
+68
+00:03:00,309 --> 00:03:02,590
+would weaken the murmur rather than increase it.
+
+69
+00:03:02,822 --> 00:03:04,565
+For E to be the answer, you would
+
+70
+00:03:04,585 --> 00:03:07,078
+need this: If the vignette asked which maneuver
+
+71
+00:03:07,098 --> 00:03:09,894
+decreases murmur intensity, nitrate-induced
+
+72
+00:03:09,914 --> 00:03:12,169
+preload reduction would make E correct.
+
+73
+00:03:13,218 --> 00:03:16,409
+In mitral stenosis, maneuvers that increase left
+
+74
+00:03:16,429 --> 00:03:19,383
+atrial pressure or prolong diastole increase the
+
+75
+00:03:19,403 --> 00:03:20,553
+murmur intensity.
+
+76
+00:03:21,254 --> 00:03:24,353
+The trap is confusing Hashimoto thyroiditis with
+
+77
+00:03:24,373 --> 00:03:26,931
+Graves disease causing hyperthyroidism.
+
+78
+00:03:27,165 --> 00:03:28,525
+This one is endocrine.
+
+79
+00:03:28,757 --> 00:03:30,052
+Question 2 of 3.
+
+80
+00:03:30,752 --> 00:03:33,351
+A 42-year-old woman presents with progressive
+
+81
+00:03:33,371 --> 00:03:36,640
+fatigue, weight gain, constipation, and cold
+
+82
+00:03:36,660 --> 00:03:38,508
+intolerance over 6 months.
+
+83
+00:03:38,742 --> 00:03:41,629
+She also notes diffuse anterior neck fullness.
+
+84
+00:03:41,860 --> 00:03:47,708
+Vitals show BP 102/68 mmHg and pulse 58/min.
+
+85
+00:03:47,979 --> 00:03:51,209
+Exam reveals dry skin and delayed relaxation of
+
+86
+00:03:51,229 --> 00:03:52,195
+reflexes.
+
+87
+00:03:53,252 --> 00:04:00,535
+Labs show TSH 18.5 mIU/L (reference 0.4–4.0) and
+
+88
+00:04:00,555 --> 00:04:06,837
+free T4 0.7 ng/dL (reference 0.8–1.8).
+
+89
+00:04:07,071 --> 00:04:09,852
+Thyroid peroxidase antibodies are elevated.
+
+90
+00:04:10,084 --> 00:04:13,025
+Thyroid ultrasound demonstrates a heterogeneous
+
+91
+00:04:13,045 --> 00:04:15,050
+gland with increased echogenicity.
+
+92
+00:04:16,119 --> 00:04:17,887
+Here is the finding that decides it.
+
+93
+00:04:18,122 --> 00:04:20,456
+High TSH with low free T4
+
+94
+00:04:21,159 --> 00:04:23,060
+Which additional finding best supports
+
+95
+00:04:23,080 --> 00:04:25,533
+autoimmune Hashimoto thyroiditis?
+
+96
+00:04:26,246 --> 00:04:28,702
+Pause here. Commit to an answer before the
+
+97
+00:04:28,722 --> 00:04:29,649
+explanation.
+
+98
+00:04:34,213 --> 00:04:35,442
+The answer is B.
+
+99
+00:04:35,660 --> 00:04:38,246
+Diffuse goiter with lymphocytic infiltration and
+
+100
+00:04:38,266 --> 00:04:39,324
+Hürthle cells.
+
+101
+00:04:40,019 --> 00:04:42,723
+Option B. Diffuse goiter with lymphocytic
+
+102
+00:04:42,743 --> 00:04:44,774
+infiltration and Hürthle cells.
+
+103
+00:04:45,009 --> 00:04:47,739
+Hashimoto thyroiditis is autoimmune and
+
+104
+00:04:47,759 --> 00:04:50,409
+typically shows lymphocytic (T-cell–predominant)
+
+105
+00:04:51,351 --> 00:04:54,567
+infiltration and Hürthle (oxyphilic) cells on
+
+106
+00:04:54,587 --> 00:04:57,303
+pathology, leading to hypothyroidism.
+
+107
+00:04:58,319 --> 00:05:02,167
+Option A. Anti–TSH receptor antibodies with
+
+108
+00:05:02,187 --> 00:05:04,298
+increased thyroid hormone production.
+
+109
+00:05:04,532 --> 00:05:08,144
+Anti–TSH receptor antibodies are characteristic
+
+110
+00:05:08,164 --> 00:05:11,104
+of Graves disease. They stimulate the receptor
+
+111
+00:05:11,124 --> 00:05:14,169
+and cause hyperthyroidism with low TSH.
+
+112
+00:05:14,401 --> 00:05:16,131
+For A to be the answer, you would
+
+113
+00:05:16,151 --> 00:05:18,920
+need this: Change the labs to low TSH
+
+114
+00:05:18,940 --> 00:05:21,341
+with high free T4 and add symptoms of
+
+115
+00:05:21,361 --> 00:05:24,432
+hyperthyroidism (eg, heat intolerance,
+
+116
+00:05:24,493 --> 00:05:25,577
+palpitations).
+
+117
+00:05:26,536 --> 00:05:29,845
+Option C. Euthyroid labs despite elevated
+
+118
+00:05:29,865 --> 00:05:33,318
+thyroglobulin autoantibodies. Euthyroid labs
+
+119
+00:05:33,338 --> 00:05:35,503
+would argue against clinically significant
+
+120
+00:05:35,523 --> 00:05:38,726
+Hashimoto-related hypothyroidism. The vignette
+
+121
+00:05:38,746 --> 00:05:41,541
+already shows biochemical hypothyroidism.
+
+122
+00:05:41,773 --> 00:05:43,489
+For C to be the answer, you would
+
+123
+00:05:43,509 --> 00:05:46,674
+need this: Change TSH to near-normal and free
+
+124
+00:05:46,694 --> 00:05:49,687
+T4 to normal, while describing no hypothyroid
+
+125
+00:05:49,707 --> 00:05:50,502
+symptoms.
+
+126
+00:05:51,686 --> 00:05:54,692
+Option D. Thyrotoxicosis from release of
+
+127
+00:05:54,712 --> 00:05:57,625
+preformed hormone after viral thyroiditis.
+
+128
+00:05:57,859 --> 00:06:00,129
+Viral thyroiditis causes transient
+
+129
+00:06:00,149 --> 00:06:02,721
+hyperthyroidism from follicular damage and
+
+130
+00:06:02,741 --> 00:06:06,195
+typically resolves. Hashimoto causes progressive
+
+131
+00:06:06,215 --> 00:06:08,432
+autoimmune destruction leading to persistent
+
+132
+00:06:08,452 --> 00:06:11,550
+hypothyroidism. For D to be the answer, you
+
+133
+00:06:11,570 --> 00:06:14,182
+would need this: Replace the chronic course with
+
+134
+00:06:14,202 --> 00:06:17,483
+an acute illness followed by transient low TSH
+
+135
+00:06:17,504 --> 00:06:19,680
+and high free T4 that resolves.
+
+136
+00:06:20,819 --> 00:06:23,760
+Option E. Decreased thyroid hormone production
+
+137
+00:06:23,780 --> 00:06:25,416
+due to iodine deficiency.
+
+138
+00:06:25,651 --> 00:06:28,512
+Iodine deficiency leads to reduced synthesis,
+
+139
+00:06:28,532 --> 00:06:31,683
+not autoimmune antibodies with TPO elevation and
+
+140
+00:06:31,703 --> 00:06:34,249
+characteristic histology. For E to be the
+
+141
+00:06:34,269 --> 00:06:37,117
+answer, you would need this: Remove TPO
+
+142
+00:06:37,137 --> 00:06:40,039
+antibodies and instead include poor dietary
+
+143
+00:06:40,059 --> 00:06:42,866
+iodine intake with low iodine availability.
+
+144
+00:06:43,902 --> 00:06:47,211
+In Hashimoto thyroiditis, thyroid autoimmunity
+
+145
+00:06:47,231 --> 00:06:50,527
+destroys follicles, causing elevated TSH with
+
+146
+00:06:50,547 --> 00:06:51,973
+low free T4.
+
+147
+00:06:52,661 --> 00:06:55,181
+“If the PR interval gets longer, it must
+
+148
+00:06:55,201 --> 00:06:58,144
+be a first-degree block, right?” This one is
+
+149
+00:06:58,164 --> 00:07:00,814
+cardiology. Question 3 of 3.
+
+150
+00:07:01,509 --> 00:07:04,424
+A 67-year-old man presents with dizziness and
+
+151
+00:07:04,444 --> 00:07:06,909
+near-syncope after feeling “weak all day.”
+
+152
+00:07:07,144 --> 00:07:12,189
+Vitals show blood pressure 126/68 mmHg, pulse
+
+153
+00:07:12,209 --> 00:07:14,175
+38/min and regular.
+
+154
+00:07:15,209 --> 00:07:17,768
+ECG demonstrates P waves at a rate of
+
+155
+00:07:17,788 --> 00:07:22,045
+60/min, but the QRS complexes occur at 38/min
+
+156
+00:07:22,065 --> 00:07:24,926
+with no consistent relationship between P waves
+
+157
+00:07:24,946 --> 00:07:30,191
+and QRS complexes. Labs show potassium 4.2 mEq/L
+
+158
+00:07:31,054 --> 00:07:33,481
+and creatinine 1.0 mg/dL.
+
+159
+00:07:33,501 --> 00:07:33,801
+He has no chest pain.
+
+160
+00:07:33,501 --> 00:07:34,051
+Which mechanism best explains his ECG pattern?
+
+161
+00:07:39,543 --> 00:07:41,311
+Here is the finding that decides it.
+
+162
+00:07:41,545 --> 00:07:43,932
+AV dissociation with bradycardia
+
+163
+00:07:44,630 --> 00:07:47,399
+What mechanism best explains the ECG pattern in
+
+164
+00:07:47,419 --> 00:07:48,214
+this patient?
+
+165
+00:07:48,927 --> 00:07:51,383
+Pause here. Commit to an answer before the
+
+166
+00:07:51,403 --> 00:07:52,329
+explanation.
+
+167
+00:07:56,894 --> 00:07:58,228
+The answer is A.
+
+168
+00:07:58,473 --> 00:08:00,650
+Failure of impulse conduction through the AV
+
+169
+00:08:00,670 --> 00:08:01,220
+node.
+
+170
+00:08:01,888 --> 00:08:04,749
+Option A. Failure of impulse conduction through
+
+171
+00:08:04,769 --> 00:08:08,055
+the AV node. In complete heart block, impulses
+
+172
+00:08:08,075 --> 00:08:11,422
+from atria cannot reliably traverse the AV node,
+
+173
+00:08:11,680 --> 00:08:14,173
+so atrial and ventricular rhythms become
+
+174
+00:08:14,193 --> 00:08:16,514
+independent (AV dissociation).
+
+175
+00:08:17,588 --> 00:08:21,055
+Option B. Prolonged PR interval from delayed AV
+
+176
+00:08:21,075 --> 00:08:23,672
+nodal conduction without complete separation.
+
+177
+00:08:23,906 --> 00:08:27,070
+First-degree AV block has all P waves followed
+
+178
+00:08:27,090 --> 00:08:30,505
+by QRS complexes with a uniformly prolonged PR
+
+179
+00:08:30,525 --> 00:08:33,268
+interval, not independent atrial and ventricular
+
+180
+00:08:33,288 --> 00:08:35,610
+rates. For B to be the answer, you
+
+181
+00:08:35,630 --> 00:08:38,413
+would need this: Alter the ECG finding so
+
+182
+00:08:38,433 --> 00:08:40,781
+every P wave is followed by a QRS
+
+183
+00:08:40,801 --> 00:08:43,254
+with a consistently prolonged PR interval.
+
+184
+00:08:44,521 --> 00:08:47,712
+Option C. Reentrant ventricular tachycardia
+
+185
+00:08:47,732 --> 00:08:50,790
+causing irregularly timed QRS complexes.
+
+186
+00:08:51,024 --> 00:08:53,820
+Ventricular tachycardia typically produces wide
+
+187
+00:08:53,840 --> 00:08:57,096
+QRS complexes with a rate driven by ventricular
+
+188
+00:08:57,116 --> 00:09:00,583
+reentry, not AV dissociation with independent P
+
+189
+00:09:00,603 --> 00:09:02,279
+waves at a different fixed rate.
+
+190
+00:09:02,511 --> 00:09:04,306
+For C to be the answer, you would
+
+191
+00:09:04,326 --> 00:09:07,188
+need this: Replace the ECG description with
+
+192
+00:09:07,208 --> 00:09:09,885
+sustained wide-complex tachycardia and no
+
+193
+00:09:09,905 --> 00:09:11,832
+discrete independent atrial rhythm.
+
+194
+00:09:12,854 --> 00:09:16,269
+Option D. Atrial fibrillation with variable AV
+
+195
+00:09:16,289 --> 00:09:18,268
+nodal conduction to the ventricles.
+
+196
+00:09:18,502 --> 00:09:21,061
+Atrial fibrillation produces no discrete P
+
+197
+00:09:21,081 --> 00:09:24,495
+waves; QRS timing varies due to irregular AV
+
+198
+00:09:24,515 --> 00:09:27,021
+nodal conduction, rather than clear AV
+
+199
+00:09:27,041 --> 00:09:29,599
+dissociation with organized P waves.
+
+200
+00:09:29,831 --> 00:09:31,534
+For D to be the answer, you would
+
+201
+00:09:31,554 --> 00:09:34,653
+need this: Modify the ECG to show absent
+
+202
+00:09:34,673 --> 00:09:37,798
+P waves and an irregularly irregular ventricular
+
+203
+00:09:37,818 --> 00:09:38,368
+rhythm.
+
+204
+00:09:39,354 --> 00:09:42,663
+Option E. Sinus bradycardia where each sinus
+
+205
+00:09:42,683 --> 00:09:45,110
+impulse conducts normally to the ventricles.
+
+206
+00:09:45,344 --> 00:09:49,257
+Sinus bradycardia preserves 1:1 AV conduction,
+
+207
+00:09:49,515 --> 00:09:52,691
+so P waves and QRS complexes remain linked;
+
+208
+00:09:52,910 --> 00:09:55,362
+it does not produce AV dissociation.
+
+209
+00:09:55,594 --> 00:09:57,271
+For E to be the answer, you would
+
+210
+00:09:57,291 --> 00:10:00,073
+need this: Change the ECG to show 1:1
+
+211
+00:10:00,528 --> 00:10:03,745
+relationship between P waves and QRS complexes
+
+212
+00:10:03,765 --> 00:10:05,060
+despite a slow rate.
+
+213
+00:10:06,321 --> 00:10:09,183
+In complete heart block, atria and ventricles
+
+214
+00:10:09,203 --> 00:10:11,498
+beat independently due to failure of AV
+
+215
+00:10:11,518 --> 00:10:13,590
+conduction (AV dissociation).
+
+216
+00:10:14,287 --> 00:10:18,625
+Next: Aortic stenosis. Same format, same honesty
+
+217
+00:10:18,645 --> 00:10:19,979
+about the wrong answers.
+
+218
+00:10:20,211 --> 00:10:22,019
+Subscribe so you don't miss it.

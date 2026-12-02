@@ -4425,6 +4425,301 @@
         "date": "2026-12-01",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "renal",
+      "topic": "SIADH And Hyponatremia",
+      "difficulty": 3,
+      "hook": "Watch for euvolemic hyponatremia: it’s not adrenal failure or diuretic effect.",
+      "key_finding": "Low serum osmolality, high urine osmolality",
+      "vignette": "A 58-year-old man presents with confusion and nausea for 2 days. He appears euvolemic on exam. Temperature is 37.1 C (98.8 F), BP is 124/76 mm Hg, and heart rate is 82/min. Serum sodium is 122 mEq/L and serum osmolality is 260 mOsm/kg. Urine osmolality is 380 mOsm/kg, and urine sodium is 55 mEq/L. He is not taking diuretics. Chest imaging shows small-cell lung carcinoma. Which management best addresses the cause of his hyponatremia?",
+      "short_vignette": "Euvolemic hyponatremia: Na 122, serum Osm 260, urine Osm 380, urine Na 55; no diuretics; small-cell lung cancer.",
+      "stem": "Which treatment best addresses the underlying cause of his hyponatremia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Fluid restriction",
+          "correct": true,
+          "why": "SIADH causes inappropriately concentrated urine (high urine osmolality) with euvolemia, leading to impaired water excretion. Restricting free water increases serum sodium by creating a negative water balance while ADH activity persists.",
+          "would_make_right": "Change the vignette to show mild symptoms (eg, alert and only mildly nauseated) while keeping Na 122, serum Osm 260, urine Osm 380, and urine Na 55; then fluid restriction becomes clearly appropriate."
+        },
+        {
+          "letter": "B",
+          "text": "Administer IV isotonic saline to raise sodium",
+          "correct": false,
+          "why": "In SIADH, the kidney continues to excrete sodium but retains water due to persistent ADH, so isotonic saline often fails to correct and can worsen hyponatremia. The effective approach is to restrict free water, not simply add salt-water.",
+          "would_make_right": "Change the vignette to hypovolemic hyponatremia (eg, hypotension, dry mucous membranes) with urine sodium 10 mEq/L and urine osmolality <100 mOsm/kg; then isotonic saline would be appropriate."
+        },
+        {
+          "letter": "C",
+          "text": "Give high-dose fludrocortisone",
+          "correct": false,
+          "why": "Fludrocortisone treats primary adrenal insufficiency by replacing mineralocorticoid and correcting cortisol deficiency-related hyponatremia. SIADH typically shows euvolemia with high urine sodium/osmolality and no cortisol deficiency.",
+          "would_make_right": "Add primary adrenal insufficiency findings (eg, hyperkalemia, low morning cortisol, hypotension) while keeping the rest; then fludrocortisone would become correct."
+        },
+        {
+          "letter": "D",
+          "text": "Start a loop diuretic",
+          "correct": false,
+          "why": "Loop diuretics can increase free water clearance in some hyponatremic states, but the question asks for the best treatment addressing SIADH physiology. The most direct first-line corrective measure is fluid restriction given ongoing concentrated urine.",
+          "would_make_right": "Include a vignette specifying volume-replete but with pulmonary edema/need for diuresis plus persistent severe symptoms despite fluid restriction; then a loop diuretic strategy could be justified."
+        },
+        {
+          "letter": "E",
+          "text": "Administer desmopressin",
+          "correct": false,
+          "why": "Desmopressin is a vasopressin agonist that increases water reabsorption in the collecting duct. That would worsen water retention and further lower serum sodium in SIADH.",
+          "would_make_right": "Change the vignette to diabetes insipidus (eg, very dilute urine osmolality ~80, high serum osmolality) and symptoms of dehydration; then desmopressin would be correct."
+        }
+      ],
+      "rule": "In SIADH, euvolemic hyponatremia with low serum osmolality and inappropriately high urine osmolality is corrected by reducing free-water intake.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Renal Physiology/Hyponatremia and SIADH",
+        "Endocrine Society hyponatremia guideline concepts (SIADH diagnostic pattern and management principles)"
+      ],
+      "id": "renal-siadh-and-hyponatremia-watch-for-euvolemi",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-02",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Hypercalcemia Pathophysiology",
+      "difficulty": 3,
+      "hook": "Think hypercalcemia causes constipation, but this case features a different cause of hypophosphatemia—what is it?",
+      "key_finding": "Low PTH; low phosphate",
+      "vignette": "A 68-year-old woman with no prior endocrine disease presents with 2 weeks of fatigue, polyuria, and constipation. Vitals: T 37.0°C, BP 138/86 mmHg, HR 98/min. Exam shows mild dehydration and diminished deep tendon reflexes. Labs: serum calcium 13.2 mg/dL, creatinine 1.4 mg/dL, phosphate 2.0 mg/dL, and magnesium 1.9 mg/dL. Serum PTH is 8 pg/mL. She reports unintentional weight loss over several months and a new cough. Chest x-ray shows a right hilar mass. What mechanism best explains her hypercalcemia?",
+      "short_vignette": "68F: Ca 13.2, low phosphate, low PTH, lung mass—what mechanism explains hypercalcemia?",
+      "stem": "Which mechanism best explains her hypercalcemia given low PTH and a lung mass?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increased osteoclast activity via PTH-independent PTHrP signaling",
+          "correct": true,
+          "why": "Low PTH with a lung mass suggests humoral hypercalcemia of malignancy mediated by PTH-related peptide (PTHrP). PTHrP increases bone resorption and decreases renal phosphate reabsorption, causing hypophosphatemia.",
+          "would_make_right": "Add a statement that the lung mass secretes PTH-related peptide (PTHrP), maintaining low PTH and low phosphate."
+        },
+        {
+          "letter": "B",
+          "text": "Increased 1-alpha hydroxylase activity from high PTH leading to increased intestinal calcium absorption",
+          "correct": false,
+          "why": "High PTH is required to drive increased 1-alpha hydroxylase and calcitriol, which would be expected to raise PTH rather than suppress it. Her PTH is low.",
+          "would_make_right": "Change PTH from 8 pg/mL to elevated levels and remove the mention of a lung mass."
+        },
+        {
+          "letter": "C",
+          "text": "Reduced renal calcium excretion due to excess aldosterone increasing sodium reabsorption",
+          "correct": false,
+          "why": "Aldosterone primarily affects sodium and potassium balance; it does not directly account for PTH-independent hypercalcemia with hypophosphatemia and low PTH. The vignette provides no mineralocorticoid excess.",
+          "would_make_right": "Replace the lung mass with adrenal hyperfunction findings and include elevated aldosterone with low potassium."
+        },
+        {
+          "letter": "D",
+          "text": "Inhibition of bone mineralization causing calcium release from osteoid without affecting phosphate",
+          "correct": false,
+          "why": "That mechanism is not the typical explanation for malignancy-associated hypercalcemia with low PTH and hypophosphatemia. Also, phosphate would not be expected to be low due to PTH/PTHrP-like renal effects.",
+          "would_make_right": "Change presentation to a vitamin D deficiency/osteomalacia picture with normal or elevated PTH and do not include a lung mass."
+        },
+        {
+          "letter": "E",
+          "text": "Increased calcitonin secretion causing bone resorption blockade and low serum calcium",
+          "correct": false,
+          "why": "Calcitonin lowers serum calcium by inhibiting osteoclast activity. This patient has markedly elevated calcium (13.2 mg/dL), contradicting the effect.",
+          "would_make_right": "Lower the calcium to below normal and state calcitonin is elevated, removing the lung mass context."
+        }
+      ],
+      "rule": "In humoral hypercalcemia of malignancy, low PTH with low phosphate points to PTHrP-mediated osteoclast activation and renal phosphate wasting.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine (Calcium, Parathyroid Hormone, Hypercalcemia of Malignancy)",
+        "Endocrine Society Review (PTHrP humoral hypercalcemia)"
+      ],
+      "id": "endocrine-hypercalcemia-pathophysiology-think-hypercalcemi",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-02",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Hypocalcemia",
+      "difficulty": 2,
+      "hook": "You hear: “His calcium is low—so the ECG changes should be prolonged QT, right?”",
+      "key_finding": "QT interval prolonged",
+      "vignette": "A 46-year-old man presents with perioral tingling and intermittent hand cramping after starting hemodialysis. Vitals are: T 37.0 C, HR 92/min, BP 138/78 mmHg, RR 16/min, SpO2 99% on room air. Examination shows positive Chvostek sign. Labs: serum calcium 7.1 mg/dL, albumin 4.0 g/dL, magnesium 1.8 mg/dL, phosphate 5.6 mg/dL, creatinine 9.2 mg/dL. ECG demonstrates an abnormally prolonged QT interval. Which ECG change best corresponds to his hypocalcemia?",
+      "short_vignette": "Dialysis patient with low calcium and positive Chvostek sign has ECG showing prolonged QT interval.",
+      "stem": "Which ECG change best corresponds to his hypocalcemia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Prolonged QT interval",
+          "correct": true,
+          "why": "Hypocalcemia prolongs phase 2/plateau duration, extending ventricular repolarization and lengthening the QT interval.",
+          "would_make_right": "Replace ECG description with “prolonged QT interval” while keeping calcium 7.1 mg/dL."
+        },
+        {
+          "letter": "B",
+          "text": "Shortened QT interval",
+          "correct": false,
+          "why": "Short QT is associated with decreased repolarization time, which occurs with hypercalcemia, not hypocalcemia.",
+          "would_make_right": "Change serum calcium to elevated (eg, 12.5 mg/dL) and state ECG shows shortened QT."
+        },
+        {
+          "letter": "C",
+          "text": "ST-segment elevation in multiple contiguous leads",
+          "correct": false,
+          "why": "ST elevation suggests acute myocardial injury patterns (eg, STEMI), not electrolyte-driven QT changes.",
+          "would_make_right": "Change ECG finding to “ST-segment elevation” and include symptoms/labs consistent with acute coronary syndrome."
+        },
+        {
+          "letter": "D",
+          "text": "Absent P waves with irregularly irregular rhythm",
+          "correct": false,
+          "why": "An irregularly irregular rhythm indicates atrial fibrillation rather than the characteristic repolarization effect of hypocalcemia.",
+          "would_make_right": "Change ECG to “irregularly irregular rhythm without P waves” and provide history suggestive of atrial fibrillation."
+        },
+        {
+          "letter": "E",
+          "text": "Narrow QRS with tall peaked T waves",
+          "correct": false,
+          "why": "Tall peaked T waves are typical of hyperkalemia, not the prolonged ventricular repolarization seen in hypocalcemia.",
+          "would_make_right": "Change electrolytes to hyperkalemia (eg, elevated potassium) and describe peaked T waves."
+        }
+      ],
+      "rule": "Hypocalcemia prolongs the QT interval by delaying ventricular repolarization.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrinology: Parathyroid Hormone and Calcium Disorders",
+        "ACLS/ECG electrolyte interpretation (standard educational ECG principles)"
+      ],
+      "id": "endocrine-hypocalcemia-you-hear-his-calci",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-02",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Pheochromocytoma",
+      "difficulty": 3,
+      "hook": "Think pheochromocytoma, not anxiety—paroxysms with tachycardia, diaphoresis, and hypertension point elsewhere.",
+      "key_finding": "Episodic hypertension with diaphoresis",
+      "vignette": "A 42-year-old man is brought to the ED after sudden episodes of severe headache and sweating over 2 months. During attacks, he becomes visibly anxious, has palpitations, and his blood pressure spikes. Vitals at presentation show BP 198/112 mm Hg and HR 126/min; between episodes his BP normalizes to 128/78 mm Hg. Labs during attack: glucose 132 mg/dL, mild leukocytosis, and plasma free metanephrines elevated. No chest pain, no dyspnea, and ECG shows sinus tachycardia. He is scheduled for surgery after localization. What medication class is most appropriate to begin before alpha-blockade to prevent unopposed alpha stimulation?",
+      "short_vignette": "42M has paroxysmal headache, diaphoresis, tachycardia, BP spikes. Plasma metanephrines elevated. Which medication class should be started before alpha-blockade?",
+      "stem": "Which medication class should be started first to avoid worsening hypertension during pheochromocytoma management?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Beta-blocker without prior alpha-blockade",
+          "correct": false,
+          "why": "In pheochromocytoma, beta-blockade first can leave alpha-mediated vasoconstriction unopposed, worsening hypertension.",
+          "would_make_right": "Change the management plan to “start alpha-blocker first, then add beta-blocker,” while keeping the same vignette."
+        },
+        {
+          "letter": "B",
+          "text": "Alpha-adrenergic blocker",
+          "correct": true,
+          "why": "First-line management requires alpha-blockade to prevent catecholamine-driven vasoconstriction and hypertension.",
+          "would_make_right": "If the vignette explicitly asked for the first medication started before surgery, the correct answer would be alpha-adrenergic blocker (as written)."
+        },
+        {
+          "letter": "C",
+          "text": "Inhaled short-acting beta-agonist",
+          "correct": false,
+          "why": "Beta-agonists increase sympathetic effects and can increase heart rate and worsen hypertension rather than counter catecholamine excess.",
+          "would_make_right": "Change the question to “to treat associated bronchospasm” and add wheezing/bronchial constriction symptoms."
+        },
+        {
+          "letter": "D",
+          "text": "Muscarinic agonist",
+          "correct": false,
+          "why": "Muscarinic agonists do not address alpha-mediated vasoconstriction from catecholamine excess in pheochromocytoma.",
+          "would_make_right": "Add a vignette focused on urinary retention due to postoperative anticholinergic use, not pheochromocytoma."
+        },
+        {
+          "letter": "E",
+          "text": "Glucocorticoid therapy",
+          "correct": false,
+          "why": "Steroids are not first-line for pheochromocytoma control and do not block catecholamine receptors responsible for hypertension.",
+          "would_make_right": "Change the vignette to adrenal insufficiency with hypotension and hyperkalemia; then glucocorticoids would become appropriate."
+        }
+      ],
+      "rule": "In pheochromocytoma, block alpha receptors first to prevent unopposed vasoconstriction.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine Pharmacology/Adrenal Disorders",
+        "USMLE Step 1 Review: Pheochromocytoma management (alpha blockade before beta blockade)"
+      ],
+      "id": "endocrine-pheochromocytoma-think-pheochromocy",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-02",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Osteoporosis: Estrogen Deficiency and Bone Loss",
+      "difficulty": 3,
+      "hook": "You might think osteoporosis is just low vitamin D, but it’s an estrogen-deficiency problem?",
+      "key_finding": "Increased RANKL → osteoclast activation",
+      "vignette": "A 64-year-old woman presents with a low-trauma fall and wrist fracture. She reports early menopause at age 42 and no hormone therapy. Exam shows thoracic kyphosis. Vitals are stable: T 36.9 C, HR 78/min, BP 128/76 mmHg. Labs: serum calcium 9.4 mg/dL, phosphate 3.2 mg/dL, alkaline phosphatase 110 U/L. Serum 25-hydroxyvitamin D is normal at 32 ng/mL. DEXA scan reveals T-score of -3.1 at the femoral neck. Which mechanism best explains her bone loss?",
+      "short_vignette": "64F, early menopause, normal Ca/PO4/Vit D, DEXA T-score -3.1 after low-trauma fracture. What mechanism causes bone loss?",
+      "stem": "Which mechanism best explains her osteoporosis after early menopause?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Decreased osteoblast activity leads to reduced bone formation",
+          "correct": false,
+          "why": "This describes impaired osteogenesis, which is not the primary driver of postmenopausal osteoporosis. The vignette emphasizes estrogen deficiency with increased bone resorption as the key mechanism.",
+          "would_make_right": "Change the vignette to show markedly low bone turnover markers consistent with reduced osteoblast function and add a history of primary osteoblast failure."
+        },
+        {
+          "letter": "B",
+          "text": "Increased RANKL signaling activates osteoclasts and increases bone resorption",
+          "correct": true,
+          "why": "Estrogen deficiency increases RANKL expression and promotes osteoclast differentiation and survival, shifting remodeling toward resorption. This causes trabecular bone loss and fragility fractures.",
+          "would_make_right": "Add a lab showing elevated bone resorption marker (e.g., increased serum CTX) while keeping normal calcium, phosphate, and vitamin D."
+        },
+        {
+          "letter": "C",
+          "text": "Accumulation of amyloid in bone marrow prevents normal mineralization",
+          "correct": false,
+          "why": "Amyloid-related bone involvement is not a typical mechanism for common postmenopausal osteoporosis. The vignette lacks systemic features and does not suggest a storage or infiltrative disorder.",
+          "would_make_right": "Include biopsy findings of amyloid deposition in bone marrow and add systemic clues (eg, nephrotic syndrome) to make amyloidosis plausible."
+        },
+        {
+          "letter": "D",
+          "text": "Defective type I collagen synthesis causes impaired bone matrix formation",
+          "correct": false,
+          "why": "That mechanism suggests osteogenesis imperfecta, which usually presents earlier and with a different clinical history. The vignette centers on menopause-associated risk.",
+          "would_make_right": "Change the vignette to a lifelong fracture history starting in childhood with blue sclerae or a known COL1A1 mutation."
+        },
+        {
+          "letter": "E",
+          "text": "Hyperparathyroidism increases phosphate wasting and causes secondary osteomalacia",
+          "correct": false,
+          "why": "Osteomalacia from abnormal vitamin D–PTH axis would present with low vitamin D or abnormal calcium/phosphate (and often elevated alkaline phosphatase). Here, vitamin D and calcium/phosphate are normal.",
+          "would_make_right": "Make alkaline phosphatase elevated with low calcium or low phosphate and add high PTH to indicate secondary hyperparathyroidism."
+        }
+      ],
+      "rule": "In postmenopausal osteoporosis, estrogen deficiency shifts remodeling toward resorption by increasing RANKL-driven osteoclast activity.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrinology: Calcium, Bone, and Mineral Metabolism",
+        "Endocrine Society/AACE overview on postmenopausal osteoporosis pathophysiology"
+      ],
+      "id": "endocrine-osteoporosis-estrogen-deficiency-and-bon-you-might-think-os",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-02",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

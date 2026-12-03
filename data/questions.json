@@ -4720,6 +4720,183 @@
         "date": "2026-12-02",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "cardiology",
+      "topic": "Infective Endocarditis Pathogenesis",
+      "difficulty": 3,
+      "hook": "He says, “It’s just a clot from stagnant blood,” but what actually starts the problem?",
+      "key_finding": "Abnormal cardiac endothelium with bacteremia",
+      "vignette": "A 62-year-old man with a history of poorly controlled type 2 diabetes presents with fever and malaise for 5 days. He reports dental pain and began taking leftover amoxicillin 2 days ago. Vitals are T 39.2 C (102.6 F), HR 112/min, BP 118/72 mmHg, RR 18/min, SpO2 98% on room air. Labs show WBC 16,800/µL and serum creatinine 1.1 mg/dL. Two sets of blood cultures grow viridans group streptococci. Transthoracic echocardiography shows a new mobile vegetation on the mitral valve.",
+      "short_vignette": "Febrile older man with viridans streptococci bacteremia and new mobile mitral vegetation—what pathogenesis step is required?",
+      "stem": "Which process best explains how this vegetation forms after bacteremia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Adherence of bacteria to damaged endocardium, followed by fibrin deposition",
+          "correct": true,
+          "why": "Infective endocarditis requires bacterial adhesion to abnormal endocardial surfaces (e.g., damaged endothelium), which then promotes thrombus formation and vegetation growth with fibrin/platelets.",
+          "would_make_right": "Change the stem to describe recent mechanical dental manipulation causing bacteremia and highlight preceding endothelial injury, keeping the same viridans streptococci and mobile vegetation."
+        },
+        {
+          "letter": "B",
+          "text": "Stasis-related platelet clumping without bacterial involvement",
+          "correct": false,
+          "why": "This describes thromboembolism from venous stasis rather than infection. Blood cultures would not grow organisms, and echocardiography would not show infective vegetation.",
+          "would_make_right": "Replace blood culture results with negative cultures and remove the fever plus mobile vegetation, shifting to noninfectious thrombus findings."
+        },
+        {
+          "letter": "C",
+          "text": "Autoantibody-mediated endothelial injury leading to sterile fibrin-platelet thrombi",
+          "correct": false,
+          "why": "That mechanism fits autoimmune processes producing sterile thrombi (eg, nonbacterial thrombotic endocarditis) and would not explain positive blood cultures for streptococci.",
+          "would_make_right": "Replace the blood culture growth with repeatedly negative cultures and add evidence of systemic autoimmune disease, making sterile endocarditis plausible."
+        },
+        {
+          "letter": "D",
+          "text": "Direct bacterial toxin causing immediate endothelial detachment with no thrombus",
+          "correct": false,
+          "why": "Endothelial damage alone is insufficient; infective endocarditis is characterized by vegetation that includes fibrin/platelets formed after bacterial adhesion.",
+          "would_make_right": "Modify the vignette to show destructive valvular tissue without any vegetation and include imaging/lab findings inconsistent with fibrin-platelet deposits."
+        },
+        {
+          "letter": "E",
+          "text": "Neutrophil-mediated phagocytosis of bacteria in blood preventing any local growth",
+          "correct": false,
+          "why": "Phagocytosis is part of host defense but infective endocarditis occurs because bacteria can persist locally and form a protected vegetation; the presence of a mobile vegetation contradicts “no local growth.”",
+          "would_make_right": "Add rapid clearance with resolution of fever and absence of vegetation, and remove positive blood cultures."
+        }
+      ],
+      "rule": "Infective endocarditis forms when bacteremia allows organisms to adhere to damaged endocardium and trigger fibrin-platelet vegetation growth.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiovascular Infections",
+        "Infective Endocarditis pathogenesis (general medical education/ID guideline background)"
+      ],
+      "id": "cardiology-infective-endocarditis-pathogenesis-he-says-it-s-just-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-03",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "renal",
+      "topic": "Hyperkalemia Management",
+      "difficulty": 3,
+      "hook": "They confuse shifting potassium into cells with removing potassium from the body.",
+      "key_finding": "Tall, narrow-peaked T waves",
+      "vignette": "A 58-year-old man is brought to the ED after several hours of weakness and palpitations. He has chronic kidney disease and missed his dialysis session. Vitals are BP 146/84 mmHg, HR 92/min, RR 16/min, and afebrile. ECG shows tall, narrow-peaked T waves. Labs: serum potassium 6.8 mEq/L, creatinine 5.2 mg/dL, bicarbonate 18 mEq/L, sodium 138 mEq/L, and glucose 96 mg/dL. He has no history of hypoventilation. Which immediate action best reduces the risk of life-threatening arrhythmias?",
+      "short_vignette": "CKD patient missed dialysis; K 6.8 mEq/L with peaked T waves—what immediate therapy protects cardiac conduction?",
+      "stem": "Which treatment most directly stabilizes cardiac membranes immediately in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "IV calcium gluconate to stabilize cardiac myocytes",
+          "correct": true,
+          "why": "Hyperkalemia increases membrane excitability; IV calcium rapidly stabilizes the threshold potential and reduces arrhythmia risk without lowering serum potassium.",
+          "would_make_right": "Add a new ECG showing impending conduction block or widened QRS at K 6.8 mEq/L; still choose calcium to stabilize the myocardium immediately."
+        },
+        {
+          "letter": "B",
+          "text": "IV insulin with glucose to shift potassium into cells",
+          "correct": false,
+          "why": "Insulin helps lower serum potassium by shifting it intracellularly, but it does not directly stabilize cardiac membrane excitability as rapidly as calcium.",
+          "would_make_right": "Change the ECG to show minimal/no electrical changes (eg, no T-wave peaking) and ask best therapy to lower serum K over time rather than immediate arrhythmia prevention."
+        },
+        {
+          "letter": "C",
+          "text": "Inhaled albuterol to shift potassium into cells",
+          "correct": false,
+          "why": "Albuterol can shift potassium into cells, but it is less immediate and less reliable for acute membrane stabilization than calcium in ECG-threatening hyperkalemia.",
+          "would_make_right": "State the patient is stable with ECG changes already resolved and focus the question on a non-emergent potassium-lowering strategy; then albuterol could be plausible."
+        },
+        {
+          "letter": "D",
+          "text": "Sodium bicarbonate to treat metabolic acidosis",
+          "correct": false,
+          "why": "Bicarbonate may help when acidosis is severe, but it is not the most direct immediate action to stabilize cardiac membranes in hyperkalemia with ECG changes.",
+          "would_make_right": "Lower serum bicarbonate to near 8 mEq/L with profound acidosis and ask for management of acidosis-related hyperkalemia rather than immediate arrhythmia risk."
+        },
+        {
+          "letter": "E",
+          "text": "Oral sodium polystyrene sulfonate to remove potassium",
+          "correct": false,
+          "why": "This resin removes potassium via the GI tract but has delayed onset and does not provide immediate electrical protection in hyperkalemia with peaked T waves.",
+          "would_make_right": "Remove ECG findings of hyperkalemic toxicity and describe milder hyperkalemia (eg, K 5.7 mEq/L) without symptoms; then a potassium-removal strategy could fit."
+        }
+      ],
+      "rule": "In hyperkalemia with ECG changes, first stabilize the myocardium (IV calcium) before therapies that shift or remove potassium.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Renal: Hyperkalemia",
+        "ACLS / hyperkalemia emergency management (educational summary)"
+      ],
+      "id": "renal-hyperkalemia-management-they-confuse-shift",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-03",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "renal",
+      "topic": "Nephrolithiasis",
+      "difficulty": 2,
+      "hook": "You hear, “Flank pain with hematuria—sounds like glomerulonephritis.”",
+      "key_finding": "Ultrasound: posterior acoustic shadowing",
+      "vignette": "A 34-year-old man presents to the ED with sudden, severe left flank pain radiating to the groin. He feels nauseated and cannot get comfortable. Vitals are T 37.0 C, HR 102/min, BP 138/84 mmHg, RR 18/min, SpO2 99% on room air. Urinalysis shows 3+ blood with 20–30 RBCs/high-power field and no casts. Serum creatinine is 1.0 mg/dL. Renal ultrasound demonstrates a hyperechoic focus in the left kidney with posterior acoustic shadowing. What is the most appropriate diagnosis?",
+      "short_vignette": "Sudden flank pain radiating to groin; UA shows hematuria without casts; ultrasound shows shadowing stone.",
+      "stem": "Which diagnosis best explains this patient’s presentation and ultrasound result?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Calcium oxalate nephrolithiasis",
+          "correct": true,
+          "why": "Nephrolithiasis typically causes acute colicky flank pain radiating to the groin with hematuria. On ultrasound, stones appear as echogenic foci with posterior acoustic shadowing.",
+          "would_make_right": "Remove any mention of proteinuria or RBC casts; keep UA showing hematuria only and ultrasound stone shadowing."
+        },
+        {
+          "letter": "B",
+          "text": "Post-streptococcal glomerulonephritis",
+          "correct": false,
+          "why": "Glomerulonephritis presents with hematuria but often with proteinuria, dysmorphic RBCs, and RBC casts, usually not classic colicky pain. Ultrasound in this case identifies a focal stone shadowing.",
+          "would_make_right": "Change the vignette to include periorbital edema, hypertension, proteinuria, and dysmorphic RBCs or RBC casts; replace the ultrasound finding with diffuse renal parenchymal changes."
+        },
+        {
+          "letter": "C",
+          "text": "Renal papillary necrosis",
+          "correct": false,
+          "why": "Papillary necrosis can cause hematuria and flank pain but is classically associated with diabetes, sickle cell disease, or analgesic nephropathy, and ultrasound typically does not show a discrete shadowing calculus.",
+          "would_make_right": "Add longstanding diabetes or sickle cell disease and include risk for analgesic overuse; change imaging from a discrete echogenic stone with shadowing to findings consistent with papillary defects."
+        },
+        {
+          "letter": "D",
+          "text": "Acute interstitial nephritis",
+          "correct": false,
+          "why": "Acute interstitial nephritis presents with fever, rash, eosinophilia, and often WBC casts or eosinophils in urine, not sudden colicky pain from a focal stone with posterior acoustic shadowing.",
+          "would_make_right": "Add fever and rash plus urine eosinophils/WBC casts; replace ultrasound stone shadowing with diffuse interstitial findings."
+        },
+        {
+          "letter": "E",
+          "text": "Renal infarction",
+          "correct": false,
+          "why": "Renal infarction typically follows embolic disease and presents with flank pain and hematuria, but imaging would show wedge-shaped perfusion defects; it is not characterized by ultrasound shadowing from a calculus.",
+          "would_make_right": "Add atrial fibrillation or recent embolic source and change ultrasound to suggest a perfusion abnormality rather than an echogenic focus with posterior shadowing."
+        }
+      ],
+      "rule": "Acute colicky flank pain with hematuria plus an echogenic stone with posterior shadowing on ultrasound supports nephrolithiasis.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Renal Pathology",
+        "AUA/UpToDate review on nephrolithiasis imaging (ultrasound echogenic stone with posterior acoustic shadowing)"
+      ],
+      "id": "renal-nephrolithiasis-you-hear-flank-pai",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-03",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

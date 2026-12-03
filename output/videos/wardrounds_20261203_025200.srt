@@ -1,0 +1,979 @@
+1
+00:00:00,100 --> 00:00:01,434
+This is Ward Rounds.
+
+2
+00:00:01,668 --> 00:00:03,713
+Step 1, question by question.
+
+3
+00:00:03,945 --> 00:00:05,845
+Today's set has 3 questions.
+
+4
+00:00:06,076 --> 00:00:08,201
+Pause whenever you need to, and commit to
+
+5
+00:00:08,221 --> 00:00:10,161
+an answer before the explanation.
+
+6
+00:00:11,200 --> 00:00:13,982
+He says, “Since he’s in atrial fibrillation,
+
+7
+00:00:14,239 --> 00:00:16,626
+aspirin alone is enough,” what’s wrong?
+
+8
+00:00:16,861 --> 00:00:18,484
+This one is cardiology.
+
+9
+00:00:18,716 --> 00:00:19,945
+Question 1 of 3.
+
+10
+00:00:20,652 --> 00:00:23,158
+A 72-year-old man with long-standing
+
+11
+00:00:23,178 --> 00:00:25,908
+hypertension presents with palpitations and mild
+
+12
+00:00:25,928 --> 00:00:31,214
+shortness of breath. Vitals: HR 132/min, BP
+
+13
+00:00:31,234 --> 00:00:38,753
+148/86 mmHg, RR 18/min, O2 saturation 98% on
+
+14
+00:00:38,773 --> 00:00:42,161
+room air. ECG shows an irregularly irregular
+
+15
+00:00:42,181 --> 00:00:44,357
+rhythm with no visible P waves.
+
+16
+00:00:45,619 --> 00:00:48,033
+He has a history of ischemic stroke 2
+
+17
+00:00:48,053 --> 00:00:48,353
+years ago. Labs show creatinine 1.0 mg/dL.
+
+18
+00:00:48,053 --> 00:00:48,353
+He is not currently taking anticoagulation.
+
+19
+00:00:48,053 --> 00:00:48,353
+Which medication strategy best reduces risk of
+
+20
+00:00:48,053 --> 00:00:48,603
+thromboembolism?
+
+21
+00:00:59,985 --> 00:01:01,754
+Here is the finding that decides it.
+
+22
+00:01:01,988 --> 00:01:05,098
+Chaotic atrial activity: no P waves
+
+23
+00:01:05,791 --> 00:01:08,100
+Which medication strategy best reduces
+
+24
+00:01:08,120 --> 00:01:10,732
+thromboembolism risk in this patient with atrial
+
+25
+00:01:10,752 --> 00:01:11,560
+fibrillation?
+
+26
+00:01:12,271 --> 00:01:14,728
+Pause here. Commit to an answer before the
+
+27
+00:01:14,748 --> 00:01:15,674
+explanation.
+
+28
+00:01:20,238 --> 00:01:21,454
+The answer is B.
+
+29
+00:01:21,738 --> 00:01:23,428
+Warfarin anticoagulation.
+
+30
+00:01:24,117 --> 00:01:26,938
+Option B. Warfarin anticoagulation.
+
+31
+00:01:27,173 --> 00:01:30,125
+Atrial fibrillation causes atrial stasis,
+
+32
+00:01:30,238 --> 00:01:32,903
+promoting thrombus formation in the left atrium
+
+33
+00:01:32,923 --> 00:01:34,467
+that can embolize to the brain.
+
+34
+00:01:34,699 --> 00:01:36,903
+Prior ischemic stroke makes systemic
+
+35
+00:01:36,923 --> 00:01:40,020
+anticoagulation indicated to reduce stroke risk.
+
+36
+00:01:41,151 --> 00:01:43,511
+Option A. Aspirin monotherapy.
+
+37
+00:01:43,745 --> 00:01:46,502
+Aspirin is not sufficient for stroke prevention
+
+38
+00:01:46,522 --> 00:01:49,251
+in atrial fibrillation for high-risk patients.
+
+39
+00:01:49,482 --> 00:01:52,278
+His prior ischemic stroke places him at high
+
+40
+00:01:52,298 --> 00:01:55,422
+thromboembolic risk. For A to be the answer,
+
+41
+00:01:55,574 --> 00:01:57,673
+you would need this: Change the vignette to
+
+42
+00:01:57,693 --> 00:02:02,462
+a CHA2DS2-VASc score of 0 (eg, remove
+
+43
+00:02:02,482 --> 00:02:05,291
+hypertension and prior stroke) so low-risk
+
+44
+00:02:05,311 --> 00:02:07,264
+status makes aspirin reasonable.
+
+45
+00:02:08,517 --> 00:02:11,800
+Option C. Unfractionated heparin for long-term
+
+46
+00:02:11,820 --> 00:02:14,961
+outpatient prophylaxis only. Unfractionated
+
+47
+00:02:14,981 --> 00:02:17,842
+heparin is used for immediate anticoagulation in
+
+48
+00:02:17,862 --> 00:02:20,237
+specific settings and is not the standard
+
+49
+00:02:20,257 --> 00:02:22,697
+long-term strategy for outpatient stroke
+
+50
+00:02:22,717 --> 00:02:24,802
+prevention in atrial fibrillation.
+
+51
+00:02:25,033 --> 00:02:26,737
+For C to be the answer, you would
+
+52
+00:02:26,757 --> 00:02:29,171
+need this: Change the vignette to an acute
+
+53
+00:02:29,191 --> 00:02:32,329
+inpatient scenario needing rapid anticoagulation
+
+54
+00:02:32,349 --> 00:02:35,434
+(eg, peri-procedural bridging) where heparin
+
+55
+00:02:35,454 --> 00:02:36,499
+would be appropriate.
+
+56
+00:02:37,751 --> 00:02:40,944
+Option D. No antithrombotic therapy because
+
+57
+00:02:40,964 --> 00:02:42,811
+ventricular rate is controlled.
+
+58
+00:02:43,043 --> 00:02:45,918
+Stroke risk in atrial fibrillation is driven by
+
+59
+00:02:45,938 --> 00:02:49,510
+thromboembolism from atrial thrombi, not by how
+
+60
+00:02:49,530 --> 00:02:51,719
+well the ventricular rate is controlled.
+
+61
+00:02:51,951 --> 00:02:54,891
+Even with rate control, anticoagulation may be
+
+62
+00:02:54,911 --> 00:02:56,495
+required based on risk.
+
+63
+00:02:56,727 --> 00:02:58,470
+For D to be the answer, you would
+
+64
+00:02:58,490 --> 00:03:01,049
+need this: Add documentation that he has a
+
+65
+00:03:01,069 --> 00:03:05,707
+true low CHA2DS2-VASc score (0) and no
+
+66
+00:03:05,727 --> 00:03:08,049
+additional risk factors, making omission
+
+67
+00:03:08,069 --> 00:03:09,469
+potentially appropriate.
+
+68
+00:03:10,717 --> 00:03:13,038
+Option E. Clopidogrel monotherapy.
+
+69
+00:03:13,273 --> 00:03:15,884
+Antiplatelet therapy alone (including
+
+70
+00:03:15,904 --> 00:03:18,661
+clopidogrel) is not an effective substitute for
+
+71
+00:03:18,681 --> 00:03:20,963
+anticoagulation for stroke prevention in
+
+72
+00:03:20,983 --> 00:03:23,792
+high-risk atrial fibrillation. For E to be the
+
+73
+00:03:23,812 --> 00:03:26,516
+answer, you would need this: Change the vignette
+
+74
+00:03:26,536 --> 00:03:28,924
+to a scenario where anticoagulation is
+
+75
+00:03:28,944 --> 00:03:31,976
+absolutely contraindicated, and then specify an
+
+76
+00:03:31,996 --> 00:03:34,858
+alternative antiplatelet-only plan is being
+
+77
+00:03:34,878 --> 00:03:35,554
+considered.
+
+78
+00:03:36,551 --> 00:03:39,123
+In atrial fibrillation, stroke prevention
+
+79
+00:03:39,143 --> 00:03:41,715
+depends on thromboembolic risk from atrial
+
+80
+00:03:41,735 --> 00:03:45,228
+thrombi, so anticoagulation (not rate control
+
+81
+00:03:45,248 --> 00:03:47,872
+alone) is guided by risk factors.
+
+82
+00:03:48,951 --> 00:03:51,891
+He wheezes after exercise—don’t confuse asthma
+
+83
+00:03:51,911 --> 00:03:54,364
+with COPD or anaphylaxis.
+
+84
+00:03:54,598 --> 00:03:56,090
+This one is respiratory.
+
+85
+00:03:56,322 --> 00:03:57,616
+Question 2 of 3.
+
+86
+00:03:58,310 --> 00:04:00,750
+A 19-year-old man with seasonal allergies
+
+87
+00:04:00,770 --> 00:04:03,013
+reports 2 weeks of intermittent nighttime
+
+88
+00:04:03,033 --> 00:04:04,644
+wheezing and chest tightness.
+
+89
+00:04:04,878 --> 00:04:07,319
+Symptoms worsen with cold air and during a
+
+90
+00:04:07,339 --> 00:04:09,963
+soccer match, then improve after using an
+
+91
+00:04:09,983 --> 00:04:10,647
+inhaler.
+
+92
+00:04:11,710 --> 00:04:18,175
+Vitals show T 36.8°C, HR 92/min, RR 22/min,
+
+93
+00:04:18,420 --> 00:04:24,361
+BP 118/70 mmHg, and SpO2 96% on room
+
+94
+00:04:24,381 --> 00:04:27,811
+air. Spirometry demonstrates reversible airflow
+
+95
+00:04:27,831 --> 00:04:30,994
+obstruction. Serum studies show elevated IgE.
+
+96
+00:04:31,225 --> 00:04:34,125
+Peripheral blood smear reveals eosinophilia.
+
+97
+00:04:34,357 --> 00:04:37,284
+He has no fever, no productive cough, and
+
+98
+00:04:37,304 --> 00:04:38,599
+no smoking history.
+
+99
+00:04:39,776 --> 00:04:41,545
+Here is the finding that decides it.
+
+100
+00:04:41,779 --> 00:04:43,995
+Eosinophils and elevated IgE
+
+101
+00:04:44,700 --> 00:04:47,115
+Which mechanism best explains his episodic
+
+102
+00:04:47,135 --> 00:04:49,100
+wheezing relieved by inhaler use?
+
+103
+00:04:49,810 --> 00:04:52,267
+Pause here. Commit to an answer before the
+
+104
+00:04:52,287 --> 00:04:53,213
+explanation.
+
+105
+00:04:57,777 --> 00:04:59,046
+The answer is A.
+
+106
+00:04:59,330 --> 00:05:03,639
+IL-4 and IL-13 driven class switching to IgE
+
+107
+00:05:03,659 --> 00:05:04,625
+in B cells.
+
+108
+00:05:05,348 --> 00:05:10,328
+Option A. IL-4 and IL-13 driven class switching
+
+109
+00:05:10,348 --> 00:05:11,775
+to IgE in B cells.
+
+110
+00:05:12,009 --> 00:05:15,725
+Allergic asthma is mediated by Th2 cytokines
+
+111
+00:05:15,904 --> 00:05:20,751
+(IL-4/IL-13) that promote IgE class switching,
+
+112
+00:05:20,996 --> 00:05:22,777
+leading to mast cell activation.
+
+113
+00:05:23,009 --> 00:05:26,186
+This matches elevated IgE and eosinophilia with
+
+114
+00:05:26,206 --> 00:05:27,672
+reversible obstruction.
+
+115
+00:05:28,848 --> 00:05:31,960
+Option B. Neutrophil elastase causing fixed
+
+116
+00:05:31,980 --> 00:05:34,818
+airway destruction. Fixed airway destruction is
+
+117
+00:05:34,838 --> 00:05:38,410
+characteristic of COPD/emphysema rather than
+
+118
+00:05:38,430 --> 00:05:41,265
+asthma. His obstruction is reversible and
+
+119
+00:05:41,285 --> 00:05:44,489
+eosinophilia with elevated IgE suggests allergic
+
+120
+00:05:44,509 --> 00:05:47,068
+inflammation. For B to be the answer, you
+
+121
+00:05:47,088 --> 00:05:49,752
+would need this: Change spirometry to show
+
+122
+00:05:49,772 --> 00:05:52,449
+persistent obstruction with no reversibility
+
+123
+00:05:52,469 --> 00:05:55,199
+after bronchodilator and add long smoking
+
+124
+00:05:55,219 --> 00:05:57,435
+history with chronic productive cough.
+
+125
+00:05:58,448 --> 00:06:02,284
+Option C. IgG-mediated immune complex deposition
+
+126
+00:06:02,304 --> 00:06:06,312
+in alveoli. Immune complex disease (often IgG)
+
+127
+00:06:06,425 --> 00:06:08,076
+is associated with conditions like
+
+128
+00:06:08,096 --> 00:06:10,365
+hypersensitivity pneumonitis or certain
+
+129
+00:06:10,385 --> 00:06:13,484
+vasculitides, not typical episodic wheezing with
+
+130
+00:06:13,504 --> 00:06:15,706
+reversible obstruction and atopy.
+
+131
+00:06:15,938 --> 00:06:17,707
+For C to be the answer, you would
+
+132
+00:06:17,727 --> 00:06:20,194
+need this: Replace wheezing episodes with
+
+133
+00:06:20,214 --> 00:06:23,036
+progressive dyspnea and hypoxemia after a
+
+134
+00:06:23,056 --> 00:06:25,576
+specific exposure, and include imaging
+
+135
+00:06:25,596 --> 00:06:28,417
+consistent with alveolar infiltrates (e.g.,
+
+136
+00:06:28,596 --> 00:06:30,193
+ground-glass opacities).
+
+137
+00:06:31,382 --> 00:06:34,349
+Option D. Rapid mast-cell degranulation
+
+138
+00:06:34,369 --> 00:06:36,321
+triggered by IgE cross-linking.
+
+139
+00:06:36,555 --> 00:06:38,838
+IgE cross-linking can occur in allergic
+
+140
+00:06:38,858 --> 00:06:41,035
+reactions, but the question asks for the
+
+141
+00:06:41,055 --> 00:06:43,680
+mechanism best explaining his disease pattern
+
+142
+00:06:43,700 --> 00:06:46,706
+given the decisive lab clue (elevated IgE with
+
+143
+00:06:46,726 --> 00:06:50,430
+eosinophilia). The key immunologic driver is Th2
+
+144
+00:06:50,450 --> 00:06:53,561
+cytokine–mediated IgE class switching.
+
+145
+00:06:53,792 --> 00:06:55,627
+For D to be the answer, you would
+
+146
+00:06:55,647 --> 00:06:58,127
+need this: If you add an immediate onset
+
+147
+00:06:58,147 --> 00:07:00,272
+of symptoms within minutes after allergen
+
+148
+00:07:00,292 --> 00:07:02,863
+exposure and omit the elevated IgE/eosinophilia
+
+149
+00:07:04,226 --> 00:07:07,180
+emphasis, then rapid mast-cell degranulation
+
+150
+00:07:07,200 --> 00:07:08,732
+would become the best answer.
+
+151
+00:07:09,782 --> 00:07:12,735
+Option E. Destruction of alveolar septa from
+
+152
+00:07:12,755 --> 00:07:15,580
+granulomatous inflammation. Granulomatous
+
+153
+00:07:15,600 --> 00:07:17,962
+inflammation leading to septal destruction is
+
+154
+00:07:17,982 --> 00:07:19,750
+not the mechanism of asthma.
+
+155
+00:07:19,982 --> 00:07:23,251
+His reversible bronchospasm and atopic findings
+
+156
+00:07:23,271 --> 00:07:25,829
+argue against a granulomatous process.
+
+157
+00:07:26,061 --> 00:07:27,764
+For E to be the answer, you would
+
+158
+00:07:27,784 --> 00:07:31,092
+need this: Introduce systemic symptoms (fever,
+
+159
+00:07:31,363 --> 00:07:34,777
+night sweats), chest CT showing granulomas, and
+
+160
+00:07:34,797 --> 00:07:37,672
+include labs suggesting sarcoidosis or another
+
+161
+00:07:37,692 --> 00:07:39,263
+granulomatous disease.
+
+162
+00:07:40,315 --> 00:07:43,927
+In allergic asthma, Th2 cytokines promote IgE
+
+163
+00:07:43,947 --> 00:07:46,084
+production that triggers mast cells and
+
+164
+00:07:46,104 --> 00:07:48,136
+eosinophilic airway inflammation.
+
+165
+00:07:48,838 --> 00:07:51,463
+Low chloride urine is not proof of contraction
+
+166
+00:07:51,483 --> 00:07:54,199
+alkalosis—what does it indicate instead?
+
+167
+00:07:54,433 --> 00:07:55,912
+This one is nephrology.
+
+168
+00:07:56,143 --> 00:07:57,504
+Question 3 of 3.
+
+169
+00:07:58,197 --> 00:08:00,901
+A 54-year-old man presents with 3 days of
+
+170
+00:08:00,921 --> 00:08:01,221
+persistent vomiting and weakness.
+
+171
+00:08:00,921 --> 00:08:01,221
+He is dizzy when standing.
+
+172
+00:08:00,921 --> 00:08:01,221
+Vitals: T 37.0°C, HR 108/min, BP 92/60 mmHg,
+
+173
+00:08:00,921 --> 00:08:01,471
+RR 18/min.
+
+174
+00:08:17,097 --> 00:08:24,380
+Labs: Na 138 mEq/L, K 2.9 mEq/L, Cl
+
+175
+00:08:24,400 --> 00:08:29,971
+86 mEq/L, HCO3− 38 mEq/L.
+
+176
+00:08:30,929 --> 00:08:35,553
+Venous blood gas shows pH 7.50 and PaCO2
+
+177
+00:08:35,573 --> 00:08:37,435
+44 mmHg. His urine chloride is 12 mEq/L.
+
+178
+00:08:37,455 --> 00:08:37,755
+Which acid-base diagnosis best explains his
+
+179
+00:08:37,455 --> 00:08:38,005
+findings?
+
+180
+00:08:45,830 --> 00:08:47,599
+Here is the finding that decides it.
+
+181
+00:08:47,833 --> 00:08:50,470
+Urine chloride low with ECF contraction
+
+182
+00:08:51,172 --> 00:08:53,797
+Which diagnosis best explains the acid-base
+
+183
+00:08:53,817 --> 00:08:55,678
+disturbance and urine chemistry?
+
+184
+00:08:56,375 --> 00:08:58,832
+Pause here. Commit to an answer before the
+
+185
+00:08:58,852 --> 00:08:59,778
+explanation.
+
+186
+00:09:04,342 --> 00:09:05,663
+The answer is A.
+
+187
+00:09:05,698 --> 00:09:08,388
+Chloride-responsive metabolic alkalosis from
+
+188
+00:09:08,408 --> 00:09:09,690
+volume contraction.
+
+189
+00:09:10,381 --> 00:09:12,901
+Option A. Chloride-responsive metabolic
+
+190
+00:09:12,921 --> 00:09:15,150
+alkalosis from volume contraction.
+
+191
+00:09:15,384 --> 00:09:18,601
+Vomiting causes loss of gastric H+ leading to
+
+192
+00:09:18,621 --> 00:09:22,218
+metabolic alkalosis with ECF volume contraction.
+
+193
+00:09:22,450 --> 00:09:26,087
+Low urine chloride (typically <20 mEq/L)
+
+194
+00:09:27,042 --> 00:09:29,890
+indicates kidney avidly reabsorbing sodium and
+
+195
+00:09:29,910 --> 00:09:31,758
+chloride to maintain volume.
+
+196
+00:09:32,781 --> 00:09:36,077
+Option B. Chloride-resistant metabolic alkalosis
+
+197
+00:09:36,097 --> 00:09:39,488
+from mineralocorticoid excess. Mineralocorticoid
+
+198
+00:09:39,508 --> 00:09:42,777
+excess (eg, hyperaldosteronism) produces
+
+199
+00:09:42,797 --> 00:09:45,869
+metabolic alkalosis with hypokalemia but urine
+
+200
+00:09:45,889 --> 00:09:48,698
+chloride is usually high because kidneys cannot
+
+201
+00:09:48,718 --> 00:09:51,475
+conserve chloride effectively. For B to be the
+
+202
+00:09:51,495 --> 00:09:53,975
+answer, you would need this: Change urine
+
+203
+00:09:53,995 --> 00:09:57,580
+chloride from 12 mEq/L to a clearly higher
+
+204
+00:09:57,600 --> 00:10:02,619
+value (eg, >30 mEq/L) and add signs of
+
+205
+00:10:02,639 --> 00:10:06,567
+mineralocorticoid effect (e.g., hypertension) to
+
+206
+00:10:06,587 --> 00:10:07,552
+make this correct.
+
+207
+00:10:08,615 --> 00:10:11,845
+Option C. Metabolic alkalosis from excessive
+
+208
+00:10:11,865 --> 00:10:14,597
+bicarbonate administration. Exogenous
+
+209
+00:10:14,617 --> 00:10:17,453
+bicarbonate would not be classically associated
+
+210
+00:10:17,473 --> 00:10:20,110
+with hypochloremia from vomiting or low urine
+
+211
+00:10:20,130 --> 00:10:22,834
+chloride. The urine chloride pattern would be
+
+212
+00:10:22,854 --> 00:10:25,676
+expected to differ if volume contraction is not
+
+213
+00:10:25,696 --> 00:10:28,109
+the driver. For C to be the answer,
+
+214
+00:10:28,236 --> 00:10:30,387
+you would need this: Replace the vomiting
+
+215
+00:10:30,407 --> 00:10:33,374
+history with IV bicarbonate administration and
+
+216
+00:10:33,394 --> 00:10:36,032
+adjust the vignette so urine chloride is not
+
+217
+00:10:36,052 --> 00:10:37,820
+low, aligning with non–chloride-responsive
+
+218
+00:10:39,157 --> 00:10:40,202
+alkalosis.
+
+219
+00:10:41,448 --> 00:10:44,533
+Option D. Respiratory acidosis with renal
+
+220
+00:10:44,553 --> 00:10:47,720
+compensation. Respiratory acidosis would cause
+
+221
+00:10:47,740 --> 00:10:50,127
+low pH with elevated PaCO2.
+
+222
+00:10:50,359 --> 00:10:54,694
+Here pH is alkalemic (7.50), so the primary
+
+223
+00:10:54,714 --> 00:10:57,416
+disorder is not respiratory acidosis.
+
+224
+00:10:57,648 --> 00:10:59,404
+For D to be the answer, you would
+
+225
+00:10:59,424 --> 00:11:04,180
+need this: Change the ABG to pH <7.35
+
+226
+00:11:04,240 --> 00:11:12,206
+and PaCO2 >45 mmHg (eg, pH 7.28, PaCO2
+
+227
+00:11:12,661 --> 00:11:15,299
+60) while keeping HCO3− elevated for
+
+228
+00:11:15,319 --> 00:11:16,298
+compensation.
+
+229
+00:11:17,315 --> 00:11:20,637
+Option E. Metabolic acidosis due to diarrhea
+
+230
+00:11:20,657 --> 00:11:22,333
+with increased anion gap.
+
+231
+00:11:22,567 --> 00:11:25,705
+Diarrhea causes metabolic acidosis with low
+
+232
+00:11:25,725 --> 00:11:30,309
+HCO3−, not metabolic alkalosis with high HCO3−.
+
+233
+00:11:31,146 --> 00:11:34,205
+An increased anion gap is also inconsistent with
+
+234
+00:11:34,225 --> 00:11:36,718
+the provided electrolytes. For E to be the
+
+235
+00:11:36,738 --> 00:11:39,403
+answer, you would need this: Swap vomiting for
+
+236
+00:11:39,423 --> 00:11:42,547
+diarrhea and change pH to acidic with decreased
+
+237
+00:11:42,567 --> 00:11:46,824
+HCO3− (and specify an elevated anion gap) to
+
+238
+00:11:46,844 --> 00:11:48,770
+match metabolic acidosis.
+
+239
+00:11:49,815 --> 00:11:53,109
+In metabolic alkalosis, urine chloride helps:
+
+240
+00:11:53,341 --> 00:11:55,453
+low suggests volume contraction and
+
+241
+00:11:55,473 --> 00:11:58,439
+chloride-responsive alkalosis; high suggests
+
+242
+00:11:58,459 --> 00:12:00,202
+chloride-resistant causes.
+
+243
+00:12:01,281 --> 00:12:05,619
+Next: Aortic stenosis. Same format, same honesty
+
+244
+00:12:05,639 --> 00:12:06,973
+about the wrong answers.
+
+245
+00:12:07,205 --> 00:12:09,013
+Subscribe so you don't miss it.

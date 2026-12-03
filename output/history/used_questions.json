@@ -74,6 +74,21 @@
       "id": "cardiology-complete-heart-block-if-the-pr-interval",
       "date": "2026-12-01",
       "topic": "Complete Heart Block"
+    },
+    {
+      "id": "cardiology-atrial-fibrillation-stroke-risk-and-anti-he-says-since-he-s",
+      "date": "2026-12-03",
+      "topic": "Atrial Fibrillation Stroke Risk and Anticoagulation"
+    },
+    {
+      "id": "resp-asthma-mechanism-of-bronchoconstriction-he-wheezes-after-e",
+      "date": "2026-12-03",
+      "topic": "Asthma Mechanism of Bronchoconstriction"
+    },
+    {
+      "id": "renal-metabolic-alkalosis-low-chloride-urine",
+      "date": "2026-12-03",
+      "topic": "Metabolic Alkalosis"
     }
   ]
 }

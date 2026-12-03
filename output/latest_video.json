@@ -1,13 +1,13 @@
 {
   "brand": "WARD ROUNDS",
   "handle": "@wardrounds",
-  "timestamp": "20261201_214908",
-  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261201_214908.mp4",
-  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261201_214908_short.mp4",
-  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261201_214908.jpg",
-  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261201_214908.srt",
-  "title": "USMLE Step 1: “Why does this patient have a diastolic murmur that gets… — 3 Questions",
-  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Mitral Stenosis\n03:00  Q2 · Hashimoto Thyroiditis\n06:00  Q3 · Complete Heart Block\n\nSOURCES\n· First Aid for the USMLE Step 1 - Cardiology: Valvular Heart Disease\n· ACC/AHA guideline discussion of physical exam maneuvers for valvular lesions\n· First Aid for the USMLE Step 1 - Endocrine (Thyroid Disorders)\n· American Thyroid Association (overview of Hashimoto thyroiditis features)\n· First Aid for the USMLE Step 1 - Cardiology: Arrhythmias\n· ACLS / AHA ECG concepts: AV block and AV dissociation\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
+  "timestamp": "20261203_025200",
+  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261203_025200.mp4",
+  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261203_025200_short.mp4",
+  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261203_025200.jpg",
+  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261203_025200.srt",
+  "title": "USMLE Step 1: He says, “Since he’s in atrial fibrillation, aspirin… — 3 Questions",
+  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Atrial Fibrillation Stroke Risk and Anticoagulation\n04:00  Q2 · Asthma Mechanism of Bronchoconstriction\n08:00  Q3 · Metabolic Alkalosis\n\nSOURCES\n· First Aid for the USMLE Step 1 - Cardiovascular System (Atrial fibrillation: stroke prevention/anticoagulation)\n· ACC/AHA/HRS guideline recommendations for AF stroke prevention\n· First Aid for the USMLE Step 1 - Respiratory Disorders (Asthma)\n· GINA (allergic asthma/Th2–IgE pathophysiology)\n· First Aid for the USMLE Step 1 - Renal Physiology: Acid-Base Disorders\n· Kidney/acid-base review: urine chloride differentiates chloride-responsive vs chloride-resistant metabolic alkalosis\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
   "tags": [
     "usmle",
     "usmle step 1",
@@ -17,16 +17,17 @@
     "question bank",
     "medical student",
     "vignette",
-    "mitral stenosis",
+    "atrial fibrillation stroke risk and anticoagulation",
     "cardiology",
-    "hashimoto thyroiditis",
-    "endocrine",
-    "complete heart block"
+    "asthma mechanism of bronchoconstriction",
+    "respiratory",
+    "metabolic alkalosis",
+    "nephrology"
   ],
   "hashtags": "#usmle #step1 #medschool #medicaleducation #cardiology",
-  "duration_seconds": 622.64,
-  "minutes": 10.38,
-  "render_minutes": 14.85,
+  "duration_seconds": 729.64,
+  "minutes": 12.16,
+  "render_minutes": 13.97,
   "scenes": [
     {
       "index": 0,
@@ -37,31 +38,31 @@
     {
       "index": 1,
       "kind": "titlecard",
-      "seconds": 8.83,
+      "seconds": 9.45,
       "beat": "QUESTION 1 OF 3"
     },
     {
       "index": 2,
       "kind": "prose",
-      "seconds": 25.43,
+      "seconds": 24.97,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 3,
       "kind": "prose",
-      "seconds": 20.27,
+      "seconds": 14.37,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 4,
       "kind": "keyfind",
-      "seconds": 4.95,
+      "seconds": 5.81,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 5,
       "kind": "prose",
-      "seconds": 3.86,
+      "seconds": 6.48,
       "beat": "THE QUESTION"
     },
     {
@@ -79,73 +80,73 @@
     {
       "index": 8,
       "kind": "reveal",
-      "seconds": 3.09,
+      "seconds": 3.88,
       "beat": "THE ANSWER"
     },
     {
       "index": 9,
       "kind": "elim",
-      "seconds": 15.37,
-      "beat": "WHY A IS RIGHT"
+      "seconds": 17.03,
+      "beat": "WHY B IS RIGHT"
     },
     {
       "index": 10,
       "kind": "elim",
-      "seconds": 21.67,
-      "beat": "WHY B IS WRONG"
+      "seconds": 27.37,
+      "beat": "WHY A IS WRONG"
     },
     {
       "index": 11,
       "kind": "elim",
-      "seconds": 23.93,
+      "seconds": 29.23,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 12,
       "kind": "elim",
-      "seconds": 24.33,
+      "seconds": 32.97,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 13,
       "kind": "elim",
-      "seconds": 22.33,
+      "seconds": 25.83,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 14,
       "kind": "prose",
-      "seconds": 8.04,
+      "seconds": 12.4,
       "beat": "THE RULE"
     },
     {
       "index": 15,
       "kind": "titlecard",
-      "seconds": 9.5,
+      "seconds": 9.36,
       "beat": "QUESTION 2 OF 3"
     },
     {
       "index": 16,
       "kind": "prose",
-      "seconds": 22.5,
+      "seconds": 13.4,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 17,
       "kind": "prose",
-      "seconds": 22.87,
+      "seconds": 28.07,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 18,
       "kind": "keyfind",
-      "seconds": 5.04,
+      "seconds": 4.92,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 19,
       "kind": "prose",
-      "seconds": 5.09,
+      "seconds": 5.11,
       "beat": "THE QUESTION"
     },
     {
@@ -163,73 +164,73 @@
     {
       "index": 22,
       "kind": "reveal",
-      "seconds": 5.81,
+      "seconds": 7.57,
       "beat": "THE ANSWER"
     },
     {
       "index": 23,
       "kind": "elim",
-      "seconds": 18.3,
-      "beat": "WHY B IS RIGHT"
+      "seconds": 23.5,
+      "beat": "WHY A IS RIGHT"
     },
     {
       "index": 24,
       "kind": "elim",
-      "seconds": 28.27,
-      "beat": "WHY A IS WRONG"
+      "seconds": 29.6,
+      "beat": "WHY B IS WRONG"
     },
     {
       "index": 25,
       "kind": "elim",
-      "seconds": 25.1,
+      "seconds": 32.93,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 26,
       "kind": "elim",
-      "seconds": 29.13,
+      "seconds": 38.4,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 27,
       "kind": "elim",
-      "seconds": 23.13,
+      "seconds": 30.53,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 28,
       "kind": "prose",
-      "seconds": 8.71,
+      "seconds": 8.52,
       "beat": "THE RULE"
     },
     {
       "index": 29,
       "kind": "titlecard",
-      "seconds": 8.85,
+      "seconds": 9.36,
       "beat": "QUESTION 3 OF 3"
     },
     {
       "index": 30,
       "kind": "prose",
-      "seconds": 13.7,
+      "seconds": 18.9,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 31,
       "kind": "prose",
-      "seconds": 24.33,
+      "seconds": 28.73,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 32,
       "kind": "keyfind",
-      "seconds": 5.09,
+      "seconds": 5.34,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 33,
       "kind": "prose",
-      "seconds": 4.3,
+      "seconds": 5.2,
       "beat": "THE QUESTION"
     },
     {
@@ -247,43 +248,43 @@
     {
       "index": 36,
       "kind": "reveal",
-      "seconds": 4.99,
+      "seconds": 6.04,
       "beat": "THE ANSWER"
     },
     {
       "index": 37,
       "kind": "elim",
-      "seconds": 15.7,
+      "seconds": 22.4,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 38,
       "kind": "elim",
-      "seconds": 26.93,
+      "seconds": 35.83,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 39,
       "kind": "elim",
-      "seconds": 28.33,
+      "seconds": 32.83,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 40,
       "kind": "elim",
-      "seconds": 26.5,
+      "seconds": 35.87,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 41,
       "kind": "elim",
-      "seconds": 26.97,
+      "seconds": 32.5,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 42,
       "kind": "prose",
-      "seconds": 7.97,
+      "seconds": 11.47,
       "beat": "THE RULE"
     },
     {
@@ -293,24 +294,24 @@
       "beat": "NEXT"
     }
   ],
-  "caption_cues": 218,
+  "caption_cues": 245,
   "questions": [
     {
-      "id": "cardiology-mitral-stenosis-why-does-this-pati",
+      "id": "cardiology-atrial-fibrillation-stroke-risk-and-anti-he-says-since-he-s",
       "system": "cardiology",
-      "topic": "Mitral Stenosis",
-      "correct": "A"
-    },
-    {
-      "id": "endocrine-hashimoto-thyroiditis-the-trap-is-confus",
-      "system": "endocrine",
-      "topic": "Hashimoto Thyroiditis",
+      "topic": "Atrial Fibrillation Stroke Risk and Anticoagulation",
       "correct": "B"
     },
     {
-      "id": "cardiology-complete-heart-block-if-the-pr-interval",
-      "system": "cardiology",
-      "topic": "Complete Heart Block",
+      "id": "resp-asthma-mechanism-of-bronchoconstriction-he-wheezes-after-e",
+      "system": "resp",
+      "topic": "Asthma Mechanism of Bronchoconstriction",
+      "correct": "A"
+    },
+    {
+      "id": "renal-metabolic-alkalosis-low-chloride-urine",
+      "system": "renal",
+      "topic": "Metabolic Alkalosis",
       "correct": "A"
     }
   ],

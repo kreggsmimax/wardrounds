@@ -4897,6 +4897,301 @@
         "date": "2026-12-03",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Acromegaly",
+      "difficulty": 2,
+      "hook": "They mistake acromegaly for diabetes by focusing only on hyperglycemia symptoms.",
+      "key_finding": "Elevated IGF-1 despite low suppression",
+      "vignette": "A 42-year-old man presents with enlarged hands and feet, facial coarsening, and progressive headache. He reports sweating and increased shoe size over 3 years. Vitals: BP 138/86 mmHg, HR 78/min, T 36.8 C. Labs show fasting glucose 126 mg/dL and serum IGF-1 980 ng/mL (reference 90–200). Thyroid and cortisol testing are normal. During an oral glucose suppression test, growth hormone fails to suppress and remains elevated. What diagnosis best explains his endocrine pattern?",
+      "short_vignette": "Middle-aged man with coarse features and headaches; IGF-1 markedly high; GH fails to suppress after glucose.",
+      "stem": "Which finding most directly supports acromegaly rather than diabetes alone?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Fasting glucose 126 mg/dL",
+          "correct": false,
+          "why": "This indicates diabetes or impaired glucose regulation, but it does not confirm a growth hormone axis disorder. Many endocrine diseases can affect glucose.",
+          "would_make_right": "Replace IGF-1 and glucose suppression results with normal IGF-1 and suppressed GH, and remove coarse feature history."
+        },
+        {
+          "letter": "B",
+          "text": "Elevated IGF-1 with failure of GH suppression",
+          "correct": true,
+          "why": "Acromegaly is characterized by increased IGF-1 production and inappropriate growth hormone secretion that does not suppress with oral glucose.",
+          "would_make_right": "Keep the same vignette but ensure IGF-1 is elevated and explicitly state GH does not suppress on glucose testing."
+        },
+        {
+          "letter": "C",
+          "text": "Normal cortisol and TSH levels",
+          "correct": false,
+          "why": "Normal cortisol and thyroid function help exclude other pituitary hormone deficits/excess, but they do not establish acromegaly.",
+          "would_make_right": "Change the case to a suspected secondary adrenal insufficiency with low cortisol and drop the IGF-1/GH suppression data."
+        },
+        {
+          "letter": "D",
+          "text": "Hypertension with HR 78/min",
+          "correct": false,
+          "why": "Hypertension can occur in acromegaly but is nonspecific and not the decisive diagnostic mechanism.",
+          "would_make_right": "Remove coarse features and replace IGF-1/GH data with normal values; describe hypertension as isolated with no pituitary symptoms."
+        },
+        {
+          "letter": "E",
+          "text": "Fever 36.8 C and sweating complaints",
+          "correct": false,
+          "why": "Sweating is a symptom that can accompany acromegaly, but absence of diagnostic hormone test abnormalities does not confirm the disease.",
+          "would_make_right": "Keep symptoms but replace IGF-1 and GH suppression test results with normal IGF-1 and GH suppression."
+        }
+      ],
+      "rule": "Acromegaly is diagnosed by elevated IGF-1 and inappropriate failure of growth hormone to suppress with oral glucose.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine (Pituitary Disorders)",
+        "Endocrine Society guideline for acromegaly diagnosis"
+      ],
+      "id": "endocrine-acromegaly-they-mistake-acrom",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-03",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "MEN Syndromes",
+      "difficulty": 3,
+      "hook": "He thinks this pituitary tumor must be MEN1, but the key is calcitonin elevation from medullary thyroid cancer.",
+      "key_finding": "Elevated calcitonin with thyroid nodules",
+      "vignette": "A 38-year-old man reports episodes of diarrhea for 6 months and new flushing. Exam shows a firm left thyroid nodule. His blood pressure is 132/84 mmHg, heart rate 86/min, and temperature 37.0°C. Serum calcitonin is markedly elevated at 840 pg/mL (normal <10). Serum calcium is 9.6 mg/dL, and parathyroid hormone is 42 pg/mL (normal 10–65). Neck ultrasound shows multiple thyroid nodules; no pituitary mass is seen on MRI.",
+      "short_vignette": "Calcitonin 840 with firm thyroid nodule; normal calcium/PTH and no pituitary mass—most consistent with MEN2.",
+      "stem": "Which MEN syndrome is most likely given his elevated calcitonin and thyroid nodules?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "MEN1",
+          "correct": false,
+          "why": "MEN1 classically causes pituitary, parathyroid, and pancreatic endocrine tumors. Marked calcitonin elevation points instead to medullary thyroid carcinoma.",
+          "would_make_right": "Change calcitonin to normal and instead add a pituitary mass (eg, elevated prolactin) plus hyperparathyroidism with high calcium."
+        },
+        {
+          "letter": "B",
+          "text": "MEN2 (RET-related)",
+          "correct": true,
+          "why": "MEN2 is associated with medullary thyroid carcinoma arising from parafollicular C cells, which secretes calcitonin. It can also include pheochromocytoma, explaining episodic flushing and diarrhea.",
+          "would_make_right": "Add episodic palpitations and elevated plasma metanephrines, while keeping calcitonin markedly high and calcium/PTH normal."
+        },
+        {
+          "letter": "C",
+          "text": "MEN3",
+          "correct": false,
+          "why": "There is no MEN3 classification used on Step 1; the core syndromes tested are MEN1 and MEN2.",
+          "would_make_right": "Replace the entire MEN framework with MEN1 or MEN2 findings; e.g., keep calcitonin high (MEN2) or add pituitary/parathyroid disease (MEN1)."
+        },
+        {
+          "letter": "D",
+          "text": "Von Hippel-Lindau",
+          "correct": false,
+          "why": "VHL causes hemangioblastomas and renal cell carcinoma with pheochromocytoma sometimes, but it does not cause medullary thyroid carcinoma with elevated calcitonin.",
+          "would_make_right": "Replace thyroid nodules/calcitonin with CNS hemangioblastomas and renal cysts/mass findings."
+        },
+        {
+          "letter": "E",
+          "text": "Carney complex",
+          "correct": false,
+          "why": "Carney complex is associated with spotty skin pigmentation, myxomas, and endocrine overactivity (eg, pituitary/adrenal), not medullary thyroid carcinoma with elevated calcitonin.",
+          "would_make_right": "Add spotty skin pigmentation and recurrent cardiac myxomas, while making calcitonin normal."
+        }
+      ],
+      "rule": "Markedly elevated calcitonin with medullary thyroid cancer suggests MEN2, whereas MEN1 features pituitary and parathyroid overactivity.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine Syndromes (MEN1/MEN2)",
+        "N/A"
+      ],
+      "id": "endocrine-men-syndromes-he-thinks-this-pit",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-03",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Primary Hyperparathyroidism",
+      "difficulty": 3,
+      "hook": "“He has kidney stones, so this must be PTH-resistant hypoparathyroidism, right?”",
+      "key_finding": "Low phosphate and high calcium",
+      "vignette": "A 58-year-old woman has recurrent kidney stones and constipation for 3 months. She reports bone aches but no fractures. Vitals are normal: T 36.8 C (98.2 F), HR 84/min, BP 132/78 mmHg. Physical exam shows no thyroid enlargement. Labs show: serum calcium 11.8 mg/dL, phosphate 2.1 mg/dL, creatinine 1.0 mg/dL, and serum PTH 168 pg/mL. Urinalysis shows calcium oxalate crystals. What mechanism best explains the elevated PTH level?",
+      "short_vignette": "58F with stones: Ca high, phosphate low, PTH high. Ask mechanism for increased PTH production.",
+      "stem": "What mechanism best explains her markedly elevated PTH?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Autonomous parathyroid hormone secretion from a single adenoma",
+          "correct": true,
+          "why": "Primary hyperparathyroidism features inappropriately elevated PTH with hypercalcemia and hypophosphatemia. A parathyroid adenoma causes autonomous PTH production independent of serum calcium.",
+          "would_make_right": "Keep calcium 11.8 mg/dL and phosphate 2.1 mg/dL, but specify imaging shows a solitary parathyroid adenoma."
+        },
+        {
+          "letter": "B",
+          "text": "Defective calcium-sensing leading to low PTH despite hypercalcemia",
+          "correct": false,
+          "why": "Hypocalcemia with low PTH would be expected, not hypercalcemia with high PTH. The case shows PTH is elevated and calcium is high.",
+          "would_make_right": "Change labs to calcium 7.8 mg/dL with phosphate 4.8 mg/dL and PTH low-normal."
+        },
+        {
+          "letter": "C",
+          "text": "Ectopic PTH secretion from a malignant tumor",
+          "correct": false,
+          "why": "Ectopic PTH is rare and not the most likely mechanism for typical primary hyperparathyroidism. The vignette emphasizes classic biochemical pattern without malignancy clues.",
+          "would_make_right": "Add a chest mass with biopsy confirming ectopic PTH production and remove stones as the primary presentation."
+        },
+        {
+          "letter": "D",
+          "text": "Loss of renal function causing secondary hyperparathyroidism",
+          "correct": false,
+          "why": "Secondary hyperparathyroidism is driven by chronic kidney disease, usually with low calcitriol and often hypocalcemia (or normal) rather than hypercalcemia. Her creatinine is normal.",
+          "would_make_right": "Increase creatinine to 4.5 mg/dL and set calcium 8.2 mg/dL with high phosphate."
+        },
+        {
+          "letter": "E",
+          "text": "Vitamin D deficiency causing increased PTH with low calcium",
+          "correct": false,
+          "why": "Vitamin D deficiency typically causes low or low-normal calcium and elevated PTH, not hypercalcemia with low phosphate. Her calcium is clearly high.",
+          "would_make_right": "Lower calcium to 8.3 mg/dL and add 25-OH vitamin D of 8 ng/mL."
+        }
+      ],
+      "rule": "In primary hyperparathyroidism, elevated PTH causes hypercalcemia with hypophosphatemia and renal calcium stone risk.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrinology (Parathyroid Disorders)",
+        "U.S. Endocrine Society guideline for primary hyperparathyroidism (evaluation and management)"
+      ],
+      "id": "endocrine-primary-hyperparathyroidism-he-has-kidney-ston",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-03",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Osteoporosis And Hip Fracture Risk",
+      "difficulty": 2,
+      "hook": "A patient on steroids has hip pain—assume it’s from low vitamin D, not osteoporosis?",
+      "key_finding": "Low T-score on DEXA",
+      "vignette": "A 67-year-old woman with rheumatoid arthritis takes prednisone 10 mg daily for 8 years. She fell from standing height and now has severe left hip pain. Vitals are T 36.8°C, HR 86/min, BP 132/78 mmHg. Serum calcium is 9.2 mg/dL, phosphorus is 3.1 mg/dL, and creatinine is 0.8 mg/dL. Plain radiographs show an acute femoral neck fracture. Dual-energy X-ray absorptiometry demonstrates a lumbar spine T-score of -2.9. What underlying mechanism best explains her bone fragility?",
+      "short_vignette": "Older woman on chronic prednisone has femoral neck fracture; DEXA T-score -2.9 despite normal Ca/P. Mechanism of fragility?",
+      "stem": "Which mechanism most directly contributes to her osteoporosis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increased osteoblast apoptosis from glucocorticoids",
+          "correct": false,
+          "why": "This is not the primary, directly testable pathway for glucocorticoid-induced osteoporosis on Step 1. While glucocorticoids impair bone formation, the best single mechanism to explain decreased bone mass here involves reduced osteoblast-mediated mineralization/formation and net imbalance favoring resorption.",
+          "would_make_right": "Replace prednisone with a condition known mainly for osteoblast apoptosis and add a vignette detail pointing to impaired osteoblast survival as the dominant finding."
+        },
+        {
+          "letter": "B",
+          "text": "Decreased osteoprotegerin leading to increased osteoclast activity",
+          "correct": true,
+          "why": "Glucocorticoids reduce osteoblasts and osteoprotegerin (OPG), which normally inhibits RANKL. Less OPG means more RANKL effect, increased osteoclast differentiation and bone resorption, causing osteoporosis.",
+          "would_make_right": "Change the vignette labs to include elevated bone resorption markers (eg, increased serum CTX) and explicitly state reduced OPG/greater RANKL signaling if measured."
+        },
+        {
+          "letter": "C",
+          "text": "Failure of mineralization causing low calcium and high parathyroid hormone",
+          "correct": false,
+          "why": "Osteomalacia (mineralization failure) would typically show low calcium/phosphorus or elevated PTH with vitamin D deficiency—not normal calcium and phosphorus plus a classic DEXA osteoporosis pattern.",
+          "would_make_right": "Make serum calcium low and phosphorus low with elevated PTH and DEXA consistent with osteomalacia (eg, focus on bone pain without T-score emphasis)."
+        },
+        {
+          "letter": "D",
+          "text": "Accumulation of hydroxyapatite due to impaired osteoclast-mediated resorption",
+          "correct": false,
+          "why": "That describes osteopetrosis (increased bone density with brittle bone) where osteoclast resorption is defective. Osteoporosis instead reflects increased bone resorption relative to formation.",
+          "would_make_right": "Add family history of osteopetrosis and imaging showing diffusely increased bone density without fractures, then this option could fit."
+        },
+        {
+          "letter": "E",
+          "text": "Defective type I collagen cross-linking causing abnormal bone matrix",
+          "correct": false,
+          "why": "This mechanism is characteristic of osteogenesis imperfecta, which presents earlier in life with congenital features rather than chronic glucocorticoid exposure at age 67.",
+          "would_make_right": "Change the vignette to a childhood history of fractures and blue sclera with normal steroid exposure, making collagen defect the primary cause."
+        }
+      ],
+      "rule": "Glucocorticoid-induced osteoporosis results from increased net bone resorption via altered RANKL/OPG signaling.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine (Bone Disorders; Osteoporosis)",
+        "USPSTF Vitamin D and Calcium Recommendations (background)"
+      ],
+      "id": "endocrine-osteoporosis-and-hip-fracture-risk-a-patient-on-stero",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-03",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "obgyn",
+      "topic": "PCOS Pathogenesis",
+      "difficulty": 3,
+      "hook": "“Her cycles are irregular and she’s hirsute—so you start thinking about thyroid disease.”",
+      "key_finding": "Oligomenorrhea with clinical hyperandrogenism",
+      "vignette": "A 27-year-old woman presents for evaluation of irregular menses and new facial hair growth. She reports her last three menstrual periods were 11, 8, and 6 months ago. She has acne and increased coarse hair on her chin. Vitals: BP 118/74 mmHg, HR 78/min, BMI 32 kg/m2. Labs show total testosterone 92 ng/dL (reference 15–70), free androgen index elevated, and TSH 2.1 mIU/L (reference 0.4–4.0). Pelvic ultrasound demonstrates enlarged ovaries with multiple small peripheral follicles. She has no galactorrhea and no Cushingoid features.",
+      "short_vignette": "27F with 3 menses in 25 months, hirsutism/acne, elevated androgens, normal TSH, and polycystic ovarian morphology.",
+      "stem": "Which finding best supports a diagnosis of polycystic ovary syndrome?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Elevated serum TSH",
+          "correct": false,
+          "why": "This points toward primary thyroid dysfunction as a cause of menstrual irregularity and hyperandrogen-like symptoms. The vignette explicitly shows normal TSH.",
+          "would_make_right": "Change TSH to 8.5 mIU/L with compatible thyroid symptoms and remove the elevated testosterone/androgen index."
+        },
+        {
+          "letter": "B",
+          "text": "An androgen pattern with elevated free androgen index and hirsutism",
+          "correct": true,
+          "why": "PCOS is characterized by hyperandrogenism (clinical and/or biochemical) plus ovulatory dysfunction. The vignette provides both: hirsutism/acne and elevated androgen markers.",
+          "would_make_right": "Keep the elevated testosterone/free androgen index and extend oligomenorrhea (eg, menses separated by 6+ weeks) while maintaining normal TSH."
+        },
+        {
+          "letter": "C",
+          "text": "Galactorrhea with elevated prolactin",
+          "correct": false,
+          "why": "Hyperprolactinemia can cause ovulatory dysfunction and amenorrhea, but PCOS is not defined by prolactin-mediated symptoms. The vignette states no galactorrhea.",
+          "would_make_right": "Add galactorrhea and set prolactin elevated (eg, 120 ng/mL) while making androgen levels normal."
+        },
+        {
+          "letter": "D",
+          "text": "Low BMI with complete absence of ovarian follicles",
+          "correct": false,
+          "why": "Underweight/low gonadotropin states or ovarian failure would suggest other etiologies of amenorrhea. PCOS typically has ovarian polycystic morphology rather than follicle absence.",
+          "would_make_right": "Change BMI to 17 kg/m2 and make pelvic ultrasound show ovarian insufficiency/absent follicles."
+        },
+        {
+          "letter": "E",
+          "text": "Mildly elevated 17-hydroxyprogesterone with virilization in childhood",
+          "correct": false,
+          "why": "This suggests nonclassic congenital adrenal hyperplasia, which can mimic PCOS by causing hyperandrogenism and irregular menses. The vignette focuses on adult onset with polycystic ovarian morphology and does not provide steroid precursor evidence.",
+          "would_make_right": "Add childhood onset virilization and include markedly elevated 17-hydroxyprogesterone with results consistent with congenital adrenal hyperplasia."
+        }
+      ],
+      "rule": "In PCOS, menstrual irregularity plus hyperandrogenism is the core combination—exclude mimics like thyroid and prolactin disorders.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine: Polycystic Ovary Syndrome",
+        "Rotterdam criteria for PCOS (hyperandrogenism + ovulatory dysfunction; other causes excluded)"
+      ],
+      "id": "obgyn-pcos-pathogenesis-her-cycles-are-irr",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-03",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

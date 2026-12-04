@@ -5664,6 +5664,301 @@
         "date": "2026-12-04",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Graves Disease Mechanism and Lab Pattern",
+      "difficulty": 3,
+      "hook": "He says low TSH means hypothyroidism—what does Graves actually look like?",
+      "key_finding": "TSH low, free T4 high",
+      "vignette": "A 28-year-old woman presents with palpitations, heat intolerance, and 6 weeks of tremor and weight loss. Exam shows a diffuse goiter with an audible bruit and mild lid lag. Vitals are T 37.8 C, HR 118/min, BP 124/78 mm Hg. Labs show TSH 0.01 mIU/L (0.4-4.0) and free T4 3.2 ng/dL (0.8-1.8). She also has thyroid-stimulating immunoglobulins on immunoassay. Which additional imaging finding would best support Graves disease?",
+      "short_vignette": "Young woman with tremor, goiter bruit, TSH 0.01, free T4 elevated. What imaging pattern supports Graves?",
+      "stem": "Which imaging result most supports the diagnosis of Graves disease?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Diffuse increased radioactive iodine uptake with homogeneous distribution",
+          "correct": true,
+          "why": "Graves disease causes diffuse stimulation of the TSH receptor by thyroid-stimulating immunoglobulins, leading to uniformly increased hormone synthesis. Radioiodine uptake is increased and typically homogeneous in the gland.",
+          "would_make_right": "Change the vignette to include thyroid uptake imaging showing uniformly increased uptake across the entire thyroid."
+        },
+        {
+          "letter": "B",
+          "text": "Focal cold nodules with no increased overall uptake",
+          "correct": false,
+          "why": "Cold nodules suggest nonfunctioning tissue and do not explain hyperthyroidism due to diffuse receptor stimulation. Overall uptake would not be increased if most tissue were nonfunctioning.",
+          "would_make_right": "Replace the vignette’s diffuse goiter bruit with a normal exam aside from a single palpable nodule and add imaging showing cold nodules and low total uptake."
+        },
+        {
+          "letter": "C",
+          "text": "Normal radioactive iodine uptake with elevated free T4",
+          "correct": false,
+          "why": "Normal uptake is inconsistent with Graves disease. In thyroid hormone excess caused by increased synthesis, uptake is typically elevated.",
+          "would_make_right": "Modify the vignette to show radioiodine uptake is normal (not increased) while keeping the diffuse goiter and elevated free T4."
+        },
+        {
+          "letter": "D",
+          "text": "Focal areas of increased uptake alternating with reduced uptake",
+          "correct": false,
+          "why": "Patchy or focal uptake patterns are more consistent with toxic multinodular goiter rather than Graves, which is classically diffuse and homogeneous.",
+          "would_make_right": "Change the vignette to describe a multinodular enlarged thyroid on exam and add imaging with patchy uptake rather than homogeneous uptake."
+        },
+        {
+          "letter": "E",
+          "text": "Very low uptake due to thyroid tissue destruction",
+          "correct": false,
+          "why": "Very low uptake suggests a destructive process (thyroiditis) where preformed hormone is released. Graves is a synthesis-driven process with increased uptake.",
+          "would_make_right": "Add a painful tender thyroid and change the thyroid imaging to show very low uptake consistent with thyroiditis."
+        }
+      ],
+      "rule": "In Graves disease, expect TSH suppression with high free T4 and diffuse, homogeneous increased thyroid activity.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine",
+        "American Thyroid Association guidelines (Graves disease review articles)"
+      ],
+      "id": "endocrine-graves-disease-mechanism-and-lab-pattern-he-says-low-tsh-me",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-04",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Osteoporosis and Bisphosphonates",
+      "difficulty": 2,
+      "hook": "Which drug helps by inhibiting osteoclasts rather than replacing estrogen?",
+      "key_finding": "D70-score fragility fracture history",
+      "vignette": "A 72-year-old woman presents after a fall causing a low-trauma fracture of the wrist. She reports prior height loss and a prior vertebral compression fracture. Dual-energy x-ray absorptiometry shows T-score of -3.1 at the femoral neck. Serum calcium is 9.4 mg/dL and 25-hydroxy vitamin D is 28 ng/mL. She asks which medication best reduces future fractures by targeting osteoclast-mediated bone resorption.",
+      "short_vignette": "72F with wrist fracture after fall, T-score -3.1, normal Ca, mild low vitamin D. Which drug reduces fractures by inhibiting osteoclast resorption?",
+      "stem": "Which medication best reduces future fractures by directly inhibiting osteoclast bone resorption?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Oral alendronate",
+          "correct": true,
+          "why": "Bisphosphonates bind bone mineral and inhibit osteoclast-mediated bone resorption, reducing fracture risk in osteoporosis.",
+          "would_make_right": "Keep the same DXA T-score and fragility fractures, and ask for the mechanism of the osteoporosis medication that inhibits osteoclast activity (not estrogen replacement)."
+        },
+        {
+          "letter": "B",
+          "text": "Conjugated estrogen therapy",
+          "correct": false,
+          "why": "Estrogen reduces bone loss but primarily works by altering bone remodeling and decreasing osteoclast activity; the question asks for direct osteoclast inhibition as the key mechanism.",
+          "would_make_right": "Change the stem to ask for the mechanism of postmenopausal bone loss treatment that replaces estrogen rather than directly inhibiting osteoclast resorption."
+        },
+        {
+          "letter": "C",
+          "text": "Teriparatide",
+          "correct": false,
+          "why": "Teriparatide is anabolic and stimulates osteoblast activity via intermittent PTH signaling; it does not primarily inhibit osteoclast-mediated resorption.",
+          "would_make_right": "Replace the question to ask which drug increases bone formation by stimulating osteoblasts (anabolic therapy)."
+        },
+        {
+          "letter": "D",
+          "text": "Raloxifene",
+          "correct": false,
+          "why": "Raloxifene is a selective estrogen receptor modulator that has antiresorptive effects but is not the best answer for direct osteoclast inhibition with bisphosphonate mechanism.",
+          "would_make_right": "Alter the vignette prompt to ask which therapy acts via estrogen receptor modulation to reduce vertebral fracture risk."
+        },
+        {
+          "letter": "E",
+          "text": "Calcitonin nasal spray",
+          "correct": false,
+          "why": "Calcitonin weakly inhibits osteoclast activity but is not the primary first-line fracture-prevention strategy compared with bisphosphonates; the mechanism match is weaker.",
+          "would_make_right": "Change the vignette to explicitly contrast weaker antiresorptive therapy for short-term benefit and ask specifically about calcitonin’s osteoclast inhibition."
+        }
+      ],
+      "rule": "In osteoporosis, drugs that inhibit osteoclast-mediated resorption (eg, bisphosphonates) reduce fragility fractures.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine (Osteoporosis; Pharmacologic Treatment)",
+        "USPSTF/Endocrine Society guideline sections on osteoporosis pharmacotherapy"
+      ],
+      "id": "endocrine-osteoporosis-and-bisphosphonates-which-drug-helps-b",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-04",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "obgyn",
+      "topic": "Polycystic Ovary Syndrome",
+      "difficulty": 2,
+      "hook": "Irregular menses isn’t automatically thyroid disease—don’t miss PCOS.",
+      "key_finding": "Elevated serum androgens",
+      "vignette": "A 24-year-old woman presents with 9 months of irregular menses and increased facial hair. She has acne and gradual weight gain. She is 162 cm and 78 kg (BMI 29.7 kg/m²). Vitals are normal. Pelvic ultrasound shows enlarged ovaries with multiple small peripheral follicles. Serum labs show total testosterone 92 ng/dL and free testosterone elevated. TSH is 2.1 mIU/L, prolactin is 12 ng/mL, and pregnancy test is negative.",
+      "short_vignette": "24F has 9 months irregular menses, hirsutism, acne. Ultrasound shows polycystic ovaries; testosterone elevated; TSH and prolactin normal.",
+      "stem": "Which finding best supports polycystic ovary syndrome as the cause of her symptoms?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Elevated serum testosterone with polycystic ovarian morphology",
+          "correct": true,
+          "why": "PCOS is characterized by hyperandrogenism and polycystic ovarian appearance in the setting of oligo-ovulation. Elevated testosterone directly explains hirsutism and acne in the vignette.",
+          "would_make_right": "Keep testosterone elevated and ultrasound showing multiple peripheral follicles; maintain normal TSH and prolactin."
+        },
+        {
+          "letter": "B",
+          "text": "Low TSH with elevated prolactin causing galactorrhea",
+          "correct": false,
+          "why": "Hyperprolactinemia can cause anovulation, but the vignette explicitly shows normal prolactin and no galactorrhea. Low TSH would point away from primary hypothyroid causes of menstrual irregularity.",
+          "would_make_right": "Change prolactin to elevated and describe galactorrhea, and set TSH abnormal."
+        },
+        {
+          "letter": "C",
+          "text": "Progressive muscle weakness with rhabdomyolysis after exercise",
+          "correct": false,
+          "why": "This describes a neuromuscular/exertional process rather than reproductive endocrine dysfunction. It does not explain oligo-ovulation and hyperandrogenism.",
+          "would_make_right": "Replace the gynecologic symptoms with recurrent exercise-induced muscle injury and provide endocrine labs unrelated to androgens."
+        },
+        {
+          "letter": "D",
+          "text": "Facial swelling and elevated C4 indicating hereditary angioedema",
+          "correct": false,
+          "why": "Hereditary angioedema involves bradykinin-mediated swelling and does not cause hyperandrogenism or polycystic ovarian morphology.",
+          "would_make_right": "Add recurrent episodes of nonpruritic swelling and include low C4 with normal androgen levels."
+        },
+        {
+          "letter": "E",
+          "text": "Delayed bone age with growth hormone excess from a pituitary adenoma",
+          "correct": false,
+          "why": "Acromegaly-related hypogonadism can alter menses, but the vignette focuses on hyperandrogenism and polycystic ovarian ultrasound findings with normal TSH and prolactin. GH excess would be evidenced by other characteristic findings.",
+          "would_make_right": "Replace the ultrasound androgen-centric findings with signs of pituitary mass effect and provide GH/IGF-1 elevation."
+        }
+      ],
+      "rule": "PCOS diagnosis centers on hyperandrogenism plus oligo/anovulation, often with polycystic ovarian morphology and normal prolactin/TSH.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Ob/Gyn: Polycystic Ovary Syndrome",
+        "Rotterdam criteria (PCOS diagnostic framework)"
+      ],
+      "id": "obgyn-polycystic-ovary-syndrome-irregular-menses-i",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-04",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Congenital Adrenal Hyperplasia",
+      "difficulty": 3,
+      "hook": "This patient’s low cortisol mimics adrenal insufficiency, but the key is androgen excess.",
+      "key_finding": "Newborn with ambiguous genitalia",
+      "vignette": "A 9-day-old phenotypic female infant is brought for poor feeding and recurrent vomiting. Parents report progressive lethargy since day 3. Vitals show T 36.9°C, HR 168/min, BP 62/38 mmHg, and glucose 48 mg/dL. On exam, external genitalia are virilized with clitoromegaly and fused labial folds. Labs: Na+ 127 mEq/L, K+ 6.2 mEq/L, and serum 17-hydroxyprogesterone is markedly elevated. Which enzyme deficiency best explains this presentation?",
+      "short_vignette": "9-day-old virilized female with vomiting, hypotension, hyperkalemia, hypoglycemia, and high 17-hydroxyprogesterone.",
+      "stem": "Which enzyme deficiency most explains this patient’s presentation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "21-hydroxylase deficiency",
+          "correct": true,
+          "why": "21-hydroxylase deficiency causes decreased cortisol and aldosterone with increased adrenal androgen production, leading to virilized genitalia. Elevated 17-hydroxyprogesterone is characteristic.",
+          "would_make_right": "Specify the serum 17-hydroxyprogesterone is elevated (already included) and describe virilized external genitalia (already included)."
+        },
+        {
+          "letter": "B",
+          "text": "11β-hydroxylase deficiency",
+          "correct": false,
+          "why": "11β-hydroxylase deficiency decreases cortisol and increases 11-deoxycorticosterone, causing hypertension and hypokalemia—not hyperkalemic salt wasting. Virilization can occur, but the electrolyte pattern would differ.",
+          "would_make_right": "Change vitals/labs to hypertension (e.g., BP 92/58) and hypokalemia instead of hyperkalemia."
+        },
+        {
+          "letter": "C",
+          "text": "17α-hydroxylase deficiency",
+          "correct": false,
+          "why": "17α-hydroxylase deficiency reduces sex steroid and cortisol synthesis and increases mineralocorticoid precursors, causing hypertension and hypokalemia. It does not produce elevated androgens/virilization.",
+          "would_make_right": "Change the phenotype to absent puberty/sexual infantilism and replace hyperkalemia with hypokalemia."
+        },
+        {
+          "letter": "D",
+          "text": "Aldosterone synthase deficiency",
+          "correct": false,
+          "why": "Aldosterone synthase deficiency would cause salt wasting and hypotension, but it would not explain virilized genitalia with markedly elevated 17-hydroxyprogesterone.",
+          "would_make_right": "Remove genital virilization findings and replace the 17-hydroxyprogesterone result with normal values."
+        },
+        {
+          "letter": "E",
+          "text": "Aromatase deficiency",
+          "correct": false,
+          "why": "Aromatase deficiency impairs conversion of androgens to estrogens, leading to estrogen deficiency and delayed development rather than neonatal salt-wasting adrenal crisis with elevated 17-hydroxyprogesterone.",
+          "would_make_right": "Change the timeline to later pubertal failure and include no electrolyte abnormalities."
+        }
+      ],
+      "rule": "In classic CAH, look for androgen excess plus cortisol/aldosterone deficiency—21-hydroxylase causes high 17-hydroxyprogesterone.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Adrenal Gland Disorders",
+        "Endocrinology review: Congenital adrenal hyperplasia (21-hydroxylase) features"
+      ],
+      "id": "endocrine-congenital-adrenal-hyperplasia-this-patient-s-low",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-04",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "id",
+      "topic": "Bacterial Meningitis",
+      "difficulty": 3,
+      "hook": "This sounds like viral meningitis, but the CSF pattern will reveal bacterial meningitis.",
+      "key_finding": "Neutrophilic pleocytosis with low glucose",
+      "vignette": "A 22-year-old man presents with 1 day of fever, severe headache, and neck stiffness. He is lethargic and has photophobia. Vitals: T 39.6°C (103.3°F), HR 118/min, BP 98/62 mmHg, RR 22/min, SpO2 98% on room air. Labs show WBC 18,000/mm3 with 86% neutrophils. Lumbar puncture is performed: CSF glucose 22 mg/dL with concurrent serum glucose 110 mg/dL, CSF protein 180 mg/dL, and CSF WBC 1,850/mm3 with 92% neutrophils. Gram stain shows no organisms on initial exam.",
+      "short_vignette": "22M fever, severe headache, neck stiffness; CSF glucose low with neutrophil-predominant cells and high protein—bacterial meningitis.",
+      "stem": "Which CSF result pattern best supports bacterial meningitis in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Low CSF glucose with neutrophil-predominant pleocytosis",
+          "correct": true,
+          "why": "Bacterial meningitis classically causes neutrophilic pleocytosis, elevated CSF protein, and decreased CSF-to-serum glucose due to rapid bacterial metabolism and impaired transport.",
+          "would_make_right": "Decrease CSF glucose further (e.g., glucose 20 mg/dL) while keeping CSF WBC predominantly neutrophils and protein elevated."
+        },
+        {
+          "letter": "B",
+          "text": "Normal CSF glucose with lymphocyte-predominant pleocytosis",
+          "correct": false,
+          "why": "Normal CSF glucose and lymphocytic predominance suggest viral meningitis rather than bacterial meningitis.",
+          "would_make_right": "Change CSF WBC differential to predominantly lymphocytes and raise CSF glucose to near serum levels."
+        },
+        {
+          "letter": "C",
+          "text": "Low CSF protein with eosinocyte-predominant cells",
+          "correct": false,
+          "why": "Low protein with eosinophil predominance is not the typical CSF profile for bacterial meningitis; eosinophilia points toward parasitic or allergic etiologies.",
+          "would_make_right": "Replace CSF differential with eosinophils and reduce CSF protein to low levels."
+        },
+        {
+          "letter": "D",
+          "text": "High CSF glucose with neutrophil-predominant cells",
+          "correct": false,
+          "why": "High CSF glucose is the opposite of the bacterial pattern; bacterial meningitis typically lowers CSF glucose.",
+          "would_make_right": "Keep neutrophils high but increase CSF glucose to exceed or match serum glucose."
+        },
+        {
+          "letter": "E",
+          "text": "Normal CSF WBC count with elevated CSF protein only",
+          "correct": false,
+          "why": "Bacterial meningitis usually causes pleocytosis (increased CSF WBC), not a normal CSF WBC with protein alone.",
+          "would_make_right": "Set CSF WBC to within reference range while maintaining only elevated protein."
+        }
+      ],
+      "rule": "In meningitis, bacterial disease typically shows neutrophil predominance, high protein, and low CSF-to-serum glucose.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurology/Headache and Meningitis; Infectious Disease: Meningitis",
+        "CDC Clinical Guidance for bacterial meningitis (CSF patterns)"
+      ],
+      "id": "id-bacterial-meningitis-this-sounds-like-v",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-04",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

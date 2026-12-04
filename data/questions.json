@@ -5369,6 +5369,301 @@
         "date": "2026-12-04",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Hypercalcemia Mechanism",
+      "difficulty": 2,
+      "hook": "This patient’s calcium is high—don’t automatically blame PTH-independent causes.",
+      "key_finding": "Low PTH with high Ca",
+      "vignette": "A 67-year-old woman presents with constipation, polyuria, and fatigue. Vitals are T 37.0°C, BP 138/84 mmHg, HR 92/min, and SpO2 99% on room air. Labs show serum calcium 13.2 mg/dL and creatinine 1.6 mg/dL. Serum albumin is normal at 4.0 g/dL. Phosphorus is 2.1 mg/dL. Intact PTH is 8 pg/mL. 25-hydroxyvitamin D is 42 ng/mL, and she recently started high-dose vitamin D supplements after a fracture.",
+      "short_vignette": "Hypercalcemia with low PTH and low phosphorus suggests vitamin D–mediated Ca excess rather than primary hyperparathyroidism.",
+      "stem": "Which additional hormone pattern best explains her hypercalcemia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Elevated PTH with high phosphate",
+          "correct": false,
+          "why": "Primary hyperparathyroidism would raise PTH and typically lower phosphate, not elevate it. This option contradicts the given low PTH and low phosphorus.",
+          "would_make_right": "Change intact PTH to 120 pg/mL and phosphorus to 4.5 mg/dL."
+        },
+        {
+          "letter": "B",
+          "text": "Low PTH with low phosphate from increased vitamin D activity",
+          "correct": true,
+          "why": "Vitamin D–mediated increased intestinal calcium absorption decreases PTH via negative feedback. PTH suppression reduces renal phosphate reabsorption, leading to low phosphate.",
+          "would_make_right": "Lower PTH further (e.g., 2 pg/mL) and keep phosphorus low (e.g., 2.0 mg/dL) with continued high calcium."
+        },
+        {
+          "letter": "C",
+          "text": "High PTH with high urinary calcium excretion from renal failure",
+          "correct": false,
+          "why": "Renal failure can contribute to CKD-mineral bone disorders, but the vignette specifies low PTH, and renal failure alone is not a direct explanation for the low PTH pattern.",
+          "would_make_right": "Change intact PTH to 150 pg/mL and remove the vitamin D supplementation history."
+        },
+        {
+          "letter": "D",
+          "text": "Low PTH with high phosphate due to PTH receptor resistance",
+          "correct": false,
+          "why": "PTH receptor resistance (pseudohypoparathyroidism) causes high PTH with hypocalcemia, not hypercalcemia. It would not produce low PTH.",
+          "would_make_right": "Change calcium to 7.6 mg/dL and intact PTH to 200 pg/mL."
+        },
+        {
+          "letter": "E",
+          "text": "High PTH with low calcium due to adrenal insufficiency",
+          "correct": false,
+          "why": "Adrenal insufficiency typically causes hyperkalemia and can be associated with hypotension; it does not cause the provided hypercalcemia with low PTH.",
+          "would_make_right": "Change calcium to 7.8 mg/dL and add hyperkalemia (e.g., 6.0 mEq/L) plus hypotension."
+        }
+      ],
+      "rule": "In hypercalcemia, high PTH suggests primary hyperparathyroidism; low PTH suggests non–PTH-mediated causes like vitamin D excess.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine Disorders: Hypercalcemia and Parathyroid Hormone",
+        "Endocrine physiology: PTH effects on calcium/phosphate and vitamin D feedback"
+      ],
+      "id": "endocrine-hypercalcemia-mechanism-this-patient-s-cal",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-04",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "obgyn",
+      "topic": "PCOS Hyperandrogenism Pathophysiology",
+      "difficulty": 2,
+      "hook": "A common trap is blaming PCOS on thyroid failure rather than ovarian androgen excess causing anovulation—what’s correct?",
+      "key_finding": "Clitoromegaly with anovulatory infertility",
+      "vignette": "A 24-year-old woman presents with irregular menses for 2 years and difficulty conceiving. She has worsening facial hair growth and scalp hair thinning over the past year. Vitals are normal. Pelvic ultrasound shows enlarged ovaries with multiple peripherally oriented cysts. Labs show total testosterone 92 ng/dL (reference 15–70), LH 17 mIU/mL, FSH 5 mIU/mL, and fasting glucose 112 mg/dL. TSH is 2.0 uIU/mL. Endometrial biopsy shows chronic anovulatory endometrium without hyperplasia. What is the primary pathophysiologic mechanism causing her symptoms?",
+      "short_vignette": "24F with irregular menses, hirsutism, enlarged polycystic ovaries, high testosterone, elevated LH: which mechanism causes anovulation?",
+      "stem": "What primary mechanism best explains the anovulation and hyperandrogenism in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Decreased pituitary TSH causing ovarian hypofunction",
+          "correct": false,
+          "why": "Hypothyroidism can cause menstrual irregularities, but the vignette shows a normal TSH and ovarian findings with elevated androgens and LH:FSH pattern consistent with PCOS.",
+          "would_make_right": "Replace her labs with TSH 8.5 uIU/mL and normal LH/FSH with low ovarian androgens."
+        },
+        {
+          "letter": "B",
+          "text": "Autosomal-dominant abnormal androgen receptor signaling in ovarian stroma",
+          "correct": false,
+          "why": "PCOS is not defined by a single inherited androgen receptor defect; the vignette supports a functional disorder with androgen excess and altered gonadotropin signaling.",
+          "would_make_right": "Add a family history of similar early hirsutism and infertility with genetic testing confirming an androgen receptor mutation."
+        },
+        {
+          "letter": "C",
+          "text": "Hyperandrogenism from increased ovarian androgen production with disrupted follicular maturation",
+          "correct": true,
+          "why": "PCOS features ovarian androgen excess leading to impaired follicle development and chronic anovulation, producing irregular menses and hirsutism.",
+          "would_make_right": "Increase ovarian androgen production markers (eg, higher testosterone) while keeping TSH normal and demonstrating persistent anovulation."
+        },
+        {
+          "letter": "D",
+          "text": "Primary ovarian failure leading to low estrogen and secondary amenorrhea",
+          "correct": false,
+          "why": "Primary ovarian insufficiency causes low estrogen and typically low gonadotropin feedback patterns (often elevated FSH), not elevated testosterone and an LH-predominant pattern.",
+          "would_make_right": "Change testosterone to low/normal, show low estradiol, and elevate FSH markedly above LH."
+        },
+        {
+          "letter": "E",
+          "text": "Excess prolactin causing inhibition of GnRH and amenorrhea",
+          "correct": false,
+          "why": "Hyperprolactinemia lowers GnRH to cause low gonadotropins and usually galactorrhea; the vignette shows elevated testosterone with an LH-dominant pattern.",
+          "would_make_right": "Add galactorrhea and set prolactin markedly elevated with suppressed LH/FSH and low estradiol."
+        }
+      ],
+      "rule": "In PCOS, ovarian androgen excess disrupts follicle maturation, causing chronic anovulation and hyperandrogenic symptoms.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrinology (Reproductive Disorders)",
+        "ACOG Practice Bulletin: Polycystic Ovary Syndrome"
+      ],
+      "id": "obgyn-pcos-hyperandrogenism-pathophysiology-a-common-trap-is-b",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-04",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Pituitary Adenoma",
+      "difficulty": 2,
+      "hook": "A mass in the sella causes headaches; many confuse it with primary hypothyroidism—what clue confirms pituitary adenoma?",
+      "key_finding": "Low T4 with inappropriately normal TSH",
+      "vignette": "A 42-year-old woman reports 3 months of progressive bitemporal headaches and gradual vision loss. She also has cold intolerance, dry skin, and fatigue for 2 months. Vitals are normal. Exam shows reduced peripheral visual fields. MRI shows a 1.8-cm sellar mass compressing the optic chiasm. Labs reveal free T4 of 0.6 ng/dL (ref 0.8–1.8) with TSH of 2.0 mIU/L (ref 0.4–4.5). Cortisol is low at 3.0 µg/dL (ref 5–25).",
+      "short_vignette": "Sellar mass + low free T4 with normal TSH suggests central hypothyroidism from pituitary adenoma.",
+      "stem": "Which lab pattern best supports that the sellar mass causes central hypothyroidism?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Low free T4 with inappropriately normal TSH",
+          "correct": true,
+          "why": "In pituitary adenoma causing central hypothyroidism, TSH secretion is inadequate or not appropriately elevated despite low T4. This produces low free T4 with a non-elevated or “inappropriately normal” TSH.",
+          "would_make_right": "Change the vignette labs to free T4 0.6 ng/dL and keep TSH near normal (e.g., 2.0 mIU/L), while imaging remains a sellar mass compressing the optic chiasm."
+        },
+        {
+          "letter": "B",
+          "text": "Low free T4 with markedly elevated TSH",
+          "correct": false,
+          "why": "Primary hypothyroidism from thyroid failure causes loss of negative feedback, leading to high TSH. The vignette’s pituitary compression points away from primary thyroid disease.",
+          "would_make_right": "Change the vignette to an intact hypothalamic-pituitary axis and add thyroid-directed findings; e.g., replace the sellar mass description with diffuse thyroid atrophy (TSH then would be high)."
+        },
+        {
+          "letter": "C",
+          "text": "Normal free T4 with low TSH",
+          "correct": false,
+          "why": "Low TSH with normal free T4 suggests either transient assay variation or another pituitary axis issue that is not producing hypothyroxinemia yet. It does not fit central hypothyroidism with an already low free T4.",
+          "would_make_right": "Change the vignette labs so free T4 becomes normal (e.g., 1.2 ng/dL) while TSH is low (e.g., 0.1 mIU/L), and remove the stated hypothyroid symptoms tied to low free T4."
+        },
+        {
+          "letter": "D",
+          "text": "High free T4 with low TSH",
+          "correct": false,
+          "why": "This pattern indicates primary or central hyperthyroid states, not hypothyroidism. A pituitary mass can cause varied hormone effects, but the vignette explicitly shows low free T4 and symptoms of hypothyroidism.",
+          "would_make_right": "Flip the thyroid labs in the vignette to free T4 2.5 ng/dL with TSH suppressed, and adjust symptoms to match hyperthyroidism."
+        },
+        {
+          "letter": "E",
+          "text": "Low free T4 with elevated TSH after TRH stimulation",
+          "correct": false,
+          "why": "TRH-stimulated rise in TSH indicates hypothalamic-pituitary responsiveness typical of primary hypothyroidism or TRH pathway differences. Central hypothyroidism from a pituitary adenoma classically shows inadequate TSH production relative to low T4.",
+          "would_make_right": "Add a hypothetical TRH stimulation result showing a robust TSH response despite a low free T4, and specify that the pituitary is not compressed or is not impairing TSH secretion."
+        }
+      ],
+      "rule": "Central hypothyroidism shows low free T4 with a TSH that is not appropriately elevated.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine (Pituitary Disorders)",
+        "Clinical keys: central (secondary) hypothyroidism—low free T4 with inappropriately normal/low TSH"
+      ],
+      "id": "endocrine-pituitary-adenoma-a-mass-in-the-sell",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-04",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "id",
+      "topic": "Osteomyelitis",
+      "difficulty": 3,
+      "hook": "Back pain plus fever can be mistaken for vertebral discitis—differentiate by imaging and risk pattern.",
+      "key_finding": "MRI: marrow edema with abscess",
+      "vignette": "A 62-year-old man with poorly controlled diabetes presents with 4 days of worsening left tibial pain and fever. He reports a draining ulcer on the left foot. Exam shows localized warmth and tenderness over the mid-tibia without neurologic deficits. Vitals: T 38.7 C, HR 108/min, BP 128/76 mm Hg, RR 18/min. Labs: WBC 16,500/mm3, ESR 88 mm/hr, CRP 12.4 mg/dL. X-ray shows no clear bone destruction. MRI of the lower leg demonstrates marrow edema and a rim-enhancing intramedullary collection.",
+      "short_vignette": "Diabetic with foot ulcer develops fever and focal tibial pain; MRI shows marrow edema plus rim-enhancing intramedullary abscess.",
+      "stem": "Which imaging finding most strongly supports acute osteomyelitis in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Marrow edema with rim-enhancing intramedullary abscess on MRI",
+          "correct": true,
+          "why": "Acute osteomyelitis is characterized by bone marrow involvement; an intramedullary abscess appears as a rim-enhancing collection on contrast-enhanced MRI.",
+          "would_make_right": "Keep the vignette as written and ensure MRI specifically shows marrow edema plus rim-enhancing intramedullary abscess."
+        },
+        {
+          "letter": "B",
+          "text": "Narrowing of L4-L5 disc space with endplate erosions on MRI",
+          "correct": false,
+          "why": "Disc space narrowing and endplate erosions point toward vertebral discitis/spondylodiscitis rather than osteomyelitis of a long bone.",
+          "would_make_right": "Change the pain to focal back pain with imaging centered on L4-L5, and specify disc space involvement consistent with discitis."
+        },
+        {
+          "letter": "C",
+          "text": "Periarticular osteopenia with marginal erosions of the adjacent joint",
+          "correct": false,
+          "why": "Marginal erosions and periarticular osteopenia suggest inflammatory arthropathy (eg, rheumatoid arthritis) rather than infection with marrow edema and abscess.",
+          "would_make_right": "Replace the focal tibial pain with chronic joint swelling and add morning stiffness, then describe marginal erosions without marrow abscess."
+        },
+        {
+          "letter": "D",
+          "text": "Hyperdense cortical thickening without marrow signal change on MRI",
+          "correct": false,
+          "why": "Osteomyelitis requires marrow involvement; absence of marrow signal change argues against acute osteomyelitis.",
+          "would_make_right": "Alter the MRI result to explicitly state no marrow edema and no intramedullary collection, making osteomyelitis unsupported."
+        },
+        {
+          "letter": "E",
+          "text": "Smooth, well-circumscribed lytic lesion in the diaphysis with narrow zone of transition",
+          "correct": false,
+          "why": "A well-circumscribed lytic lesion with a narrow transition is more consistent with benign bone tumors or other noninfectious processes, not acute osteomyelitis.",
+          "would_make_right": "Change MRI to describe a benign-appearing lytic lesion without marrow edema or rim-enhancing abscess."
+        }
+      ],
+      "rule": "In suspected osteomyelitis, MRI showing marrow edema with a contrast-enhancing abscess best supports bone infection.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Musculoskeletal Infections / Osteomyelitis (Imaging and presentation)",
+        "UpToDate: Osteomyelitis (MRI findings)"
+      ],
+      "id": "id-osteomyelitis-back-pain-plus-fev",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-04",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "id",
+      "topic": "Cellulitis Versus Erysipelas",
+      "difficulty": 2,
+      "hook": "What if the lesion’s border is sharply demarcated—does that mean necrotizing fasciitis?",
+      "key_finding": "Erythema with raised, sharply demarcated edge",
+      "vignette": "A 68-year-old man with diabetes presents with 24 hours of rapidly worsening redness and pain on his right leg. He reports low-grade fevers and increasing swelling after minor foot cracking. Exam shows a bright red, tender plaque with a raised border and a clearly demarcated margin extending along the upper dermis. Vitals: T 38.2 C, HR 106/min, BP 128/76 mmHg, RR 18/min. Labs show WBC 15,200/mm3. Ultrasound excludes deep vein thrombosis.",
+      "short_vignette": "Elderly man with fever, WBC elevation, and a bright red tender plaque with raised, sharply demarcated border on the leg.",
+      "stem": "Which description best distinguishes erysipelas from cellulitis in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Raised, sharply demarcated erythema with involvement of superficial dermis",
+          "correct": true,
+          "why": "Erysipelas typically involves the superficial dermis and has a raised, well-demarcated border. This contrasts with cellulitis, which is more diffuse and less sharply demarcated.",
+          "would_make_right": "Add that the erythema has a clearly raised, sharply limited edge and specify it involves the superficial dermis."
+        },
+        {
+          "letter": "B",
+          "text": "Violaceous skin discoloration with crepitus and rapidly progressive necrosis",
+          "correct": false,
+          "why": "Crepitus, violaceous discoloration, and necrosis suggest necrotizing fasciitis. The vignette describes a superficial, demarcated plaque rather than tissue destruction.",
+          "would_make_right": "Change the exam to show pain out of proportion plus crepitus and black/violaceous skin with necrosis."
+        },
+        {
+          "letter": "C",
+          "text": "Diffuse erythema with indistinct borders and only subcutaneous fat involvement",
+          "correct": false,
+          "why": "Indistinct borders with deeper subcutaneous involvement points to cellulitis. The vignette emphasizes a raised, sharply demarcated margin.",
+          "would_make_right": "Modify the border to be diffuse and poorly defined and state involvement is mainly subcutaneous tissue."
+        },
+        {
+          "letter": "D",
+          "text": "Papules and vesicles with a dermatomal distribution and grouped lesions",
+          "correct": false,
+          "why": "Grouped vesicles in a dermatomal pattern are characteristic of herpes zoster. This patient’s findings are an expanding plaque, not vesicular dermatomal eruption.",
+          "would_make_right": "Alter the rash to clustered vesicles confined to one dermatome."
+        },
+        {
+          "letter": "E",
+          "text": "Painless erythema with minimal warmth that improves with elevation within hours",
+          "correct": false,
+          "why": "This suggests venous stasis dermatitis or edema-related erythema rather than infectious erysipelas/cellulitis. The vignette notes tenderness, warmth, systemic symptoms, and leukocytosis.",
+          "would_make_right": "Change to painless erythema with minimal tenderness, no fever, and rapid improvement with leg elevation."
+        }
+      ],
+      "rule": "Erysipelas is a superficial, raised, sharply demarcated erythema; cellulitis is more diffuse and poorly demarcated.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Skin and Soft Tissue Infections",
+        "IDSA Skin and Soft Tissue Infections guideline (general clinical distinctions)"
+      ],
+      "id": "id-cellulitis-versus-erysipelas-what-if-the-lesion",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-04",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

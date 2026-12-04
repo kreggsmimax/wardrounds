@@ -5192,6 +5192,183 @@
         "date": "2026-12-03",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "cardiology",
+      "topic": "HFrEF and RAAS Activation",
+      "difficulty": 3,
+      "hook": "This patient’s low EF won’t make you think RAAS is suppressed.",
+      "key_finding": "Elevated BNP and low EF",
+      "vignette": "A 64-year-old man with known chronic heart failure presents with progressive dyspnea and orthopnea. Vitals are T 36.8°C, HR 112/min, BP 92/58 mmHg, RR 24/min, and SpO2 93% on room air. Labs show Na 131 mEq/L, K 5.2 mEq/L, creatinine 1.3 mg/dL, and BNP 890 pg/mL. Echocardiography demonstrates an ejection fraction of 25% with global hypokinesis. He has not recently taken diuretics. Which mechanism best explains his tendency toward sodium retention?",
+      "short_vignette": "HFrEF (EF 25%) with hypotension and hyponatremia: what mechanism causes sodium retention?",
+      "stem": "In this patient with HFrEF, what mechanism best explains sodium retention?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increased renin release causes angiotensin II–mediated aldosterone secretion",
+          "correct": true,
+          "why": "Low effective arterial blood volume in HFrEF stimulates juxtaglomerular renin release. Angiotensin II increases aldosterone, promoting renal sodium reabsorption and water retention.",
+          "would_make_right": "Add a note that his renin and aldosterone levels are elevated, and his urine sodium is low."
+        },
+        {
+          "letter": "B",
+          "text": "Decreased renin release directly increases aldosterone-independent sodium reabsorption",
+          "correct": false,
+          "why": "Aldosterone-independent mechanisms do not explain the classic RAAS-driven sodium retention pattern described by HFrEF physiology. The vignette indicates neurohormonal activation, not suppression.",
+          "would_make_right": "Include normal renin and aldosterone with a primary mineralocorticoid excess source, such as exogenous steroid use."
+        },
+        {
+          "letter": "C",
+          "text": "Pulmonary congestion leads to natriuresis from increased atrial natriuretic peptide",
+          "correct": false,
+          "why": "In HFrEF, ANP may be elevated but it does not override RAAS effects sufficiently to cause sodium wasting. The patient is hyponatremic, consistent with net retention.",
+          "would_make_right": "Change labs to show markedly increased urine sodium with resolution of hyponatremia."
+        },
+        {
+          "letter": "D",
+          "text": "Reduced cardiac output decreases sympathetic tone, lowering renin secretion",
+          "correct": false,
+          "why": "HFrEF increases sympathetic activity, which contributes to reduced renal perfusion and renin release. Lower sympathetic tone would be inconsistent with hypotension and sodium retention.",
+          "would_make_right": "Add bradycardia with signs of autonomic failure and normal sodium/potassium consistent with lack of neurohormonal activation."
+        },
+        {
+          "letter": "E",
+          "text": "Hypotension causes glucocorticoid deficiency, reducing sodium reabsorption",
+          "correct": false,
+          "why": "Glucocorticoid deficiency would not be a mechanism specific to HFrEF and would not predict the RAAS/aldosterone pattern causing sodium retention. The potassium is mildly elevated, but the unifying driver here is RAAS activation.",
+          "would_make_right": "Include hyperpigmentation, low cortisol, and markedly low aldosterone with normal heart function to shift the diagnosis away from HFrEF physiology."
+        }
+      ],
+      "rule": "In HFrEF, decreased effective arterial volume triggers RAAS, causing aldosterone-mediated sodium and water retention.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiology: Heart Failure",
+        "ACC/AHA Heart Failure guideline (neurohormonal activation overview)"
+      ],
+      "id": "cardiology-hfref-and-raas-activation-this-patient-s-low",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-04",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Cushing Syndrome: ACTH-Dependent vs ACTH-Independent",
+      "difficulty": 3,
+      "hook": "“Her cortisol is high—so it must be ACTH low, right?”",
+      "key_finding": "High cortisol with low ACTH",
+      "vignette": "A 42-year-old woman presents with worsening proximal muscle weakness, 3 months of easy bruising, and purple striae. She has new-onset hypertension and irregular menses. Vitals show BP 148/92 mmHg and HR 88/min. Serum cortisol is elevated at 32 mcg/dL (morning). A 1-mg overnight dexamethasone suppression test shows no suppression (cortisol remains 30 mcg/dL). Plasma ACTH is low at 5 pg/mL. CT of the adrenal glands shows a unilateral 2.5-cm mass. Which underlying mechanism best explains these results?",
+      "short_vignette": "High cortisol fails dexamethasone suppression; ACTH is low and CT shows adrenal mass—what mechanism is most likely?",
+      "stem": "Which mechanism best explains her cortisol elevation and low ACTH?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Autonomous cortisol secretion from an adrenal adenoma with feedback suppression of ACTH",
+          "correct": true,
+          "why": "Low ACTH with high, non-suppressible cortisol localizes the source to the adrenal. Autonomous adrenal steroid production suppresses pituitary ACTH via negative feedback.",
+          "would_make_right": "Specify that CT shows a unilateral adrenal adenoma (already included) and that ACTH is low with cortisol non-suppression (already included)."
+        },
+        {
+          "letter": "B",
+          "text": "Ectopic CRH production that stimulates ACTH and causes compensatory ACTH elevation",
+          "correct": false,
+          "why": "Ectopic CRH would increase ACTH, not suppress it. Her ACTH is low, which argues against an ACTH-driven process.",
+          "would_make_right": "Change ACTH from 5 pg/mL to markedly elevated and add imaging evidence of a CRH-secreting tumor."
+        },
+        {
+          "letter": "C",
+          "text": "Pituitary ACTH-secreting microadenoma causing cortisol elevation despite dexamethasone",
+          "correct": false,
+          "why": "In classic ACTH-dependent Cushing disease, ACTH is elevated or inappropriately normal, not low. Low ACTH indicates adrenal autonomy rather than pituitary drive.",
+          "would_make_right": "Change ACTH to elevated (e.g., >50 pg/mL) and add a pituitary microadenoma on MRI."
+        },
+        {
+          "letter": "D",
+          "text": "Primary adrenal failure leading to low cortisol and compensatory high ACTH",
+          "correct": false,
+          "why": "Primary adrenal insufficiency produces low cortisol and high ACTH. Her cortisol is high and ACTH is low.",
+          "would_make_right": "Replace elevated cortisol with low cortisol and increase ACTH to reflect compensatory pituitary drive."
+        },
+        {
+          "letter": "E",
+          "text": "Glucocorticoid resistance at the receptor causing normal ACTH despite high cortisol",
+          "correct": false,
+          "why": "Glucocorticoid resistance typically has high cortisol with elevated or not-suppressed ACTH because negative feedback is impaired. Her ACTH is low.",
+          "would_make_right": "Change ACTH from low (5 pg/mL) to normal or elevated and add clinical clues of resistance with persistent ACTH secretion."
+        }
+      ],
+      "rule": "In Cushing syndrome, high cortisol with low ACTH indicates an ACTH-independent adrenal source causing non-suppression on dexamethasone testing.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrinology: Cushing Syndrome",
+        "Endocrine Society Clinical Practice Guideline for the Diagnosis of Cushing’s Syndrome"
+      ],
+      "id": "endocrine-cushing-syndrome-acth-dependent-vs-acth--her-cortisol-is-hi",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-04",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "MEN Syndromes: Medullary Thyroid Carcinoma",
+      "difficulty": 3,
+      "hook": "Everyone says “thyroid nodule,” but MEN2 is about calcitonin-producing C cells—what’s the cause?",
+      "key_finding": "Elevated serum calcitonin",
+      "vignette": "A 38-year-old woman has a 2-month history of a rapidly enlarging neck mass. She reports flushing episodes and watery diarrhea. On exam, there is a firm right-sided thyroid nodule. Vital signs are T 37.1°C, HR 86/min, BP 122/78 mm Hg, RR 14/min. Serum labs show calcium 9.4 mg/dL. Calcitonin is 420 pg/mL (reference <10). Thyroid ultrasound shows a suspicious solid nodule. Fine-needle aspiration is consistent with medullary thyroid carcinoma. Genetic testing demonstrates an activating RET mutation. Which pathway is primarily responsible for the tumor development?",
+      "short_vignette": "MEN2 can cause medullary thyroid carcinoma; ask which RET-driven pathway explains tumor development.",
+      "stem": "A patient with medullary thyroid carcinoma due to MEN2 asks which pathway drives tumor development?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Constitutive tyrosine kinase signaling via RET leading to increased cell proliferation",
+          "correct": true,
+          "why": "MEN2 is caused by activating RET proto-oncogene mutations. RET encodes a receptor tyrosine kinase, and constitutive signaling drives C-cell tumor growth.",
+          "would_make_right": "Keep the vignette as is; the RET mutation already implies a constitutively active receptor tyrosine kinase causing C-cell proliferation."
+        },
+        {
+          "letter": "B",
+          "text": "Loss of insulin receptor signaling due to autoantibodies causing beta-cell destruction",
+          "correct": false,
+          "why": "Autoantibodies against the insulin receptor are not the driver of medullary thyroid carcinoma in MEN2. This misunderstanding treats MEN2 as type 1 diabetes pathology.",
+          "would_make_right": "Change the vignette to include polyuria, weight loss, and positive islet autoantibodies, and remove calcitonin elevation."
+        },
+        {
+          "letter": "C",
+          "text": "Decreased thyroid-stimulating hormone due to primary hypothyroidism causing secondary nodule growth",
+          "correct": false,
+          "why": "Primary hypothyroidism does not explain medullary thyroid carcinoma or elevated calcitonin. The clue is C-cell malignancy, not low TSH physiology.",
+          "would_make_right": "Replace calcitonin 420 pg/mL with normal calcitonin and include elevated TSH with low free T4."
+        },
+        {
+          "letter": "D",
+          "text": "Defective tumor suppressor p53 leading to failure of DNA damage checkpoints in thyroid follicular cells",
+          "correct": false,
+          "why": "MEN2 is specifically linked to activating RET mutations. p53 loss and follicular cell DNA damage checkpoints are not the primary MEN2 mechanism.",
+          "would_make_right": "Change genetic testing to show germline p53 mutation and describe a follicular-pattern thyroid malignancy rather than medullary carcinoma."
+        },
+        {
+          "letter": "E",
+          "text": "Aldosterone synthase overactivity due to mitochondrial hyperplasia causing aldosterone excess",
+          "correct": false,
+          "why": "Aldosterone excess is classically associated with primary hyperaldosteronism, not MEN2 medullary thyroid carcinoma. This confuses endocrine tumor types.",
+          "would_make_right": "Add hypertension with hypokalemia and elevated aldosterone/renin ratio, and remove calcitonin elevation and medullary carcinoma findings."
+        }
+      ],
+      "rule": "In MEN2, activating RET mutations cause medullary thyroid carcinoma from calcitonin-secreting C cells.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine Pathology (MEN syndromes)",
+        "Endocrine Society guideline: Medullary Thyroid Carcinoma and RET (general background)"
+      ],
+      "id": "endocrine-men-syndromes-medullary-thyroid-carcinom-everyone-says-thyr",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-04",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

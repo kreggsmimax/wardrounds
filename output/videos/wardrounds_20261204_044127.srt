@@ -1,0 +1,923 @@
+1
+00:00:00,100 --> 00:00:01,434
+This is Ward Rounds.
+
+2
+00:00:01,668 --> 00:00:03,713
+Step 1, question by question.
+
+3
+00:00:03,945 --> 00:00:05,845
+Today's set has 3 questions.
+
+4
+00:00:06,076 --> 00:00:08,201
+Pause whenever you need to, and commit to
+
+5
+00:00:08,221 --> 00:00:10,161
+an answer before the explanation.
+
+6
+00:00:11,200 --> 00:00:13,680
+They confuse shifting potassium into cells with
+
+7
+00:00:13,700 --> 00:00:15,771
+removing potassium from the body.
+
+8
+00:00:16,005 --> 00:00:17,484
+This one is nephrology.
+
+9
+00:00:17,716 --> 00:00:18,945
+Question 1 of 3.
+
+10
+00:00:19,653 --> 00:00:22,251
+A 58-year-old man is brought to the ED
+
+11
+00:00:22,271 --> 00:00:24,146
+after several hours of weakness and
+
+12
+00:00:24,166 --> 00:00:27,254
+palpitations. He has chronic kidney disease and
+
+13
+00:00:27,274 --> 00:00:28,924
+missed his dialysis session.
+
+14
+00:00:29,156 --> 00:00:35,899
+Vitals are BP 146/84 mmHg, HR 92/min, RR
+
+15
+00:00:35,919 --> 00:00:39,871
+16/min, and afebrile. ECG shows tall,
+
+16
+00:00:40,024 --> 00:00:41,437
+narrow-peaked T waves.
+
+17
+00:00:42,586 --> 00:00:50,645
+Labs: serum potassium 6.8 mEq/L, creatinine 5.2
+
+18
+00:00:50,665 --> 00:00:50,965
+mg/dL, bicarbonate 18 mEq/L, sodium 138 mEq/L,
+
+19
+00:00:50,665 --> 00:00:50,965
+and glucose 96 mg/dL.
+
+20
+00:00:50,665 --> 00:00:50,965
+He has no history of hypoventilation.
+
+21
+00:00:50,665 --> 00:00:50,965
+Which immediate action best reduces the risk of
+
+22
+00:00:50,665 --> 00:00:51,215
+life-threatening arrhythmias?
+
+23
+00:01:09,436 --> 00:01:11,205
+Here is the finding that decides it.
+
+24
+00:01:11,436 --> 00:01:13,573
+Tall, narrow-peaked T waves
+
+25
+00:01:14,294 --> 00:01:17,235
+Which treatment most directly stabilizes cardiac
+
+26
+00:01:17,255 --> 00:01:19,418
+membranes immediately in this patient?
+
+27
+00:01:20,124 --> 00:01:22,581
+Pause here. Commit to an answer before the
+
+28
+00:01:22,601 --> 00:01:23,527
+explanation.
+
+29
+00:01:28,091 --> 00:01:29,465
+The answer is A.
+
+30
+00:01:29,512 --> 00:01:32,216
+IV calcium gluconate to stabilize cardiac
+
+31
+00:01:32,236 --> 00:01:33,215
+myocytes.
+
+32
+00:01:33,921 --> 00:01:36,954
+Option A. IV calcium gluconate to stabilize
+
+33
+00:01:36,974 --> 00:01:40,365
+cardiac myocytes. Hyperkalemia increases
+
+34
+00:01:40,385 --> 00:01:43,180
+membrane excitability; IV calcium rapidly
+
+35
+00:01:43,200 --> 00:01:45,996
+stabilizes the threshold potential and reduces
+
+36
+00:01:46,016 --> 00:01:48,193
+arrhythmia risk without lowering serum
+
+37
+00:01:48,213 --> 00:01:49,008
+potassium.
+
+38
+00:01:50,155 --> 00:01:52,924
+Option B. IV insulin with glucose to shift
+
+39
+00:01:52,944 --> 00:01:56,229
+potassium into cells. Insulin helps lower serum
+
+40
+00:01:56,249 --> 00:01:59,203
+potassium by shifting it intracellularly, but it
+
+41
+00:01:59,223 --> 00:02:01,966
+does not directly stabilize cardiac membrane
+
+42
+00:02:01,986 --> 00:02:04,518
+excitability as rapidly as calcium.
+
+43
+00:02:04,749 --> 00:02:06,466
+For B to be the answer, you would
+
+44
+00:02:06,486 --> 00:02:09,386
+need this: Change the ECG to show minimal/no
+
+45
+00:02:09,881 --> 00:02:13,611
+electrical changes (eg, no T-wave peaking) and
+
+46
+00:02:13,631 --> 00:02:15,927
+ask best therapy to lower serum K over
+
+47
+00:02:15,947 --> 00:02:18,085
+time rather than immediate arrhythmia
+
+48
+00:02:18,105 --> 00:02:18,820
+prevention.
+
+49
+00:02:19,855 --> 00:02:23,137
+Option C. Inhaled albuterol to shift potassium
+
+50
+00:02:23,157 --> 00:02:26,377
+into cells. Albuterol can shift potassium into
+
+51
+00:02:26,397 --> 00:02:28,943
+cells, but it is less immediate and less
+
+52
+00:02:28,963 --> 00:02:31,772
+reliable for acute membrane stabilization than
+
+53
+00:02:31,792 --> 00:02:34,849
+calcium in ECG-threatening hyperkalemia.
+
+54
+00:02:35,081 --> 00:02:36,890
+For C to be the answer, you would
+
+55
+00:02:36,910 --> 00:02:39,390
+need this: State the patient is stable with
+
+56
+00:02:39,410 --> 00:02:42,206
+ECG changes already resolved and focus the
+
+57
+00:02:42,226 --> 00:02:44,666
+question on a non-emergent potassium-lowering
+
+58
+00:02:44,686 --> 00:02:47,639
+strategy; then albuterol could be plausible.
+
+59
+00:02:48,771 --> 00:02:52,449
+Option D. Sodium bicarbonate to treat metabolic
+
+60
+00:02:52,469 --> 00:02:56,001
+acidosis. Bicarbonate may help when acidosis is
+
+61
+00:02:56,021 --> 00:02:58,343
+severe, but it is not the most direct
+
+62
+00:02:58,363 --> 00:03:01,265
+immediate action to stabilize cardiac membranes
+
+63
+00:03:01,285 --> 00:03:04,013
+in hyperkalemia with ECG changes.
+
+64
+00:03:04,245 --> 00:03:06,054
+For D to be the answer, you would
+
+65
+00:03:06,074 --> 00:03:09,133
+need this: Lower serum bicarbonate to near 8
+
+66
+00:03:09,153 --> 00:03:12,975
+mEq/L with profound acidosis and ask for
+
+67
+00:03:12,995 --> 00:03:16,080
+management of acidosis-related hyperkalemia
+
+68
+00:03:16,100 --> 00:03:18,356
+rather than immediate arrhythmia risk.
+
+69
+00:03:19,338 --> 00:03:22,686
+Option E. Oral sodium polystyrene sulfonate to
+
+70
+00:03:22,706 --> 00:03:26,002
+remove potassium. This resin removes potassium
+
+71
+00:03:26,022 --> 00:03:28,739
+via the GI tract but has delayed onset
+
+72
+00:03:28,759 --> 00:03:30,963
+and does not provide immediate electrical
+
+73
+00:03:30,983 --> 00:03:34,080
+protection in hyperkalemia with peaked T waves.
+
+74
+00:03:34,312 --> 00:03:36,029
+For E to be the answer, you would
+
+75
+00:03:36,049 --> 00:03:39,555
+need this: Remove ECG findings of hyperkalemic
+
+76
+00:03:39,575 --> 00:03:43,621
+toxicity and describe milder hyperkalemia (eg, K
+
+77
+00:03:43,641 --> 00:03:48,252
+5.7 mEq/L) without symptoms; then a
+
+78
+00:03:48,272 --> 00:03:50,712
+potassium-removal strategy could fit.
+
+79
+00:03:51,705 --> 00:03:54,698
+In hyperkalemia with ECG changes, first
+
+80
+00:03:54,718 --> 00:03:57,711
+stabilize the myocardium (IV calcium) before
+
+81
+00:03:57,731 --> 00:04:00,499
+therapies that shift or remove potassium.
+
+82
+00:04:01,207 --> 00:04:03,976
+It says to wait for antibiotics—so you order
+
+83
+00:04:03,996 --> 00:04:06,133
+cultures after starting them, right?
+
+84
+00:04:06,367 --> 00:04:08,359
+This one is infectious disease.
+
+85
+00:04:08,591 --> 00:04:09,886
+Question 2 of 3.
+
+86
+00:04:10,589 --> 00:04:13,674
+A 62-year-old man with a history of aortic
+
+87
+00:04:13,694 --> 00:04:15,805
+valve replacement presents with 2 days of fever
+
+88
+00:04:15,825 --> 00:04:16,125
+and chills. He is hypotensive and tachycardic.
+
+89
+00:04:15,825 --> 00:04:16,125
+Vitals: T 39.6°C, HR 118/min, BP 92/58 mmHg,
+
+90
+00:04:15,825 --> 00:04:16,375
+RR 22/min. Labs: WBC 15,200/mm3.
+
+91
+00:04:36,855 --> 00:04:38,926
+Two sets of blood cultures are drawn.
+
+92
+00:04:39,161 --> 00:04:42,220
+He receives empiric IV antibiotics immediately
+
+93
+00:04:42,240 --> 00:04:45,088
+afterward. Cultures later grow gram-positive
+
+94
+00:04:45,108 --> 00:04:48,088
+cocci in clusters. Which next action best
+
+95
+00:04:48,108 --> 00:04:50,759
+improves diagnostic yield while also addressing
+
+96
+00:04:50,779 --> 00:04:51,613
+sepsis?
+
+97
+00:04:52,689 --> 00:04:54,457
+Here is the finding that decides it.
+
+98
+00:04:54,691 --> 00:04:57,578
+Positive blood cultures before antibiotics
+
+99
+00:04:58,286 --> 00:05:00,871
+To maximize the likelihood of identifying the
+
+100
+00:05:00,891 --> 00:05:03,489
+causative organism in suspected infective
+
+101
+00:05:03,509 --> 00:05:06,068
+endocarditis, what should be done regarding
+
+102
+00:05:06,088 --> 00:05:08,278
+blood cultures and antibiotics?
+
+103
+00:05:09,486 --> 00:05:11,942
+Pause here. Commit to an answer before the
+
+104
+00:05:11,962 --> 00:05:12,888
+explanation.
+
+105
+00:05:17,453 --> 00:05:18,774
+The answer is A.
+
+106
+00:05:18,861 --> 00:05:21,538
+Obtain multiple blood cultures before giving any
+
+107
+00:05:21,558 --> 00:05:22,708
+antibiotics.
+
+108
+00:05:23,422 --> 00:05:26,494
+Option A. Obtain multiple blood cultures before
+
+109
+00:05:26,514 --> 00:05:29,470
+giving any antibiotics. Culturing before
+
+110
+00:05:29,490 --> 00:05:32,641
+antimicrobial therapy maximizes the chance that
+
+111
+00:05:32,661 --> 00:05:35,589
+organisms will grow. In suspected infective
+
+112
+00:05:35,609 --> 00:05:39,009
+endocarditis with sepsis, draw cultures urgently
+
+113
+00:05:39,030 --> 00:05:41,339
+and then start empiric antibiotics without
+
+114
+00:05:41,359 --> 00:05:41,909
+delay.
+
+115
+00:05:42,888 --> 00:05:46,145
+Option B. Start antibiotics immediately and
+
+116
+00:05:46,165 --> 00:05:49,025
+delay blood cultures until vitals stabilize.
+
+117
+00:05:49,259 --> 00:05:52,423
+Antibiotics rapidly reduce culture positivity.
+
+118
+00:05:52,654 --> 00:05:55,489
+Delaying cultures lowers diagnostic yield and
+
+119
+00:05:55,509 --> 00:05:58,003
+risks missing the opportunity to isolate the
+
+120
+00:05:58,023 --> 00:06:00,962
+pathogen, which is crucial in endocarditis.
+
+121
+00:06:01,194 --> 00:06:02,845
+For B to be the answer, you would
+
+122
+00:06:02,865 --> 00:06:05,687
+need this: Alter the vignette so blood cultures
+
+123
+00:06:05,707 --> 00:06:07,871
+were drawn only after several hours of
+
+124
+00:06:07,891 --> 00:06:10,174
+antibiotics and then choose the corrected
+
+125
+00:06:10,194 --> 00:06:13,212
+approach of drawing cultures before antibiotics.
+
+126
+00:06:14,322 --> 00:06:17,104
+Option C. Order only a single blood culture
+
+127
+00:06:17,124 --> 00:06:19,669
+set because endocarditis is persistent.
+
+128
+00:06:19,903 --> 00:06:22,804
+Bacteremia can be intermittent; multiple sets
+
+129
+00:06:22,824 --> 00:06:25,028
+from different venipuncture sites increase the
+
+130
+00:06:25,048 --> 00:06:27,540
+probability of capturing organisms.
+
+131
+00:06:27,772 --> 00:06:30,672
+A single set risks false-negative results.
+
+132
+00:06:30,903 --> 00:06:32,646
+For C to be the answer, you would
+
+133
+00:06:32,666 --> 00:06:35,410
+need this: Change the vignette to include only
+
+134
+00:06:35,430 --> 00:06:38,002
+one blood culture set; then make the correct
+
+135
+00:06:38,022 --> 00:06:40,581
+option correct by revising it to multiple sets
+
+136
+00:06:40,601 --> 00:06:42,553
+drawn before antibiotics.
+
+137
+00:06:43,622 --> 00:06:47,194
+Option D. Use transthoracic echocardiography
+
+138
+00:06:47,214 --> 00:06:50,181
+first and skip blood cultures since echo detects
+
+139
+00:06:50,201 --> 00:06:53,710
+infection. Echocardiography supports diagnosis
+
+140
+00:06:53,730 --> 00:06:55,880
+but does not identify the organism.
+
+141
+00:06:56,111 --> 00:06:58,591
+Blood cultures are essential to guide targeted
+
+142
+00:06:58,611 --> 00:07:01,353
+therapy and determine the causative pathogen.
+
+143
+00:07:01,585 --> 00:07:03,367
+For D to be the answer, you would
+
+144
+00:07:03,387 --> 00:07:05,841
+need this: Revise the vignette to state that
+
+145
+00:07:05,861 --> 00:07:08,131
+blood cultures are not obtained; then the
+
+146
+00:07:08,151 --> 00:07:10,644
+correct action becomes obtaining blood cultures
+
+147
+00:07:10,664 --> 00:07:12,774
+promptly before antibiotics.
+
+148
+00:07:13,822 --> 00:07:17,289
+Option E. Discontinue antibiotics after cultures
+
+149
+00:07:17,309 --> 00:07:19,735
+are drawn because the organism will regrow.
+
+150
+00:07:19,969 --> 00:07:22,712
+Stopping antibiotics after cultures does not
+
+151
+00:07:22,732 --> 00:07:25,396
+reliably allow regrowth and is dangerous in
+
+152
+00:07:25,416 --> 00:07:28,699
+septic patients. Ongoing therapy is required
+
+153
+00:07:28,719 --> 00:07:30,975
+while culture results and susceptibilities are
+
+154
+00:07:30,995 --> 00:07:33,370
+pending. For E to be the answer, you
+
+155
+00:07:33,390 --> 00:07:35,975
+would need this: Modify the vignette to say
+
+156
+00:07:35,995 --> 00:07:39,028
+antibiotics are stopped after cultures; then the
+
+157
+00:07:39,048 --> 00:07:41,791
+corrected diagnostic-yield strategy would still
+
+158
+00:07:41,811 --> 00:07:44,752
+require starting only after cultures are drawn
+
+159
+00:07:44,772 --> 00:07:46,724
+and continuing empiric therapy.
+
+160
+00:07:47,722 --> 00:07:50,570
+In suspected infective endocarditis, draw
+
+161
+00:07:50,590 --> 00:07:53,373
+multiple blood cultures urgently before starting
+
+162
+00:07:53,393 --> 00:07:55,886
+antibiotics to preserve culture yield while
+
+163
+00:07:55,906 --> 00:07:58,398
+treating sepsis immediately afterward.
+
+164
+00:07:59,455 --> 00:08:02,289
+He thinks this pituitary tumor must be MEN1,
+
+165
+00:08:02,534 --> 00:08:04,817
+but the key is calcitonin elevation from
+
+166
+00:08:04,837 --> 00:08:08,173
+medullary thyroid cancer. This one is endocrine.
+
+167
+00:08:08,405 --> 00:08:09,766
+Question 3 of 3.
+
+168
+00:08:10,788 --> 00:08:14,137
+A 38-year-old man reports episodes of diarrhea
+
+169
+00:08:14,157 --> 00:08:16,030
+for 6 months and new flushing.
+
+170
+00:08:16,265 --> 00:08:18,796
+Exam shows a firm left thyroid nodule.
+
+171
+00:08:19,028 --> 00:08:23,889
+His blood pressure is 132/84 mmHg, heart rate
+
+172
+00:08:23,909 --> 00:08:28,651
+86/min, and temperature 37.0°C.
+
+173
+00:08:29,822 --> 00:08:33,631
+Serum calcitonin is markedly elevated at 840
+
+174
+00:08:33,651 --> 00:08:40,804
+pg/mL (normal <10). Serum calcium is 9.6 mg/dL,
+
+175
+00:08:40,824 --> 00:08:41,124
+and parathyroid hormone is 42 pg/mL (normal
+
+176
+00:08:40,824 --> 00:08:41,124
+10–65). Neck ultrasound shows multiple thyroid
+
+177
+00:08:40,824 --> 00:08:41,374
+nodules; no pituitary mass is seen on MRI.
+
+178
+00:08:54,138 --> 00:08:55,907
+Here is the finding that decides it.
+
+179
+00:08:56,138 --> 00:08:58,815
+Elevated calcitonin with thyroid nodules
+
+180
+00:08:59,507 --> 00:09:01,816
+Which MEN syndrome is most likely given his
+
+181
+00:09:01,836 --> 00:09:04,592
+elevated calcitonin and thyroid nodules?
+
+182
+00:09:05,290 --> 00:09:07,747
+Pause here. Commit to an answer before the
+
+183
+00:09:07,767 --> 00:09:08,693
+explanation.
+
+184
+00:09:13,257 --> 00:09:14,486
+The answer is B.
+
+185
+00:09:14,731 --> 00:09:16,302
+MEN2 (RET-related).
+
+186
+00:09:16,997 --> 00:09:19,674
+Option B. MEN2 (RET-related).
+
+187
+00:09:19,908 --> 00:09:22,862
+MEN2 is associated with medullary thyroid
+
+188
+00:09:22,882 --> 00:09:26,084
+carcinoma arising from parafollicular C cells,
+
+189
+00:09:26,211 --> 00:09:29,059
+which secretes calcitonin. It can also include
+
+190
+00:09:29,079 --> 00:09:32,375
+pheochromocytoma, explaining episodic flushing
+
+191
+00:09:32,395 --> 00:09:33,255
+and diarrhea.
+
+192
+00:09:34,364 --> 00:09:38,031
+Option A. MEN1. MEN1 classically causes
+
+193
+00:09:38,051 --> 00:09:41,465
+pituitary, parathyroid, and pancreatic endocrine
+
+194
+00:09:41,485 --> 00:09:44,491
+tumors. Marked calcitonin elevation points
+
+195
+00:09:44,511 --> 00:09:47,148
+instead to medullary thyroid carcinoma.
+
+196
+00:09:47,380 --> 00:09:49,018
+For A to be the answer, you would
+
+197
+00:09:49,038 --> 00:09:51,728
+need this: Change calcitonin to normal and
+
+198
+00:09:51,748 --> 00:09:54,833
+instead add a pituitary mass (eg, elevated
+
+199
+00:09:54,853 --> 00:09:57,939
+prolactin) plus hyperparathyroidism with high
+
+200
+00:09:57,959 --> 00:09:58,675
+calcium.
+
+201
+00:09:59,797 --> 00:10:04,109
+Option C. MEN3. There is no MEN3 classification
+
+202
+00:10:04,129 --> 00:10:06,767
+used on Step 1; the core syndromes tested
+
+203
+00:10:06,787 --> 00:10:08,397
+are MEN1 and MEN2.
+
+204
+00:10:08,629 --> 00:10:10,385
+For C to be the answer, you would
+
+205
+00:10:10,405 --> 00:10:13,385
+need this: Replace the entire MEN framework with
+
+206
+00:10:13,405 --> 00:10:17,359
+MEN1 or MEN2 findings; e.g., keep calcitonin
+
+207
+00:10:17,379 --> 00:10:21,991
+high (MEN2) or add pituitary/parathyroid disease
+
+208
+00:10:22,011 --> 00:10:22,661
+(MEN1).
+
+209
+00:10:23,664 --> 00:10:25,998
+Option D. Von Hippel-Lindau.
+
+210
+00:10:26,232 --> 00:10:29,370
+VHL causes hemangioblastomas and renal cell
+
+211
+00:10:29,390 --> 00:10:32,686
+carcinoma with pheochromocytoma sometimes, but
+
+212
+00:10:32,706 --> 00:10:35,502
+it does not cause medullary thyroid carcinoma
+
+213
+00:10:35,522 --> 00:10:38,107
+with elevated calcitonin. For D to be the
+
+214
+00:10:38,127 --> 00:10:40,805
+answer, you would need this: Replace thyroid
+
+215
+00:10:40,825 --> 00:10:44,607
+nodules/calcitonin with CNS hemangioblastomas
+
+216
+00:10:44,627 --> 00:10:47,067
+and renal cysts/mass findings.
+
+217
+00:10:48,064 --> 00:10:50,135
+Option E. Carney complex.
+
+218
+00:10:50,369 --> 00:10:53,152
+Carney complex is associated with spotty skin
+
+219
+00:10:53,172 --> 00:10:55,744
+pigmentation, myxomas, and endocrine
+
+220
+00:10:55,764 --> 00:10:59,652
+overactivity (eg, pituitary/adrenal), not
+
+221
+00:10:59,672 --> 00:11:02,244
+medullary thyroid carcinoma with elevated
+
+222
+00:11:02,264 --> 00:11:04,889
+calcitonin. For E to be the answer, you
+
+223
+00:11:04,909 --> 00:11:07,770
+would need this: Add spotty skin pigmentation
+
+224
+00:11:07,790 --> 00:11:10,415
+and recurrent cardiac myxomas, while making
+
+225
+00:11:10,435 --> 00:11:11,677
+calcitonin normal.
+
+226
+00:11:12,897 --> 00:11:15,627
+Markedly elevated calcitonin with medullary
+
+227
+00:11:15,647 --> 00:11:18,956
+thyroid cancer suggests MEN2, whereas MEN1
+
+228
+00:11:18,976 --> 00:11:22,442
+features pituitary and parathyroid overactivity.
+
+229
+00:11:23,797 --> 00:11:28,135
+Next: Aortic stenosis. Same format, same honesty
+
+230
+00:11:28,155 --> 00:11:29,489
+about the wrong answers.
+
+231
+00:11:29,721 --> 00:11:31,529
+Subscribe so you don't miss it.

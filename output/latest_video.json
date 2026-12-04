@@ -1,13 +1,13 @@
 {
   "brand": "WARD ROUNDS",
   "handle": "@wardrounds",
-  "timestamp": "20261203_025200",
-  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261203_025200.mp4",
-  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261203_025200_short.mp4",
-  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261203_025200.jpg",
-  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261203_025200.srt",
-  "title": "USMLE Step 1: He says, “Since he’s in atrial fibrillation, aspirin… — 3 Questions",
-  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Atrial Fibrillation Stroke Risk and Anticoagulation\n04:00  Q2 · Asthma Mechanism of Bronchoconstriction\n08:00  Q3 · Metabolic Alkalosis\n\nSOURCES\n· First Aid for the USMLE Step 1 - Cardiovascular System (Atrial fibrillation: stroke prevention/anticoagulation)\n· ACC/AHA/HRS guideline recommendations for AF stroke prevention\n· First Aid for the USMLE Step 1 - Respiratory Disorders (Asthma)\n· GINA (allergic asthma/Th2–IgE pathophysiology)\n· First Aid for the USMLE Step 1 - Renal Physiology: Acid-Base Disorders\n· Kidney/acid-base review: urine chloride differentiates chloride-responsive vs chloride-resistant metabolic alkalosis\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
+  "timestamp": "20261204_044127",
+  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261204_044127.mp4",
+  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261204_044127_short.mp4",
+  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261204_044127.jpg",
+  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261204_044127.srt",
+  "title": "USMLE Step 1: They confuse shifting potassium into cells with removing… — 3 Questions",
+  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Hyperkalemia Management\n04:00  Q2 · Infective Endocarditis: Blood Culture Timing\n08:00  Q3 · MEN Syndromes\n\nSOURCES\n· First Aid for the USMLE Step 1 - Renal: Hyperkalemia\n· ACLS / hyperkalemia emergency management (educational summary)\n· First Aid for the USMLE Step 1 - Infectious Disease/Endocarditis\n· IDSA Infective Endocarditis guideline (blood culture timing)\n· First Aid for the USMLE Step 1 - Endocrine Syndromes (MEN1/MEN2)\n· N/A\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
   "tags": [
     "usmle",
     "usmle step 1",
@@ -17,17 +17,17 @@
     "question bank",
     "medical student",
     "vignette",
-    "atrial fibrillation stroke risk and anticoagulation",
-    "cardiology",
-    "asthma mechanism of bronchoconstriction",
-    "respiratory",
-    "metabolic alkalosis",
-    "nephrology"
+    "hyperkalemia management",
+    "nephrology",
+    "infective endocarditis: blood culture timing",
+    "infectious disease",
+    "men syndromes",
+    "endocrine"
   ],
-  "hashtags": "#usmle #step1 #medschool #medicaleducation #cardiology",
-  "duration_seconds": 729.64,
-  "minutes": 12.16,
-  "render_minutes": 13.97,
+  "hashtags": "#usmle #step1 #medschool #medicaleducation #renal",
+  "duration_seconds": 692.15,
+  "minutes": 11.54,
+  "render_minutes": 12.77,
   "scenes": [
     {
       "index": 0,
@@ -38,31 +38,31 @@
     {
       "index": 1,
       "kind": "titlecard",
-      "seconds": 9.45,
+      "seconds": 8.45,
       "beat": "QUESTION 1 OF 3"
     },
     {
       "index": 2,
       "kind": "prose",
-      "seconds": 24.97,
+      "seconds": 22.93,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 3,
       "kind": "prose",
-      "seconds": 14.37,
+      "seconds": 26.9,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 4,
       "kind": "keyfind",
-      "seconds": 5.81,
+      "seconds": 4.81,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 5,
       "kind": "prose",
-      "seconds": 6.48,
+      "seconds": 5.83,
       "beat": "THE QUESTION"
     },
     {
@@ -80,73 +80,73 @@
     {
       "index": 8,
       "kind": "reveal",
-      "seconds": 3.88,
+      "seconds": 5.83,
       "beat": "THE ANSWER"
     },
     {
       "index": 9,
       "kind": "elim",
-      "seconds": 17.03,
-      "beat": "WHY B IS RIGHT"
+      "seconds": 16.23,
+      "beat": "WHY A IS RIGHT"
     },
     {
       "index": 10,
       "kind": "elim",
-      "seconds": 27.37,
-      "beat": "WHY A IS WRONG"
+      "seconds": 29.7,
+      "beat": "WHY B IS WRONG"
     },
     {
       "index": 11,
       "kind": "elim",
-      "seconds": 29.23,
+      "seconds": 28.97,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 12,
       "kind": "elim",
-      "seconds": 32.97,
+      "seconds": 30.57,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 13,
       "kind": "elim",
-      "seconds": 25.83,
+      "seconds": 32.37,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 14,
       "kind": "prose",
-      "seconds": 12.4,
+      "seconds": 9.45,
       "beat": "THE RULE"
     },
     {
       "index": 15,
       "kind": "titlecard",
-      "seconds": 9.36,
+      "seconds": 9.38,
       "beat": "QUESTION 2 OF 3"
     },
     {
       "index": 16,
       "kind": "prose",
-      "seconds": 13.4,
+      "seconds": 26.27,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 17,
       "kind": "prose",
-      "seconds": 28.07,
+      "seconds": 15.83,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 18,
       "kind": "keyfind",
-      "seconds": 4.92,
+      "seconds": 5.6,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 19,
       "kind": "prose",
-      "seconds": 5.11,
+      "seconds": 11.2,
       "beat": "THE QUESTION"
     },
     {
@@ -164,73 +164,73 @@
     {
       "index": 22,
       "kind": "reveal",
-      "seconds": 7.57,
+      "seconds": 5.97,
       "beat": "THE ANSWER"
     },
     {
       "index": 23,
       "kind": "elim",
-      "seconds": 23.5,
+      "seconds": 19.47,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 24,
       "kind": "elim",
-      "seconds": 29.6,
+      "seconds": 31.43,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 25,
       "kind": "elim",
-      "seconds": 32.93,
+      "seconds": 29.3,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 26,
       "kind": "elim",
-      "seconds": 38.4,
+      "seconds": 30.2,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 27,
       "kind": "elim",
-      "seconds": 30.53,
+      "seconds": 33.9,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 28,
       "kind": "prose",
-      "seconds": 8.52,
+      "seconds": 11.73,
       "beat": "THE RULE"
     },
     {
       "index": 29,
       "kind": "titlecard",
-      "seconds": 9.36,
+      "seconds": 11.33,
       "beat": "QUESTION 3 OF 3"
     },
     {
       "index": 30,
       "kind": "prose",
-      "seconds": 18.9,
+      "seconds": 19.03,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 31,
       "kind": "prose",
-      "seconds": 28.73,
+      "seconds": 24.37,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 32,
       "kind": "keyfind",
-      "seconds": 5.34,
+      "seconds": 5.32,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 33,
       "kind": "prose",
-      "seconds": 5.2,
+      "seconds": 5.78,
       "beat": "THE QUESTION"
     },
     {
@@ -248,43 +248,43 @@
     {
       "index": 36,
       "kind": "reveal",
-      "seconds": 6.04,
+      "seconds": 3.74,
       "beat": "THE ANSWER"
     },
     {
       "index": 37,
       "kind": "elim",
-      "seconds": 22.4,
-      "beat": "WHY A IS RIGHT"
+      "seconds": 17.37,
+      "beat": "WHY B IS RIGHT"
     },
     {
       "index": 38,
       "kind": "elim",
-      "seconds": 35.83,
-      "beat": "WHY B IS WRONG"
+      "seconds": 25.43,
+      "beat": "WHY A IS WRONG"
     },
     {
       "index": 39,
       "kind": "elim",
-      "seconds": 32.83,
+      "seconds": 23.87,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 40,
       "kind": "elim",
-      "seconds": 35.87,
+      "seconds": 24.4,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 41,
       "kind": "elim",
-      "seconds": 32.5,
+      "seconds": 24.83,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 42,
       "kind": "prose",
-      "seconds": 11.47,
+      "seconds": 10.9,
       "beat": "THE RULE"
     },
     {
@@ -294,25 +294,25 @@
       "beat": "NEXT"
     }
   ],
-  "caption_cues": 245,
+  "caption_cues": 231,
   "questions": [
     {
-      "id": "cardiology-atrial-fibrillation-stroke-risk-and-anti-he-says-since-he-s",
-      "system": "cardiology",
-      "topic": "Atrial Fibrillation Stroke Risk and Anticoagulation",
-      "correct": "B"
-    },
-    {
-      "id": "resp-asthma-mechanism-of-bronchoconstriction-he-wheezes-after-e",
-      "system": "resp",
-      "topic": "Asthma Mechanism of Bronchoconstriction",
-      "correct": "A"
-    },
-    {
-      "id": "renal-metabolic-alkalosis-low-chloride-urine",
+      "id": "renal-hyperkalemia-management-they-confuse-shift",
       "system": "renal",
-      "topic": "Metabolic Alkalosis",
+      "topic": "Hyperkalemia Management",
       "correct": "A"
+    },
+    {
+      "id": "id-infective-endocarditis-blood-culture-tim-it-says-to-wait-fo",
+      "system": "id",
+      "topic": "Infective Endocarditis: Blood Culture Timing",
+      "correct": "A"
+    },
+    {
+      "id": "endocrine-men-syndromes-he-thinks-this-pit",
+      "system": "endocrine",
+      "topic": "MEN Syndromes",
+      "correct": "B"
     }
   ],
   "privacy": "public"

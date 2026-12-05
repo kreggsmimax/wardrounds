@@ -5959,6 +5959,301 @@
         "date": "2026-12-04",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Hypercalcemia Evaluation",
+      "difficulty": 3,
+      "hook": "You think hypercalcemia always means vitamin D excess, but PTH-related findings change management?",
+      "key_finding": "High PTH with hypercalcemia",
+      "vignette": "A 68-year-old woman presents with fatigue, constipation, and polyuria. Vitals show BP 138/82 mmHg, HR 98/min. Physical exam is notable for mild proximal muscle weakness. Labs reveal serum calcium 13.2 mg/dL (normal 8.6–10.2), creatinine 1.4 mg/dL, and albumin 3.8 g/dL. Serum 25-hydroxyvitamin D is 18 ng/mL (low), and PTH is elevated at 110 pg/mL (normal 10–65). Which factor most directly explains her hypercalcemia?",
+      "short_vignette": "68F has Ca 13.2 mg/dL, low 25-OH vitamin D, and elevated PTH 110 pg/mL. What mechanism explains hypercalcemia?",
+      "stem": "Given her labs, what mechanism most directly explains her hypercalcemia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increased osteoclastic bone resorption from elevated PTH",
+          "correct": true,
+          "why": "Elevated PTH indicates a PTH-dependent hypercalcemia process. PTH increases osteoclast activity (via osteoblast signaling) and promotes calcium release from bone.",
+          "would_make_right": "In the vignette, replace PTH 110 pg/mL with low or suppressed PTH; this would make a PTH-independent cause correct instead."
+        },
+        {
+          "letter": "B",
+          "text": "Increased intestinal calcium absorption due to excess calcitriol production",
+          "correct": false,
+          "why": "Excess calcitriol typically causes low or suppressed PTH due to negative feedback. This patient has elevated PTH.",
+          "would_make_right": "Add calcitriol level markedly increased and change PTH to suppressed (eg, 5 pg/mL)."
+        },
+        {
+          "letter": "C",
+          "text": "Reduced renal calcium excretion from decreased GFR alone",
+          "correct": false,
+          "why": "While decreased GFR can contribute, PTH-dependent hypercalcemia is suggested here by elevated PTH with markedly high calcium.",
+          "would_make_right": "Change PTH to low (eg, 5 pg/mL) while keeping calcium elevated, emphasizing renal failure as the primary driver."
+        },
+        {
+          "letter": "D",
+          "text": "Increased calcium reabsorption in the distal nephron from thiazide use",
+          "correct": false,
+          "why": "Thiazides typically cause hypercalcemia with relatively suppressed PTH. The vignette already shows elevated PTH.",
+          "would_make_right": "Include medication history of thiazide use and change PTH to suppressed (eg, 8 pg/mL)."
+        },
+        {
+          "letter": "E",
+          "text": "Excess calcium release from bone due to metastatic malignancy without PTH",
+          "correct": false,
+          "why": "Most malignancy-related hypercalcemia is PTH-independent with suppressed PTH. Her PTH is elevated.",
+          "would_make_right": "Keep calcium high but set PTH suppressed (eg, 3 pg/mL) and mention symptoms or imaging concerning for malignancy."
+        }
+      ],
+      "rule": "Hypercalcemia is classified by PTH: elevated PTH suggests PTH-dependent causes; suppressed PTH suggests PTH-independent causes.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine: Calcium Disorders (Hypercalcemia and Hypocalcemia)",
+        "UpToDate/Endocrine physiology review on PTH-dependent vs PTH-independent hypercalcemia"
+      ],
+      "id": "endocrine-hypercalcemia-evaluation-you-think-hypercal",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-05",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Multiple Endocrine Neoplasia Type 2",
+      "difficulty": 3,
+      "hook": "This sounds like thyroid cancer, but which MEN 2 gene causes it before medullary symptoms?",
+      "key_finding": "Medullary thyroid carcinoma with pheochromocytoma",
+      "vignette": "A 34-year-old man reports 6 months of intermittent headaches and palpitations. He has episodic hypertension: blood pressure 168/102 mmHg, improving to 132/84 mmHg between attacks. He also notes a neck lump with intermittent dysphagia. Labs show serum calcitonin 420 pg/mL and mildly elevated plasma metanephrines. Thyroid ultrasound reveals bilateral thyroid nodules. Family history: his mother had “thyroid cancer” and her sister had adrenal tumors. Genetic testing is being considered due to suspected hereditary endocrine disease.",
+      "short_vignette": "MEN 2: headaches/palpitations with high metanephrines plus very high calcitonin from thyroid nodules.",
+      "stem": "Which mutation best explains this patient’s likely MEN 2 inheritance pattern?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Activating RET mutation causing medullary thyroid carcinoma",
+          "correct": true,
+          "why": "MEN 2 is caused by activating mutations in the RET proto-oncogene, leading to medullary thyroid carcinoma and often pheochromocytoma. The vignette’s markedly elevated calcitonin and pheochromocytoma symptoms fit this pathway.",
+          "would_make_right": "Add a new detail that his family members had medullary thyroid carcinoma and pheochromocytoma, and specify the RET test is being ordered—this would directly support option A."
+        },
+        {
+          "letter": "B",
+          "text": "Activating K-RAS mutation causing insulin-producing pancreatic tumors",
+          "correct": false,
+          "why": "K-RAS mutations are associated with pancreatic cancers and do not explain MEN 2’s characteristic medullary thyroid carcinoma with pheochromocytoma. The endocrine targets differ from the vignette’s calcitonin and metanephrine pattern.",
+          "would_make_right": "Change the vignette to recurrent hypoglycemia with low glucose and high insulin/C-peptide, and remove thyroid calcitonin elevation; then K-RAS would become less mismatched."
+        },
+        {
+          "letter": "C",
+          "text": "Loss-of-function VHL mutation causing hemangioblastomas",
+          "correct": false,
+          "why": "VHL mutations cause von Hippel-Lindau disease (hemangioblastomas, RCC, pheochromocytoma), but the defining thyroid finding in MEN 2 is medullary thyroid carcinoma with high calcitonin. The vignette explicitly points to thyroid neuroendocrine malignancy.",
+          "would_make_right": "Add retina or cerebellar cyst/hemangioblastoma symptoms on imaging and eliminate thyroid nodules/calcitonin; that would shift toward VHL."
+        },
+        {
+          "letter": "D",
+          "text": "Loss-of-function MEN1 mutation causing parathyroid adenomas and pituitary tumors",
+          "correct": false,
+          "why": "MEN 1 is due to MEN1 gene mutations and classically causes parathyroid hyperplasia, pituitary adenomas, and pancreatic neuroendocrine tumors. It does not produce MEN 2–typical medullary thyroid carcinoma with pheochromocytoma as the central combination.",
+          "would_make_right": "Replace calcitonin elevation with hypercalcemia symptoms and document pituitary hormone excess; then MEN 1 would better match."
+        },
+        {
+          "letter": "E",
+          "text": "Activating GNAS mutation causing pituitary hypersecretion and hypercortisolism",
+          "correct": false,
+          "why": "Activating GNAS mutations cause McCune-Albright syndrome and many pituitary hormone dysregulation states, not MEN 2. The clinical signature here is calcitonin elevation from medullary thyroid carcinoma with pheochromocytoma symptoms.",
+          "would_make_right": "Add café-au-lait spots and fibrous dysplasia with pituitary hormone findings; that would align GNAS rather than MEN 2."
+        }
+      ],
+      "rule": "Activating RET mutations cause MEN 2, classically producing medullary thyroid carcinoma and pheochromocytoma.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine: Multiple Endocrine Neoplasia",
+        "GeneReviews: RET-related MEN2 (Conceptual summary)"
+      ],
+      "id": "endocrine-multiple-endocrine-neoplasia-type-2-this-sounds-like-t",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-05",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "id",
+      "topic": "Septic Shock",
+      "difficulty": 4,
+      "hook": "A clinician blames the hypotension on dehydration instead of septic shock—what finding proves septic shock physiology?",
+      "key_finding": "Lactate 6 mmol/L despite fluids",
+      "vignette": "A 62-year-old man is brought to the ED with fever and confusion. He has a productive cough and worsening shortness of breath for 2 days. Vitals: T 39.1°C, HR 122/min, RR 28/min, BP 82/48 mmHg, SpO2 90% on room air. He receives 30 minutes of IV fluids; BP remains 80/46 mmHg. Labs: WBC 18,500/µL, creatinine 1.2 mg/dL, and lactate 6.0 mmol/L. Chest radiograph shows right lower lobe infiltrate. A vasopressor is being considered. Which mechanism best explains his persistent shock?",
+      "short_vignette": "After fluids, BP remains ~80/46 and lactate is 6.0 mmol/L—persistent hypoperfusion from dysregulated host response.",
+      "stem": "Which mechanism explains persistent hypotension with elevated lactate after adequate fluid resuscitation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Persistent end-organ hypoperfusion from systemic inflammatory mediator–driven vasodilation and capillary leak",
+          "correct": true,
+          "why": "Septic shock is defined by sepsis with persistent hypotension despite fluids, reflecting inadequate tissue perfusion. Elevated lactate indicates impaired cellular oxygen utilization from dysregulated inflammation.",
+          "would_make_right": "Keep BP ~80/46 mmHg after IV fluids and keep lactate elevated (eg, 6.0 mmol/L) while documenting suspected infection, as in the vignette."
+        },
+        {
+          "letter": "B",
+          "text": "Reduced preload due to inadequate circulating volume from hemorrhage",
+          "correct": false,
+          "why": "Hemorrhagic shock typically follows blood loss and does not inherently cause elevated lactate from septic cellular dysfunction. The vignette lacks trauma, bleeding, or anemia to suggest hemorrhage.",
+          "would_make_right": "Add visible bleeding/trauma with low hemoglobin (eg, active hemorrhage) and a normal lactate trend after volume replacement."
+        },
+        {
+          "letter": "C",
+          "text": "Obstructed pulmonary blood flow from a massive pulmonary embolus",
+          "correct": false,
+          "why": "Pulmonary embolism can cause shock and hypoxemia, but the key physiologic pattern is usually obstructive right-heart strain rather than sepsis with persistent elevated lactate from inflammatory dysregulation. The vignette centers on infection findings.",
+          "would_make_right": "Replace fever, leukocytosis, and pneumonia findings with sudden pleuritic chest pain, syncope, and a CT angiography-confirmed PE."
+        },
+        {
+          "letter": "D",
+          "text": "Inadequate cardiac output from acute myocardial infarction causing cardiogenic shock",
+          "correct": false,
+          "why": "Cardiogenic shock is due to pump failure and would be supported by ischemic symptoms, ECG/troponin abnormalities, and impaired ejection fraction rather than fever and infection source.",
+          "would_make_right": "Substitute infection signs with chest pain and add ECG changes and elevated troponin, plus an echocardiogram showing reduced ejection fraction."
+        },
+        {
+          "letter": "E",
+          "text": "Bradycardia from increased vagal tone leading to low cardiac output",
+          "correct": false,
+          "why": "Vagal (neurocardiogenic) causes typically produce bradycardia and transient hypotension. This patient is tachycardic and febrile with leukocytosis and pneumonia.",
+          "would_make_right": "Change HR to 45/min with a history of vasovagal triggers (eg, pain or standing) and remove infection/lactate evidence."
+        }
+      ],
+      "rule": "Septic shock is persistent hypotension after fluids plus evidence of impaired perfusion, often reflected by elevated lactate.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Immunology/Inflammation and Infectious Disease sections (Sepsis and Shock)",
+        "Surviving Sepsis Campaign guidelines"
+      ],
+      "id": "id-septic-shock-a-clinician-blames",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-05",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "id",
+      "topic": "Epstein-Barr Virus",
+      "difficulty": 3,
+      "hook": "This case sounds like mononucleosis, but the key is the specific EBV cell type affected—lymphocytes or epithelial cells?",
+      "key_finding": "B cells with CD21 tropism",
+      "vignette": "A 19-year-old college student has 5 days of fever, sore throat, and posterior cervical lymphadenopathy. Exam shows palatal petechiae and mild tonsillar exudates. Vitals are T 38.6°C, HR 96/min, BP 118/72 mmHg, RR 16/min, SpO2 99% on room air. CBC shows WBC 14,500/mm3 with 18% atypical lymphocytes. Liver enzymes are mildly elevated (AST 78 U/L, ALT 92 U/L). Heterophile antibody testing is positive. She asks which host cells EBV primarily infects to establish latency.",
+      "short_vignette": "Teen with fever, exudative pharyngitis, posterior cervical nodes, atypical lymphocytes, heterophile+ asks: which cells does EBV infect?",
+      "stem": "Which host cell type does Epstein-Barr virus primarily infect to establish latency?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "B lymphocytes via CD21 for entry and latency",
+          "correct": true,
+          "why": "EBV enters B cells using the CD21 receptor and establishes latency within the B-cell compartment. This explains the lymphadenopathy and atypical lymphocyte response in EBV-associated illness.",
+          "would_make_right": "Keep the vignette the same but specify that EBV latency is being established in the patient’s B-cell population (eg, lymph node biopsy shows latent infection markers in B cells)."
+        },
+        {
+          "letter": "B",
+          "text": "T lymphocytes via CD3 for direct viral entry",
+          "correct": false,
+          "why": "EBV preferentially infects B cells, not T cells. A student confusing CD3 with EBV entry would predict T-cell tropism and misplace the latency reservoir.",
+          "would_make_right": "Change the vignette to show profound T-cell depletion with no B-cell involvement, and include findings indicating EBV latency within T cells."
+        },
+        {
+          "letter": "C",
+          "text": "Epithelial cells of the nasopharynx to establish latency",
+          "correct": false,
+          "why": "Nasopharyngeal carcinoma involves EBV-related epithelial transformation, but the classic acute syndrome (heterophile-positive infectious mononucleosis) reflects EBV infection of B cells. The question is asking about primary latency establishment in this presentation.",
+          "would_make_right": "Alter the vignette to feature nasal obstruction/epistaxis with imaging evidence of nasopharyngeal mass, and ask about EBV latency in epithelial cells."
+        },
+        {
+          "letter": "D",
+          "text": "Macrophages in the reticuloendothelial system",
+          "correct": false,
+          "why": "EBV can be detected in immune cells, but latency is classically established in B lymphocytes. A student who chooses macrophages is confusing immune response effects with the primary target cell for latency.",
+          "would_make_right": "Include a scenario of EBV latency demonstrated specifically in macrophages (eg, biopsy showing EBV latency markers predominantly in macrophages)."
+        },
+        {
+          "letter": "E",
+          "text": "Hepatocytes as the main site of viral latency",
+          "correct": false,
+          "why": "The patient has mild transaminitis, but liver enzyme elevation is from immune-mediated injury, not hepatocyte latency establishment. Choosing hepatocytes misattributes latency location to the site of inflammation.",
+          "would_make_right": "Replace the presentation with a syndrome characterized by hepatocyte infection/latency (eg, biopsy demonstrating EBV latency predominantly in hepatocytes) rather than heterophile-positive mononucleosis."
+        }
+      ],
+      "rule": "EBV infectious mononucleosis reflects latency established in B lymphocytes, which use CD21 for entry.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Microbiology/Virology (Epstein-Barr virus; infectious mononucleosis)",
+        "CDC/ID references on EBV cell tropism (CD21 on B cells)"
+      ],
+      "id": "id-epstein-barr-virus-this-case-sounds-l",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-05",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Rabies Pathogenesis and CNS Invasion",
+      "difficulty": 3,
+      "hook": "This sounds like it spread through blood, but rabies travels via nerves instead—choose the mechanism.",
+      "key_finding": "Ascending paresthesias after bite",
+      "vignette": "A 32-year-old man is brought to the ED after a dog bite to his right hand 6 weeks ago. He initially washed the wound but did not receive postexposure vaccination. Over 2 days, he develops tingling at the bite site that ascends up his forearm, followed by difficulty swallowing and episodes of painful muscle spasms. Vitals are T 38.1°C, HR 112/min, BP 128/76 mmHg, RR 18/min. No respiratory pathogen exposure is reported. CSF shows a mild lymphocytic pleocytosis. What mechanism best explains the progression of his symptoms?",
+      "short_vignette": "6 weeks after dog bite, tingling ascends from wound with dysphagia and spasms; mild lymphocytic CSF.",
+      "stem": "Which mechanism best explains this patient's ascending neurologic symptoms after a dog bite?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Retrograde transport of virus along peripheral nerves to the CNS",
+          "correct": true,
+          "why": "Rabies typically enters peripheral tissue and travels retrograde through peripheral nerves to the brain and spinal cord. Clinical progression often starts near the bite site with ascending neurologic symptoms.",
+          "would_make_right": "Change the stem timing to weeks (not immediate), and specify paresthesias begin exactly at the bite site before dysphagia and spasms."
+        },
+        {
+          "letter": "B",
+          "text": "Hematogenous spread of virus causing primary CNS infection immediately after exposure",
+          "correct": false,
+          "why": "Rabies incubation is usually prolonged and symptoms begin near the bite, reflecting peripheral nerve involvement rather than immediate blood-borne CNS seeding.",
+          "would_make_right": "Make symptoms start within 24 hours of the bite and add evidence of systemic viremia with diffuse abrupt neurologic decline."
+        },
+        {
+          "letter": "C",
+          "text": "Reactivation of latent viral DNA in dorsal root ganglia years later",
+          "correct": false,
+          "why": "This describes latency/reactivation patterns typical of herpesviruses, not rabies. Rabies incubation commonly follows a bite-to-nerve trajectory without long-standing latency.",
+          "would_make_right": "State he had a remote exposure many years ago with complete symptom-free interval and prior serologic evidence of latent infection."
+        },
+        {
+          "letter": "D",
+          "text": "Demyelination of peripheral nerves mediated by autoimmune antibodies",
+          "correct": false,
+          "why": "Autoimmune demyelination would suggest a different clinical pattern (eg, symmetric weakness, areflexia) rather than classic rabies features like hydrophobia/dysphagia with painful spasms.",
+          "would_make_right": "Replace spasms and dysphagia with progressive flaccid weakness and include albuminocytologic dissociation in CSF."
+        },
+        {
+          "letter": "E",
+          "text": "Direct viral destruction of upper motor neurons via intraparenchymal entry at the brainstem",
+          "correct": false,
+          "why": "Rabies CNS involvement is secondary to neural transport from the peripheral site, not primary intraparenchymal inoculation at the brainstem.",
+          "would_make_right": "Specify an inoculation event into brain tissue (eg, neurosurgical exposure) with no peripheral bite history."
+        }
+      ],
+      "rule": "Rabies classically progresses from the bite site by retrograde peripheral nerve transport to the CNS over weeks.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurology: Rabies",
+        "CDC Rabies Postexposure Prophylaxis and Transmission"
+      ],
+      "id": "neuro-rabies-pathogenesis-and-cns-invasion-this-sounds-like-i",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-05",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

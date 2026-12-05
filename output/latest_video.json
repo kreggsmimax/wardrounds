@@ -1,13 +1,13 @@
 {
   "brand": "WARD ROUNDS",
   "handle": "@wardrounds",
-  "timestamp": "20261204_044127",
-  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261204_044127.mp4",
-  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261204_044127_short.mp4",
-  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261204_044127.jpg",
-  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261204_044127.srt",
-  "title": "USMLE Step 1: They confuse shifting potassium into cells with removing… — 3 Questions",
-  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Hyperkalemia Management\n04:00  Q2 · Infective Endocarditis: Blood Culture Timing\n08:00  Q3 · MEN Syndromes\n\nSOURCES\n· First Aid for the USMLE Step 1 - Renal: Hyperkalemia\n· ACLS / hyperkalemia emergency management (educational summary)\n· First Aid for the USMLE Step 1 - Infectious Disease/Endocarditis\n· IDSA Infective Endocarditis guideline (blood culture timing)\n· First Aid for the USMLE Step 1 - Endocrine Syndromes (MEN1/MEN2)\n· N/A\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
+  "timestamp": "20261205_122459",
+  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261205_122459.mp4",
+  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261205_122459_short.mp4",
+  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261205_122459.jpg",
+  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261205_122459.srt",
+  "title": "USMLE Step 1: Which drug helps by inhibiting osteoclasts rather than… — 3 Questions",
+  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Osteoporosis and Bisphosphonates\n04:00  Q2 · Acute Pericarditis\n08:00  Q3 · Diabetes Insipidus\n\nSOURCES\n· First Aid for the USMLE Step 1 - Endocrine (Osteoporosis; Pharmacologic Treatment)\n· USPSTF/Endocrine Society guideline sections on osteoporosis pharmacotherapy\n· First Aid for the USMLE Step 1 - Cardiology/Pericarditis\n· 2015 ESC Guidelines for the diagnosis and management of pericardial diseases\n· First Aid for the USMLE Step 1 - Endocrine (Diabetes Insipidus)\n· Endocrine Society guideline summaries on diabetes insipidus evaluation/testing\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
   "tags": [
     "usmle",
     "usmle step 1",
@@ -17,17 +17,17 @@
     "question bank",
     "medical student",
     "vignette",
-    "hyperkalemia management",
-    "nephrology",
-    "infective endocarditis: blood culture timing",
-    "infectious disease",
-    "men syndromes",
-    "endocrine"
+    "osteoporosis and bisphosphonates",
+    "endocrine",
+    "acute pericarditis",
+    "cardiology",
+    "diabetes insipidus",
+    "nephrology"
   ],
-  "hashtags": "#usmle #step1 #medschool #medicaleducation #renal",
-  "duration_seconds": 692.15,
-  "minutes": 11.54,
-  "render_minutes": 12.77,
+  "hashtags": "#usmle #step1 #medschool #medicaleducation #endocrine",
+  "duration_seconds": 656.35,
+  "minutes": 10.94,
+  "render_minutes": 10.53,
   "scenes": [
     {
       "index": 0,
@@ -38,31 +38,31 @@
     {
       "index": 1,
       "kind": "titlecard",
-      "seconds": 8.45,
+      "seconds": 7.97,
       "beat": "QUESTION 1 OF 3"
     },
     {
       "index": 2,
       "kind": "prose",
-      "seconds": 22.93,
+      "seconds": 17.17,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 3,
       "kind": "prose",
-      "seconds": 26.9,
+      "seconds": 16.73,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 4,
       "kind": "keyfind",
-      "seconds": 4.81,
+      "seconds": 5.71,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 5,
       "kind": "prose",
-      "seconds": 5.83,
+      "seconds": 6.46,
       "beat": "THE QUESTION"
     },
     {
@@ -80,73 +80,73 @@
     {
       "index": 8,
       "kind": "reveal",
-      "seconds": 5.83,
+      "seconds": 3.46,
       "beat": "THE ANSWER"
     },
     {
       "index": 9,
       "kind": "elim",
-      "seconds": 16.23,
+      "seconds": 11.87,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 10,
       "kind": "elim",
-      "seconds": 29.7,
+      "seconds": 27.23,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 11,
       "kind": "elim",
-      "seconds": 28.97,
+      "seconds": 23.7,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 12,
       "kind": "elim",
-      "seconds": 30.57,
+      "seconds": 23.27,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 13,
       "kind": "elim",
-      "seconds": 32.37,
+      "seconds": 26.17,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 14,
       "kind": "prose",
-      "seconds": 9.45,
+      "seconds": 9.24,
       "beat": "THE RULE"
     },
     {
       "index": 15,
       "kind": "titlecard",
-      "seconds": 9.38,
+      "seconds": 9.36,
       "beat": "QUESTION 2 OF 3"
     },
     {
       "index": 16,
       "kind": "prose",
-      "seconds": 26.27,
+      "seconds": 12.9,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 17,
       "kind": "prose",
-      "seconds": 15.83,
+      "seconds": 32.43,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 18,
       "kind": "keyfind",
-      "seconds": 5.6,
+      "seconds": 6.2,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 19,
       "kind": "prose",
-      "seconds": 11.2,
+      "seconds": 6.06,
       "beat": "THE QUESTION"
     },
     {
@@ -170,67 +170,67 @@
     {
       "index": 23,
       "kind": "elim",
-      "seconds": 19.47,
+      "seconds": 20.13,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 24,
       "kind": "elim",
-      "seconds": 31.43,
+      "seconds": 26.93,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 25,
       "kind": "elim",
-      "seconds": 29.3,
+      "seconds": 31.2,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 26,
       "kind": "elim",
-      "seconds": 30.2,
+      "seconds": 31.2,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 27,
       "kind": "elim",
-      "seconds": 33.9,
+      "seconds": 25.77,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 28,
       "kind": "prose",
-      "seconds": 11.73,
+      "seconds": 8.27,
       "beat": "THE RULE"
     },
     {
       "index": 29,
       "kind": "titlecard",
-      "seconds": 11.33,
+      "seconds": 12.4,
       "beat": "QUESTION 3 OF 3"
     },
     {
       "index": 30,
       "kind": "prose",
-      "seconds": 19.03,
+      "seconds": 35.23,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 31,
       "kind": "prose",
-      "seconds": 24.37,
+      "seconds": 19.37,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 32,
       "kind": "keyfind",
-      "seconds": 5.32,
+      "seconds": 5.04,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 33,
       "kind": "prose",
-      "seconds": 5.78,
+      "seconds": 4.76,
       "beat": "THE QUESTION"
     },
     {
@@ -248,43 +248,43 @@
     {
       "index": 36,
       "kind": "reveal",
-      "seconds": 3.74,
+      "seconds": 5.67,
       "beat": "THE ANSWER"
     },
     {
       "index": 37,
       "kind": "elim",
-      "seconds": 17.37,
-      "beat": "WHY B IS RIGHT"
+      "seconds": 17.97,
+      "beat": "WHY A IS RIGHT"
     },
     {
       "index": 38,
       "kind": "elim",
-      "seconds": 25.43,
-      "beat": "WHY A IS WRONG"
+      "seconds": 24.23,
+      "beat": "WHY B IS WRONG"
     },
     {
       "index": 39,
       "kind": "elim",
-      "seconds": 23.87,
+      "seconds": 26.43,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 40,
       "kind": "elim",
-      "seconds": 24.4,
+      "seconds": 28.93,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 41,
       "kind": "elim",
-      "seconds": 24.83,
+      "seconds": 28.93,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 42,
       "kind": "prose",
-      "seconds": 10.9,
+      "seconds": 8.52,
       "beat": "THE RULE"
     },
     {
@@ -294,25 +294,25 @@
       "beat": "NEXT"
     }
   ],
-  "caption_cues": 231,
+  "caption_cues": 223,
   "questions": [
     {
-      "id": "renal-hyperkalemia-management-they-confuse-shift",
-      "system": "renal",
-      "topic": "Hyperkalemia Management",
-      "correct": "A"
-    },
-    {
-      "id": "id-infective-endocarditis-blood-culture-tim-it-says-to-wait-fo",
-      "system": "id",
-      "topic": "Infective Endocarditis: Blood Culture Timing",
-      "correct": "A"
-    },
-    {
-      "id": "endocrine-men-syndromes-he-thinks-this-pit",
+      "id": "endocrine-osteoporosis-and-bisphosphonates-which-drug-helps-b",
       "system": "endocrine",
-      "topic": "MEN Syndromes",
-      "correct": "B"
+      "topic": "Osteoporosis and Bisphosphonates",
+      "correct": "A"
+    },
+    {
+      "id": "cardiology-acute-pericarditis-thinking-this-is-m",
+      "system": "cardiology",
+      "topic": "Acute Pericarditis",
+      "correct": "A"
+    },
+    {
+      "id": "renal-diabetes-insipidus-a-patient-with-pol",
+      "system": "renal",
+      "topic": "Diabetes Insipidus",
+      "correct": "A"
     }
   ],
   "privacy": "public"

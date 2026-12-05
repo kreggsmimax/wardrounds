@@ -6254,6 +6254,183 @@
         "date": "2026-12-05",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Insulinoma",
+      "difficulty": 2,
+      "hook": "Beware: not all fasting hypoglycemia is diabetes—insulin levels matter in insulinoma.",
+      "key_finding": "Low glucose with inappropriately high insulin",
+      "vignette": "A 48-year-old woman presents with recurrent episodes of confusion and diaphoresis during prolonged fasting. During a typical episode, her blood pressure is 118/72 mmHg, heart rate 96/min, and temperature 36.8°C. Fingerstick glucose is 34 mg/dL. Labs drawn simultaneously show insulin 22 μIU/mL (reference 2–20), C-peptide 3.2 ng/mL (reference 0.8–3.5), and negative serum ketones. She has no history of diabetes or insulin use and denies taking secretagogues. What is the most likely diagnosis?",
+      "short_vignette": "Fasting hypoglycemia with high insulin and high-normal C-peptide; no ketones; no diabetes or insulin use.",
+      "stem": "Which diagnosis best explains fasting hypoglycemia with inappropriately high insulin and C-peptide?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Insulin-secreting pancreatic neuroendocrine tumor",
+          "correct": true,
+          "why": "Insulinoma causes endogenous insulin secretion during fasting. Inappropriately elevated insulin with a normal/high C-peptide indicates endogenous insulin production.",
+          "would_make_right": "Keep fasting trigger and add that imaging shows a pancreatic mass or elevated insulin during supervised fasting resolves symptoms after tumor resection."
+        },
+        {
+          "letter": "B",
+          "text": "Factitious insulin administration",
+          "correct": false,
+          "why": "Exogenous insulin would suppress C-peptide because insulin is being injected rather than produced endogenously. Here C-peptide is not low.",
+          "would_make_right": "Change C-peptide to clearly low (eg, <0.5 ng/mL) while insulin remains high during hypoglycemia."
+        },
+        {
+          "letter": "C",
+          "text": "Sulfonylurea-induced hypoglycemia",
+          "correct": false,
+          "why": "Sulfonylureas increase insulin release from beta cells, producing high insulin with high C-peptide. However, the vignette explicitly denies secretagogue use.",
+          "would_make_right": "Add a history of taking a sulfonylurea/medication for diabetes and include detectable sulfonylurea effect."
+        },
+        {
+          "letter": "D",
+          "text": "Primary adrenal insufficiency",
+          "correct": false,
+          "why": "Adrenal insufficiency can cause hypoglycemia, but it would be associated with low cortisol and typically elevated ACTH symptoms (eg, weight loss, hyperpigmentation). The prompt focuses on high insulin during hypoglycemia.",
+          "would_make_right": "Include signs of cortisol deficiency (eg, hyperpigmentation) and labs showing low morning cortisol."
+        },
+        {
+          "letter": "E",
+          "text": "Severe hepatic failure causing impaired gluconeogenesis",
+          "correct": false,
+          "why": "Liver failure causes hypoglycemia due to decreased gluconeogenesis, typically without inappropriately high insulin secretion.",
+          "would_make_right": "Add evidence of liver failure (eg, markedly elevated AST/ALT and bilirubin) while insulin is low or appropriately suppressed."
+        }
+      ],
+      "rule": "In insulinoma, fasting hypoglycemia occurs with inappropriately elevated insulin and non-low C-peptide, reflecting endogenous secretion.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine/Diabetes Mellitus and Hypoglycemia sections",
+        "Endocrine Society clinical guidance on hypoglycemia evaluation (conceptual)"
+      ],
+      "id": "endocrine-insulinoma-beware-not-all-fas",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-05",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Osteoporosis Pathophysiology",
+      "difficulty": 3,
+      "hook": "Hearing 'low bone density' tempts you to blame vitamin D deficiency directly—what’s the key mechanism here?",
+      "key_finding": "Trabecular thinning with increased resorption",
+      "vignette": "A 72-year-old woman presents after a low-height fall with new thoracic back pain. She reports progressive height loss and has smoked for 40 years. Exam shows mild kyphosis. Vitals: T 36.8°C, HR 78/min, BP 128/74 mmHg. DEXA scan shows T-score -3.0. Serum labs: calcium 9.2 mg/dL, phosphate 3.2 mg/dL. 25-hydroxy vitamin D is normal. Serum alkaline phosphatase is mildly elevated at 160 U/L. Urine N-telopeptide is elevated at 95 nM BCE/mM creatinine.",
+      "short_vignette": "72F with T-score -3.0, normal calcium/phosphate/25-OH vitamin D, elevated urine N-telopeptide—what mechanism drives osteoporosis?",
+      "stem": "Which mechanism best explains her elevated bone resorption markers in primary osteoporosis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increased osteoclast activity from RANKL signaling",
+          "correct": true,
+          "why": "Primary osteoporosis is characterized by increased bone resorption, commonly driven by enhanced osteoclast differentiation/activation via RANKL. Elevated N-telopeptide indicates increased collagen breakdown from osteoclast activity.",
+          "would_make_right": "Keep the vignette labs as-is and add: serum PTH is normal, but markers of resorption remain elevated, supporting osteoclast-driven disease."
+        },
+        {
+          "letter": "B",
+          "text": "Decreased osteoblast collagen synthesis causing low alkaline phosphatase",
+          "correct": false,
+          "why": "Osteoblast failure would more strongly suggest reduced bone formation, often with low or not-increased alkaline phosphatase. The vignette shows mildly elevated alkaline phosphatase and elevated resorption marker.",
+          "would_make_right": "Change alkaline phosphatase to low and make urine N-telopeptide normal, indicating reduced resorption rather than increased resorption."
+        },
+        {
+          "letter": "C",
+          "text": "Primary defect in mineralization leading to low serum phosphate",
+          "correct": false,
+          "why": "Defective mineralization typically presents with abnormalities in mineral metabolism (e.g., phosphate) and is more consistent with osteomalacia. Her phosphate and calcium are normal and vitamin D is sufficient.",
+          "would_make_right": "Replace normal phosphate with low phosphate and include low 25-hydroxy vitamin D to indicate osteomalacia/poor mineralization."
+        },
+        {
+          "letter": "D",
+          "text": "Excess osteoclast inhibition causing decreased urine collagen breakdown",
+          "correct": false,
+          "why": "If osteoclasts were inhibited, resorption markers like N-telopeptide would be low rather than elevated. The vignette specifically shows increased collagen breakdown.",
+          "would_make_right": "Make urine N-telopeptide low and describe fewer fractures/low resorption activity, consistent with osteoclast inhibition."
+        },
+        {
+          "letter": "E",
+          "text": "Increased sclerostin suppressing osteoblast-mediated bone formation",
+          "correct": false,
+          "why": "Sclerostin primarily affects osteoblast activity through Wnt signaling and bone formation, not directly explaining elevated resorption markers. The key finding here is high osteoclast-related collagen breakdown.",
+          "would_make_right": "Change urine N-telopeptide to low (or normal) and add evidence of reduced bone formation (eg, low bone-specific alkaline phosphatase)."
+        }
+      ],
+      "rule": "In osteoporosis, elevated bone resorption markers reflect increased osteoclast activity (RANKL-mediated signaling), not primary failure of mineralization.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine: Bone/Calcium Disorders",
+        "NIH Osteoporosis overview / general endocrine pathology principle"
+      ],
+      "id": "endocrine-osteoporosis-pathophysiology-hearing-low-bone-d",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-05",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "id",
+      "topic": "Tuberculosis",
+      "difficulty": 2,
+      "hook": "Don’t confuse latent TB with reactivation TB causing upper-lobe cavitation.",
+      "key_finding": "Upper-lobe apical cavitary lesions",
+      "vignette": "A 42-year-old man with no history of TB treatment presents with 3 months of productive cough, night sweats, and unintentional weight loss. He is afebrile today. Vitals: T 37.1°C, HR 96/min, RR 18/min, BP 118/74 mmHg, SpO2 98% on room air. Chest X-ray shows patchy infiltrates in the right upper lobe with cavitation. Sputum smear reveals acid-fast bacilli. HIV test is negative. Which interpretation best explains his pattern of disease?",
+      "short_vignette": "Chronic cough with night sweats; CXR shows upper-lobe cavitation and sputum AFB-positive.",
+      "stem": "What mechanism best explains his likely TB disease pattern?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Reactivation of previously contained infection in the upper lobes",
+          "correct": true,
+          "why": "Upper-lobe cavitary disease with AFB-positive sputum is classic for reactivation TB. It reflects immunologic containment that later breaks down.",
+          "would_make_right": "Change the vignette to include a remote, prior positive TB test treated incompletely years ago."
+        },
+        {
+          "letter": "B",
+          "text": "Primary TB from recent inhalation that always causes immediate bloodstream spread",
+          "correct": false,
+          "why": "Primary TB more often involves hilar lymphadenopathy and may be systemic, but immediate universal hematogenous spread is not the hallmark. The cavitary apical pattern points to reactivation.",
+          "would_make_right": "Replace the cavitary upper-lobe findings with prominent hilar lymphadenopathy in a previously unexposed patient."
+        },
+        {
+          "letter": "C",
+          "text": "Direct bacterial toxin effect causing rapid necrotizing pneumonia within days",
+          "correct": false,
+          "why": "TB progression is typically subacute to chronic, not fulminant over days from toxin-mediated necrosis. Cavitation occurs via chronic granulomatous inflammation.",
+          "would_make_right": "Change symptom duration from 3 months to 3 days with sudden toxic appearance and neutrophilic leukocytosis."
+        },
+        {
+          "letter": "D",
+          "text": "Fungal colonization leading to cavitary lesions with negative acid-fast staining",
+          "correct": false,
+          "why": "Acid-fast bacilli positivity specifically supports mycobacterial infection, not fungal colonization. TB and fungi have different staining and clinical patterns.",
+          "would_make_right": "Change sputum smear to stain negative for acid-fast bacilli and specify fungal hyphae on microscopy."
+        },
+        {
+          "letter": "E",
+          "text": "Cavitation due to immune complex deposition from a postinfectious syndrome",
+          "correct": false,
+          "why": "Immune complex syndromes cause vasculitic manifestations and organ dysfunction, not classic upper-lobe cavitary lung disease with AFB-positive sputum.",
+          "would_make_right": "Add findings of immune-complex disease (e.g., hematuria with dysmorphic RBCs) and remove AFB positivity and cavitary CXR."
+        }
+      ],
+      "rule": "Upper-lobe cavitary, sputum AFB-positive pulmonary TB most strongly suggests reactivation of previously contained infection.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Microbial Pathogenesis/Tuberculosis",
+        "CDC TB clinical guidance (reactivation vs primary patterns)"
+      ],
+      "id": "id-tuberculosis-don-t-confuse-late",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-05",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

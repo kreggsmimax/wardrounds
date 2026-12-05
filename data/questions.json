@@ -6431,6 +6431,301 @@
         "date": "2026-12-05",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Type 2 Diabetes Medication Targets",
+      "difficulty": 3,
+      "hook": "He asks whether he should stop meds when glucose is high—testing insulin versus GLP-1 action.",
+      "key_finding": "Elevated GLP-1 effect; increased insulin",
+      "vignette": "A 58-year-old man with type 2 diabetes presents after starting therapy with a weekly GLP-1 receptor agonist. He reports improved appetite and weight loss. Vitals are T 37.0°C, HR 78/min, BP 128/76 mmHg, RR 14/min. Fasting glucose is 118 mg/dL and HbA1c is 7.1%. He asks if this drug should be stopped because his glucose is already near goal. No history of pancreatitis or diabetic ketoacidosis. No renal dysfunction is present (creatinine 0.9 mg/dL).",
+      "short_vignette": "Type 2 diabetes on weekly GLP-1 receptor agonist: lower A1c, weight loss; asks to stop once glucose near goal.",
+      "stem": "Which mechanism best explains why his GLP-1 receptor agonist still improves glycemia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increases glucose-dependent insulin secretion via GLP-1 receptor activation",
+          "correct": true,
+          "why": "GLP-1 receptor agonists enhance insulin secretion only when glucose is elevated, improving postprandial and overall glycemia. Their ongoing benefit is consistent with reduced HbA1c and weight loss rather than a need to stop once glucose normalizes.",
+          "would_make_right": "Change the vignette so that he is given an answer saying insulin secretion occurs only when glucose is high (eg, add a meal-associated glucose rise)."
+        },
+        {
+          "letter": "B",
+          "text": "Causes insulin-independent glucose uptake into muscle by activating GLUT4",
+          "correct": false,
+          "why": "GLUT4 activation is the key mechanism of thiazolidinediones, not GLP-1 receptor agonists. The vignette focuses on GLP-1 therapy and weight loss effects typical of incretins.",
+          "would_make_right": "Replace the drug with a thiazolidinedione and add signs of fluid retention (eg, new ankle edema)."
+        },
+        {
+          "letter": "C",
+          "text": "Inhibits intestinal brush border alpha-glucosidases to block carbohydrate absorption",
+          "correct": false,
+          "why": "Alpha-glucosidase inhibitors reduce postprandial carbohydrate absorption but do not primarily produce the weight-loss pattern described with GLP-1 therapy. The stem explicitly says GLP-1 receptor agonist.",
+          "would_make_right": "Change the drug name to acarbose and add prominent post-meal gas/diarrhea with high postprandial glucose."
+        },
+        {
+          "letter": "D",
+          "text": "Reduces hepatic gluconeogenesis by decreasing cAMP-mediated signaling",
+          "correct": false,
+          "why": "This describes metformin’s effect through AMP-activated pathways that ultimately reduce gluconeogenesis. The patient is on a GLP-1 receptor agonist, making metformin mechanism inapplicable.",
+          "would_make_right": "Change the medication to metformin and include evidence of elevated lactate risk (eg, advanced renal impairment) to test metformin safety."
+        },
+        {
+          "letter": "E",
+          "text": "Increases urinary glucose excretion by blocking renal sodium-glucose cotransporter-2",
+          "correct": false,
+          "why": "SGLT2 inhibitors promote glucosuria and lower glucose without being GLP-1 receptor agonists. The vignette’s weight-loss and incretin framing points away from SGLT2 inhibition.",
+          "would_make_right": "Change the drug to an SGLT2 inhibitor and add recurrent genital mycotic infections or osmotic diuresis symptoms."
+        }
+      ],
+      "rule": "If a therapy is a GLP-1 receptor agonist, expect glucose-dependent insulin secretion and weight loss via incretin effects.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine: Diabetes Mellitus (Type 2) Pharmacology",
+        "ADA Standards of Care (incretin-based therapies overview)"
+      ],
+      "id": "endocrine-type-2-diabetes-medication-targets-he-asks-whether-he",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-05",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "id",
+      "topic": "Hepatitis C",
+      "difficulty": 3,
+      "hook": "“Why is his antibody test positive but PCR negative—shouldn’t he be infectious?”",
+      "key_finding": "No detectable HCV RNA",
+      "vignette": "A 42-year-old man with a history of blood transfusion 15 years ago reports fatigue. He is afebrile, blood pressure 118/76 mmHg, pulse 78/min, and has mild jaundice with ALT 210 U/L and AST 180 U/L. Serology shows reactive hepatitis C virus antibody. However, quantitative HCV RNA testing is not detected. Ultrasound shows a mildly heterogeneous liver without mass lesions. He asks whether he can transmit hepatitis C to partners.",
+      "short_vignette": "HCV Ab positive but HCV RNA not detected; ALT elevated. Ask about infectivity.",
+      "stem": "Which result best explains why he cannot transmit hepatitis C now?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "He has resolved infection with no current viremia",
+          "correct": true,
+          "why": "HCV antibody can remain positive after clearance. Lack of detectable HCV RNA indicates no active viral replication and no current infectivity.",
+          "would_make_right": "Change vignette: keep HCV Ab reactive, make HCV RNA undetectable, and add history of prior spontaneous/treated clearance with no current exposure risk counseling needed."
+        },
+        {
+          "letter": "B",
+          "text": "He has active infection because antibody positivity proves viremia",
+          "correct": false,
+          "why": "Antibody indicates exposure, not ongoing replication. Infectivity depends on HCV RNA detection.",
+          "would_make_right": "Change vignette: make quantitative HCV RNA detectable (e.g., measurable copies/mL) while keeping antibody reactive."
+        },
+        {
+          "letter": "C",
+          "text": "He cannot have hepatitis C because HCV RNA testing is more sensitive than antibodies",
+          "correct": false,
+          "why": "Both tests can be positive or negative depending on disease stage. Testing sensitivity does not make antibody positivity impossible.",
+          "would_make_right": "Change vignette: remove the reactive HCV antibody result and present only RNA positivity to match active infection interpretation."
+        },
+        {
+          "letter": "D",
+          "text": "He has fulminant hepatitis C because ALT is >200 U/L",
+          "correct": false,
+          "why": "Fulminant hepatitis requires severe hepatic failure features (e.g., coagulopathy/encephalopathy). ALT alone does not establish fulminant disease.",
+          "would_make_right": "Change vignette: add INR 3.0 and hepatic encephalopathy to support fulminant hepatic failure."
+        },
+        {
+          "letter": "E",
+          "text": "He is infectious because liver enzymes are elevated",
+          "correct": false,
+          "why": "Elevated ALT can reflect prior injury, immune-mediated effects, or other causes. Current transmission risk requires detectable HCV RNA.",
+          "would_make_right": "Change vignette: make HCV RNA detectable and correlate ALT elevation with active viral replication."
+        }
+      ],
+      "rule": "In hepatitis C, anti-HCV reflects exposure, but infectivity requires detectable HCV RNA.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Immunology/Infectious Disease: Hepatitis",
+        "CDC Hepatitis C Testing Algorithm"
+      ],
+      "id": "id-hepatitis-c-why-is-his-antibod",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-05",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Botulism Neurotoxin Mechanism",
+      "difficulty": 3,
+      "hook": "This patient has flaccid weakness, but not myasthenia gravis—think toxin block of acetylcholine release.",
+      "key_finding": "Autonomic dysfunction with descending flaccid paralysis",
+      "vignette": "A 34-year-old man arrives with blurred vision and difficulty swallowing that began 1 day ago. Over hours, he develops worsening drooping eyelids, slurred speech, and progressive weakness down both arms and legs. He cannot clear secretions. Vitals: BP 128/76 mmHg, HR 96/min, RR 18/min, T 37.1°C, SpO2 99% on room air. Exam shows symmetric flaccid weakness with decreased gag and intact sensation. Pupils are mildly dilated and react sluggishly. Labs show normal CBC and electrolytes: Na 139 mEq/L, K 4.2 mEq/L, glucose 96 mg/dL. What physiologic step is impaired?",
+      "short_vignette": "Descending flaccid paralysis with blurred vision, dysphagia, and sluggish pupils suggests botulism; identify the impaired step at the neuromuscular junction.",
+      "stem": "What physiologic step is impaired at the neuromuscular junction in botulism?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Vesicle fusion prevents acetylcholine release",
+          "correct": true,
+          "why": "Botulinum neurotoxin cleaves proteins required for presynaptic vesicle fusion, blocking acetylcholine release and causing flaccid paralysis and autonomic symptoms.",
+          "would_make_right": "Add recent ingestion of improperly canned food or wound colonization history in the vignette."
+        },
+        {
+          "letter": "B",
+          "text": "Postsynaptic nicotinic receptors are destroyed by antibodies",
+          "correct": false,
+          "why": "That mechanism describes myasthenia gravis, which causes fluctuating weakness with fatigability and typically improves with rest, without toxin-like autonomic features.",
+          "would_make_right": "Change the story to intermittent symptoms that worsen with repetitive use and improve after rest."
+        },
+        {
+          "letter": "C",
+          "text": "Acetylcholinesterase is inhibited, increasing acetylcholine at synapses",
+          "correct": false,
+          "why": "This describes organophosphate toxicity, which causes cholinergic excess (miosis, bronchorrhea, diarrhea, bradycardia) rather than a descending flaccid paralysis from blocked release.",
+          "would_make_right": "Add pinpoint pupils, copious secretions, wheezing, and bradycardia with GI hypermotility."
+        },
+        {
+          "letter": "D",
+          "text": "Muscle sodium channels are blocked, preventing depolarization",
+          "correct": false,
+          "why": "Sodium channel blockade (e.g., tetrodotoxin) produces impaired nerve conduction and weakness but is not the classic toxin mechanism targeting acetylcholine release.",
+          "would_make_right": "Replace the history with exposure to puffer fish and add rapid onset of sensory symptoms consistent with nerve conduction block."
+        },
+        {
+          "letter": "E",
+          "text": "GABA release decreases, causing increased motor neuron activity",
+          "correct": false,
+          "why": "Reduced GABA signaling is associated with tetanus pathophysiology, which presents with painful muscle spasms and autonomic instability rather than flaccid paralysis.",
+          "would_make_right": "Change the presentation to painful muscle spasms with trismus and opisthotonos."
+        }
+      ],
+      "rule": "Descending symmetrical flaccid paralysis with autonomic symptoms points to blocked acetylcholine release from botulinum toxin.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurology: Disorders of the Neuromuscular Junction",
+        "CDC Botulism clinical overview"
+      ],
+      "id": "neuro-botulism-neurotoxin-mechanism-this-patient-has-f",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-05",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "heme",
+      "topic": "Vitamin B12 Deficiency",
+      "difficulty": 3,
+      "hook": "Neurologic symptoms suggest folate deficiency—what specific metabolic change proves B12 deficiency?",
+      "key_finding": "High methylmalonic acid",
+      "vignette": "A 62-year-old woman has 3 months of numbness in her feet and difficulty walking. Exam shows decreased vibration sense and an ataxic gait. She also reports fatigue. Vitals are T 37.0°C, HR 88/min, BP 118/72 mmHg, RR 14/min, SpO2 99% on room air. CBC shows hemoglobin 9.2 g/dL, MCV 122 fL, and leukopenia. Serum folate is normal. Tests for vitamin markers show elevated methylmalonic acid and homocysteine. What change would you expect at the enzymatic level?",
+      "short_vignette": "B12 deficiency causes neurologic deficits plus megaloblastic anemia; folate normal; methylmalonic acid elevated—what enzymatic reaction is blocked?",
+      "stem": "Which enzymatic reaction is most directly impaired in this patient’s vitamin B12 deficiency?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Conversion of methylmalonyl-CoA to succinyl-CoA",
+          "correct": true,
+          "why": "Vitamin B12 is a cofactor for methylmalonyl-CoA mutase. Impaired conversion causes increased methylmalonic acid.",
+          "would_make_right": "Keep elevated methylmalonic acid and homocysteine, but specify the patient has blocked methylmalonyl-CoA mutase activity."
+        },
+        {
+          "letter": "B",
+          "text": "Conversion of deoxyuridylate to thymidylate",
+          "correct": false,
+          "why": "That reaction requires folate via thymidylate synthase. Normal folate in the vignette argues against folate-related blockage.",
+          "would_make_right": "Change folate to low and make methylmalonic acid normal while maintaining megaloblastic anemia."
+        },
+        {
+          "letter": "C",
+          "text": "Conversion of succinyl-CoA to α-ketoglutarate in the TCA cycle",
+          "correct": false,
+          "why": "Succinyl-CoA to α-ketoglutarate uses succinyl-CoA synthetase and does not require vitamin B12.",
+          "would_make_right": "Replace methylmalonic acid testing with evidence of a TCA-cycle enzyme defect and remove elevated methylmalonic acid."
+        },
+        {
+          "letter": "D",
+          "text": "Methylation of homocysteine to methionine",
+          "correct": false,
+          "why": "Homocysteine methylation to methionine is impaired by B12 deficiency (via methionine synthase), but the single decisive marker for B12 is methylmalonic acid elevation. The question asks the most directly impaired enzymatic reaction.",
+          "would_make_right": "Make the key marker homocysteine only (elevated homocysteine) while methylmalonic acid is normal."
+        },
+        {
+          "letter": "E",
+          "text": "Conversion of serine to glycine via one-carbon transfer",
+          "correct": false,
+          "why": "Serine-to-glycine one-carbon metabolism relates to folate-dependent pathways rather than the B12-specific mutase reaction highlighted by methylmalonic acid.",
+          "would_make_right": "Set folate low and show megaloblastic anemia with normal methylmalonic acid."
+        }
+      ],
+      "rule": "In vitamin B12 deficiency, methylmalonic acid rises due to impaired methylmalonyl-CoA mutase.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Hematology/Anemias",
+        "UWorld / taught metabolic pathway: methylmalonic acid vs homocysteine"
+      ],
+      "id": "heme-vitamin-b12-deficiency-neurologic-symptom",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-05",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "heme",
+      "topic": "Thalassemia",
+      "difficulty": 2,
+      "hook": "Don't confuse thalassemia with iron deficiency—look for the hemoglobin fraction pattern.",
+      "key_finding": "Elevated HbA2 and/or HbF",
+      "vignette": "A 22-year-old woman of Mediterranean ancestry presents with lifelong microcytic anemia and mild fatigue. Vitals are normal. CBC shows hemoglobin 9.2 g/dL, MCV 62 fL, and RDW 14%. Peripheral smear shows many small hypochromic RBCs. Serum iron studies reveal ferritin 210 ng/mL and transferrin saturation 38%. Hemoglobin electrophoresis shows increased HbA2 at 6.0% with elevated HbF. Her symptoms are chronic and she has no history of blood loss.",
+      "short_vignette": "Young patient with lifelong microcytic anemia; normal iron stores; electrophoresis shows increased HbA2 and HbF.",
+      "stem": "Which electrophoresis result best supports beta-thalassemia in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increased HbA2 with elevated HbF",
+          "correct": true,
+          "why": "Beta-thalassemia characteristically shows increased HbA2 and may show increased HbF due to reduced beta-globin chain production.",
+          "would_make_right": "Keep the vignette’s normal ferritin and add that electrophoresis shows HbA2 6% and HbF elevated."
+        },
+        {
+          "letter": "B",
+          "text": "Decreased HbA with increased HbS",
+          "correct": false,
+          "why": "Increased HbS indicates sickle cell disease, which would have hemoglobin S rather than beta-thalassemia’s HbA2 elevation pattern.",
+          "would_make_right": "Change electrophoresis to show a high proportion of HbS (e.g., HbS predominance) and remove HbA2 elevation."
+        },
+        {
+          "letter": "C",
+          "text": "Normal HbA2 and normal HbF",
+          "correct": false,
+          "why": "Normal HbA2 and HbF argues against beta-thalassemia; the electrophoresis pattern is expected to be abnormal in thalassemia.",
+          "would_make_right": "Modify electrophoresis to show HbA2 within normal range and HbF not elevated."
+        },
+        {
+          "letter": "D",
+          "text": "Decreased HbA2 with increased HbC",
+          "correct": false,
+          "why": "HbC disease involves increased HbC; beta-thalassemia is linked to HbA2 elevation, not HbC formation.",
+          "would_make_right": "Replace the electrophoresis findings with HbC elevation and explicitly state HbA2 is not elevated."
+        },
+        {
+          "letter": "E",
+          "text": "Normal iron studies with microcytosis but no abnormal hemoglobin fractions",
+          "correct": false,
+          "why": "Thalassemia requires abnormal hemoglobin fraction production; the vignette already provides that electrophoresis shows abnormal fractions.",
+          "would_make_right": "Change electrophoresis to be completely normal despite microcytosis and normal iron stores."
+        }
+      ],
+      "rule": "In thalassemia, think abnormal hemoglobin fractions (especially increased HbA2 for beta-thalassemia), not low iron stores.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Hematologic Disorders",
+        "Hemoglobin electrophoresis patterns (beta-thalassemia: ↑HbA2, ±↑HbF)"
+      ],
+      "id": "heme-thalassemia-don-t-confuse-thal",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-05",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

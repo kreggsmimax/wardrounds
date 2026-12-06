@@ -6726,6 +6726,301 @@
         "date": "2026-12-05",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Metformin Pharmacology in Type 2 Diabetes",
+      "difficulty": 3,
+      "hook": "Someone suggests metformin lowers glucose by increasing insulin secretion—what’s the key mechanism?",
+      "key_finding": "Elevated HbA1c despite obesity",
+      "vignette": "A 52-year-old man with obesity and worsening fatigue is diagnosed with type 2 diabetes. Vitals are normal. Labs show fasting plasma glucose 168 mg/dL and HbA1c 8.6%. He has no history of pancreatitis and has not used glucocorticoids. Renal function shows creatinine 0.9 mg/dL and eGFR 92 mL/min/1.73m². His physician considers starting pharmacotherapy and asks which mechanism is primarily responsible for metformin’s glucose-lowering effect.",
+      "short_vignette": "52-year-old obese man with HbA1c 8.6%, normal renal function. Which mechanism explains metformin’s glucose lowering?",
+      "stem": "Which mechanism best explains metformin’s primary glucose-lowering effect in type 2 diabetes?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Decreased hepatic gluconeogenesis via AMPK activation",
+          "correct": true,
+          "why": "Metformin primarily lowers blood glucose by reducing hepatic gluconeogenesis, largely through AMPK activation. This improves fasting plasma glucose without directly increasing insulin secretion.",
+          "would_make_right": "Keep the same patient and labs, but remove any mention of needing insulin secretion; the correct mechanism remains hepatic gluconeogenesis reduction."
+        },
+        {
+          "letter": "B",
+          "text": "Increased pancreatic insulin secretion by closing KATP channels",
+          "correct": false,
+          "why": "Closing KATP channels is the mechanism of sulfonylureas and meglitinides. Those drugs increase insulin release and can cause hypoglycemia by stimulating the pancreas.",
+          "would_make_right": "Change the drug discussed from metformin to a sulfonylurea (eg, glyburide) while keeping the rest of the stem identical."
+        },
+        {
+          "letter": "C",
+          "text": "Increased intestinal glucose absorption by inhibiting disaccharidases",
+          "correct": false,
+          "why": "Disaccharidase inhibition is characteristic of acarbose. Metformin does not act in the gut to block carbohydrate breakdown/absorption.",
+          "would_make_right": "Specify the medication is acarbose and include postprandial symptoms/food-related spikes; then intestinal carbohydrate malabsorption becomes relevant."
+        },
+        {
+          "letter": "D",
+          "text": "Reduced renal glucose reabsorption by blocking SGLT2 in proximal tubules",
+          "correct": false,
+          "why": "Blocking SGLT2 causes glucosuria and lowers glucose through renal mechanisms. That is the primary action of SGLT2 inhibitors, not metformin.",
+          "would_make_right": "Replace metformin with an SGLT2 inhibitor in the vignette and ask about glucosuria mechanism; the correct answer would shift to SGLT2 blockade."
+        },
+        {
+          "letter": "E",
+          "text": "Decreased hepatic glucose output by increasing insulin receptor signaling",
+          "correct": false,
+          "why": "Directly increasing insulin receptor signaling is not metformin’s primary mechanism. While insulin sensitivity can improve, the key described mechanism for metformin is AMPK-mediated suppression of gluconeogenesis.",
+          "would_make_right": "Change the question to thiazolidinediones (eg, pioglitazone) and add peripheral insulin resistance findings; then increased transcription via PPAR-γ would fit."
+        }
+      ],
+      "rule": "For type 2 diabetes, match the drug to its primary glucose-lowering mechanism rather than effects on insulin levels alone.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrinology: Diabetes Mellitus",
+        "ADA Standards of Care (pharmacologic therapy overview)"
+      ],
+      "id": "endocrine-metformin-pharmacology-in-type-2-diabete-someone-suggests-m",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-06",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "id",
+      "topic": "Lyme Disease Neuroborreliosis",
+      "difficulty": 3,
+      "hook": "This patient’s meningitis is from Lyme, not viral or bacterial encephalitis.",
+      "key_finding": "CSF pleocytosis with intrathecal IgG",
+      "vignette": "A 34-year-old man presents 6 weeks after a tick bite with new headache and neck stiffness. He reports facial droop on one side and intermittent shooting pain in his arms. Vitals: T 38.1°C, HR 92/min, BP 124/78 mmHg, RR 16/min. Exam shows mild meningismus and decreased facial symmetry. Lumbar puncture shows CSF: WBC 220 cells/µL (80% lymphocytes), glucose 52 mg/dL (serum glucose 95 mg/dL), protein 120 mg/dL. Lyme ELISA is positive, and intrathecal B-cell activity is demonstrated with increased CSF:serum IgG index.",
+      "short_vignette": "Tick exposure, facial palsy, lymphocytic meningitis, and elevated CSF:serum IgG index indicate Lyme neuroborreliosis.",
+      "stem": "Which CSF test result best confirms neuroborreliosis due to Lyme disease?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Elevated CSF:serum IgG index with intrathecal IgG synthesis",
+          "correct": true,
+          "why": "Neuroborreliosis is confirmed by evidence of intrathecal antibody production against Borrelia burgdorferi, reflected by a high CSF:serum IgG index.",
+          "would_make_right": "Keep the same vignette labs and tick history, but specify intrathecal IgG synthesis (high CSF:serum IgG index) as the key result."
+        },
+        {
+          "letter": "B",
+          "text": "Normal CSF WBC count with low CSF protein",
+          "correct": false,
+          "why": "Neuroborreliosis typically causes CSF pleocytosis and elevated protein due to inflammation and immune response.",
+          "would_make_right": "Change the CSF to WBC ~0–5 cells/µL and protein near-normal; then Lyme neuroborreliosis would be less likely."
+        },
+        {
+          "letter": "C",
+          "text": "Neutrophil-predominant CSF pleocytosis with very low glucose",
+          "correct": false,
+          "why": "This pattern suggests bacterial meningitis, where glucose is often markedly decreased and neutrophils predominate.",
+          "would_make_right": "Recast CSF to neutrophils (e.g., >80%) and low glucose (e.g., markedly less than serum); the diagnosis would shift away from Lyme."
+        },
+        {
+          "letter": "D",
+          "text": "Positive CSF cryptococcal antigen with India ink positivity",
+          "correct": false,
+          "why": "Cryptococcal meningitis is confirmed by fungal antigen/visualization, not intrathecal Borrelia antibody response.",
+          "would_make_right": "Replace Lyme ELISA positivity with cryptococcal antigen positivity and adjust CSF for yeast on India ink."
+        },
+        {
+          "letter": "E",
+          "text": "Serum-only antibody positivity with no CSF immune response",
+          "correct": false,
+          "why": "Isolated serum seropositivity can occur after past infection; neuroborreliosis requires intrathecal antibody production.",
+          "would_make_right": "Keep tick history but make the CSF:serum IgG index normal/low and explicitly state no intrathecal IgG synthesis."
+        }
+      ],
+      "rule": "Lyme neuroborreliosis is supported by CSF pleocytosis plus intrathecal production of Borrelia-specific IgG.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Immunology/Infectious Disease (Lyme disease; Neuroborreliosis)",
+        "IDSA Guidelines for Lyme Disease (diagnosis of neuroborreliosis)"
+      ],
+      "id": "id-lyme-disease-neuroborreliosis-this-patient-s-men",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-06",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Tetanus",
+      "difficulty": 3,
+      "hook": "The trap is confusing tetanus’s muscle rigidity with a flaccid neuropathy.",
+      "key_finding": "Painful, sustained muscle contractions",
+      "vignette": "A 34-year-old man is brought to the emergency department after stepping on a rusty nail 7 days ago. He reports worsening jaw tightness and difficulty swallowing. Over the next day he developed painful neck and back stiffness. On exam, he is afebrile with HR 102/min, BP 138/84 mmHg, RR 18/min, and SpO2 99% on room air. He has frequent painful spasms triggered by noise and touch. Neurologic exam shows no sensory loss and normal reflexes between spasms. No rash is present. What diagnosis best explains his presentation?",
+      "short_vignette": "After a puncture wound, he develops jaw stiffness and painful spasms triggered by touch/noise—afebrile, normal sensation between spasms.",
+      "stem": "Which mechanism best explains his painful, stimulus-triggered muscle spasms after the puncture wound?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tetanus toxin blocks presynaptic release of inhibitory neurotransmitters",
+          "correct": true,
+          "why": "Tetanus toxin cleaves synaptobrevin, preventing release of GABA and glycine from inhibitory interneurons. The result is unchecked motor neuron activity causing sustained rigidity and stimulus-triggered spasms.",
+          "would_make_right": "Add a finding that spasms are relieved between attacks but rigidity persists, and include recent puncture wound history (already present)."
+        },
+        {
+          "letter": "B",
+          "text": "Botulism toxin causes acetylcholine release from motor nerve terminals to increase",
+          "correct": false,
+          "why": "Botulism causes flaccid paralysis due to inhibition of acetylcholine release, not increased release. Tetanus produces hypertonia and spasms rather than weakness.",
+          "would_make_right": "Change the presentation to progressive symmetric descending weakness with absent gag reflex and no painful spasms (and remove rigidity)."
+        },
+        {
+          "letter": "C",
+          "text": "Guillain-Barré syndrome leads to demyelination of peripheral nerves and loss of reflexes",
+          "correct": false,
+          "why": "Guillain-Barré typically causes ascending weakness with areflexia and sensory symptoms. It is not characterized by localized jaw stiffness or painful spasms triggered by stimuli.",
+          "would_make_right": "Replace jaw stiffness with progressive limb weakness and document areflexia with sensory changes; remove the puncture-wound timing."
+        },
+        {
+          "letter": "D",
+          "text": "Myasthenia gravis causes decreased postsynaptic nicotinic receptors at the neuromuscular junction",
+          "correct": false,
+          "why": "Myasthenia gravis causes fatigable weakness, typically with normal strength between episodes, and does not cause painful rigidity or tonic spasms triggered by sound or touch.",
+          "would_make_right": "Add worsening ptosis and diplopia with exertion that improves with rest; remove painful spasms and rigidity."
+        },
+        {
+          "letter": "E",
+          "text": "Strychnine poisoning blocks inhibitory glycine receptors in the spinal cord",
+          "correct": false,
+          "why": "Strychnine causes intermittent muscle spasms with heightened reflexes, but there is no history of puncture wound incubation for tetanus or progressive jaw stiffness. The stem emphasizes toxin-mediated tetanus after wound exposure.",
+          "would_make_right": "Add history of ingestion of rodenticide/strychnine and remove puncture wound timing; present without incubation after injury."
+        }
+      ],
+      "rule": "Stimulus-triggered painful spasms after a wound point to tetanus from impaired inhibitory neurotransmitter release.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurotransmission and Toxins (Tetanus, Botulism)",
+        "CDC Tetanus clinical overview"
+      ],
+      "id": "neuro-tetanus-the-trap-is-confus",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-06",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "heme",
+      "topic": "G6PD Deficiency",
+      "difficulty": 2,
+      "hook": "He says, “It’s the infection that causes the hemolysis,” but what actually triggers it?",
+      "key_finding": "Heinz bodies and bite cells",
+      "vignette": "A 6-year-old boy of Mediterranean ancestry develops sudden dark urine after taking an unfamiliar medication for fever. He has pallor and mild jaundice. Vitals are T 38.1 C, HR 120/min, BP 102/64 mmHg, RR 20/min, SpO2 99% on room air. Labs show hemoglobin 8.2 g/dL, reticulocyte count 6%, total bilirubin 3.4 mg/dL, and LDH 780 U/L. Peripheral smear demonstrates bite cells. Urinalysis shows heme-positive urine without red blood cells. What is the mechanism responsible for his hemolysis?",
+      "short_vignette": "Boy with G6PD deficiency got a trigger medication; sudden hemolysis with bite cells, ↑LDH, dark urine. Which mechanism explains it?",
+      "stem": "What mechanism explains his hemolysis after the trigger medication?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Decreased NADPH leads to impaired glutathione recycling and oxidant damage to RBCs",
+          "correct": true,
+          "why": "G6PD deficiency lowers NADPH production from the pentose phosphate pathway. Without NADPH, glutathione cannot be regenerated, so oxidative stress damages hemoglobin and the RBC membrane, causing hemolysis with Heinz bodies.",
+          "would_make_right": "Change the vignette so the trigger medication is explicitly an oxidative drug (e.g., sulfonamide) and confirm peripheral smear shows Heinz bodies with bite cells."
+        },
+        {
+          "letter": "B",
+          "text": "Defective spectrin leads to loss of RBC membrane elasticity and chronic hemolysis",
+          "correct": false,
+          "why": "Hereditary spherocytosis/spectrin defects cause chronic hemolysis and spherocytes, not episodic hemolysis after oxidative triggers. The vignette’s bite cells and oxidant-associated timing point elsewhere.",
+          "would_make_right": "Replace the sudden dark urine after a trigger drug with long-standing anemia and exam findings consistent with chronic splenomegaly; smear would show spherocytes without a trigger pattern."
+        },
+        {
+          "letter": "C",
+          "text": "Autoantibodies opsonize RBCs for splenic destruction during infection",
+          "correct": false,
+          "why": "Warm autoimmune hemolytic anemia is antibody-mediated and often requires a positive direct Coombs test. The vignette emphasizes a specific oxidative trigger and bite cells, not antibody-mediated clearance.",
+          "would_make_right": "Add a positive direct Coombs test and describe anemia occurring without exposure to oxidative drugs, with spherocytes rather than bite cells."
+        },
+        {
+          "letter": "D",
+          "text": "Hemoglobin polymerizes under low oxygen, producing sickling and vaso-occlusion",
+          "correct": false,
+          "why": "Sickle cell disease causes hemolysis with vaso-occlusive pain crises and typically shows sickled cells and target cells, not Heinz bodies/bite cells after an oxidative medication exposure.",
+          "would_make_right": "Add recurrent severe pain crises and peripheral smear showing sickled erythrocytes; remove the medication trigger context."
+        },
+        {
+          "letter": "E",
+          "text": "Defective beta-globin synthesis reduces HbA formation and causes microcytosis",
+          "correct": false,
+          "why": "Thalassemias cause ineffective erythropoiesis and microcytosis chronically, not episodic hemolysis with oxidative Heinz-body/bite-cell morphology after a trigger.",
+          "would_make_right": "Include long-standing microcytic anemia with low MCV and a hemoglobin electrophoresis pattern consistent with thalassemia, without sudden dark urine after drug exposure."
+        }
+      ],
+      "rule": "In G6PD deficiency, oxidative stress depletes NADPH, preventing glutathione regeneration and triggering Heinz-body hemolysis.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - RBC Disorders (G6PD deficiency)",
+        "CDC/Mechanism notes: pentose phosphate pathway, NADPH, glutathione"
+      ],
+      "id": "heme-g6pd-deficiency-he-says-it-s-the-i",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-06",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "heme",
+      "topic": "Disseminated Intravascular Coagulation",
+      "difficulty": 3,
+      "hook": "This bleeding is not from factor deficiency alone, but from widespread consumption of coagulation factors—so what test best supports DIC?",
+      "key_finding": "Low fibrinogen and elevated D-dimer",
+      "vignette": "A 62-year-old man is brought to the ED after abdominal surgery complicated by persistent hypotension. Vitals: T 38.6°C, HR 118/min, BP 86/54 mmHg, RR 24/min, SpO2 95% on room air. He has diffuse oozing from IV sites. Labs: platelets 42,000/µL, PT 28 sec (normal 11–14), aPTT 62 sec (normal 25–35), fibrinogen 78 mg/dL (normal 200–400), D-dimer 9.5 µg/mL (normal <0.5). Peripheral smear shows no schistocytes. He is admitted with concern for sepsis-driven DIC. Which lab abnormality most directly reflects fibrin formation followed by breakdown?",
+      "short_vignette": "Septic shock with oozing: platelets low, PT/aPTT prolonged, fibrinogen low, and D-dimer high—what best indicates fibrin breakdown?",
+      "stem": "Which lab result best reflects fibrin formation and subsequent degradation in disseminated intravascular coagulation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Markedly elevated D-dimer",
+          "correct": true,
+          "why": "In DIC, widespread thrombin generation causes fibrin clots that are later degraded. D-dimer specifically reflects cross-linked fibrin breakdown products.",
+          "would_make_right": "Change nothing; the vignette already shows D-dimer 9.5 µg/mL with low fibrinogen and prolonged PT/aPTT."
+        },
+        {
+          "letter": "B",
+          "text": "Decreased D-dimer",
+          "correct": false,
+          "why": "DIC requires active fibrin formation and degradation. A decreased D-dimer would contradict ongoing fibrinolysis of cross-linked fibrin products.",
+          "would_make_right": "Replace D-dimer 9.5 µg/mL with 0.2 µg/mL and keep other coagulation results consistent—this would no longer fit DIC."
+        },
+        {
+          "letter": "C",
+          "text": "Normal fibrinogen with prolonged PT and aPTT",
+          "correct": false,
+          "why": "Consumptive coagulopathy in DIC typically lowers fibrinogen due to factor consumption. Normal fibrinogen would argue against DIC as the primary driver.",
+          "would_make_right": "Change fibrinogen from 78 mg/dL to 260 mg/dL while keeping other values—then another diagnosis would be needed."
+        },
+        {
+          "letter": "D",
+          "text": "Elevated platelets with oozing and prolonged PT/aPTT",
+          "correct": false,
+          "why": "In DIC, platelets are consumed, leading to thrombocytopenia. Elevated platelets would not match the consumptive process.",
+          "would_make_right": "Change platelets from 42,000/µL to 280,000/µL while maintaining other labs—DIC would be unlikely."
+        },
+        {
+          "letter": "E",
+          "text": "Presence of schistocytes with normal fibrinogen",
+          "correct": false,
+          "why": "Schistocytes suggest mechanical hemolysis typical of thrombotic microangiopathies (eg, TTP), not consumptive fibrin degradation. Normal fibrinogen also contradicts DIC.",
+          "would_make_right": "Add schistocytes and normalize fibrinogen while keeping PT/aPTT prolonged—this pattern would shift away from DIC."
+        }
+      ],
+      "rule": "In DIC, thrombin creates widespread fibrin and factor consumption follows; D-dimer rises from degraded cross-linked fibrin.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Coagulation Disorders",
+        "UpToDate/General clinical guidance on DIC labs (PT/aPTT prolonged, fibrinogen low, D-dimer high)"
+      ],
+      "id": "heme-disseminated-intravascular-coagulation-this-bleeding-is-n",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-06",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

@@ -7021,6 +7021,183 @@
         "date": "2026-12-06",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Graves Disease Pathophysiology",
+      "difficulty": 2,
+      "hook": "Don’t confuse thyroid storm–like hyperthyroidism with thyroiditis causing low TSH receptor stimulation.",
+      "key_finding": "TSH receptor–stimulating antibodies",
+      "vignette": "A 28-year-old woman presents with 3 months of progressive heat intolerance, palpitations, and unintentional weight loss. She reports new tremor and frequent loose stools. Exam shows a fine hand tremor, diffuse goiter, and mild exophthalmos. Vital signs: HR 118/min, BP 126/72 mm Hg, RR 16/min, T 37.0 C. Labs: TSH 0.01 uIU/mL (low), free T4 3.2 ng/dL (high), and total T3 290 ng/dL (high). Thyroid uptake scan shows diffuse increased uptake. Serum testing later reveals thyroid-stimulating immunoglobulins.",
+      "short_vignette": "Young woman: low TSH, high T4/T3, diffuse goiter, exophthalmos, diffuse high uptake; immunoglobulins stimulate TSH receptor.",
+      "stem": "Which mechanism best explains her thyroid hormone excess?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "IgG autoantibodies activate the TSH receptor",
+          "correct": true,
+          "why": "Graves disease is driven by thyroid-stimulating immunoglobulins (TSI) that chronically activate the TSH receptor, increasing thyroid hormone synthesis and release.",
+          "would_make_right": "Keep the same vignette but specify “serum positive for thyroid-stimulating immunoglobulins.”"
+        },
+        {
+          "letter": "B",
+          "text": "Immune destruction causes release of preformed hormone",
+          "correct": false,
+          "why": "Thyroiditis releases stored hormone, often with a low or absent radioactive iodine uptake pattern, rather than diffuse increased uptake from ongoing synthesis.",
+          "would_make_right": "Change the uptake scan to “low uptake” after a preceding viral illness, and add neck pain."
+        },
+        {
+          "letter": "C",
+          "text": "Maternal hCG stimulates thyroid hormone synthesis",
+          "correct": false,
+          "why": "hCG-related hyperthyroidism occurs in pregnancy and is transient; the vignette lacks pregnancy and Graves-specific autoimmune findings.",
+          "would_make_right": "Add “she is 10 weeks pregnant” and remove exophthalmos and TSI testing."
+        },
+        {
+          "letter": "D",
+          "text": "TSH receptor blockade reduces hormone synthesis",
+          "correct": false,
+          "why": "Blockade would lower thyroid hormone levels, causing high TSH rather than low TSH with high T4/T3.",
+          "would_make_right": "Change TSH to high and free T4/free T3 to low, with a thyroiditis-like or autoimmune hypothyroid pattern."
+        },
+        {
+          "letter": "E",
+          "text": "Thyroid hormones are produced but not transported in blood",
+          "correct": false,
+          "why": "A transport problem would typically affect measured free hormone levels differently and does not explain diffuse goiter with autoimmune stimulation and increased uptake.",
+          "would_make_right": "Add a specific binding-protein disorder (eg, absent TBG) while removing diffuse increased uptake and Graves eye findings."
+        }
+      ],
+      "rule": "In Graves disease, TSH receptor–stimulating IgG chronically activates the thyroid, causing low TSH, high T4/T3, diffuse goiter, and high uptake.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine Disorders: Hyperthyroidism",
+        "ATA Guidelines for the Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis"
+      ],
+      "id": "endocrine-graves-disease-pathophysiology-don-t-confuse-thyr",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-06",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "id",
+      "topic": "HIV and Pneumocystis Pneumonia",
+      "difficulty": 3,
+      "hook": "Don’t miss that HIV CD4 count predicts opportunistic infections.",
+      "key_finding": "Diffuse bilateral ground-glass opacities",
+      "vignette": "A 34-year-old man with untreated HIV presents with 2 weeks of progressive dyspnea and nonproductive cough. He has low-grade fevers and has lost weight. Vitals: T 38.2 C, HR 112/min, RR 28/min, SpO2 88% on room air. Labs show CD4 count of 48 cells/mm3. Chest radiograph is nonfocal. CT scan demonstrates diffuse bilateral ground-glass opacities. Which pathogen is most likely responsible for his condition?",
+      "short_vignette": "Untreated HIV, CD4 48, subacute dyspnea, nonproductive cough, SpO2 88%; CT: diffuse ground-glass opacities.",
+      "stem": "Which organism most likely causes his opportunistic pneumonia given his CD4 count and CT findings?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pneumocystis jirovecii",
+          "correct": true,
+          "why": "P. jirovecii causes subacute cough and dyspnea in advanced HIV (low CD4). CT classically shows diffuse bilateral ground-glass opacities.",
+          "would_make_right": "Add an induced sputum or BAL result showing cysts on silver stain to directly confirm P. jirovecii."
+        },
+        {
+          "letter": "B",
+          "text": "Mycobacterium tuberculosis",
+          "correct": false,
+          "why": "TB more often presents with chronic symptoms, possible cavitary lesions, and may show upper-lobe predominance. The vignette emphasizes nonfocal radiograph and ground-glass opacities in severe CD4 depletion.",
+          "would_make_right": "Change CT to show apical cavitation with tree-in-bud nodules and add night sweats and hemoptysis."
+        },
+        {
+          "letter": "C",
+          "text": "Histoplasma capsulatum",
+          "correct": false,
+          "why": "Disseminated histoplasmosis can occur in HIV, but the typical presentation includes systemic findings such as hepatosplenomegaly and cytopenias; CT patterns are not the classic ground-glass pattern described here.",
+          "would_make_right": "Add hepatosplenomegaly and urine antigen positivity consistent with disseminated histoplasmosis."
+        },
+        {
+          "letter": "D",
+          "text": "Cytomegalovirus",
+          "correct": false,
+          "why": "CMV pneumonia is more characteristic of severe immunosuppression and often presents with different imaging findings; the classic HIV opportunistic pneumonia with diffuse ground-glass opacities is P. jirovecii.",
+          "would_make_right": "Change the vignette to include end-organ CMV disease with biopsy-proven CMV inclusions from lung tissue."
+        },
+        {
+          "letter": "E",
+          "text": "Streptococcus pneumoniae",
+          "correct": false,
+          "why": "S. pneumoniae causes typical community-acquired bacterial pneumonia, usually with focal consolidation and productive cough, not the diffuse ground-glass opacities typical of P. jirovecii.",
+          "would_make_right": "Replace the CT description with focal lobar consolidation and add a productive cough with neutrophilic leukocytosis."
+        }
+      ],
+      "rule": "In advanced HIV with low CD4, match opportunistic infections to their classic imaging and symptom tempo.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Immunology/Infectious Diseases",
+        "CDC HIV opportunistic infections guidance"
+      ],
+      "id": "id-hiv-and-pneumocystis-pneumonia-don-t-miss-that-hi",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-06",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "id",
+      "topic": "Syphilis",
+      "difficulty": 3,
+      "hook": "This patient’s rash appears “benign,” so many confuse it with HSV instead of syphilis.",
+      "key_finding": "RPR reactive; confirm with FTA-ABS",
+      "vignette": "A 28-year-old man presents with a nonpruritic rash on his palms and soles for 2 weeks. He also reports painless genital ulcers that healed spontaneously 3 weeks ago. He denies fever or dysuria. Vitals are T 37.0°C, HR 78/min, BP 118/72 mmHg, RR 14/min, SpO2 99% on room air. Skin examination shows diffuse maculopapular lesions on the palms and soles. Screening tests show an RPR titer of 1:32. HIV testing is negative. What is the best test to confirm the diagnosis?",
+      "short_vignette": "Palms/soles rash after painless ulcers; RPR 1:32. Best confirmatory test?",
+      "stem": "Which test best confirms syphilis after a reactive nontreponemal screen?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Fluorescent treponemal antibody absorption (FTA-ABS)",
+          "correct": true,
+          "why": "A reactive nontreponemal test (RPR) should be confirmed with a treponemal-specific test such as FTA-ABS. This confirms syphilis by detecting treponemal antibodies.",
+          "would_make_right": "Replace “best test to confirm” with “confirm after RPR is reactive,” and keep RPR 1:32 with palms/soles rash."
+        },
+        {
+          "letter": "B",
+          "text": "HSV PCR from the healed genital ulcer",
+          "correct": false,
+          "why": "HSV PCR tests for viral DNA and is used for active lesions. The vignette emphasizes painless ulcers that healed and a secondary syphilis rash pattern, not vesicular HSV lesions.",
+          "would_make_right": "Change the ulcer to painful vesicles with ongoing lesions, and add that PCR is from a fresh lesion."
+        },
+        {
+          "letter": "C",
+          "text": "Throat culture for Corynebacterium diphtheriae",
+          "correct": false,
+          "why": "Diphtheria can cause pseudomembranes and systemic illness, not palmar/plantar syphilis-type maculopapular rash with prior painless ulcers. The route and organism are mismatched.",
+          "would_make_right": "Replace rash description with a gray pharyngeal pseudomembrane and add relevant exposure/sore throat symptoms."
+        },
+        {
+          "letter": "D",
+          "text": "Serum Brucella agglutination test",
+          "correct": false,
+          "why": "Brucellosis causes undulant fever and systemic symptoms; it does not classically present with secondary syphilis findings or require confirmation of a reactive RPR.",
+          "would_make_right": "Add occupational exposure to unpasteurized dairy and systemic febrile illness; remove palmar/plantar lesion description."
+        },
+        {
+          "letter": "E",
+          "text": "Tuberculin skin test",
+          "correct": false,
+          "why": "TB testing does not confirm syphilis and reflects cell-mediated immunity. The vignette’s clinical pattern and reactive RPR point to syphilis serologic confirmation, not TB exposure.",
+          "would_make_right": "Introduce a history of TB exposure, add respiratory symptoms, and omit RPR and palmar/plantar rash findings."
+        }
+      ],
+      "rule": "Reactive nontreponemal tests for syphilis must be confirmed with a treponemal-specific assay.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Infectious Diseases (Syphilis Diagnosis)",
+        "CDC STI Treatment Guidelines (Syphilis serologic testing algorithm)"
+      ],
+      "id": "id-syphilis-this-patient-s-ras",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-06",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

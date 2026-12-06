@@ -7198,6 +7198,301 @@
         "date": "2026-12-06",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "id",
+      "topic": "Malaria: Hemolysis and Thick Smear",
+      "difficulty": 2,
+      "hook": "Think malaria is diagnosed only with a routine blood smear, but which test best detects it?",
+      "key_finding": "Thick smear shows malarial parasites",
+      "vignette": "A 29-year-old man returns from Nigeria after 2 months of travel. He develops fevers with chills every 2 days for 6 days and reports sweating between episodes. On exam, temperature is 39.2°C (102.6°F), pulse 112/min, and blood pressure 108/64 mmHg. He is mildly jaundiced. Labs show hemoglobin 10.2 g/dL, total bilirubin 3.1 mg/dL, and platelets 98,000/µL. A peripheral blood smear is prepared. Which preparation is most sensitive for detecting malaria parasites?",
+      "short_vignette": "Travel to Nigeria with cyclical fevers and hemolysis. Peripheral smear prepared—what best detects malaria?",
+      "stem": "Which blood smear method is most sensitive to detect malaria parasites?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Thick blood smear",
+          "correct": true,
+          "why": "Thick smears concentrate parasitized RBCs by using more blood volume, making them the most sensitive for detection. After detection, a thin smear is used for species identification.",
+          "would_make_right": "Specify that a thick smear and a thin smear are both prepared from the same blood sample, and ask which one is most sensitive for detecting parasites."
+        },
+        {
+          "letter": "B",
+          "text": "Thin blood smear only",
+          "correct": false,
+          "why": "Thin smears are better for species identification and estimating parasitemia, but they are less sensitive than thick smears for initial detection. Using thin only can miss low-level parasitemia.",
+          "would_make_right": "Change the question to: 'best for identifying Plasmodium species or estimating percent parasitemia.'"
+        },
+        {
+          "letter": "C",
+          "text": "Cerebrospinal fluid analysis",
+          "correct": false,
+          "why": "Malaria is diagnosed from blood because circulating parasites infect RBCs. CSF analysis would be appropriate only for alternative neurologic etiologies or specific complications, not for routine diagnosis.",
+          "would_make_right": "Add severe neurologic symptoms and ask which specimen should be used to evaluate suspected cerebral malaria after diagnosis, not to detect parasites."
+        },
+        {
+          "letter": "D",
+          "text": "Urinalysis for heme pigments",
+          "correct": false,
+          "why": "Hemoglobinuria/myoglobinuria can occur with hemolysis, but urinalysis does not directly identify malaria parasites. It cannot confirm the diagnosis.",
+          "would_make_right": "Include a question specifically about detecting hemolysis (e.g., 'best test to document hemoglobinuria') rather than detecting parasites."
+        },
+        {
+          "letter": "E",
+          "text": "Throat culture",
+          "correct": false,
+          "why": "Throat culture is irrelevant to malaria because malaria is caused by Plasmodium infection of RBCs, not a bacterial pharyngeal pathogen.",
+          "would_make_right": "Change the vignette to symptoms of bacterial pharyngitis without travel/hemolysis, and ask about best diagnostic test for that condition."
+        }
+      ],
+      "rule": "For suspected malaria, start with a thick smear for sensitivity, then use a thin smear for species identification.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Malaria",
+        "CDC Malaria Diagnosis Guidelines"
+      ],
+      "id": "id-malaria-hemolysis-and-thick-smear-think-malaria-is-d",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-06",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Botulism Neuromuscular Junction Blockade",
+      "difficulty": 3,
+      "hook": "Someone says botulism looks like a stroke—so which toxin mechanism explains its weakness?",
+      "key_finding": "Descending, symmetric flaccid paralysis",
+      "vignette": "A 42-year-old man develops blurred vision and double vision 24 hours after eating home-canned green beans. He then has dry mouth and difficulty swallowing, followed by progressive weakness starting in the shoulders and moving downward. Vitals are: T 37.2°C, HR 96/min, BP 128/74 mmHg, RR 18/min, and SpO2 99% on room air. Neuro exam shows symmetric decreased tone and weakness with preserved sensation. Pupils are 3 mm bilaterally and reactive. Labs show normal glucose and normal electrolytes; no fever. Over the next 12 hours, he cannot lift his arms and has worsening neck weakness.",
+      "short_vignette": "After home-canned food: blurred vision, dysphagia, symmetric descending flaccid weakness with preserved sensation.",
+      "stem": "Which toxin mechanism best explains his progressive muscle weakness?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Clostridial toxin cleaves SNARE proteins, blocking acetylcholine release",
+          "correct": true,
+          "why": "Botulism is due to botulinum toxin preventing presynaptic vesicle fusion via SNARE cleavage, causing flaccid paralysis with cranial nerve involvement. The symmetric, descending weakness with preserved sensation is classic.",
+          "would_make_right": "Change the stem to explicitly mention botulinum toxin exposure from a sealed, improperly canned food source."
+        },
+        {
+          "letter": "B",
+          "text": "Antibodies cross-link ACh receptors, causing muscle weakness that fluctuates",
+          "correct": false,
+          "why": "Myasthenia gravis involves postsynaptic receptor dysfunction and typically causes fluctuating weakness, often worsening with exertion and improving with rest. It does not produce a descending pattern after food ingestion.",
+          "would_make_right": "Add daily worsening with use and improvement after rest, and include no cranial nerve spread after a single food exposure."
+        },
+        {
+          "letter": "C",
+          "text": "Toxin increases ACh release, leading to autonomic hyperactivity and cramps",
+          "correct": false,
+          "why": "Increasing acetylcholine release is more consistent with organophosphate poisoning, which causes muscarinic and nicotinic overstimulation (eg, bronchorrhea, miosis, fasciculations). Botulism causes decreased ACh release and flaccid paralysis.",
+          "would_make_right": "Include profound miosis, bronchorrhea, and prominent fasciculations with vomiting/diarrhea shortly after exposure to an insecticide."
+        },
+        {
+          "letter": "D",
+          "text": "Neuronal injury causes upper motor neuron signs with hyperreflexia",
+          "correct": false,
+          "why": "Upper motor neuron injury produces spasticity, hyperreflexia, and an abnormal Babinski sign. Botulism causes peripheral, flaccid weakness with decreased tone.",
+          "would_make_right": "Add increased tone, hyperreflexia, and a Babinski sign, with a focal onset consistent with a central lesion."
+        },
+        {
+          "letter": "E",
+          "text": "Demyelination disrupts saltatory conduction, causing sensory loss and paresthesias",
+          "correct": false,
+          "why": "Demyelinating neuropathies typically cause sensory symptoms and deficits, often with abnormal sensation or gait impairment. Botulism primarily causes descending motor weakness with preserved sensation.",
+          "would_make_right": "Introduce prominent paresthesias and objective sensory deficits on exam to suggest a demyelinating process."
+        }
+      ],
+      "rule": "Botulinum toxin causes flaccid paralysis by preventing acetylcholine release at the neuromuscular junction via SNARE cleavage.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neuromuscular Blockers and Toxins (Botulism)",
+        "CDC Botulism Overview"
+      ],
+      "id": "neuro-botulism-neuromuscular-junction-blockade-someone-says-botul",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-06",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "heme",
+      "topic": "Folate Deficiency Megaloblastic Anemia",
+      "difficulty": 3,
+      "hook": "This anemia looks megaloblastic—don’t confuse it with folate deficiency’s specific path to DNA synthesis.",
+      "key_finding": "Low serum folate with macro-ovalocytes",
+      "vignette": "A 42-year-old woman presents with fatigue and burning tongue for 2 weeks. She has a history of long-standing alcoholism and poor diet. Exam shows mild glossitis and pallor. Vitals: T 37.0°C (98.6°F), HR 96/min, BP 112/70 mmHg. CBC: Hb 8.9 g/dL, MCV 116 fL, WBC 2.7 x10^3/µL, platelets 140 x10^3/µL. Peripheral smear shows macro-ovalocytes and hypersegmented neutrophils. Serum labs: folate 2.0 ng/mL (low), vitamin B12 380 pg/mL (normal), LDH 620 U/L (elevated). What is the most direct biochemical defect?",
+      "short_vignette": "Alcoholic woman with macro-ovalocytes, high LDH, low serum folate, normal B12. What biochemical defect causes impaired DNA synthesis?",
+      "stem": "Which biochemical pathway is primarily impaired by her low folate?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Thymidylate synthesis from dUMP to dTMP via impaired tetrahydrofolate cycling",
+          "correct": true,
+          "why": "Folate is required to form methylene-THF, which donates a one-carbon unit for conversion of dUMP to dTMP. This reduces DNA synthesis in rapidly dividing cells.",
+          "would_make_right": "Keep the vignette unchanged and add that the patient’s anemia is due to impaired one-carbon transfer needed for dTMP synthesis."
+        },
+        {
+          "letter": "B",
+          "text": "Conversion of homocysteine to methionine using vitamin B12-dependent methyltransferase",
+          "correct": false,
+          "why": "That defect occurs with vitamin B12 deficiency, not isolated folate deficiency. Her vitamin B12 is normal in the vignette.",
+          "would_make_right": "Change serum vitamin B12 to low (with elevated MMA) while keeping folate normal; then this would become correct."
+        },
+        {
+          "letter": "C",
+          "text": "Beta-globin chain synthesis due to impaired alpha-to-beta switch",
+          "correct": false,
+          "why": "Hemoglobin synthesis defects from thalassemias produce microcytosis, not macro-ovalocytes. Her MCV is high.",
+          "would_make_right": "Replace the smear with target cells and set MCV to ~65–75 fL; then a hemoglobin chain synthesis defect could fit."
+        },
+        {
+          "letter": "D",
+          "text": "Formation of iron-containing heme through disrupted mitochondrial ferrochelatase",
+          "correct": false,
+          "why": "Heme synthesis problems cause microcytic anemia with low iron parameters, not a megaloblastic pattern with hypersegmented neutrophils and normal B12.",
+          "would_make_right": "Change labs to low ferritin and low transferrin saturation and remove macro-ovalocytes/hypersegmented neutrophils."
+        },
+        {
+          "letter": "E",
+          "text": "DNA synthesis interruption due to impaired thymidine kinase activity",
+          "correct": false,
+          "why": "Folate deficiency causes inadequate one-carbon donation for thymidylate synthesis, not a primary defect in thymidine kinase.",
+          "would_make_right": "Add a history or lab suggesting thymidine kinase deficiency (e.g., medication/toxin exposure affecting nucleoside metabolism) while folate remains normal."
+        }
+      ],
+      "rule": "Folate deficiency causes impaired one-carbon transfer needed for dTMP synthesis, leading to megaloblastic anemia.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Hematology: Megaloblastic Anemias (Folate and Vitamin B12)",
+        "NIH/StatPearls: Folate and Vitamin B12 Deficiency (biochemical pathway overview)"
+      ],
+      "id": "heme-folate-deficiency-megaloblastic-anemia-this-anemia-looks-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-06",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "heme",
+      "topic": "Hereditary Spherocytosis",
+      "difficulty": 2,
+      "hook": "This case mimics hemolysis, but the smear pattern distinguishes hereditary spherocytosis.",
+      "key_finding": "Increased MCHC and spherocytes",
+      "vignette": "A 12-year-old girl has 2 months of fatigue and intermittent jaundice. She reports dark urine after mild viral illnesses. Exam shows mild scleral icterus and splenomegaly; no bruising or lymphadenopathy. Vitals: HR 104/min, BP 108/66 mmHg, T 37.0°C. Labs: Hb 9.2 g/dL, reticulocyte count 6%, total bilirubin 3.1 mg/dL, LDH 460 U/L. Peripheral smear shows many small, dense red cells without central pallor. Osmotic fragility is increased; her family history includes similar anemia.",
+      "short_vignette": "Child with hemolysis signs, splenomegaly, high bilirubin, and smear with dense spherocytes.",
+      "stem": "Which smear and MCHC change best confirms hereditary spherocytosis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Many dense spherocytes with increased MCHC",
+          "correct": true,
+          "why": "Hereditary spherocytosis causes loss of membrane leading to spherocytes, which are relatively more hemoglobin-dense and raise MCHC. Splenic sequestration worsens extravascular hemolysis.",
+          "would_make_right": "Keep the vignette as written but add: MCHC 38%."
+        },
+        {
+          "letter": "B",
+          "text": "Schistocytes with normal MCHC",
+          "correct": false,
+          "why": "Schistocytes indicate mechanical fragmentation, classically microangiopathic hemolysis. That would not fit osmotic fragility increase or the dense spherocyte pattern described.",
+          "would_make_right": "Replace the smear finding with schistocytes and remove osmotic fragility results."
+        },
+        {
+          "letter": "C",
+          "text": "Target cells with decreased MCHC",
+          "correct": false,
+          "why": "Target cells suggest hemoglobin or lipid distribution defects (eg, thalassemia or HbC), and decreased MCHC contradicts spherocyte density.",
+          "would_make_right": "Change the smear to target cells and set MCHC lower than normal."
+        },
+        {
+          "letter": "D",
+          "text": "Bite cells with positive direct Coombs test",
+          "correct": false,
+          "why": "Bite cells and a positive direct Coombs test point to autoimmune hemolysis, not hereditary membrane loss. Osmotic fragility would not be the key abnormality.",
+          "would_make_right": "Add a positive direct Coombs test and replace osmotic fragility with autoimmune hemolysis evidence."
+        },
+        {
+          "letter": "E",
+          "text": "Sickle-shaped red cells with HbS on electrophoresis",
+          "correct": false,
+          "why": "Sickle cells and HbS electrophoresis indicate sickle cell disease, which has different smear morphology and clinical triggers. It does not produce spherocytes as the dominant finding.",
+          "would_make_right": "Change the smear to sickle forms and include HbS electrophoresis results."
+        }
+      ],
+      "rule": "Dense spherocytes with increased MCHC and increased osmotic fragility indicate hereditary membrane loss causing extravascular hemolysis.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - <section>",
+        "Hematology: Hemolytic Anemias"
+      ],
+      "id": "heme-hereditary-spherocytosis-this-case-mimics-h",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-06",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "heme",
+      "topic": "Von Willebrand Disease",
+      "difficulty": 2,
+      "hook": "This patient has mucosal bleeding—don’t confuse von Willebrand disease with hemophilia.",
+      "key_finding": "Prolonged PTT with normal platelet count",
+      "vignette": "A 32-year-old woman reports lifelong heavy menstrual bleeding and frequent gum bleeding. She denies joint bleeds. On exam, she has mild ecchymoses and petechiae. Vitals are normal. Labs show: hemoglobin 10.8 g/dL, platelets 250,000/mm3. PT is 11 seconds (normal), but PTT is 44 seconds (prolonged). She is not on anticoagulants. A mixing study corrects the PTT immediately. Which underlying defect best explains her abnormal coagulation tests?",
+      "short_vignette": "Woman with lifelong mucosal bleeding has prolonged PTT, normal platelets, and correcting mixing study—points to vWF-mediated factor VIII reduction.",
+      "stem": "Which underlying defect best explains her abnormal coagulation tests?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Defective binding of von Willebrand factor to platelet GPIb, impairing platelet adhesion",
+          "correct": true,
+          "why": "von Willebrand disease causes defective platelet adhesion due to impaired vWF-GPIb interaction. This leads to mucosal bleeding and a secondary reduction in effective factor VIII activity, prolonging PTT.",
+          "would_make_right": "Add vWF activity testing showing low ristocetin cofactor activity with normal platelet count."
+        },
+        {
+          "letter": "B",
+          "text": "Defective factor VIII leading to impaired intrinsic coagulation with deep muscle and joint bleeding",
+          "correct": false,
+          "why": "Hemophilia A is primarily a factor VIII deficiency causing hemarthroses and deep tissue bleeding. Platelet function is not the primary problem, and the clinical picture would emphasize joint bleeds.",
+          "would_make_right": "Change the history to recurrent painful joint bleeds/hemarthroses and note a male patient with severe factor VIII deficiency."
+        },
+        {
+          "letter": "C",
+          "text": "Autoantibodies against factor VIII causing an inhibitor that prevents correction on mixing study",
+          "correct": false,
+          "why": "An inhibitor would fail to correct the PTT on mixing study. This vignette shows immediate correction, arguing against a time-dependent inhibitor.",
+          "would_make_right": "Replace the mixing study result with PTT remaining prolonged after incubation."
+        },
+        {
+          "letter": "D",
+          "text": "Decreased platelet count due to immune destruction, causing mucocutaneous bleeding",
+          "correct": false,
+          "why": "Immune thrombocytopenia would primarily prolong bleeding time and often show low platelets. Her platelet count is normal at 250,000/mm3.",
+          "would_make_right": "Lower the platelet count to 20,000/mm3 while keeping PT normal."
+        },
+        {
+          "letter": "E",
+          "text": "Defective platelet aggregation due to abnormal fibrinogen, causing prolonged PT and PTT",
+          "correct": false,
+          "why": "Fibrinogen deficiency/DIC would typically affect PT and PTT together due to impaired common pathway clot formation. Here PT is normal and the main issue is mucosal bleeding with isolated PTT prolongation.",
+          "would_make_right": "Set PT to be prolonged as well and include low fibrinogen on labs."
+        }
+      ],
+      "rule": "In von Willebrand disease, mucosal bleeding plus prolonged PTT (with normal platelets) reflects impaired vWF-mediated platelet adhesion and secondary factor VIII reduction.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Hematologic Disorders (Bleeding Disorders)",
+        "ASH guideline overview (Von Willebrand disease diagnostic approach)"
+      ],
+      "id": "heme-von-willebrand-disease-this-patient-has-m",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-06",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

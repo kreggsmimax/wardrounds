@@ -7493,6 +7493,301 @@
         "date": "2026-12-06",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "id",
+      "topic": "Cytomegalovirus",
+      "difficulty": 3,
+      "hook": "Don’t confuse CMV lung disease with bacterial pneumonia—look for immunologic context and negative cultures.",
+      "key_finding": "CMV inclusion bodies in tissue",
+      "vignette": "A 48-year-old man with newly diagnosed HIV (CD4 count 42/µL) is hospitalized for progressive shortness of breath and fever for 10 days. He reports a nonproductive cough and pleuritic discomfort. Vitals show T 38.3°C, HR 112/min, BP 108/70 mmHg, RR 28/min, and SpO2 88% on room air. Chest CT shows diffuse bilateral interstitial infiltrates. Sputum Gram stain and routine bacterial cultures show no growth. Bronchoalveolar lavage is performed; a tissue sample from lung biopsy demonstrates cells with large, basophilic intranuclear inclusions surrounded by a clear halo. Which therapy is most appropriate to target this pathogen?",
+      "short_vignette": "HIV with CD4 42, diffuse interstitial infiltrates, negative bacterial cultures, lung biopsy shows intranuclear inclusions/halo—most appropriate CMV-targeted antivirals?",
+      "stem": "Which treatment best targets the identified pathogen in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ganciclovir to inhibit viral DNA replication",
+          "correct": true,
+          "why": "CMV establishes latency and actively replicates in immunocompromised patients; ganciclovir is phosphorylated by viral kinases and inhibits CMV DNA polymerase. The biopsy inclusion pattern (owl-eye with halo) supports CMV.",
+          "would_make_right": "Add a note that the biopsy shows “owl-eye” intranuclear inclusions and clarify the patient’s CD4 is <50/µL, keeping negative bacterial cultures."
+        },
+        {
+          "letter": "B",
+          "text": "Oral amoxicillin to cover typical bacterial pathogens",
+          "correct": false,
+          "why": "The vignette shows negative bacterial cultures and viral inclusion bodies in tissue, so empiric bacterial coverage is not mechanistically targeted. Amoxicillin does not inhibit viral DNA polymerase.",
+          "would_make_right": "Change the biopsy to show neutrophilic consolidation without viral inclusions and provide positive bacterial cultures (e.g., Streptococcus pneumoniae)."
+        },
+        {
+          "letter": "C",
+          "text": "Acyclovir to inhibit herpesvirus DNA polymerase",
+          "correct": false,
+          "why": "Acyclovir has much greater activity for HSV than CMV; CMV requires ganciclovir/valganciclovir for effective treatment. Using acyclovir in this setting reflects misunderstanding of CMV drug susceptibility.",
+          "would_make_right": "Replace the diagnostic tissue finding with HSV-1 inclusion bodies and add a vesicular oral outbreak; keep bacterial cultures negative."
+        },
+        {
+          "letter": "D",
+          "text": "Foscarnet that directly inhibits viral DNA polymerase",
+          "correct": false,
+          "why": "Foscarnet is typically reserved for ganciclovir-resistant CMV or when it cannot be used due to toxicity. The vignette does not suggest resistance or inability to receive ganciclovir.",
+          "would_make_right": "Add a statement that CMV is resistant to ganciclovir on prior testing, or that the patient developed severe myelosuppression from ganciclovir."
+        },
+        {
+          "letter": "E",
+          "text": "Trimethoprim-sulfamethoxazole to treat Pneumocystis pneumonia",
+          "correct": false,
+          "why": "Pneumocystis classically causes diffuse ground-glass opacities and diagnosis via Pneumocystis staining; CMV here is confirmed by intranuclear inclusion bodies. TMP-SMX targets folate synthesis in Pneumocystis, not CMV DNA replication.",
+          "would_make_right": "Change the biopsy finding to Pneumocystis cysts on silver stain and describe elevated LDH with negative CMV inclusions."
+        }
+      ],
+      "rule": "In severely immunocompromised patients, CMV DNA replication is best treated with nucleoside analogs like ganciclovir after tissue shows classic intranuclear inclusions.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Immunology/Virology (Herpesviridae; CMV)",
+        "First Aid for the USMLE Step 1 - Pharmacology (Antivirals)"
+      ],
+      "id": "id-cytomegalovirus-don-t-confuse-cmv-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-07",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "id",
+      "topic": "Malaria Pathogenesis",
+      "difficulty": 3,
+      "hook": "This patient has malaria, but don’t confuse it with hemolysis from G6PD deficiency.",
+      "key_finding": "Ring forms in infected RBCs",
+      "vignette": "A 28-year-old man returns from a 2-week trip to Nigeria. He presents with fever and chills that began 3 days ago and recur every 48 hours. He has headache, myalgias, and dark urine. Vitals: T 39.6 C, HR 112/min, BP 108/66 mmHg, RR 18/min, SpO2 99% on room air. Labs: hemoglobin 9.6 g/dL, platelets 140,000/mm3, total bilirubin 3.2 mg/dL, AST 68 U/L, and creatinine 1.1 mg/dL. Peripheral smear shows intracellular parasites within erythrocytes.",
+      "short_vignette": "Traveler with recurrent fever every 48 hours; anemia and bilirubin elevation; smear shows intracellular parasites in RBCs.",
+      "stem": "Which finding best supports the diagnosis of malaria rather than G6PD deficiency hemolysis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Intracellular ring-shaped parasites in erythrocytes",
+          "correct": true,
+          "why": "Malaria causes RBC invasion with characteristic intracellular ring forms that can be seen on peripheral smear. G6PD deficiency causes oxidative hemolysis without intracellular parasites.",
+          "would_make_right": "Keep the same vignette but specify that the peripheral smear clearly shows intraerythrocytic ring forms."
+        },
+        {
+          "letter": "B",
+          "text": "Bite-cell hemolysis with Heinz bodies after oxidant stress",
+          "correct": false,
+          "why": "Heinz bodies and bite cells are features of oxidative hemolysis due to G6PD deficiency. The vignette emphasizes a parasitic smear, not oxidant-induced RBC damage.",
+          "would_make_right": "Change the vignette to include an oxidant trigger (eg, fava beans or dapsone) and replace the smear statement with Heinz bodies."
+        },
+        {
+          "letter": "C",
+          "text": "Weakly positive direct Coombs test with external RBC binding",
+          "correct": false,
+          "why": "A positive direct Coombs suggests immune-mediated hemolysis, not malaria or G6PD deficiency. The vignette indicates intracellular parasites rather than antibody-mediated RBC destruction.",
+          "would_make_right": "Add a direct Coombs positivity and change the smear description to show immune coating rather than intracellular parasites."
+        },
+        {
+          "letter": "D",
+          "text": "Predominant hemolysis with schistocytes and elevated LDH",
+          "correct": false,
+          "why": "Schistocytes reflect microangiopathic hemolysis (eg, TTP/HUS), which is not suggested by the smear or clinical pattern. Malaria typically shows intracellular parasites rather than fragmented RBCs.",
+          "would_make_right": "Replace the smear finding with abundant schistocytes and add thrombocytopenia with neurologic/renal involvement consistent with MAHA."
+        },
+        {
+          "letter": "E",
+          "text": "Normocytic anemia without bilirubin elevation or smear abnormalities",
+          "correct": false,
+          "why": "Malaria-associated hemolysis produces hyperbilirubinemia and characteristic smear abnormalities. A normal bilirubin and unremarkable smear would not fit the vignette’s lab pattern and described parasites.",
+          "would_make_right": "Alter the vignette so bilirubin is normal and the smear shows no parasites or RBC morphological abnormalities."
+        }
+      ],
+      "rule": "For malaria, confirm on peripheral smear with intraerythrocytic parasites rather than attributing hemolysis to noninfectious causes.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Malaria",
+        "CDC Yellow Book (malaria diagnosis: peripheral smear) "
+      ],
+      "id": "id-malaria-pathogenesis-this-patient-has-m",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-07",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "heme",
+      "topic": "Sickle Cell Disease Mechanism",
+      "difficulty": 2,
+      "hook": "They confuse hemoglobin polymerization with iron deficiency anemia.",
+      "key_finding": "Hemoglobin S polymerizes when deoxygenated",
+      "vignette": "A 19-year-old man with known sickle cell disease comes to the ED for severe left hand pain after playing basketball outdoors on a cold day. He reports fatigue and worsening pain in the fingers since then. Vitals: T 37.2°C, HR 98/min, BP 118/70 mmHg, RR 18/min, SpO2 92% on room air. Labs show Hb 8.2 g/dL, MCV 92 fL, and reticulocyte count elevated. Peripheral smear shows sickled erythrocytes. Which molecular event best explains the episodic vaso-occlusive pain after hypoxemia?",
+      "short_vignette": "Sickle cell patient worsens with cold/hypoxemia; anemia is normocytic with high retics; smear shows sickled cells—what molecular event causes vaso-occlusion?",
+      "stem": "What molecular event best explains his episodic symptoms after hypoxemia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Deoxygenated hemoglobin S polymerizes into fibers",
+          "correct": true,
+          "why": "Hemoglobin S forms intracellular polymers under low oxygen tension, deforming RBCs into sickled shapes and promoting vaso-occlusion.",
+          "would_make_right": "Include an ABG showing decreased PaO2 during the pain crisis; this strengthens the deoxygenation link."
+        },
+        {
+          "letter": "B",
+          "text": "Low iron availability prevents hemoglobin synthesis",
+          "correct": false,
+          "why": "Iron deficiency causes microcytic anemia and low reticulocytes; the vignette shows normocytic anemia with elevated reticulocytes and sickled cells.",
+          "would_make_right": "Change the smear to show target cells and set MCV to ~65 fL with low reticulocyte count."
+        },
+        {
+          "letter": "C",
+          "text": "Excess ADP-driven platelet aggregation causes arteriolar microthrombi",
+          "correct": false,
+          "why": "Platelet aggregation and microthrombi would not produce sickled erythrocytes; this misunderstands the primary problem in sickle cell disease.",
+          "would_make_right": "Add thrombocytopenia and schistocytes with normal/higher platelet counts trending abnormal; then a microangiopathy mechanism would be plausible."
+        },
+        {
+          "letter": "D",
+          "text": "Viral replication induces immune complex deposition in glomeruli",
+          "correct": false,
+          "why": "Immune complex nephritis presents with hematuria and proteinuria, not episodic pain crises with sickled erythrocytes.",
+          "would_make_right": "Add flank pain with urinalysis showing dysmorphic RBCs and red cell casts; remove the sickled-cell smear finding."
+        },
+        {
+          "letter": "E",
+          "text": "Autoantibodies opsonize RBCs leading to splenic macrophage clearance",
+          "correct": false,
+          "why": "Autoimmune hemolysis can cause anemia and reticulocytosis, but it does not generate sickled erythrocytes or explain hypoxemia-triggered polymerization.",
+          "would_make_right": "Replace sickled RBCs with spherocytes and add a positive direct Coombs test; then immune hemolysis would become correct."
+        }
+      ],
+      "rule": "In sickle cell disease, hypoxemia triggers hemoglobin S polymerization, causing RBC sickling and vaso-occlusion pain crises.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Hematology (Sickle Cell Disease)",
+        "Hematology/Pathophysiology review on hemoglobin polymerization and vaso-occlusion"
+      ],
+      "id": "heme-sickle-cell-disease-mechanism-they-confuse-hemog",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-07",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "heme",
+      "topic": "Immune Thrombocytopenic Purpura",
+      "difficulty": 2,
+      "hook": "Platelets are low, but you must not confuse ITP with TTP.",
+      "key_finding": "Isolated thrombocytopenia without hemolysis",
+      "vignette": "A 26-year-old woman develops petechiae and easy bruising 1 week after a viral illness. She has no fever or neurologic symptoms. Vitals are T 37.0 C, HR 86/min, BP 118/72 mmHg, RR 14/min, SpO2 99% on room air. CBC shows hemoglobin 13.2 g/dL, WBC 7.1 x10^9/L, and platelets 12 x10^9/L. Peripheral smear shows no schistocytes. Serum creatinine is 0.8 mg/dL. Total bilirubin is 0.9 mg/dL. LDH is normal.",
+      "short_vignette": "Woman with recent viral illness has petechiae. Platelets 12k with normal Hb/WBC, no schistocytes, normal bilirubin and LDH.",
+      "stem": "Which mechanism best explains her isolated severe thrombocytopenia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Autoantibody-mediated platelet destruction in the spleen",
+          "correct": true,
+          "why": "ITP is typically caused by IgG autoantibodies that opsonize platelets for splenic macrophage clearance. Her normal hemoglobin, normal LDH, and no schistocytes argue against microangiopathic hemolysis.",
+          "would_make_right": "If the vignette added a positive platelet-associated IgG test and confirmed splenomegaly on exam, this option would remain the best explanation."
+        },
+        {
+          "letter": "B",
+          "text": "ADAMTS13 deficiency causing platelet clumping in arterioles",
+          "correct": false,
+          "why": "ADAMTS13 deficiency causes TTP with microangiopathic hemolytic anemia and schistocytes. Her normal bilirubin/LDH and smear without schistocytes contradict this.",
+          "would_make_right": "If the vignette showed schistocytes plus elevated LDH and bilirubin with anemia, this option would become correct."
+        },
+        {
+          "letter": "C",
+          "text": "Loss of platelets due to consumptive coagulopathy from DIC",
+          "correct": false,
+          "why": "DIC causes both thrombocytopenia and coagulation factor consumption, typically with abnormal PT/INR and a bleeding pattern plus systemic illness. The vignette does not suggest DIC or provide supportive coagulation findings.",
+          "would_make_right": "If PT/INR were markedly prolonged and D-dimer were elevated with diffuse bleeding, DIC would be a fitting mechanism."
+        },
+        {
+          "letter": "D",
+          "text": "Reduced platelet production from bone marrow failure",
+          "correct": false,
+          "why": "Bone marrow failure usually produces pancytopenia or at least other cytopenias, not isolated severe thrombocytopenia. Her WBC and hemoglobin are normal.",
+          "would_make_right": "If the vignette showed concurrent anemia and leukopenia with low reticulocyte count, marrow failure would be more likely."
+        },
+        {
+          "letter": "E",
+          "text": "Platelet dysfunction from a defect in platelet thromboxane synthesis",
+          "correct": false,
+          "why": "A thromboxane synthesis defect causes qualitative platelet dysfunction and may prolong bleeding time, but it does not primarily present with profoundly low platelet counts. Her problem is count reduction to 12 x10^9/L.",
+          "would_make_right": "If her platelet count were normal but bleeding time were prolonged with normal platelet quantity, a thromboxane synthesis defect would be correct."
+        }
+      ],
+      "rule": "In ITP, expect isolated thrombocytopenia from antibody-mediated peripheral platelet destruction, not microangiopathic hemolysis.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Hematology/Immune Thrombocytopenia (ITP)",
+        "American Society of Hematology (ITP guidance, general mechanism)"
+      ],
+      "id": "heme-immune-thrombocytopenic-purpura-platelets-are-low-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-07",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "heme",
+      "topic": "Hodgkin Lymphoma",
+      "difficulty": 3,
+      "hook": "Don’t confuse Hodgkin lymphoma’s painless node swelling with an infectious mononucleosis pattern, okay?",
+      "key_finding": "Reed-Sternberg cells: CD15+ CD30+",
+      "vignette": "A 24-year-old man presents with 3 weeks of painless swelling of the left cervical lymph node. He reports mild fatigue but no fever, night sweats, or weight loss. Exam shows a firm, mobile 2.5-cm cervical node. Chest X-ray demonstrates mediastinal widening. Laboratory tests show hemoglobin 11.2 g/dL and normal platelets and leukocytes. An excisional biopsy is performed. Histology reveals large binucleated cells in a mixed inflammatory background. Immunohistochemistry demonstrates positivity for CD15 and CD30.",
+      "short_vignette": "Young man: painless cervical node with mediastinal widening; biopsy shows large binucleated cells; CD15+ and CD30+.",
+      "stem": "Which immunohistochemistry profile best supports Hodgkin lymphoma in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "CD15-positive and CD30-positive cells",
+          "correct": true,
+          "why": "Hodgkin lymphoma (classically Reed-Sternberg cells) is characteristically CD15+ and CD30+. The vignette’s histology and immunophenotype align with Hodgkin lymphoma.",
+          "would_make_right": "Keep the same biopsy showing large binucleated cells; change immunohistochemistry from CD15/CD30-negative to CD15-positive and CD30-positive."
+        },
+        {
+          "letter": "B",
+          "text": "CD20-positive and CD45-positive B cells",
+          "correct": false,
+          "why": "CD20 and CD45 are typically positive in non-Hodgkin B-cell lymphomas, not Reed-Sternberg cells in Hodgkin lymphoma. This misunderstands Hodgkin’s distinctive immunophenotype.",
+          "would_make_right": "Change the histology to diffuse sheets of lymphoid cells without binucleated Reed-Sternberg cells and make immunostaining strongly CD20+ and CD45+."
+        },
+        {
+          "letter": "C",
+          "text": "Myeloperoxidase-positive myeloid blasts",
+          "correct": false,
+          "why": "MPO positivity indicates acute myeloid leukemia rather than lymphoma. The histologic description and lymph node presentation do not fit AML.",
+          "would_make_right": "Replace the lymph node biopsy with bone marrow showing blasts and set immunostaining to myeloperoxidase-positive."
+        },
+        {
+          "letter": "D",
+          "text": "S-100-positive spindle cells",
+          "correct": false,
+          "why": "S-100 positivity suggests melanoma or certain soft-tissue tumors, not Hodgkin lymphoma. The immunostains do not match Reed-Sternberg markers.",
+          "would_make_right": "Change the biopsy description to spindle-cell tumor morphology and immunostaining to S-100-positive."
+        },
+        {
+          "letter": "E",
+          "text": "IgG4-positive plasma cells without binucleated cells",
+          "correct": false,
+          "why": "Predominant IgG4 plasma cells would suggest IgG4-related disease, not Hodgkin lymphoma. Hodgkin requires Reed-Sternberg-type cells with characteristic marker expression.",
+          "would_make_right": "Change the histology to sheets of plasma cells with IgG4 predominance and remove the binucleated cell description."
+        }
+      ],
+      "rule": "In Hodgkin lymphoma, Reed-Sternberg cells are typically CD15+ and CD30+ despite a mixed inflammatory background.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Hematology/Oncology: Hodgkin Lymphoma",
+        "NCCN Guidelines (Hodgkin Lymphoma immunophenotype overview)"
+      ],
+      "id": "heme-hodgkin-lymphoma-don-t-confuse-hodg",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-07",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

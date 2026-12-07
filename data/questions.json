@@ -7788,6 +7788,183 @@
         "date": "2026-12-07",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "neuro",
+      "topic": "Botulism",
+      "difficulty": 3,
+      "hook": "A toxin blocks acetylcholine release—how should you interpret the patient’s ocular and descending weakness?",
+      "key_finding": "Decreased ACh release at NMJ",
+      "vignette": "A 62-year-old man develops blurred vision and diplopia after eating home-canned green beans from a damaged jar. Over 24 hours, he develops trouble swallowing and a weak, effort-dependent speech. On exam, his pupils are reactive but he has ptosis; extraocular movements are limited. He has symmetric, descending weakness with preserved sensation. His vital signs show BP 118/74 mmHg, HR 96/min, RR 10/min, and oxygen saturation 97% on room air. Neurologic testing shows no fever and no meningismus. Which mechanism best explains his findings?",
+      "short_vignette": "After home-canned food, he has descending weakness and cranial nerve dysfunction without sensory loss—mechanism at the NMJ?",
+      "stem": "Which specific mechanism explains the descending weakness and cranial nerve deficits in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cleaves SNARE proteins to prevent presynaptic acetylcholine exocytosis",
+          "correct": true,
+          "why": "Botulinum toxin causes flaccid paralysis by blocking neurotransmitter release at the neuromuscular junction. This produces descending weakness and cranial nerve findings while sensation remains intact.",
+          "would_make_right": "Add that electromyography shows impaired presynaptic acetylcholine release at the NMJ despite intact motor axons."
+        },
+        {
+          "letter": "B",
+          "text": "Autoantibodies block voltage-gated potassium channels in motor neurons",
+          "correct": false,
+          "why": "Voltage-gated potassium channel antibodies cause neuromyotonia with peripheral nerve hyperexcitability rather than a descending flaccid paralysis pattern. Cranial nerve weakness from toxin-mediated ACh release is not explained.",
+          "would_make_right": "Change the vignette to include painful muscle cramps, muscle twitching, and autonomic symptoms with electrical evidence of nerve hyperexcitability."
+        },
+        {
+          "letter": "C",
+          "text": "Activates nicotinic receptors to cause depolarization of the motor end plate",
+          "correct": false,
+          "why": "Direct activation of nicotinic receptors would resemble depolarizing neuromuscular blockade, not toxin-mediated inhibition of acetylcholine release. The classic botulism pattern is impaired ACh release.",
+          "would_make_right": "Change the toxin exposure to a drug that directly acts as a nicotinic agonist at the motor end plate."
+        },
+        {
+          "letter": "D",
+          "text": "Inhibits acetylcholinesterase, causing accumulation of acetylcholine at the synapse",
+          "correct": false,
+          "why": "Acetylcholinesterase inhibition leads to muscarinic and nicotinic excess (eg, bronchorrhea, bradycardia, miosis, fasciculations), not a primarily descending flaccid paralysis with preserved sensation and cranial nerve involvement after food.",
+          "would_make_right": "Modify the vignette to include prominent muscarinic findings such as bradycardia, salivation, and miosis along with GI hyperactivity."
+        },
+        {
+          "letter": "E",
+          "text": "Damages the myelin sheath causing demyelinating sensory loss and areflexia",
+          "correct": false,
+          "why": "Demyelination would more likely produce sensory symptoms and areflexia, and it is not linked to cranial nerve ocular findings after home-canned food. Botulism is a neuromuscular transmission failure.",
+          "would_make_right": "Add sensory complaints and a sensory level or confirm demyelination on nerve studies rather than toxin exposure history."
+        }
+      ],
+      "rule": "Botulism is a flaccid, descending paralysis caused by botulinum toxin cleaving SNARE proteins and blocking acetylcholine release at the NMJ.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neuroanatomy / Neuromuscular Junction Disorders (Botulism)",
+        "CDC botulism clinical overview"
+      ],
+      "id": "neuro-botulism-a-toxin-blocks-ace",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-07",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "heme",
+      "topic": "Aplastic Anemia",
+      "difficulty": 3,
+      "hook": "Low reticulocytes make you think “iron deficiency,” but the bone marrow signal gives it away—what is it?",
+      "key_finding": "Bone marrow: hypocellular, fatty",
+      "vignette": "A 28-year-old woman presents with 3 weeks of fatigue, recurrent mouth ulcers, and bruising. Vitals: T 37.6°C, HR 112/min, BP 110/68 mmHg, RR 16/min. CBC shows hemoglobin 7.2 g/dL, WBC 1.1 ×10^3/µL, platelets 18 ×10^3/µL. Peripheral smear shows normocytic indices and no abnormal cells. Reticulocyte count is 0.3% and absolute reticulocytes are low. Serum B12 and folate are normal. Bone marrow aspiration demonstrates markedly hypocellular marrow with increased fat spaces. Which diagnosis best explains her pancytopenia?",
+      "short_vignette": "Young woman with pancytopenia, very low reticulocytes, and hypocellular marrow with fat spaces.",
+      "stem": "Which bone marrow process is most consistent with her pancytopenia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Replacement of hematopoietic stem cells with fatty stroma",
+          "correct": true,
+          "why": "Aplastic anemia is characterized by hypocellular bone marrow due to failure of hematopoietic stem cells, often with increased fat spaces. This matches pancytopenia with very low reticulocytes.",
+          "would_make_right": "If the vignette added a bone marrow biopsy showing markedly hypocellular marrow with increased fat and no malignant infiltration, this would remain correct."
+        },
+        {
+          "letter": "B",
+          "text": "Rapid destruction of antibody-coated platelets in the spleen",
+          "correct": false,
+          "why": "This describes immune thrombocytopenia, which typically causes isolated thrombocytopenia. The vignette shows pancytopenia with low reticulocytes and hypocellular marrow.",
+          "would_make_right": "If the vignette changed labs to platelets 18 ×10^3/µL with normal hemoglobin and WBC, and marrow was normal/hypercellular, then this would be correct."
+        },
+        {
+          "letter": "C",
+          "text": "Clonal marrow proliferation with myeloid maturation arrest and blasts",
+          "correct": false,
+          "why": "Myelodysplastic syndromes or acute leukemia would show dysplastic cells or blasts and a hypercellular or dysplastic marrow pattern rather than markedly hypocellular fatty replacement. The reticulocyte suppression can overlap, but the marrow description is the key discriminator.",
+          "would_make_right": "If the vignette replaced the hypocellular marrow with a hypercellular marrow containing ≥20% blasts, this would become correct."
+        },
+        {
+          "letter": "D",
+          "text": "Defective heme synthesis causing microcytic anemia with high RDW",
+          "correct": false,
+          "why": "Iron deficiency anemia classically produces microcytosis and often elevated RDW, not pancytopenia with profound leukopenia and thrombocytopenia. Aplastic anemia is a marrow production failure.",
+          "would_make_right": "If the vignette showed low MCV with normal WBC and platelets and a marrow with iron deficiency but preserved cellularity, this would fit iron deficiency instead."
+        },
+        {
+          "letter": "E",
+          "text": "Abnormal hemoglobin formation leading to target cells and hemolysis",
+          "correct": false,
+          "why": "Hemoglobinopathies cause characteristic smear findings and often hemolysis with reticulocytosis, not hypocellular fatty marrow and pancytopenia. The smear and reticulocyte count oppose this.",
+          "would_make_right": "If the vignette added elevated reticulocytes and a smear with target cells plus normal marrow cellularity, this would become plausible."
+        }
+      ],
+      "rule": "Pancytopenia with very low reticulocytes and hypocellular (fatty) marrow indicates failure of hematopoietic stem cell production.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Hematology/Oncology (Aplastic Anemia)",
+        "StatPearls: Aplastic Anemia (bone marrow findings)"
+      ],
+      "id": "heme-aplastic-anemia-low-reticulocytes-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-07",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "heme",
+      "topic": "Acute Myeloid Leukemia",
+      "difficulty": 3,
+      "hook": "Those blasts mean AML, but which leukemia-marker is on immunophenotyping?",
+      "key_finding": "Myeloperoxidase-positive blasts",
+      "vignette": "A 62-year-old man presents with 2 weeks of fatigue, fevers, and easy bruising. Exam shows gingival bleeding and diffuse petechiae. Vitals: T 38.3 C, HR 108/min, BP 112/68 mmHg, RR 18/min. CBC: WBC 68,000/mm3 with 82% blasts, Hb 7.8 g/dL, platelets 22,000/mm3. Peripheral smear shows large myeloid blasts with Auer rods. Flow cytometry reveals positivity for myeloperoxidase. Which immunophenotype would most support the diagnosis?",
+      "short_vignette": "Older man with fever, bruising, high WBC with 82% blasts, platelets 22k, Auer rods, MPO+ by flow—best marker?",
+      "stem": "Which flow cytometry marker most supports acute myeloid leukemia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Myeloperoxidase (MPO) positivity",
+          "correct": true,
+          "why": "MPO is present in myeloid lineage blasts and strongly supports AML. Auer rods further reinforce myeloid differentiation.",
+          "would_make_right": "State explicitly that flow cytometry shows MPO positivity (as written)."
+        },
+        {
+          "letter": "B",
+          "text": "TdT positivity without myeloperoxidase",
+          "correct": false,
+          "why": "TdT suggests lymphoblasts (often ALL) and is not characteristic for AML. The vignette includes Auer rods and MPO positivity.",
+          "would_make_right": "Change the vignette to TdT+, MPO− blasts and remove Auer rods."
+        },
+        {
+          "letter": "C",
+          "text": "CD3 positivity",
+          "correct": false,
+          "why": "CD3 is a T-lineage marker consistent with T-ALL. AML blasts do not typically express CD3.",
+          "would_make_right": "Add that flow cytometry shows strong CD3 expression and no MPO positivity."
+        },
+        {
+          "letter": "D",
+          "text": "CD19 positivity",
+          "correct": false,
+          "why": "CD19 is B-lineage marker associated with B-ALL. The combination of Auer rods and MPO supports AML rather than B-ALL.",
+          "would_make_right": "Change flow cytometry to CD19+, MPO− and eliminate Auer rods."
+        },
+        {
+          "letter": "E",
+          "text": "S1P receptor signaling abnormality",
+          "correct": false,
+          "why": "A signaling pathway abnormality is not a specific immunophenotyping marker used to classify AML in Step-style questions. The vignette asks for a marker supporting lineage.",
+          "would_make_right": "Replace the question focus from flow markers to a pathway mechanism and remove MPO/Auer rods details."
+        }
+      ],
+      "rule": "When blasts have myeloid features, confirm AML by myeloperoxidase and related myeloid markers.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Hematology: Leukemias",
+        "NCCN Guidelines (Acute Myeloid Leukemia) - diagnostic immunophenotyping overview"
+      ],
+      "id": "heme-acute-myeloid-leukemia-those-blasts-mean-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-07",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

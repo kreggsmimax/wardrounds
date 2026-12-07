@@ -1,0 +1,867 @@
+1
+00:00:00,100 --> 00:00:01,434
+This is Ward Rounds.
+
+2
+00:00:01,668 --> 00:00:03,713
+Step 1, question by question.
+
+3
+00:00:03,945 --> 00:00:05,845
+Today's set has 3 questions.
+
+4
+00:00:06,076 --> 00:00:08,201
+Pause whenever you need to, and commit to
+
+5
+00:00:08,221 --> 00:00:10,161
+an answer before the explanation.
+
+6
+00:00:11,150 --> 00:00:14,248
+“New fever after dental work—does endocarditis
+
+7
+00:00:14,268 --> 00:00:17,196
+still require preexisting valve damage?” This
+
+8
+00:00:17,216 --> 00:00:20,010
+one is cardiology. Question 1 of 3.
+
+9
+00:00:20,698 --> 00:00:22,902
+A 56-year-old man has 2 days of fever
+
+10
+00:00:22,922 --> 00:00:23,222
+and malaise after dental cleaning.
+
+11
+00:00:22,922 --> 00:00:23,222
+He reports increasing shortness of breath.
+
+12
+00:00:22,922 --> 00:00:23,222
+On exam, temperature is 39.2 C (102.6 F),
+
+13
+00:00:22,922 --> 00:00:23,222
+pulse 112/min, blood pressure 128/72 mmHg.
+
+14
+00:00:22,922 --> 00:00:23,222
+A new holosystolic murmur is heard at the
+
+15
+00:00:22,922 --> 00:00:23,472
+cardiac apex radiating to the axilla.
+
+16
+00:00:46,198 --> 00:00:52,270
+Labs show WBC 15,800/mm3 and C-reactive protein
+
+17
+00:00:52,290 --> 00:00:54,783
+12.5 mg/dL. Urinalysis shows no casts.
+
+18
+00:00:54,803 --> 00:00:55,103
+Transthoracic echocardiography demonstrates a
+
+19
+00:00:54,803 --> 00:00:55,103
+mitral valve vegetation. Which mechanism best
+
+20
+00:00:54,803 --> 00:00:55,103
+explains why his risk was higher than in
+
+21
+00:00:54,803 --> 00:00:55,353
+a young healthy adult?
+
+22
+00:01:07,698 --> 00:01:09,466
+Here is the finding that decides it.
+
+23
+00:01:09,701 --> 00:01:12,166
+Mitral regurgitation murmur, new
+
+24
+00:01:12,854 --> 00:01:15,255
+Which mechanism best explains why his risk was
+
+25
+00:01:15,275 --> 00:01:17,070
+higher than in a young healthy adult?
+
+26
+00:01:17,778 --> 00:01:20,234
+Pause here. Commit to an answer before the
+
+27
+00:01:20,254 --> 00:01:21,181
+explanation.
+
+28
+00:01:25,745 --> 00:01:27,027
+The answer is A.
+
+29
+00:01:27,350 --> 00:01:30,396
+Endothelial injury exposes platelets, enabling
+
+30
+00:01:30,416 --> 00:01:31,895
+bacterial adherence.
+
+31
+00:01:32,620 --> 00:01:36,244
+Option A. Endothelial injury exposes platelets,
+
+32
+00:01:36,331 --> 00:01:39,129
+enabling bacterial adherence. Infective
+
+33
+00:01:39,149 --> 00:01:41,892
+endocarditis requires bacteria to adhere to
+
+34
+00:01:41,912 --> 00:01:44,497
+damaged endocardium, where platelet-fibrin
+
+35
+00:01:44,517 --> 00:01:47,220
+deposition creates a nidus for colonization.
+
+36
+00:01:47,452 --> 00:01:50,261
+Predisposing valve lesions increase likelihood
+
+37
+00:01:50,281 --> 00:01:53,036
+of this process after transient bacteremia.
+
+38
+00:01:54,120 --> 00:01:57,482
+Option B. Impaired neutrophil chemotaxis allows
+
+39
+00:01:57,502 --> 00:02:00,323
+bacteria to invade myocardium directly.
+
+40
+00:02:00,557 --> 00:02:03,576
+Neutrophil chemotaxis defects are associated
+
+41
+00:02:03,596 --> 00:02:06,168
+with recurrent bacterial infections but do not
+
+42
+00:02:06,188 --> 00:02:08,721
+specifically describe the pathogenesis of
+
+43
+00:02:08,741 --> 00:02:11,247
+endocardial vegetation formation on valve
+
+44
+00:02:11,267 --> 00:02:13,905
+surfaces. For B to be the answer, you
+
+45
+00:02:13,925 --> 00:02:16,484
+would need this: Change the vignette to document
+
+46
+00:02:16,504 --> 00:02:18,431
+a congenital neutrophil adhesion/chemotaxis
+
+47
+00:02:19,675 --> 00:02:22,273
+disorder and remove the new valve murmur.
+
+48
+00:02:23,320 --> 00:02:27,037
+Option C. Renal hypoperfusion causes bacterial
+
+49
+00:02:27,057 --> 00:02:28,378
+growth in the bloodstream.
+
+50
+00:02:28,612 --> 00:02:31,079
+Prerenal states predispose to acute kidney
+
+51
+00:02:31,099 --> 00:02:34,079
+injury, not bacterial adherence on valves or
+
+52
+00:02:34,099 --> 00:02:37,211
+vegetation formation. His urinalysis does not
+
+53
+00:02:37,231 --> 00:02:39,209
+suggest a renal perfusion problem.
+
+54
+00:02:39,441 --> 00:02:41,184
+For C to be the answer, you would
+
+55
+00:02:41,204 --> 00:02:44,697
+need this: Replace CRP and echocardiography
+
+56
+00:02:44,717 --> 00:02:47,421
+findings with low urine sodium and muddy brown
+
+57
+00:02:47,441 --> 00:02:50,762
+casts, and remove evidence of valve vegetation.
+
+58
+00:02:51,820 --> 00:02:55,115
+Option D. Autoantibodies bind cardiolipin,
+
+59
+00:02:55,267 --> 00:02:57,654
+causing sterile thrombi and emboli.
+
+60
+00:02:57,888 --> 00:03:00,775
+Antiphospholipid syndrome causes thrombotic,
+
+61
+00:03:00,941 --> 00:03:02,868
+sterile lesions rather than infectious
+
+62
+00:03:02,888 --> 00:03:05,684
+vegetations with bacterial colonization after
+
+63
+00:03:05,704 --> 00:03:08,421
+bacteremia. For D to be the answer, you
+
+64
+00:03:08,441 --> 00:03:11,474
+would need this: Add positive antiphospholipid
+
+65
+00:03:11,494 --> 00:03:13,842
+antibodies and remove the echo finding of
+
+66
+00:03:13,862 --> 00:03:14,736
+vegetation.
+
+67
+00:03:15,787 --> 00:03:18,951
+Option E. Systemic viral infection reactivates
+
+68
+00:03:18,971 --> 00:03:21,450
+dormant bacteria without bacteremia.
+
+69
+00:03:21,684 --> 00:03:24,651
+Viral reactivation without bacteremia does not
+
+70
+00:03:24,671 --> 00:03:27,638
+explain how bacteria reach and adhere to cardiac
+
+71
+00:03:27,658 --> 00:03:30,664
+valves. Infective endocarditis classically
+
+72
+00:03:30,684 --> 00:03:33,677
+follows transient bacteremia from procedures or
+
+73
+00:03:33,697 --> 00:03:36,414
+infections. For E to be the answer, you
+
+74
+00:03:36,434 --> 00:03:39,046
+would need this: Remove the dental trigger and
+
+75
+00:03:39,066 --> 00:03:41,939
+instead describe chronic viral prodrome only,
+
+76
+00:03:42,105 --> 00:03:44,031
+with no transient bacteremia.
+
+77
+00:03:45,120 --> 00:03:47,784
+Infective endocarditis forms when transient
+
+78
+00:03:47,804 --> 00:03:50,521
+bacteremia seeds damaged endocardium with
+
+79
+00:03:50,541 --> 00:03:52,138
+platelet-fibrin thrombi.
+
+80
+00:03:52,854 --> 00:03:54,926
+Neurologic symptoms suggest folate
+
+81
+00:03:54,946 --> 00:03:57,979
+deficiency—what specific metabolic change proves
+
+82
+00:03:57,999 --> 00:04:01,243
+B12 deficiency? This one is hematology.
+
+83
+00:04:01,475 --> 00:04:02,770
+Question 2 of 3.
+
+84
+00:04:03,854 --> 00:04:06,887
+A 62-year-old woman has 3 months of numbness
+
+85
+00:04:06,907 --> 00:04:08,965
+in her feet and difficulty walking.
+
+86
+00:04:09,199 --> 00:04:11,758
+Exam shows decreased vibration sense and an
+
+87
+00:04:11,778 --> 00:04:14,744
+ataxic gait. She also reports fatigue.
+
+88
+00:04:14,975 --> 00:04:21,901
+Vitals are T 37.0°C, HR 88/min, BP 118/72
+
+89
+00:04:22,949 --> 00:04:28,230
+mmHg, RR 14/min, SpO2 99% on room air.
+
+90
+00:04:29,287 --> 00:04:35,582
+CBC shows hemoglobin 9.2 g/dL, MCV 122 fL,
+
+91
+00:04:35,814 --> 00:04:38,677
+and leukopenia. Serum folate is normal.
+
+92
+00:04:38,908 --> 00:04:41,231
+Tests for vitamin markers show elevated
+
+93
+00:04:41,251 --> 00:04:43,677
+methylmalonic acid and homocysteine.
+
+94
+00:04:43,908 --> 00:04:45,915
+What change would you expect at the enzymatic
+
+95
+00:04:45,935 --> 00:04:46,485
+level?
+
+96
+00:04:47,421 --> 00:04:49,189
+Here is the finding that decides it.
+
+97
+00:04:49,423 --> 00:04:50,968
+High methylmalonic acid
+
+98
+00:04:51,672 --> 00:04:54,099
+Which enzymatic reaction is most directly
+
+99
+00:04:54,119 --> 00:04:56,441
+impaired in this patient’s vitamin B12
+
+100
+00:04:56,461 --> 00:04:57,335
+deficiency?
+
+101
+00:04:58,036 --> 00:05:00,492
+Pause here. Commit to an answer before the
+
+102
+00:05:00,512 --> 00:05:01,438
+explanation.
+
+103
+00:05:06,003 --> 00:05:07,284
+The answer is A.
+
+104
+00:05:07,384 --> 00:05:10,324
+Conversion of methylmalonyl-CoA to succinyl-CoA.
+
+105
+00:05:11,020 --> 00:05:13,815
+Option A. Conversion of methylmalonyl-CoA to
+
+106
+00:05:13,835 --> 00:05:17,305
+succinyl-CoA. Vitamin B12 is a cofactor for
+
+107
+00:05:17,325 --> 00:05:20,555
+methylmalonyl-CoA mutase. Impaired conversion
+
+108
+00:05:20,575 --> 00:05:23,080
+causes increased methylmalonic acid.
+
+109
+00:05:24,086 --> 00:05:26,737
+Option B. Conversion of deoxyuridylate to
+
+110
+00:05:26,757 --> 00:05:29,872
+thymidylate. That reaction requires folate via
+
+111
+00:05:29,892 --> 00:05:32,674
+thymidylate synthase. Normal folate in the
+
+112
+00:05:32,694 --> 00:05:35,621
+vignette argues against folate-related blockage.
+
+113
+00:05:35,852 --> 00:05:37,530
+For B to be the answer, you would
+
+114
+00:05:37,550 --> 00:05:40,319
+need this: Change folate to low and make
+
+115
+00:05:40,339 --> 00:05:42,766
+methylmalonic acid normal while maintaining
+
+116
+00:05:42,786 --> 00:05:44,384
+megaloblastic anemia.
+
+117
+00:05:45,486 --> 00:05:48,216
+Option C. Conversion of succinyl-CoA to
+
+118
+00:05:48,236 --> 00:05:50,768
+α-ketoglutarate in the TCA cycle.
+
+119
+00:05:51,002 --> 00:05:53,482
+Succinyl-CoA to α-ketoglutarate uses
+
+120
+00:05:53,502 --> 00:05:56,180
+succinyl-CoA synthetase and does not require
+
+121
+00:05:56,200 --> 00:05:58,994
+vitamin B12. For C to be the answer,
+
+122
+00:05:59,107 --> 00:06:01,916
+you would need this: Replace methylmalonic acid
+
+123
+00:06:01,936 --> 00:06:04,719
+testing with evidence of a TCA-cycle enzyme
+
+124
+00:06:04,739 --> 00:06:08,192
+defect and remove elevated methylmalonic acid.
+
+125
+00:06:09,220 --> 00:06:12,015
+Option D. Methylation of homocysteine to
+
+126
+00:06:12,035 --> 00:06:14,755
+methionine. Homocysteine methylation to
+
+127
+00:06:14,775 --> 00:06:17,965
+methionine is impaired by B12 deficiency (via
+
+128
+00:06:17,985 --> 00:06:20,821
+methionine synthase), but the single decisive
+
+129
+00:06:20,841 --> 00:06:24,425
+marker for B12 is methylmalonic acid elevation.
+
+130
+00:06:24,657 --> 00:06:27,097
+The question asks the most directly impaired
+
+131
+00:06:27,117 --> 00:06:30,096
+enzymatic reaction. For D to be the answer,
+
+132
+00:06:30,209 --> 00:06:32,215
+you would need this: Make the key marker
+
+133
+00:06:32,235 --> 00:06:35,781
+homocysteine only (elevated homocysteine) while
+
+134
+00:06:35,801 --> 00:06:37,714
+methylmalonic acid is normal.
+
+135
+00:06:38,753 --> 00:06:41,654
+Option E. Conversion of serine to glycine via
+
+136
+00:06:41,674 --> 00:06:44,512
+one-carbon transfer. Serine-to-glycine
+
+137
+00:06:44,532 --> 00:06:46,433
+one-carbon metabolism relates to
+
+138
+00:06:46,453 --> 00:06:48,538
+folate-dependent pathways rather than the
+
+139
+00:06:48,558 --> 00:06:51,920
+B12-specific mutase reaction highlighted by
+
+140
+00:06:51,940 --> 00:06:54,958
+methylmalonic acid. For E to be the answer,
+
+141
+00:06:54,979 --> 00:06:57,486
+you would need this: Set folate low and
+
+142
+00:06:57,506 --> 00:06:59,946
+show megaloblastic anemia with normal
+
+143
+00:06:59,966 --> 00:07:01,300
+methylmalonic acid.
+
+144
+00:07:02,320 --> 00:07:05,497
+In vitamin B12 deficiency, methylmalonic acid
+
+145
+00:07:05,517 --> 00:07:08,641
+rises due to impaired methylmalonyl-CoA mutase.
+
+146
+00:07:09,357 --> 00:07:11,876
+Don’t confuse Hodgkin lymphoma’s painless node
+
+147
+00:07:11,896 --> 00:07:14,087
+swelling with an infectious mononucleosis
+
+148
+00:07:14,107 --> 00:07:17,128
+pattern, okay? This one is hematology.
+
+149
+00:07:17,359 --> 00:07:18,720
+Question 3 of 3.
+
+150
+00:07:19,413 --> 00:07:22,248
+A 24-year-old man presents with 3 weeks of
+
+151
+00:07:22,268 --> 00:07:24,314
+painless swelling of the left cervical lymph
+
+152
+00:07:24,334 --> 00:07:27,592
+node. He reports mild fatigue but no fever,
+
+153
+00:07:27,836 --> 00:07:29,802
+night sweats, or weight loss.
+
+154
+00:07:30,034 --> 00:07:34,263
+Exam shows a firm, mobile 2.5-cm cervical node.
+
+155
+00:07:34,494 --> 00:07:37,578
+Chest X-ray demonstrates mediastinal widening.
+
+156
+00:07:38,613 --> 00:07:43,093
+Laboratory tests show hemoglobin 11.2 g/dL and
+
+157
+00:07:43,113 --> 00:07:45,078
+normal platelets and leukocytes.
+
+158
+00:07:45,313 --> 00:07:47,555
+An excisional biopsy is performed.
+
+159
+00:07:47,786 --> 00:07:50,608
+Histology reveals large binucleated cells in a
+
+160
+00:07:50,628 --> 00:07:52,621
+mixed inflammatory background.
+
+161
+00:07:52,852 --> 00:07:55,635
+Immunohistochemistry demonstrates positivity for
+
+162
+00:07:55,655 --> 00:07:57,923
+CD15 and CD30.
+
+163
+00:07:58,979 --> 00:08:00,748
+Here is the finding that decides it.
+
+164
+00:08:00,982 --> 00:08:05,040
+Reed-Sternberg cells: CD15+ CD30+
+
+165
+00:08:06,271 --> 00:08:08,922
+Which immunohistochemistry profile best supports
+
+166
+00:08:08,942 --> 00:08:10,856
+Hodgkin lymphoma in this patient?
+
+167
+00:08:11,543 --> 00:08:14,000
+Pause here. Commit to an answer before the
+
+168
+00:08:14,020 --> 00:08:14,946
+explanation.
+
+169
+00:08:19,510 --> 00:08:20,858
+The answer is A.
+
+170
+00:08:21,195 --> 00:08:25,397
+CD15-positive and CD30-positive cells.
+
+171
+00:08:26,106 --> 00:08:31,441
+Option A. CD15-positive and CD30-positive cells.
+
+172
+00:08:31,675 --> 00:08:34,300
+Hodgkin lymphoma (classically Reed-Sternberg
+
+173
+00:08:34,320 --> 00:08:38,720
+cells) is characteristically CD15+ and CD30+.
+
+174
+00:08:39,504 --> 00:08:41,852
+The vignette’s histology and immunophenotype
+
+175
+00:08:41,872 --> 00:08:43,641
+align with Hodgkin lymphoma.
+
+176
+00:08:44,906 --> 00:08:49,821
+Option B. CD20-positive and CD45-positive B
+
+177
+00:08:49,841 --> 00:08:54,415
+cells. CD20 and CD45 are typically positive in
+
+178
+00:08:54,435 --> 00:08:57,442
+non-Hodgkin B-cell lymphomas, not Reed-Sternberg
+
+179
+00:08:57,462 --> 00:08:59,191
+cells in Hodgkin lymphoma.
+
+180
+00:08:59,422 --> 00:09:01,784
+This misunderstands Hodgkin’s distinctive
+
+181
+00:09:01,804 --> 00:09:04,705
+immunophenotype. For B to be the answer, you
+
+182
+00:09:04,725 --> 00:09:07,494
+would need this: Change the histology to diffuse
+
+183
+00:09:07,514 --> 00:09:09,955
+sheets of lymphoid cells without binucleated
+
+184
+00:09:09,975 --> 00:09:12,521
+Reed-Sternberg cells and make immunostaining
+
+185
+00:09:12,541 --> 00:09:15,835
+strongly CD20+ and CD45+.
+
+186
+00:09:17,373 --> 00:09:20,603
+Option C. Myeloperoxidase-positive myeloid
+
+187
+00:09:20,623 --> 00:09:24,527
+blasts. MPO positivity indicates acute myeloid
+
+188
+00:09:24,547 --> 00:09:26,368
+leukemia rather than lymphoma.
+
+189
+00:09:26,599 --> 00:09:28,856
+The histologic description and lymph node
+
+190
+00:09:28,876 --> 00:09:30,973
+presentation do not fit AML.
+
+191
+00:09:31,205 --> 00:09:32,790
+For C to be the answer, you would
+
+192
+00:09:32,810 --> 00:09:35,540
+need this: Replace the lymph node biopsy with
+
+193
+00:09:35,560 --> 00:09:37,514
+bone marrow showing blasts and set
+
+194
+00:09:37,534 --> 00:09:40,394
+immunostaining to myeloperoxidase-positive.
+
+195
+00:09:41,473 --> 00:09:45,465
+Option D. S-100-positive spindle cells.
+
+196
+00:09:45,699 --> 00:09:49,548
+S-100 positivity suggests melanoma or certain
+
+197
+00:09:49,568 --> 00:09:52,297
+soft-tissue tumors, not Hodgkin lymphoma.
+
+198
+00:09:52,528 --> 00:09:55,021
+The immunostains do not match Reed-Sternberg
+
+199
+00:09:55,041 --> 00:09:57,574
+markers. For D to be the answer, you
+
+200
+00:09:57,594 --> 00:10:00,337
+would need this: Change the biopsy description
+
+201
+00:10:00,357 --> 00:10:02,627
+to spindle-cell tumor morphology and
+
+202
+00:10:02,647 --> 00:10:05,757
+immunostaining to S-100-positive.
+
+203
+00:10:06,773 --> 00:10:10,845
+Option E. IgG4-positive plasma cells without
+
+204
+00:10:10,865 --> 00:10:14,782
+binucleated cells. Predominant IgG4 plasma cells
+
+205
+00:10:14,802 --> 00:10:18,729
+would suggest IgG4-related disease, not Hodgkin
+
+206
+00:10:18,749 --> 00:10:21,769
+lymphoma. Hodgkin requires Reed-Sternberg-type
+
+207
+00:10:21,789 --> 00:10:24,215
+cells with characteristic marker expression.
+
+208
+00:10:24,447 --> 00:10:26,124
+For E to be the answer, you would
+
+209
+00:10:26,144 --> 00:10:28,742
+need this: Change the histology to sheets of
+
+210
+00:10:28,762 --> 00:10:32,177
+plasma cells with IgG4 predominance and remove
+
+211
+00:10:32,197 --> 00:10:34,031
+the binucleated cell description.
+
+212
+00:10:35,073 --> 00:10:37,895
+In Hodgkin lymphoma, Reed-Sternberg cells are
+
+213
+00:10:37,915 --> 00:10:41,961
+typically CD15+ and CD30+ despite a mixed
+
+214
+00:10:41,981 --> 00:10:43,618
+inflammatory background.
+
+215
+00:10:44,316 --> 00:10:48,654
+Next: Aortic stenosis. Same format, same honesty
+
+216
+00:10:48,674 --> 00:10:50,008
+about the wrong answers.
+
+217
+00:10:50,240 --> 00:10:52,048
+Subscribe so you don't miss it.

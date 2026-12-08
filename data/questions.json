@@ -7965,6 +7965,301 @@
         "date": "2026-12-07",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Graves Disease",
+      "difficulty": 3,
+      "hook": "You hear: “Hot thyroid, but it’s not thyroiditis—what immune mechanism drives it?”",
+      "key_finding": "TSH receptor–stimulating antibodies",
+      "vignette": "A 28-year-old woman presents with 6 weeks of palpitations, heat intolerance, and unintentional weight loss. She reports new anxiety and tremor. On exam, she has diffuse goiter, lid lag, and mild bilateral pretibial edema. Vitals: BP 128/72 mmHg, HR 112/min, T 37.1 C. Labs: TSH 0.01 mIU/L (0.4–4.0), free T4 3.2 ng/dL (0.8–1.8). Thyroid uptake scan shows high, diffuse uptake. Serum testing reveals elevated thyroid-stimulating immunoglobulins.",
+      "short_vignette": "28F hyperthyroid with diffuse goiter, lid lag, high diffuse uptake; TSH low, free T4 high, TSI elevated.",
+      "stem": "Which immune mechanism best explains her Graves disease?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "TSH receptor–stimulating IgG causing increased thyroid hormone synthesis",
+          "correct": true,
+          "why": "Graves disease is driven by IgG autoantibodies that activate the TSH receptor, increasing thyroid hormone production and causing diffuse hyperplasia.",
+          "would_make_right": "Replace “thyroid-stimulating immunoglobulins” with TSH receptor–stimulating IgG; keep diffuse goiter and high diffuse uptake."
+        },
+        {
+          "letter": "B",
+          "text": "Antimitochondrial antibodies causing destruction of intrahepatic bile ducts",
+          "correct": false,
+          "why": "Antimitochondrial antibodies are associated with primary biliary cholangitis and would not cause hyperthyroidism or increased radioactive iodine uptake.",
+          "would_make_right": "Change labs to cholestatic liver enzymes (eg, alkaline phosphatase markedly elevated) and remove hyperthyroid findings."
+        },
+        {
+          "letter": "C",
+          "text": "Anti–thyroid peroxidase antibodies leading to progressive thyroid failure",
+          "correct": false,
+          "why": "Anti-TPO antibodies are classically linked to Hashimoto thyroiditis, which causes hypothyroidism with low free T4 and elevated TSH.",
+          "would_make_right": "Flip the thyroid labs to TSH 12 mIU/L and free T4 low; change uptake scan to low uptake."
+        },
+        {
+          "letter": "D",
+          "text": "Formation of anti-TSH receptor blocking antibodies reducing thyroid hormone output",
+          "correct": false,
+          "why": "Blocking antibodies would decrease thyroid stimulation, producing hypothyroidism (high TSH, low free T4), opposite of her hyperthyroid state.",
+          "would_make_right": "Make her TSH high and free T4 low, and change her symptoms to fatigue and cold intolerance."
+        },
+        {
+          "letter": "E",
+          "text": "Granulomatous thyroid inflammation from viral infection causing transient hormone release",
+          "correct": false,
+          "why": "Subacute (de Quervain) thyroiditis typically presents after a viral illness and shows low radioactive iodine uptake due to release of preformed hormone.",
+          "would_make_right": "Add a recent viral prodrome and change uptake scan to low uptake with neck pain."
+        }
+      ],
+      "rule": "Graves disease is caused by TSH receptor–stimulating antibodies producing diffuse hyperthyroidism with high radioactive iodine uptake.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrinology (Thyroid Disorders)",
+        "American Thyroid Association (Graves disease overview)"
+      ],
+      "id": "endocrine-graves-disease-you-hear-hot-thyro",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-08",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "id",
+      "topic": "Hepatitis B Serology",
+      "difficulty": 3,
+      "hook": "Don’t assume active hepatitis requires HAV exposure—HBV serologies distinguish infection phases.",
+      "key_finding": "HBsAg positive and anti-HBc IgM positive",
+      "vignette": "A 29-year-old man presents with 5 days of fatigue, low-grade fever, and dark urine. He reports unprotected sex 3 weeks ago. Exam shows mild jaundice. Vitals are T 37.8°C, HR 92/min, BP 118/74 mmHg, RR 14/min. Labs show AST 860 U/L, ALT 940 U/L, total bilirubin 3.2 mg/dL. Hepatitis panel returns: HBsAg positive, anti-HBc IgM positive, anti-HAV IgM negative, anti-HCV negative. What does the serology most strongly indicate?",
+      "short_vignette": "Fatigue, dark urine, jaundice; AST/ALT >800. HBsAg+, anti-HBc IgM+, anti-HAV IgM– → question asks infection phase.",
+      "stem": "Which interpretation best matches his hepatitis B serology?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Acute hepatitis B infection",
+          "correct": true,
+          "why": "HBsAg positivity indicates current HBV infection. Anti-HBc IgM positivity indicates recent, acute infection (typically before IgG becomes dominant).",
+          "would_make_right": "Change the vignette labs to anti-HBc IgM positive with HBsAg positive and short symptom duration (days to weeks), as currently shown."
+        },
+        {
+          "letter": "B",
+          "text": "Resolved past hepatitis B infection",
+          "correct": false,
+          "why": "Resolved infection is characterized by absence of HBsAg and presence of anti-HBs. This patient is HBsAg positive, so infection is not resolved.",
+          "would_make_right": "Change the vignette to HBsAg negative and anti-HBs positive (with anti-HBc IgG positive) while keeping symptoms inconsistent with acute hepatitis."
+        },
+        {
+          "letter": "C",
+          "text": "Chronic hepatitis B with high viral replication",
+          "correct": false,
+          "why": "Chronic infection is suggested by HBsAg positivity plus anti-HBc IgG (not IgM) and typically persistent elevation over months. Anti-HBc IgM supports acute rather than chronic infection.",
+          "would_make_right": "Replace anti-HBc IgM with anti-HBc IgG positivity and add a history of symptoms or abnormal LFTs lasting >6 months."
+        },
+        {
+          "letter": "D",
+          "text": "Hepatitis B surface antigen vaccine response",
+          "correct": false,
+          "why": "Vaccination produces anti-HBs without anti-HBc. This patient has anti-HBc IgM positive, which cannot occur from vaccination.",
+          "would_make_right": "Change the vignette to anti-HBs positive with HBsAg negative and anti-HBc negative (no anti-HBc IgM)."
+        },
+        {
+          "letter": "E",
+          "text": "Hepatitis B infection due to reactivation with anti-HBc IgG only",
+          "correct": false,
+          "why": "Reactivation is typically associated with a pattern consistent with prior exposure (anti-HBc IgG) and often chronic/reactivated context rather than acute-window anti-HBc IgM. His presentation and IgM positivity fit acute infection.",
+          "would_make_right": "Change anti-HBc IgM to anti-HBc IgG only and add a history of prior HBV exposure or immunosuppression leading to reactivation."
+        }
+      ],
+      "rule": "In hepatitis B, HBsAg shows current infection, and anti-HBc IgM indicates recent acute infection.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Microbiology/Immunology (Viral Hepatitis Serology)",
+        "CDC Viral Hepatitis Serologic Testing Interpretation"
+      ],
+      "id": "id-hepatitis-b-serology-don-t-assume-activ",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-08",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "id",
+      "topic": "Toxoplasmosis",
+      "difficulty": 2,
+      "hook": "This patient’s brain lesions aren’t from cancer—don’t mix up toxoplasmosis with primary CNS lymphoma, right?",
+      "key_finding": "Ring-enhancing lesions with AIDS",
+      "vignette": "A 34-year-old man with known HIV infection presents with headache and confusion for 5 days. He has not taken antiretroviral therapy; today his CD4 count is 48 cells/µL. Vitals are T 38.1°C, HR 110/min, BP 118/72 mmHg. Neurologic exam shows mild left-sided weakness. Brain MRI demonstrates multiple ring-enhancing lesions with surrounding edema in the basal ganglia. Serum toxoplasma IgG is positive. Which is the most likely mechanism of infection?",
+      "short_vignette": "AIDS patient (CD4 48) has multiple ring-enhancing brain lesions; toxoplasma IgG positive. Ask mechanism of infection.",
+      "stem": "Which mechanism best explains how this organism causes disease in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Reactivation of latent bradyzoites after immunosuppression",
+          "correct": true,
+          "why": "In advanced HIV, latent Toxoplasma gondii cysts (bradyzoites) reactivate in the CNS, producing focal mass lesions with ring enhancement.",
+          "would_make_right": "Change the CD4 count to <100 cells/µL while keeping multiple basal ganglia ring-enhancing lesions and positive toxoplasma IgG."
+        },
+        {
+          "letter": "B",
+          "text": "Ingestion of contaminated water leading to primary tissue invasion by sporozoites",
+          "correct": false,
+          "why": "This describes an acute acquisition pattern; the vignette strongly suggests reactivation from prior infection, supported by toxoplasma IgG positivity and severe CD4 depression.",
+          "would_make_right": "Replace toxoplasma IgG positivity with negative serology and add a clear recent exposure history (eg, contaminated water) while CD4 is still very low."
+        },
+        {
+          "letter": "C",
+          "text": "Primary meningeal infection from reactivation of herpesvirus in dorsal root ganglia",
+          "correct": false,
+          "why": "Herpesvirus reactivation is associated with typical viral syndromes; the imaging description plus toxoplasma serology points specifically to Toxoplasma gondii CNS reactivation.",
+          "would_make_right": "Change the organism-specific serology to HSV PCR positivity in CSF and describe dermatomal vesicles; the MRI findings would need to match viral encephalitis."
+        },
+        {
+          "letter": "D",
+          "text": "Direct spread from endocardial vegetations to brain through septic emboli",
+          "correct": false,
+          "why": "That mechanism causes embolic infarcts and abscesses with a different clinical context (eg, endocarditis). The vignette lacks bacteremia/endocarditis risk and instead supports toxoplasma reactivation.",
+          "would_make_right": "Add a history of IV drug use, a new murmur, positive blood cultures, and MRI showing embolic infarcts rather than typical toxoplasma ring-enhancing lesions."
+        },
+        {
+          "letter": "E",
+          "text": "Autoimmune demyelination triggered by molecular mimicry after infection",
+          "correct": false,
+          "why": "Autoimmune demyelination would produce different MRI patterns (eg, plaques) and not toxoplasma serology–supported ring-enhancing mass lesions in advanced AIDS.",
+          "would_make_right": "Remove HIV/AIDS context (normal CD4), change MRI to show disseminated demyelinating plaques, and specify recent infection with an autoimmune presentation."
+        }
+      ],
+      "rule": "In advanced immunosuppression (eg, low CD4 in HIV), toxoplasmosis commonly results from reactivation of latent CNS cysts.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Infectious Disease (HIV/AIDS opportunistic infections)",
+        "IDSA/CDC HIV Opportunistic Infections overview"
+      ],
+      "id": "id-toxoplasmosis-this-patient-s-bra",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-08",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "heme",
+      "topic": "Acute Lymphoblastic Leukemia",
+      "difficulty": 3,
+      "hook": "These labs look like anemia, but the key is a marrow finding.",
+      "key_finding": "Lymphoblasts in bone marrow",
+      "vignette": "An 8-year-old boy presents with 2 weeks of fatigue, easy bruising, and intermittent bone pain. Exam shows pallor and petechiae; there is no hepatosplenomegaly. Vitals: T 37.6°C (99.7°F), HR 112/min, RR 18/min, BP 98/60 mmHg. Labs: Hb 8.2 g/dL, platelets 28,000/µL, WBC 48,000/µL with 62% blasts on peripheral smear. Coagulation studies show PT 13.2 seconds and INR 1.0. Bone marrow aspiration demonstrates sheets of immature lymphoid cells with high nuclear-to-cytoplasmic ratio. Flow cytometry is consistent with B-lymphoblastic leukemia.",
+      "short_vignette": "Child with bruising, bone pain, high WBC with blasts; marrow shows immature lymphoid cells consistent with B-ALL.",
+      "stem": "Which finding most directly confirms acute lymphoblastic leukemia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Bone marrow sheets of lymphoblasts",
+          "correct": true,
+          "why": "ALL is confirmed by the presence of lymphoblasts replacing bone marrow. Peripheral blood blasts support but do not by themselves establish diagnosis.",
+          "would_make_right": "Replace the marrow description with lymphoblast sheets (high N:C ratio) and add that flow cytometry shows lymphoid lineage markers."
+        },
+        {
+          "letter": "B",
+          "text": "Presence of schistocytes on peripheral smear",
+          "correct": false,
+          "why": "Schistocytes suggest microangiopathic hemolytic anemia. That would point to processes like DIC or TTP, which have different clinical and coagulation patterns.",
+          "would_make_right": "Add thrombocytopenia with markedly elevated LDH, low haptoglobin, prolonged PT/aPTT, and schistocytes, while removing the lymphoblast marrow finding."
+        },
+        {
+          "letter": "C",
+          "text": "Hypercellular marrow with myeloperoxidase-positive blasts",
+          "correct": false,
+          "why": "Myeloperoxidase-positive blasts indicate acute myeloid leukemia. The vignette specifies flow consistent with B-lymphoblastic leukemia and marrow lymphoid cells.",
+          "would_make_right": "Change flow cytometry to myeloid lineage (MPO-positive) and describe myeloblasts rather than lymphoblasts."
+        },
+        {
+          "letter": "D",
+          "text": "Granuloma formation in bone marrow cultures",
+          "correct": false,
+          "why": "Granulomas indicate infections or inflammatory disorders rather than a malignant lymphoid proliferation. The vignette’s labs show blast cells and marrow replacement by immature lymphoid cells.",
+          "would_make_right": "Replace the marrow aspirate result with granulomatous inflammation and remove peripheral blasts."
+        },
+        {
+          "letter": "E",
+          "text": "Low platelets with prolonged PT and aPTT",
+          "correct": false,
+          "why": "Coagulation factor consumption suggests DIC rather than ALL. ALL can cause thrombocytopenia, but PT/aPTT are not typically prolonged by the leukemia itself.",
+          "would_make_right": "Change PT and aPTT to be significantly prolonged and include coagulation factor depletion with non-blast findings."
+        }
+      ],
+      "rule": "In acute leukemia, confirm the subtype by the lineage of blasts in bone marrow.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Hematologic Disorders",
+        "NCCN Guidelines for Acute Lymphoblastic Leukemia (diagnostic evaluation)"
+      ],
+      "id": "heme-acute-lymphoblastic-leukemia-these-labs-look-li",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-08",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "heme",
+      "topic": "Chronic Myeloid Leukemia",
+      "difficulty": 2,
+      "hook": "This question tests BCR-ABL–driven leukemia, not a purely reactive leukocytosis.",
+      "key_finding": "Philadelphia chromosome: BCR-ABL fusion",
+      "vignette": "A 45-year-old man presents with fatigue and early satiety. Exam shows mild splenomegaly without lymphadenopathy. Vitals: T 37.0°C, HR 88/min, BP 126/78 mmHg. CBC: WBC 165,000/µL with left shift (myelocytes, metamyelocytes), hemoglobin 10.2 g/dL, platelets 520,000/µL. Peripheral smear shows numerous granulocytic precursors. Serum lactate dehydrogenase is elevated. Bone marrow FISH demonstrates a t(9;22) BCR-ABL fusion.",
+      "short_vignette": "45M with marked leukocytosis, basophilia, splenomegaly; smear shows granulocytic precursors; FISH reveals t(9;22) BCR-ABL.",
+      "stem": "Which molecular abnormality most directly drives his disease process?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "t(9;22) creating BCR-ABL tyrosine kinase fusion protein",
+          "correct": true,
+          "why": "Chronic myeloid leukemia is driven by the BCR-ABL fusion protein, which constitutively activates tyrosine kinase signaling and promotes uncontrolled myeloid proliferation.",
+          "would_make_right": "No change needed; keep t(9;22) BCR-ABL fusion on FISH."
+        },
+        {
+          "letter": "B",
+          "text": "t(8;14) involving MYC overexpression in B lymphocytes",
+          "correct": false,
+          "why": "That translocation is classically associated with Burkitt lymphoma, not a myeloid proliferation syndrome with basophilic granulocytes and splenomegaly.",
+          "would_make_right": "Replace the FISH result with t(8;14) and change labs to show predominantly malignant lymphoblasts."
+        },
+        {
+          "letter": "C",
+          "text": "JAK2 V617F mutation causing cytokine-independent myeloproliferation",
+          "correct": false,
+          "why": "JAK2 V617F is associated with myeloproliferative neoplasms like polycythemia vera and essential thrombocythemia, not CML driven by BCR-ABL.",
+          "would_make_right": "Change the molecular test to JAK2 V617F positivity and remove the BCR-ABL fusion finding."
+        },
+        {
+          "letter": "D",
+          "text": "Philadelphia chromosome–independent activation of p53 by TP53 mutation",
+          "correct": false,
+          "why": "TP53 mutations alter tumor suppressor function but do not explain the defining, Philadelphia chromosome–associated driver of CML.",
+          "would_make_right": "Substitute the FISH finding with a TP53 mutation and eliminate any mention of t(9;22)/BCR-ABL."
+        },
+        {
+          "letter": "E",
+          "text": "Autosomal deletion of chromosome 5 causing impaired granulopoiesis",
+          "correct": false,
+          "why": "Chromosome 5 deletions are more consistent with syndromes like myelodysplastic changes rather than the specific leukemic driver of CML.",
+          "would_make_right": "Replace the FISH result with del(5q) and adjust the clinical picture toward dysplasia rather than BCR-ABL–positive disease."
+        }
+      ],
+      "rule": "CML is defined by the BCR-ABL fusion (Philadelphia chromosome), which causes constitutive tyrosine kinase signaling.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Hematology/Oncology (Chronic Myelogenous Leukemia)",
+        "NCCN Guidelines: Chronic Myeloid Leukemia (molecular hallmark)"
+      ],
+      "id": "heme-chronic-myeloid-leukemia-this-question-test",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-08",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

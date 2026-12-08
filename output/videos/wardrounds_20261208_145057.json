@@ -1,0 +1,318 @@
+{
+  "brand": "WARD ROUNDS",
+  "handle": "@wardrounds",
+  "timestamp": "20261208_145057",
+  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261208_145057.mp4",
+  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261208_145057_short.mp4",
+  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261208_145057.jpg",
+  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261208_145057.srt",
+  "title": "USMLE Step 1: “Why is his antibody test positive but PCR… — 3 Questions",
+  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Hepatitis C\n04:00  Q2 · Prerenal Azotemia vs Acute Tubular Necrosis\n08:00  Q3 · Nephritic Syndrome Basics\n\nSOURCES\n· First Aid for the USMLE Step 1 - Immunology/Infectious Disease: Hepatitis\n· CDC Hepatitis C Testing Algorithm\n· First Aid for the USMLE Step 1 - Renal (Acute Kidney Injury: Prerenal vs ATN)\n· UpToDate review: Fractional excretion of sodium and urine indices in AKI\n· First Aid for the USMLE Step 1 - Renal (Glomerular Diseases/Nephritic vs Nephrotic Syndrome)\n· KDIGO guideline statements (general principles of glomerular syndromes)\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
+  "tags": [
+    "usmle",
+    "usmle step 1",
+    "step 1",
+    "medical education",
+    "med school",
+    "question bank",
+    "medical student",
+    "vignette",
+    "hepatitis c",
+    "infectious disease",
+    "prerenal azotemia vs acute tubular necrosis",
+    "nephrology",
+    "nephritic syndrome basics"
+  ],
+  "hashtags": "#usmle #step1 #medschool #medicaleducation #id",
+  "duration_seconds": 669.0,
+  "minutes": 11.15,
+  "render_minutes": 11.86,
+  "scenes": [
+    {
+      "index": 0,
+      "kind": "titlecard",
+      "seconds": 11.17,
+      "beat": "USMLE STEP 1"
+    },
+    {
+      "index": 1,
+      "kind": "titlecard",
+      "seconds": 9.22,
+      "beat": "QUESTION 1 OF 3"
+    },
+    {
+      "index": 2,
+      "kind": "prose",
+      "seconds": 19.3,
+      "beat": "THE VIGNETTE 1/2"
+    },
+    {
+      "index": 3,
+      "kind": "prose",
+      "seconds": 17.5,
+      "beat": "THE VIGNETTE 2/2"
+    },
+    {
+      "index": 4,
+      "kind": "keyfind",
+      "seconds": 4.88,
+      "beat": "THE FINDING THAT DECIDES IT"
+    },
+    {
+      "index": 5,
+      "kind": "prose",
+      "seconds": 4.51,
+      "beat": "THE QUESTION"
+    },
+    {
+      "index": 6,
+      "kind": "options",
+      "seconds": 4.11,
+      "beat": "PICK YOUR ANSWER"
+    },
+    {
+      "index": 7,
+      "kind": "pause",
+      "seconds": 3.86,
+      "beat": ""
+    },
+    {
+      "index": 8,
+      "kind": "reveal",
+      "seconds": 5.06,
+      "beat": "THE ANSWER"
+    },
+    {
+      "index": 9,
+      "kind": "elim",
+      "seconds": 15.67,
+      "beat": "WHY A IS RIGHT"
+    },
+    {
+      "index": 10,
+      "kind": "elim",
+      "seconds": 25.93,
+      "beat": "WHY B IS WRONG"
+    },
+    {
+      "index": 11,
+      "kind": "elim",
+      "seconds": 29.13,
+      "beat": "WHY C IS WRONG"
+    },
+    {
+      "index": 12,
+      "kind": "elim",
+      "seconds": 27.03,
+      "beat": "WHY D IS WRONG"
+    },
+    {
+      "index": 13,
+      "kind": "elim",
+      "seconds": 24.13,
+      "beat": "WHY E IS WRONG"
+    },
+    {
+      "index": 14,
+      "kind": "prose",
+      "seconds": 8.08,
+      "beat": "THE RULE"
+    },
+    {
+      "index": 15,
+      "kind": "titlecard",
+      "seconds": 10.9,
+      "beat": "QUESTION 2 OF 3"
+    },
+    {
+      "index": 16,
+      "kind": "prose",
+      "seconds": 28.83,
+      "beat": "THE VIGNETTE 1/2"
+    },
+    {
+      "index": 17,
+      "kind": "prose",
+      "seconds": 29.13,
+      "beat": "THE VIGNETTE 2/2"
+    },
+    {
+      "index": 18,
+      "kind": "keyfind",
+      "seconds": 5.76,
+      "beat": "THE FINDING THAT DECIDES IT"
+    },
+    {
+      "index": 19,
+      "kind": "prose",
+      "seconds": 5.99,
+      "beat": "THE QUESTION"
+    },
+    {
+      "index": 20,
+      "kind": "options",
+      "seconds": 4.11,
+      "beat": "PICK YOUR ANSWER"
+    },
+    {
+      "index": 21,
+      "kind": "pause",
+      "seconds": 3.86,
+      "beat": ""
+    },
+    {
+      "index": 22,
+      "kind": "reveal",
+      "seconds": 5.09,
+      "beat": "THE ANSWER"
+    },
+    {
+      "index": 23,
+      "kind": "elim",
+      "seconds": 19.0,
+      "beat": "WHY A IS RIGHT"
+    },
+    {
+      "index": 24,
+      "kind": "elim",
+      "seconds": 32.2,
+      "beat": "WHY B IS WRONG"
+    },
+    {
+      "index": 25,
+      "kind": "elim",
+      "seconds": 38.9,
+      "beat": "WHY C IS WRONG"
+    },
+    {
+      "index": 26,
+      "kind": "elim",
+      "seconds": 28.93,
+      "beat": "WHY D IS WRONG"
+    },
+    {
+      "index": 27,
+      "kind": "elim",
+      "seconds": 33.2,
+      "beat": "WHY E IS WRONG"
+    },
+    {
+      "index": 28,
+      "kind": "prose",
+      "seconds": 9.73,
+      "beat": "THE RULE"
+    },
+    {
+      "index": 29,
+      "kind": "titlecard",
+      "seconds": 8.71,
+      "beat": "QUESTION 3 OF 3"
+    },
+    {
+      "index": 30,
+      "kind": "prose",
+      "seconds": 19.47,
+      "beat": "THE VIGNETTE 1/2"
+    },
+    {
+      "index": 31,
+      "kind": "prose",
+      "seconds": 20.13,
+      "beat": "THE VIGNETTE 2/2"
+    },
+    {
+      "index": 32,
+      "kind": "keyfind",
+      "seconds": 5.48,
+      "beat": "THE FINDING THAT DECIDES IT"
+    },
+    {
+      "index": 33,
+      "kind": "prose",
+      "seconds": 5.64,
+      "beat": "THE QUESTION"
+    },
+    {
+      "index": 34,
+      "kind": "options",
+      "seconds": 4.11,
+      "beat": "PICK YOUR ANSWER"
+    },
+    {
+      "index": 35,
+      "kind": "pause",
+      "seconds": 3.86,
+      "beat": ""
+    },
+    {
+      "index": 36,
+      "kind": "reveal",
+      "seconds": 5.85,
+      "beat": "THE ANSWER"
+    },
+    {
+      "index": 37,
+      "kind": "elim",
+      "seconds": 14.3,
+      "beat": "WHY A IS RIGHT"
+    },
+    {
+      "index": 38,
+      "kind": "elim",
+      "seconds": 23.67,
+      "beat": "WHY B IS WRONG"
+    },
+    {
+      "index": 39,
+      "kind": "elim",
+      "seconds": 27.43,
+      "beat": "WHY C IS WRONG"
+    },
+    {
+      "index": 40,
+      "kind": "elim",
+      "seconds": 25.63,
+      "beat": "WHY D IS WRONG"
+    },
+    {
+      "index": 41,
+      "kind": "elim",
+      "seconds": 23.63,
+      "beat": "WHY E IS WRONG"
+    },
+    {
+      "index": 42,
+      "kind": "prose",
+      "seconds": 7.41,
+      "beat": "THE RULE"
+    },
+    {
+      "index": 43,
+      "kind": "outro",
+      "seconds": 8.43,
+      "beat": "NEXT"
+    }
+  ],
+  "caption_cues": 213,
+  "questions": [
+    {
+      "id": "id-hepatitis-c-why-is-his-antibod",
+      "system": "id",
+      "topic": "Hepatitis C",
+      "correct": "A"
+    },
+    {
+      "id": "renal-prerenal-azotemia-vs-acute-tubular-necro-he-improves-with-f",
+      "system": "renal",
+      "topic": "Prerenal Azotemia vs Acute Tubular Necrosis",
+      "correct": "A"
+    },
+    {
+      "id": "renal-nephritic-syndrome-basics-this-patient-s-uri",
+      "system": "renal",
+      "topic": "Nephritic Syndrome Basics",
+      "correct": "A"
+    }
+  ],
+  "privacy": "public"
+}

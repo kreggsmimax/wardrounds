@@ -1,0 +1,851 @@
+1
+00:00:00,100 --> 00:00:01,434
+This is Ward Rounds.
+
+2
+00:00:01,668 --> 00:00:03,713
+Step 1, question by question.
+
+3
+00:00:03,945 --> 00:00:05,845
+Today's set has 3 questions.
+
+4
+00:00:06,076 --> 00:00:08,201
+Pause whenever you need to, and commit to
+
+5
+00:00:08,221 --> 00:00:10,161
+an answer before the explanation.
+
+6
+00:00:11,267 --> 00:00:14,062
+“Why is his antibody test positive but PCR
+
+7
+00:00:14,082 --> 00:00:16,789
+negative—shouldn’t he be infectious?” This one
+
+8
+00:00:16,809 --> 00:00:19,788
+is infectious disease. Question 1 of 3.
+
+9
+00:00:20,487 --> 00:00:22,993
+A 42-year-old man with a history of blood
+
+10
+00:00:23,013 --> 00:00:24,467
+transfusion 15 years ago reports fatigue.
+
+11
+00:00:24,487 --> 00:00:24,787
+He is afebrile, blood pressure 118/76 mmHg,
+
+12
+00:00:24,487 --> 00:00:24,787
+pulse 78/min, and has mild jaundice with ALT
+
+13
+00:00:24,487 --> 00:00:25,037
+210 U/L and AST 180 U/L.
+
+14
+00:00:39,787 --> 00:00:42,727
+Serology shows reactive hepatitis C virus
+
+15
+00:00:42,747 --> 00:00:46,980
+antibody. However, quantitative HCV RNA testing
+
+16
+00:00:47,000 --> 00:00:49,875
+is not detected. Ultrasound shows a mildly
+
+17
+00:00:49,895 --> 00:00:52,466
+heterogeneous liver without mass lesions.
+
+18
+00:00:52,697 --> 00:00:55,111
+He asks whether he can transmit hepatitis C
+
+19
+00:00:55,131 --> 00:00:56,018
+to partners.
+
+20
+00:00:57,287 --> 00:00:59,055
+Here is the finding that decides it.
+
+21
+00:00:59,289 --> 00:01:01,452
+No detectable HCV RNA
+
+22
+00:01:02,165 --> 00:01:04,158
+Which result best explains why he cannot
+
+23
+00:01:04,178 --> 00:01:05,973
+transmit hepatitis C now?
+
+24
+00:01:06,671 --> 00:01:09,127
+Pause here. Commit to an answer before the
+
+25
+00:01:09,147 --> 00:01:10,073
+explanation.
+
+26
+00:01:14,638 --> 00:01:15,880
+The answer is A.
+
+27
+00:01:16,114 --> 00:01:18,278
+He has resolved infection with no current
+
+28
+00:01:18,298 --> 00:01:19,001
+viremia.
+
+29
+00:01:19,701 --> 00:01:22,552
+Option A. He has resolved infection with no
+
+30
+00:01:22,572 --> 00:01:25,789
+current viremia. HCV antibody can remain
+
+31
+00:01:25,809 --> 00:01:29,578
+positive after clearance. Lack of detectable HCV
+
+32
+00:01:29,598 --> 00:01:32,986
+RNA indicates no active viral replication and no
+
+33
+00:01:33,006 --> 00:01:34,261
+current infectivity.
+
+34
+00:01:35,367 --> 00:01:38,258
+Option B. He has active infection because
+
+35
+00:01:38,278 --> 00:01:40,783
+antibody positivity proves viremia.
+
+36
+00:01:41,015 --> 00:01:43,784
+Antibody indicates exposure, not ongoing
+
+37
+00:01:43,804 --> 00:01:47,587
+replication. Infectivity depends on HCV RNA
+
+38
+00:01:47,607 --> 00:01:50,166
+detection. For B to be the answer, you
+
+39
+00:01:50,186 --> 00:01:52,561
+would need this: Change vignette: make
+
+40
+00:01:52,581 --> 00:01:55,849
+quantitative HCV RNA detectable (e.g.,
+
+41
+00:01:56,028 --> 00:01:59,416
+measurable copies/mL) while keeping antibody
+
+42
+00:01:59,436 --> 00:02:00,231
+reactive.
+
+43
+00:02:01,301 --> 00:02:04,586
+Option C. He cannot have hepatitis C because
+
+44
+00:02:04,606 --> 00:02:07,454
+HCV RNA testing is more sensitive than
+
+45
+00:02:07,474 --> 00:02:10,612
+antibodies. Both tests can be positive or
+
+46
+00:02:10,632 --> 00:02:12,782
+negative depending on disease stage.
+
+47
+00:02:13,014 --> 00:02:15,639
+Testing sensitivity does not make antibody
+
+48
+00:02:15,659 --> 00:02:18,980
+positivity impossible. For C to be the answer,
+
+49
+00:02:19,106 --> 00:02:21,849
+you would need this: Change vignette: remove the
+
+50
+00:02:21,869 --> 00:02:25,362
+reactive HCV antibody result and present only
+
+51
+00:02:25,382 --> 00:02:28,244
+RNA positivity to match active infection
+
+52
+00:02:28,264 --> 00:02:29,295
+interpretation.
+
+53
+00:02:30,434 --> 00:02:33,746
+Option D. He has fulminant hepatitis C because
+
+54
+00:02:33,766 --> 00:02:35,639
+ALT is >200 U/L.
+
+55
+00:02:36,713 --> 00:02:39,272
+Fulminant hepatitis requires severe hepatic
+
+56
+00:02:39,292 --> 00:02:41,021
+failure features (e.g.,
+
+57
+00:02:41,055 --> 00:02:44,969
+coagulopathy/encephalopathy). ALT alone does not
+
+58
+00:02:44,989 --> 00:02:47,798
+establish fulminant disease. For D to be the
+
+59
+00:02:47,818 --> 00:02:50,613
+answer, you would need this: Change vignette:
+
+60
+00:02:50,937 --> 00:02:52,325
+add INR 3.0 and hepatic encephalopathy to
+
+61
+00:02:52,345 --> 00:02:52,895
+support fulminant hepatic failure.
+
+62
+00:02:57,467 --> 00:03:00,595
+Option E. He is infectious because liver enzymes
+
+63
+00:03:00,615 --> 00:03:03,450
+are elevated. Elevated ALT can reflect prior
+
+64
+00:03:03,470 --> 00:03:06,239
+injury, immune-mediated effects, or other
+
+65
+00:03:06,259 --> 00:03:09,161
+causes. Current transmission risk requires
+
+66
+00:03:09,181 --> 00:03:12,108
+detectable HCV RNA. For E to be the
+
+67
+00:03:12,128 --> 00:03:14,791
+answer, you would need this: Change vignette:
+
+68
+00:03:14,996 --> 00:03:18,121
+make HCV RNA detectable and correlate ALT
+
+69
+00:03:18,141 --> 00:03:20,554
+elevation with active viral replication.
+
+70
+00:03:21,601 --> 00:03:25,686
+In hepatitis C, anti-HCV reflects exposure, but
+
+71
+00:03:25,706 --> 00:03:28,988
+infectivity requires detectable HCV RNA.
+
+72
+00:03:29,683 --> 00:03:32,281
+He improves with fluids, so what urine study
+
+73
+00:03:32,301 --> 00:03:35,136
+pattern should confirm prerenal azotemia instead
+
+74
+00:03:35,156 --> 00:03:37,730
+of ATN? This one is nephrology.
+
+75
+00:03:37,962 --> 00:03:39,256
+Question 2 of 3.
+
+76
+00:03:40,583 --> 00:03:43,457
+A 62-year-old man presents with dizziness and
+
+77
+00:03:43,477 --> 00:03:45,892
+decreased urine output after several days of
+
+78
+00:03:45,912 --> 00:03:48,763
+poor oral intake. He has no dysuria or
+
+79
+00:03:48,783 --> 00:03:56,683
+flank pain. Vitals: T 37.0°C, BP 88/54 mmHg,
+
+80
+00:03:56,914 --> 00:04:03,144
+HR 108/min. Labs: serum creatinine 2.1 mg/dL
+
+81
+00:04:03,164 --> 00:04:03,714
+(baseline 1.0), BUN 42 mg/dL.
+
+82
+00:04:09,416 --> 00:04:14,159
+Urinalysis shows specific gravity 1.030 and no
+
+83
+00:04:14,179 --> 00:04:18,227
+muddy brown casts. Urine sodium is 12 mEq/L,
+
+84
+00:04:19,169 --> 00:04:22,951
+and urine creatinine is 120 mg/dL; serum sodium
+
+85
+00:04:22,971 --> 00:04:23,271
+is 136 mEq/L, serum creatinine 2.1 mg/dL.
+
+86
+00:04:22,971 --> 00:04:23,271
+After IV fluids, blood pressure improves and
+
+87
+00:04:22,971 --> 00:04:23,521
+creatinine begins to fall within 24 hours.
+
+88
+00:04:38,549 --> 00:04:40,318
+Here is the finding that decides it.
+
+89
+00:04:40,552 --> 00:04:43,610
+Fractional excretion of sodium <1%
+
+90
+00:04:44,309 --> 00:04:46,645
+Which urine study result best distinguishes
+
+91
+00:04:46,665 --> 00:04:49,604
+prerenal azotemia from ATN in this patient?
+
+92
+00:04:50,301 --> 00:04:52,758
+Pause here. Commit to an answer before the
+
+93
+00:04:52,778 --> 00:04:53,704
+explanation.
+
+94
+00:04:58,268 --> 00:04:59,668
+The answer is A.
+
+95
+00:04:59,703 --> 00:05:02,655
+Fractional excretion of sodium <1%.
+
+96
+00:05:03,355 --> 00:05:07,269
+Option A. Fractional excretion of sodium <1%.
+
+97
+00:05:07,503 --> 00:05:10,364
+Prerenal azotemia preserves tubular sodium
+
+98
+00:05:10,384 --> 00:05:13,285
+reabsorption due to intact tubules, leading to
+
+99
+00:05:13,305 --> 00:05:17,047
+low urine sodium and FE_Na <1%.
+
+100
+00:05:17,279 --> 00:05:19,917
+ATN would impair reabsorption and increase
+
+101
+00:05:19,937 --> 00:05:21,087
+FE_Na.
+
+102
+00:05:22,355 --> 00:05:26,466
+Option B. Fractional excretion of sodium >2%.
+
+103
+00:05:26,700 --> 00:05:29,877
+A high FE_Na indicates tubular injury with
+
+104
+00:05:29,897 --> 00:05:32,930
+impaired sodium reabsorption, which fits ATN
+
+105
+00:05:32,950 --> 00:05:34,508
+rather than prerenal states.
+
+106
+00:05:34,740 --> 00:05:37,062
+This patient’s urine is concentrated and
+
+107
+00:05:37,082 --> 00:05:39,496
+improves with fluids. For B to be the
+
+108
+00:05:39,516 --> 00:05:42,470
+answer, you would need this: Change urinalysis
+
+109
+00:05:42,490 --> 00:05:44,601
+to show muddy brown casts and set urine
+
+110
+00:05:44,621 --> 00:05:49,351
+sodium to 55 mEq/L with unchanged serum sodium
+
+111
+00:05:49,371 --> 00:05:53,442
+and creatinine, yielding FE_Na >2%.
+
+112
+00:05:54,555 --> 00:05:58,916
+Option C. Urine osmolality <250 mOsm/kg.
+
+113
+00:06:00,124 --> 00:06:03,485
+Prerenal azotemia causes concentrated urine as
+
+114
+00:06:03,505 --> 00:06:07,104
+ADH promotes water reabsorption, so osmolality
+
+115
+00:06:07,124 --> 00:06:10,485
+is typically high. In ATN, damaged tubules
+
+116
+00:06:10,505 --> 00:06:13,235
+cannot concentrate urine well, leading to low
+
+117
+00:06:13,255 --> 00:06:15,985
+osmolality. For C to be the answer, you
+
+118
+00:06:16,005 --> 00:06:18,722
+would need this: Replace the concentrated urine
+
+119
+00:06:18,742 --> 00:06:23,301
+finding (specific gravity 1.030) with specific
+
+120
+00:06:23,321 --> 00:06:28,366
+gravity 1.010 and urine osmolality 200 mOsm/kg;
+
+121
+00:06:29,703 --> 00:06:32,129
+keep the rest similar to reflect ATN.
+
+122
+00:06:33,455 --> 00:06:36,712
+Option D. Renal tubular epithelial cells with
+
+123
+00:06:36,732 --> 00:06:39,899
+muddy brown casts. Muddy brown casts are a
+
+124
+00:06:39,919 --> 00:06:43,030
+classic marker of ATN tubular epithelial cell
+
+125
+00:06:43,050 --> 00:06:45,635
+injury. The vignette explicitly lacks these
+
+126
+00:06:45,655 --> 00:06:48,542
+casts and shows rapid improvement with fluids.
+
+127
+00:06:48,774 --> 00:06:50,543
+For D to be the answer, you would
+
+128
+00:06:50,563 --> 00:06:53,517
+need this: Modify the urinalysis to include
+
+129
+00:06:53,537 --> 00:06:56,267
+muddy brown granular casts and discontinue the
+
+130
+00:06:56,287 --> 00:06:59,003
+early creatinine improvement after fluids,
+
+131
+00:06:59,142 --> 00:07:01,082
+indicating ATN progression.
+
+132
+00:07:02,389 --> 00:07:06,407
+Option E. Urine sodium >40 mEq/L.
+
+133
+00:07:07,326 --> 00:07:10,595
+In prerenal azotemia, intact tubules avidly
+
+134
+00:07:10,615 --> 00:07:13,779
+reabsorb sodium, so urine sodium is typically
+
+135
+00:07:13,799 --> 00:07:19,556
+low. Urine sodium >40 mEq/L supports ATN or
+
+136
+00:07:19,576 --> 00:07:22,266
+established tubular damage. For E to be the
+
+137
+00:07:22,286 --> 00:07:25,279
+answer, you would need this: Change urine sodium
+
+138
+00:07:25,299 --> 00:07:29,910
+to 65 mEq/L while keeping creatinine elevated,
+
+139
+00:07:30,076 --> 00:07:32,516
+and remove the statement that creatinine begins
+
+140
+00:07:32,536 --> 00:07:34,502
+falling within 24 hours.
+
+141
+00:07:35,589 --> 00:07:38,845
+In prerenal azotemia, intact tubules conserve
+
+142
+00:07:38,865 --> 00:07:42,437
+sodium and water, so FE_Na is low and
+
+143
+00:07:42,457 --> 00:07:44,607
+creatinine improves with fluids.
+
+144
+00:07:45,320 --> 00:07:47,089
+This patient’s urine findings aren’t
+
+145
+00:07:47,109 --> 00:07:50,022
+nephrotic—nephritic syndrome is the key match.
+
+146
+00:07:50,257 --> 00:07:51,735
+This one is nephrology.
+
+147
+00:07:51,967 --> 00:07:53,328
+Question 3 of 3.
+
+148
+00:07:54,029 --> 00:07:56,193
+A 12-year-old boy presents with 3 days of
+
+149
+00:07:56,213 --> 00:07:56,513
+dark, tea-colored urine and decreased urine
+
+150
+00:07:56,213 --> 00:07:56,513
+output after a sore throat 2 weeks ago.
+
+151
+00:07:56,213 --> 00:07:56,513
+He has periorbital puffiness and mild
+
+152
+00:07:56,213 --> 00:07:56,513
+hypertension. Vitals: BP 138/86 mmHg, HR 92/min,
+
+153
+00:07:56,213 --> 00:07:56,763
+afebrile.
+
+154
+00:08:13,495 --> 00:08:15,803
+Exam shows mild facial edema.
+
+155
+00:08:16,037 --> 00:08:20,346
+Urinalysis shows 3+ blood, protein 1+, and
+
+156
+00:08:20,366 --> 00:08:23,439
+microscopy with many dysmorphic red blood cells
+
+157
+00:08:23,459 --> 00:08:25,056
+and red blood cell casts.
+
+158
+00:08:25,287 --> 00:08:29,794
+Serum creatinine is elevated at 1.4 mg/dL.
+
+159
+00:08:29,814 --> 00:08:30,364
+Which pattern best explains these findings?
+
+160
+00:08:33,629 --> 00:08:35,397
+Here is the finding that decides it.
+
+161
+00:08:35,631 --> 00:08:38,400
+RBC casts and dysmorphic RBCs
+
+162
+00:08:39,110 --> 00:08:42,063
+What pathophysiologic process best explains this
+
+163
+00:08:42,083 --> 00:08:44,049
+patient’s nephritic urine findings?
+
+164
+00:08:44,754 --> 00:08:47,210
+Pause here. Commit to an answer before the
+
+165
+00:08:47,230 --> 00:08:48,156
+explanation.
+
+166
+00:08:52,721 --> 00:08:54,094
+The answer is A.
+
+167
+00:08:54,352 --> 00:08:56,819
+Immune-mediated inflammation of the glomerular
+
+168
+00:08:56,839 --> 00:08:57,884
+capillary wall.
+
+169
+00:08:58,574 --> 00:09:01,527
+Option A. Immune-mediated inflammation of the
+
+170
+00:09:01,547 --> 00:09:04,530
+glomerular capillary wall. Nephritic syndrome
+
+171
+00:09:04,550 --> 00:09:06,675
+results from glomerular inflammation that
+
+172
+00:09:06,695 --> 00:09:09,846
+damages the capillary wall, allowing RBCs and
+
+173
+00:09:09,866 --> 00:09:11,871
+RBC casts to enter urine.
+
+174
+00:09:12,874 --> 00:09:16,117
+Option B. Podocyte effacement causing selective
+
+175
+00:09:16,137 --> 00:09:18,997
+albumin loss through a damaged slit diaphragm.
+
+176
+00:09:19,232 --> 00:09:21,855
+This mechanism describes nephrotic syndrome,
+
+177
+00:09:22,034 --> 00:09:24,369
+which typically produces heavy proteinuria and
+
+178
+00:09:24,389 --> 00:09:27,000
+lipiduria rather than RBC casts.
+
+179
+00:09:27,232 --> 00:09:28,843
+For B to be the answer, you would
+
+180
+00:09:28,863 --> 00:09:31,883
+need this: Change UA protein to 4+ with
+
+181
+00:09:31,903 --> 00:09:35,474
+lipiduria and remove RBC casts from microscopy.
+
+182
+00:09:36,540 --> 00:09:39,586
+Option C. Tubular injury leading to impaired
+
+183
+00:09:39,606 --> 00:09:41,625
+reabsorption of filtered sodium.
+
+184
+00:09:41,859 --> 00:09:44,930
+Acute tubular injury causes loss of sodium/water
+
+185
+00:09:45,530 --> 00:09:48,444
+handling but does not produce RBC casts or
+
+186
+00:09:48,464 --> 00:09:51,155
+dysmorphic RBCs from glomerular capillary
+
+187
+00:09:51,175 --> 00:09:53,747
+damage. For C to be the answer, you
+
+188
+00:09:53,767 --> 00:09:56,523
+would need this: Replace UA microscopy with
+
+189
+00:09:56,543 --> 00:09:59,838
+granular casts and add a recent exposure (e.g.,
+
+190
+00:09:59,990 --> 00:10:02,930
+aminoglycoside) without tea-colored urine.
+
+191
+00:10:03,974 --> 00:10:07,177
+Option D. Obstruction of urine flow causing back
+
+192
+00:10:07,197 --> 00:10:09,664
+pressure and hematuria without glomerular
+
+193
+00:10:09,684 --> 00:10:12,496
+damage. Postrenal obstruction can cause
+
+194
+00:10:12,516 --> 00:10:16,456
+hematuria, but RBC casts and dysmorphic RBCs
+
+195
+00:10:16,476 --> 00:10:18,995
+specifically indicate glomerular bleeding.
+
+196
+00:10:19,226 --> 00:10:20,969
+For D to be the answer, you would
+
+197
+00:10:20,989 --> 00:10:23,641
+need this: Add flank pain with imaging showing
+
+198
+00:10:23,661 --> 00:10:26,601
+hydronephrosis and change microscopy to intact
+
+199
+00:10:26,621 --> 00:10:28,442
+RBCs without casts.
+
+200
+00:10:29,607 --> 00:10:32,482
+Option E. Reduced renal perfusion causing
+
+201
+00:10:32,502 --> 00:10:35,153
+prerenal azotemia with urine concentrated and
+
+202
+00:10:35,173 --> 00:10:38,208
+bland. Prerenal causes typically yield bland
+
+203
+00:10:38,228 --> 00:10:41,090
+urine with high urine osmolality, not dysmorphic
+
+204
+00:10:41,110 --> 00:10:43,312
+RBCs and RBC casts.
+
+205
+00:10:43,544 --> 00:10:45,129
+For E to be the answer, you would
+
+206
+00:10:45,149 --> 00:10:48,326
+need this: Make urine show minimal/no blood and
+
+207
+00:10:48,346 --> 00:10:51,261
+specify low creatinine clearance with high urine
+
+208
+00:10:51,281 --> 00:10:52,233
+osmolality.
+
+209
+00:10:53,240 --> 00:10:55,930
+Nephritic syndrome is glomerular inflammation:
+
+210
+00:10:56,240 --> 00:10:59,943
+hematuria with RBC casts and dysmorphic RBCs.
+
+211
+00:11:00,649 --> 00:11:04,987
+Next: Aortic stenosis. Same format, same honesty
+
+212
+00:11:05,007 --> 00:11:06,341
+about the wrong answers.
+
+213
+00:11:06,573 --> 00:11:08,381
+Subscribe so you don't miss it.

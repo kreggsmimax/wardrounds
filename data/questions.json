@@ -8260,6 +8260,183 @@
         "date": "2026-12-08",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "renal",
+      "topic": "Hyperkalemia Mechanism",
+      "difficulty": 3,
+      "hook": "A patient’s potassium is high—could this be pseudohyperkalemia from blood draw technique?",
+      "key_finding": "Hemolysis flags pseudohyperkalemia",
+      "vignette": "A 52-year-old man on lisinopril arrives for routine labs after a stressful draw. He feels well with no weakness or palpitations. Vitals: HR 78/min, BP 128/76 mmHg, RR 14/min, SpO2 99% on room air. Basic metabolic panel shows potassium 6.0 mEq/L. Creatinine is 0.9 mg/dL and BUN 12 mg/dL. Repeat testing later shows potassium 4.6 mEq/L. The initial specimen was noted to be hemolyzed on the lab report.",
+      "short_vignette": "Asymptomatic patient on lisinopril with K 6.0; hemolyzed specimen; repeat K normal—how should you interpret it?",
+      "stem": "Which interpretation best explains the initial elevated potassium result?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pseudohyperkalemia from hemolyzed specimen; repeat potassium is expected to be normal",
+          "correct": true,
+          "why": "Hemolysis during sample collection can release intracellular potassium, falsely elevating measured serum potassium. A normal repeat value confirms pseudohyperkalemia rather than true hyperkalemia.",
+          "would_make_right": "Change the vignette to mention the first specimen is hemolyzed and a repeat potassium later returns to normal."
+        },
+        {
+          "letter": "B",
+          "text": "True hyperkalemia due to decreased renal potassium excretion from kidney failure",
+          "correct": false,
+          "why": "True renal failure would typically raise creatinine/BUN and persistently elevate potassium. Here creatinine and BUN are normal and repeat potassium normalizes.",
+          "would_make_right": "Include elevated creatinine with persistently high potassium on repeat testing."
+        },
+        {
+          "letter": "C",
+          "text": "True hyperkalemia from insulin deficiency shifting potassium out of cells",
+          "correct": false,
+          "why": "Insulin deficiency usually coexists with hyperglycemia and often symptoms of uncontrolled diabetes. The patient has normal repeat potassium and no hyperglycemia is provided.",
+          "would_make_right": "Add markedly elevated glucose and sustained high potassium on repeat testing without hemolysis."
+        },
+        {
+          "letter": "D",
+          "text": "Hyperkalemia from massive tissue necrosis causing ongoing potassium release",
+          "correct": false,
+          "why": "Tissue necrosis would be suggested by symptoms and/or additional lab abnormalities, and potassium would remain elevated rather than normalizing quickly. The patient is asymptomatic and repeat is normal.",
+          "would_make_right": "Add rhabdomyolysis findings (eg, very high CK) and persistently high potassium on repeat testing."
+        },
+        {
+          "letter": "E",
+          "text": "Hyperkalemia from hyporeninemic hypoaldosteronism causing aldosterone deficiency",
+          "correct": false,
+          "why": "Aldosterone deficiency typically produces persistent hyperkalemia and is often accompanied by chronic kidney disease context or other clinical clues. Repeat normalization argues against a real endocrine cause.",
+          "would_make_right": "Add persistent hyperkalemia on repeat labs with evidence of adrenal/aldosterone dysfunction and ongoing symptoms/labs."
+        }
+      ],
+      "rule": "Hemolyzed specimens can produce pseudohyperkalemia—confirm with repeat testing before treating.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Renal: Electrolytes",
+        "Review of pseudohyperkalemia (hemolyzed sample causes false elevation of K+)"
+      ],
+      "id": "renal-hyperkalemia-mechanism-a-patient-s-potass",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-08",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Statin Mechanism",
+      "difficulty": 2,
+      "hook": "“I heard statins work by increasing HDL—what lab change proves that?”",
+      "key_finding": "Decreased hepatic HMG-CoA reductase",
+      "vignette": "A 62-year-old man with hyperlipidemia has been taking atorvastatin for 6 weeks. He is asymptomatic, with no muscle pain. Vitals are normal. Labs show total cholesterol 190 mg/dL, LDL-C 82 mg/dL, HDL-C 38 mg/dL, and triglycerides 160 mg/dL. Serum liver enzymes are mildly elevated. Which mechanism best explains the expected primary effect on cholesterol metabolism?",
+      "short_vignette": "On statin therapy, LDL-C falls markedly; HDL-C may not rise. Question asks for the primary metabolic mechanism.",
+      "stem": "Which statin mechanism best explains the primary lipid change in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increased hepatic cholesterol efflux via ABCA1",
+          "correct": false,
+          "why": "ABCA1-mediated efflux is central to raising HDL, which is not the primary statin effect. The vignette highlights LDL lowering without a required HDL rise.",
+          "would_make_right": "Change HDL-C from 38 mg/dL to markedly higher (eg, 55 mg/dL) with little LDL-C change, and ask about ABCA1-driven HDL increase."
+        },
+        {
+          "letter": "B",
+          "text": "Increased bile acid formation through enhanced conversion of cholesterol",
+          "correct": false,
+          "why": "Bile acid sequestrants increase bile acid loss; statins primarily reduce cholesterol synthesis. The LDL-C drop is most consistent with reduced synthesis and increased LDL receptor activity.",
+          "would_make_right": "Add that LDL-C is not substantially reduced but fecal bile acid markers are elevated, then ask about bile acid conversion."
+        },
+        {
+          "letter": "C",
+          "text": "Inhibition of HMG-CoA reductase with upregulation of LDL receptors",
+          "correct": true,
+          "why": "Statins inhibit HMG-CoA reductase, lowering hepatic cholesterol synthesis. This increases SREBP-mediated LDL receptor expression, enhancing LDL clearance.",
+          "would_make_right": "Maintain the LDL-C fall and specify SREBP/LDL receptor upregulation by stating hepatic cholesterol synthesis is decreased on therapy."
+        },
+        {
+          "letter": "D",
+          "text": "Direct activation of lipoprotein lipase to clear triglyceride-rich particles",
+          "correct": false,
+          "why": "Activating lipoprotein lipase is characteristic of agents like fibrates and can improve triglycerides. This vignette emphasizes LDL-C reduction as the primary change.",
+          "would_make_right": "Change triglycerides to very high (eg, 500 mg/dL) with minimal LDL-C improvement, then ask about lipoprotein lipase activation."
+        },
+        {
+          "letter": "E",
+          "text": "Blocking intestinal cholesterol absorption by inhibiting NPC1L1",
+          "correct": false,
+          "why": "NPC1L1 blockade is the mechanism of ezetimibe, not statins. The expected hallmark of statins is LDL receptor upregulation from reduced synthesis.",
+          "would_make_right": "Add that a different drug is being used (eg, explicitly ezetimibe) and that LDL-C changes match absorption inhibition rather than synthesis blockade."
+        }
+      ],
+      "rule": "Statins primarily lower LDL-C by inhibiting HMG-CoA reductase, increasing hepatic LDL receptor expression.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Lipid-Lowering Drugs",
+        "ACC/AHA Guideline on the Management of Blood Cholesterol (mechanism overview)"
+      ],
+      "id": "pharm-statin-mechanism-i-heard-statins-wo",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-08",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Antiplatelet Drugs",
+      "difficulty": 2,
+      "hook": "“He started aspirin; which pathway does it inhibit in platelets?”",
+      "key_finding": "COX-1 inhibition in platelets",
+      "vignette": "A 68-year-old man with stable coronary artery disease takes aspirin daily. He presents with mild bruising but no bleeding from gums or melena. Vitals are normal. Platelet function testing shows decreased thromboxane B2 levels after in vitro stimulation with arachidonic acid. Which drug target best explains aspirin’s antiplatelet effect? Labs: hemoglobin 13.8 g/dL, platelets 240,000/mm3, PT 12.4 seconds, aPTT 30 seconds.",
+      "short_vignette": "Platelet testing shows low thromboxane B2 after arachidonic acid; ask which pathway aspirin inhibits.",
+      "stem": "Aspirin lowers thromboxane B2 in platelets after stimulation; what is its primary target?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cyclooxygenase-1 in platelets",
+          "correct": true,
+          "why": "Aspirin irreversibly inhibits platelet COX-1, reducing thromboxane A2 production and thereby decreasing platelet aggregation. Thromboxane B2 is a stable metabolite reflecting this pathway.",
+          "would_make_right": "Change the vignette so stimulation-dependent thromboxane production is specifically reduced, consistent with aspirin’s COX-1 effect."
+        },
+        {
+          "letter": "B",
+          "text": "ADP (P2Y12) receptors on platelets",
+          "correct": false,
+          "why": "P2Y12 inhibitors (eg, clopidogrel) reduce ADP-mediated activation and aggregation. They do not primarily lower thromboxane B2 after arachidonic acid stimulation.",
+          "would_make_right": "Replace the key finding with increased aggregation after ADP and improvement with a P2Y12 blocker."
+        },
+        {
+          "letter": "C",
+          "text": "GPIIb/IIIa receptors on activated platelets",
+          "correct": false,
+          "why": "GPIIb/IIIa inhibitors prevent fibrinogen cross-linking and platelet aggregation at the final common pathway. They do not decrease thromboxane B2 production.",
+          "would_make_right": "Change testing to show blocked fibrinogen binding despite normal thromboxane metabolites."
+        },
+        {
+          "letter": "D",
+          "text": "Thrombin (factor IIa) activity in the coagulation cascade",
+          "correct": false,
+          "why": "Direct thrombin inhibition prevents conversion of fibrinogen to fibrin, affecting coagulation more than platelet thromboxane synthesis. The vignette centers on thromboxane B2.",
+          "would_make_right": "Shift the vignette to show fibrin formation is reduced with prolonged thrombin-related assays rather than low thromboxane B2."
+        },
+        {
+          "letter": "E",
+          "text": "Vitamin K epoxide reductase in hepatocytes",
+          "correct": false,
+          "why": "Warfarin decreases vitamin K-dependent clotting factors and prolonged PT/INR would be expected. It does not inhibit COX-1 or specifically reduce platelet thromboxane B2.",
+          "would_make_right": "Include an elevated PT/INR and key findings about factor II, VII, IX, and X suppression."
+        }
+      ],
+      "rule": "Antiplatelet drugs work by blocking specific platelet activation pathways; aspirin targets COX-1 to reduce thromboxane.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Antiplatelet Drugs",
+        "Aspirin and COX-1 inhibition (general guideline: platelet thromboxane A2 reduction)"
+      ],
+      "id": "pharm-antiplatelet-drugs-he-started-aspirin",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-08",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

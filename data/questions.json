@@ -8437,6 +8437,301 @@
         "date": "2026-12-08",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "id",
+      "topic": "Lyme Disease Neurologic Manifestations",
+      "difficulty": 3,
+      "hook": "Don’t confuse meningitis from Lyme with meningitis from enteroviruses—think CSF patterns and timing?",
+      "key_finding": "CSF lymphocytic pleocytosis",
+      "vignette": "A 34-year-old man develops progressive right facial weakness over 5 days and intermittent headaches. He reports spending weekends hiking in wooded areas 4 weeks ago and noticed an expanding rash on his left thigh that resolved spontaneously. Exam shows complete right facial droop. Vitals: T 38.1°C, HR 98/min. Lumbar puncture reveals opening pressure 18 cm H2O, CSF WBC 220/µL (lymphocytes 90%), protein 92 mg/dL, glucose 58 mg/dL with serum glucose 110 mg/dL. Serum ELISA is positive for Borrelia burgdorferi antibodies. What mechanism best explains the CSF findings?",
+      "short_vignette": "After hiking and rash, facial palsy with CSF: lymphocyte predominance, high protein, normal glucose—what mechanism explains this?",
+      "stem": "Which mechanism best explains the CSF findings in this patient with Lyme disease?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Bacterial invasion of CSF causing neutrophil-predominant inflammation",
+          "correct": false,
+          "why": "This pattern is typical of acute bacterial meningitis, which classically has neutrophil predominance and often lower CSF glucose. The vignette’s CSF shows lymphocytic predominance.",
+          "would_make_right": "Change CSF WBC differential to 80% neutrophils and lower CSF glucose to 20 mg/dL."
+        },
+        {
+          "letter": "B",
+          "text": "Autoimmune demyelination causing oligoclonal CSF bands",
+          "correct": false,
+          "why": "Autoimmune demyelination produces findings associated with central demyelinating diseases, not the described acute lymphocytic meningitis CSF profile. The patient’s illness is temporally linked to Lyme exposure and rash.",
+          "would_make_right": "Add history of relapsing neurologic episodes over months and include oligoclonal CSF bands with normal CSF WBC count."
+        },
+        {
+          "letter": "C",
+          "text": "Viral CSF pattern due to enteroviral infection",
+          "correct": false,
+          "why": "Enteroviral meningitis can have lymphocytes, but the vignette already provides Borrelia burgdorferi serology positivity and preceding erythema migrans. The question asks for Lyme-related mechanism.",
+          "would_make_right": "Replace Borrelia serology positivity with a positive enterovirus PCR and remove the erythema migrans history."
+        },
+        {
+          "letter": "D",
+          "text": "Inflammatory response to Borrelia in meninges causing lymphocytic pleocytosis",
+          "correct": true,
+          "why": "Neuroborreliosis from Lyme can cause lymphocytic meningitis with elevated protein and relatively normal glucose, consistent with the vignette. The key is host immune response to infection in the CNS.",
+          "would_make_right": "Keep the CSF differential as lymphocyte predominant and maintain the positive Borrelia burgdorferi antibodies."
+        },
+        {
+          "letter": "E",
+          "text": "Vascular injury from immune complex deposition causing hematuria and elevated creatinine",
+          "correct": false,
+          "why": "Immune complex vasculitis would suggest a renal or systemic vasculitic picture (eg, hematuria), not an isolated CSF lymphocytic meningitis profile with neurologic cranial nerve findings.",
+          "would_make_right": "Add flank pain with urinalysis showing hematuria and proteinuria, plus elevated serum creatinine."
+        }
+      ],
+      "rule": "Lyme neuroborreliosis commonly causes lymphocytic meningitis with elevated CSF protein and normal-to-near-normal glucose.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Infectious Diseases",
+        "CDC Lyme disease and neurologic manifestations (neuroborreliosis)"
+      ],
+      "id": "id-lyme-disease-neurologic-manifestations-don-t-confuse-meni",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-08",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "heme",
+      "topic": "Hemophilia A",
+      "difficulty": 2,
+      "hook": "He tells you his brother bleeds after shots—yet you must recognize factor deficiency, not platelet dysfunction.",
+      "key_finding": "Prolonged aPTT with normal platelets",
+      "vignette": "An 8-year-old boy has recurrent deep muscle bruising and prolonged bleeding after minor trauma. His maternal uncle had similar bleeding problems. Today he fell while playing and developed a large painful left thigh hematoma. Vitals are stable: T 37.0 C, HR 92/min, BP 108/64 mmHg, RR 18/min, SpO2 99% on room air. Labs show: hemoglobin 12.6 g/dL, platelet count 260,000/µL, PT 11.2 seconds (normal), and aPTT 58.0 seconds (prolonged). Mixing studies correct the aPTT. Which coagulation factor deficiency best explains his condition?",
+      "short_vignette": "Child with family history and deep hematomas: normal PT, prolonged aPTT, corrected on mixing; platelets normal—factor deficiency.",
+      "stem": "Which factor deficiency best explains his coagulation study pattern?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Factor VIII deficiency",
+          "correct": true,
+          "why": "Hemophilia A is due to deficiency of factor VIII, causing isolated prolongation of aPTT with normal platelet count and normal PT. A normal mixing study correction indicates a factor deficiency rather than an inhibitor.",
+          "would_make_right": "Add that his factor VIII activity is markedly reduced."
+        },
+        {
+          "letter": "B",
+          "text": "Factor IX deficiency",
+          "correct": false,
+          "why": "Hemophilia B (factor IX deficiency) also prolongs aPTT with normal PT and platelets, so it is tempting. The vignette specifically points to hemophilia A by mechanism tied to factor VIII; if factor IX were meant, the key family/biologic implication would differ.",
+          "would_make_right": "Change the decisive detail to indicate factor IX activity is low instead of factor VIII."
+        },
+        {
+          "letter": "C",
+          "text": "vWF deficiency leading to impaired platelet adhesion",
+          "correct": false,
+          "why": "Von Willebrand disease causes mucocutaneous bleeding and typically prolongs both bleeding time and often PT and/or aPTT depending on severity. Platelet count is usually normal, but the bleeding pattern would include epistaxis or easy bruising rather than deep hematomas as emphasized here.",
+          "would_make_right": "Replace deep muscle hematomas with frequent nose/gum bleeding and add a prolonged bleeding time."
+        },
+        {
+          "letter": "D",
+          "text": "Reduced tissue factor leading to prolonged PT",
+          "correct": false,
+          "why": "Reduced tissue factor primarily affects the extrinsic pathway, which prolongs PT (and often does not selectively prolong aPTT). This vignette shows normal PT with isolated prolonged aPTT.",
+          "would_make_right": "Make PT prolonged while keeping aPTT normal."
+        },
+        {
+          "letter": "E",
+          "text": "Heparin effect causing prolonged PT and aPTT",
+          "correct": false,
+          "why": "Anticoagulation such as heparin typically prolongs aPTT (and can affect PT depending on context), but the vignette lacks exposure history and shows mixing correction, arguing against a circulating inhibitor/anticoagulant effect.",
+          "would_make_right": "Add recent heparin exposure and show that mixing studies do NOT correct aPTT."
+        }
+      ],
+      "rule": "Isolated prolonged aPTT with a correcting mixing study and normal platelets points to a clotting factor deficiency.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Coagulation Disorders",
+        "USMLE Step 1 Hematology: Hemophilias and Mixing Studies"
+      ],
+      "id": "heme-hemophilia-a-he-tells-you-his-b",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-08",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "heme",
+      "topic": "Multiple Myeloma",
+      "difficulty": 3,
+      "hook": "Don’t confuse monoclonal plasma cell protein with iron deficiency anemia.",
+      "key_finding": "Serum protein gap and rouleaux",
+      "vignette": "A 62-year-old man presents with 3 months of worsening back pain and fatigue. He reports recurrent infections and increasing thirst and urination. Vitals are T 37.4 C, HR 96/min, BP 118/72 mm Hg, RR 16/min, SpO2 99% on room air. Labs show hemoglobin 9.1 g/dL, creatinine 2.0 mg/dL, calcium 10.9 mg/dL. Peripheral smear demonstrates rouleaux formation. Serum total protein is 9.8 g/dL with albumin 3.1 g/dL; serum electrophoresis reveals a narrow-based spike in the gamma region. Urinalysis shows protein consistent with a monoclonal light chain.",
+      "short_vignette": "Elderly man with bone pain, anemia, hypercalcemia, renal dysfunction, rouleaux, and monoclonal spike on electrophoresis—multiple myeloma.",
+      "stem": "Which diagnosis best explains his findings of rouleaux and monoclonal spike?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Multiple myeloma due to monoclonal plasma cell proliferation producing immunoglobulins",
+          "correct": true,
+          "why": "Rouleaux and a narrow monoclonal spike with light-chain proteinuria indicate an excess of a single immunoglobulin produced by plasma cells.",
+          "would_make_right": "Add bone marrow plasma cells >10% and a lytic bone lesion on imaging."
+        },
+        {
+          "letter": "B",
+          "text": "Iron deficiency anemia causing microcytosis from impaired heme synthesis",
+          "correct": false,
+          "why": "The vignette lacks microcytosis/iron studies findings and instead shows hypercalcemia, renal dysfunction, rouleaux, and a monoclonal electrophoresis spike.",
+          "would_make_right": "Change peripheral smear to marked microcytosis with low ferritin and remove the monoclonal spike."
+        },
+        {
+          "letter": "C",
+          "text": "Chronic lymphocytic leukemia causing lymphadenopathy and hypogammaglobulinemia",
+          "correct": false,
+          "why": "CLL is associated with small mature lymphocytes and often low immunoglobulins, not a monoclonal spike with rouleaux.",
+          "would_make_right": "Replace the electrophoresis monoclonal spike with hypogammaglobulinemia and add diffuse lymphadenopathy with lymphocytosis."
+        },
+        {
+          "letter": "D",
+          "text": "Macroglobulinemia due to polyclonal immune activation and broad-based protein elevation",
+          "correct": false,
+          "why": "Waldenström macroglobulinemia produces IgM and can cause hyperviscosity, but the vignette centers on light-chain proteinuria with typical myeloma complications (lytic bone pain, hypercalcemia).",
+          "would_make_right": "Specify IgM monoclonal gammopathy with hyperviscosity symptoms (eg, visual changes) and no hypercalcemia or lytic lesions."
+        },
+        {
+          "letter": "E",
+          "text": "Anemia of chronic inflammation driven by elevated hepcidin and low serum iron",
+          "correct": false,
+          "why": "Anemia of chronic inflammation is characterized by low serum iron with normal/high ferritin and does not cause a narrow monoclonal spike or rouleaux from monoclonal immunoglobulins.",
+          "would_make_right": "Add chronic inflammatory disease labs showing low serum iron and high ferritin, with electrophoresis showing no monoclonal spike."
+        }
+      ],
+      "rule": "A narrow monoclonal spike on serum electrophoresis plus rouleaux and end-organ damage points to plasma cell dyscrasia.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Hematology/Oncology: Multiple Myeloma",
+        "IM/hematology review: Plasma cell dyscrasias (electrophoresis, light-chain disease, end-organ damage)"
+      ],
+      "id": "heme-multiple-myeloma-don-t-confuse-mono",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-08",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "renal",
+      "topic": "Loop Diuretics Mechanism",
+      "difficulty": 2,
+      "hook": "You think loop diuretics cause potassium loss by blocking aldosterone, not sodium transport in the thick ascending limb.",
+      "key_finding": "↑ Urine Na+ with loop diuresis",
+      "vignette": "A 67-year-old man with edema and congestive heart failure is admitted for worsening shortness of breath. Vitals: BP 135/78 mmHg, HR 96/min, RR 22/min, oxygen saturation 94% on room air. Labs show Na+ 138 mEq/L, K+ 3.0 mEq/L, BUN 28 mg/dL, creatinine 1.2 mg/dL. Urinalysis shows urine sodium 48 mEq/L after receiving an IV loop diuretic. He also has a negative fluid balance over 6 hours. Which mechanism best explains his urinary sodium increase and hypokalemia?",
+      "short_vignette": "CHF patient on loop diuretic: urine Na+ high, K+ low—what mechanism causes sodium wasting and K+ loss?",
+      "stem": "Which mechanism best explains the patient’s increased urine sodium and hypokalemia after a loop diuretic?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Block Na+-K+-2Cl− reabsorption in the thick ascending limb",
+          "correct": true,
+          "why": "Loop diuretics inhibit the NKCC2 transporter in the thick ascending limb, causing marked natriuresis. Increased distal sodium delivery promotes potassium secretion, leading to hypokalemia.",
+          "would_make_right": "Keep the vignette as is, emphasizing urine sodium 48 mEq/L and K+ 3.0 mEq/L after an IV loop diuretic."
+        },
+        {
+          "letter": "B",
+          "text": "Increase NaCl reabsorption in the collecting duct via ENaC stimulation",
+          "correct": false,
+          "why": "ENaC stimulation would enhance sodium reabsorption, decreasing urine sodium and making hypokalemia less likely. The vignette clearly shows sodium wasting.",
+          "would_make_right": "Change urine sodium to low (e.g., 5 mEq/L) after treatment and omit hypokalemia."
+        },
+        {
+          "letter": "C",
+          "text": "Inhibit carbonic anhydrase in the proximal tubule",
+          "correct": false,
+          "why": "Proximal tubule carbonic anhydrase inhibition causes bicarbonaturia and can produce metabolic acidosis, not the classic thick ascending limb pattern with prominent natriuresis.",
+          "would_make_right": "Replace the drug with a carbonic anhydrase inhibitor and add metabolic acidosis with low serum bicarbonate."
+        },
+        {
+          "letter": "D",
+          "text": "Block aldosterone receptors in the collecting duct principal cells",
+          "correct": false,
+          "why": "Aldosterone antagonism (spironolactone/eplerenone) reduces sodium reabsorption and typically causes hyperkalemia, not hypokalemia. It would not best explain the observed potassium drop.",
+          "would_make_right": "Change K+ to 5.6 mEq/L and urine sodium to modestly increased with the specific mention of an aldosterone antagonist."
+        },
+        {
+          "letter": "E",
+          "text": "Osmotically retain water in the nephron to increase urine volume without electrolyte changes",
+          "correct": false,
+          "why": "Osmotic diuresis increases urine volume but does not specifically cause the thick ascending limb sodium loss pattern that drives potassium secretion. The vignette highlights electrolyte-specific changes.",
+          "would_make_right": "Change urine sodium to near baseline and describe large-volume diuresis with minimal potassium change after an osmotic agent."
+        }
+      ],
+      "rule": "Loop diuretics block NKCC2 in the thick ascending limb, causing natriuresis and increased distal Na delivery that promotes K+ secretion.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Diuretics",
+        "KDIGO guideline updates for loop diuretic use in heart failure (mechanism-focused review)"
+      ],
+      "id": "renal-loop-diuretics-mechanism-you-think-loop-diu",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-08",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Opioid Receptors and Respiratory Depression",
+      "difficulty": 2,
+      "hook": "He became apneic after opioids—does naloxone or histamine explain his symptoms?",
+      "key_finding": "Bradypnea with pinpoint pupils",
+      "vignette": "A 28-year-old man is brought to the emergency department after being found unresponsive at home. The only history is that he took a “pain pill” purchased off the street. Vitals are: T 36.8 C, HR 58/min, BP 118/72 mmHg, RR 6/min, SpO2 85% on room air. Pupils are pinpoint. An arterial blood gas shows pH 7.25 and PaCO2 62 mmHg. He responds transiently to an IV opioid antagonist, and his mental status improves within minutes.",
+      "short_vignette": "Found unresponsive with RR 6, SpO2 85%, pinpoint pupils, ABG: hypercapnic acidosis—responsive to opioid antagonist.",
+      "stem": "Which receptor mechanism best explains his respiratory depression?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "μ-opioid receptor activation in the brainstem decreases respiratory drive",
+          "correct": true,
+          "why": "Opioids activate μ receptors, which reduce neuronal firing in the brainstem respiratory centers, causing hypoventilation and hypercapnia. Pinpoint pupils and rapid improvement with an opioid antagonist support this mechanism.",
+          "would_make_right": "Keep the same vignette and specify that the antagonist blocks μ receptor-mediated effects, prompting rapid normalization of RR and PaCO2."
+        },
+        {
+          "letter": "B",
+          "text": "H1 receptor blockade leads to sedation and hypoventilation",
+          "correct": false,
+          "why": "H1 blockade causes sedation and may contribute to drowsiness, but it does not produce classic opioid toxidrome with pinpoint pupils or rapid reversal by opioid antagonists.",
+          "would_make_right": "Replace pinpoint pupils with urticaria/flushing and change the response so it improves with an antihistamine rather than an opioid antagonist."
+        },
+        {
+          "letter": "C",
+          "text": "α2 receptor activation in the locus coeruleus increases respiratory drive",
+          "correct": false,
+          "why": "α2 agonists typically decrease sympathetic outflow and can sedate, but they are not responsible for the specific combination of pinpoint pupils, bradypnea, and antagonist-mediated reversal. Respiratory depression is not explained by “increased drive.”",
+          "would_make_right": "Change the ingested agent description to clonidine and remove the pinpoint pupils; make reversal occur with an α2 antagonist rather than an opioid antagonist."
+        },
+        {
+          "letter": "D",
+          "text": "Nicotinic receptor activation causes skeletal muscle weakness and hypoventilation",
+          "correct": false,
+          "why": "Nicotinic activation would not account for pinpoint pupils or the immediate response to an opioid antagonist. Hypoventilation from neuromuscular weakness would present differently and is not linked to opioid toxidrome.",
+          "would_make_right": "Add findings of generalized muscle fasciculations/weakness with preserved pupils, and show improvement with a neuromuscular-specific antidote rather than an opioid antagonist."
+        },
+        {
+          "letter": "E",
+          "text": "Muscarinic receptor blockade produces tachypnea and hypercapnia",
+          "correct": false,
+          "why": "Muscarinic blockade causes anticholinergic findings (e.g., mydriasis, dry skin) and typically results in agitation rather than pinpoint pupils and opioid-specific respiratory depression. It would not be reversed by an opioid antagonist.",
+          "would_make_right": "Replace pinpoint pupils with mydriasis and add dry skin/urinary retention; make the respiratory status improve with a cholinesterase inhibitor instead of an opioid antagonist."
+        }
+      ],
+      "rule": "Opioid respiratory depression is mediated by μ-receptor activation in the brainstem and produces hypercapnia with pinpoint pupils.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Opioids",
+        "USMLE-style pharmacology reasoning (opioid toxidrome and μ receptor effects)"
+      ],
+      "id": "pharm-opioid-receptors-and-respiratory-depress-he-became-apneic-a",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-08",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

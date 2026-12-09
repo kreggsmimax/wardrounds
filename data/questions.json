@@ -8732,6 +8732,301 @@
         "date": "2026-12-08",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Hypercalcemia",
+      "difficulty": 3,
+      "hook": "This patient’s kidneys are failing—so you might blame prerenal azotemia.",
+      "key_finding": "PTH: elevated with high calcium",
+      "vignette": "A 62-year-old man presents with constipation, confusion, and diffuse bone pain. Vitals: T 36.8°C, BP 152/88 mmHg, HR 96/min. He appears dehydrated but denies vomiting or diarrhea. Labs show serum calcium 13.2 mg/dL (normal 8.6–10.2), creatinine 2.0 mg/dL, and phosphorus 2.1 mg/dL (low). Serum PTH is 165 pg/mL (elevated). After IV fluids, his urine output improves but calcium remains unchanged. Which single mechanism best explains his hypercalcemia?",
+      "short_vignette": "62M has calcium 13.2, low phosphate, high PTH; dehydration-treated kidney function improves but calcium persists—mechanism?",
+      "stem": "Given these findings, what mechanism most directly causes his hypercalcemia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increased PTH stimulates osteoclast-mediated bone resorption",
+          "correct": true,
+          "why": "Elevated PTH with hypercalcemia and hypophosphatemia indicates PTH-dependent hypercalcemia. PTH increases osteoclast activity, raising serum calcium.",
+          "would_make_right": "If the vignette kept PTH elevated with calcium 13.2 and low phosphorus 2.1, and added bone resorption markers, this would remain the best answer."
+        },
+        {
+          "letter": "B",
+          "text": "Suppressed PTH causes decreased renal calcium excretion",
+          "correct": false,
+          "why": "This would require low PTH, not elevated PTH. PTH-dependent hypercalcemia does not result from suppressed PTH.",
+          "would_make_right": "Change PTH from 165 pg/mL to low (eg, <20) while calcium stays high; then decreased renal excretion due to low PTH could be considered."
+        },
+        {
+          "letter": "C",
+          "text": "Extracellular calcium increases due to calcitriol excess from granulomatous disease",
+          "correct": false,
+          "why": "Calcitriol-mediated hypercalcemia typically has low PTH because increased vitamin D feedback suppresses PTH. The vignette shows elevated PTH.",
+          "would_make_right": "If PTH were low and the vignette noted sarcoidosis or lymphoma with elevated calcitriol, this option would become correct."
+        },
+        {
+          "letter": "D",
+          "text": "Hypercalcemia results from PTH-independent activation of osteoblasts",
+          "correct": false,
+          "why": "PTH-dependent hypercalcemia is driven by osteoclast-mediated bone resorption. Osteoblast activation is not the classic primary mechanism in this setting.",
+          "would_make_right": "If PTH were low/undetectable and imaging suggested increased osteoblast activity (eg, osteosclerotic lesions), this would better fit."
+        },
+        {
+          "letter": "E",
+          "text": "Calcium elevation occurs because of thiazide-induced reduced urinary calcium clearance",
+          "correct": false,
+          "why": "Thiazide-related hypercalcemia is typically PTH-independent; the vignette shows markedly elevated PTH. The mechanism also would be unlikely to leave PTH high.",
+          "would_make_right": "If medications included a thiazide and PTH were low-normal rather than elevated, thiazide-associated reduced urinary calcium would fit."
+        }
+      ],
+      "rule": "In PTH-dependent hypercalcemia, elevated PTH with low phosphate points to PTH-driven osteoclast bone resorption.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine (Calcium/PTH disorders)",
+        "UWorld/standard physiology: PTH effects on bone, kidney, and phosphate"
+      ],
+      "id": "endocrine-hypercalcemia-this-patient-s-kid",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-09",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Osteoporosis",
+      "difficulty": 2,
+      "hook": "“Why is this patient’s fracture risk rising despite normal calcium intake?”—think vitamin D versus calcium replacement.",
+      "key_finding": "25-hydroxy vitamin D deficiency",
+      "vignette": "A 72-year-old woman presents after a low-trauma fall. She reports months of dull proximal muscle pain and difficulty rising from a chair. Vitals are normal. Dual-energy x-ray absorptiometry shows a T-score of -2.8 at the femoral neck. Labs show calcium 9.4 mg/dL, phosphorus 3.2 mg/dL, alkaline phosphatase 210 U/L, and 25-hydroxy vitamin D 12 ng/mL. She has no history of malignancy. She takes a multivitamin but avoids sunlight.",
+      "short_vignette": "72F with femoral neck T-score -2.8 and low-trauma fracture. Calcium normal; 25(OH) vitamin D low with high alkaline phosphatase.",
+      "stem": "Which deficiency best explains her osteoporosis risk and elevated alkaline phosphatase?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Low 25-hydroxy vitamin D causing impaired mineralization",
+          "correct": true,
+          "why": "Vitamin D deficiency reduces intestinal calcium absorption and leads to defective bone mineralization, raising osteoid production and alkaline phosphatase. Normal calcium does not rule out vitamin D deficiency.",
+          "would_make_right": "Change the vignette so 25-hydroxy vitamin D is low (e.g., 12 ng/mL) with elevated alkaline phosphatase while calcium remains normal."
+        },
+        {
+          "letter": "B",
+          "text": "Low parathyroid hormone causing decreased bone turnover",
+          "correct": false,
+          "why": "Low PTH would reduce bone resorption and typically lower alkaline phosphatase rather than increase it.",
+          "would_make_right": "Replace the elevated alkaline phosphatase with low alkaline phosphatase and add hypocalcemia with low PTH."
+        },
+        {
+          "letter": "C",
+          "text": "Excess estrogen leading to decreased osteoclast activity",
+          "correct": false,
+          "why": "Excess estrogen protects against bone loss by decreasing osteoclast activity, so it would not produce osteoporosis at this age.",
+          "would_make_right": "Add current estrogen replacement and show markedly improved bone density compared with baseline."
+        },
+        {
+          "letter": "D",
+          "text": "Celiac disease causing iron deficiency microcytosis",
+          "correct": false,
+          "why": "Celiac disease can cause malabsorption and contribute to osteoporosis, but the prompt specifically gives key biochemistry for vitamin D deficiency, not microcytic anemia.",
+          "would_make_right": "Add GI symptoms and iron studies showing microcytic anemia with positive celiac serology."
+        },
+        {
+          "letter": "E",
+          "text": "Multiple myeloma causing lytic lesions from plasma cell infiltration",
+          "correct": false,
+          "why": "Multiple myeloma classically causes bone pain with lytic lesions and typically abnormal calcium and/or renal findings, not isolated vitamin D deficiency with normal calcium.",
+          "would_make_right": "Include anemia, hypercalcemia, renal dysfunction, and imaging showing lytic bone lesions with abnormal SPEP/UPEP."
+        }
+      ],
+      "rule": "In osteoporosis risk evaluation, vitamin D deficiency can drive bone demineralization even when serum calcium is normal.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrinology: Osteoporosis; Vitamin D deficiency",
+        "USPSTF/Endocrine Society guidance (general screening and management principles)"
+      ],
+      "id": "endocrine-osteoporosis-why-is-this-patien",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-09",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "id",
+      "topic": "Rocky Mountain Spotted Fever",
+      "difficulty": 3,
+      "hook": "Don’t confuse RMSF with erythema migrans—ask about the rash pattern and likely transmission.",
+      "key_finding": "Rash appears on wrists, ankles",
+      "vignette": "A 42-year-old man presents on day 3 of fever with severe headache, myalgias, and nausea. He reports recent tick exposure while clearing brush near his home. Vitals show temperature 39.8 C (103.6 F), heart rate 118/min, blood pressure 92/58 mmHg, and oxygen saturation 97% on room air. On exam, he is confused and has a faint maculopapular rash that is most prominent on his wrists and ankles and involves the palms and soles. Labs show platelets 78,000/mm3, AST 156 U/L, and creatinine 1.0 mg/dL. Which infectious agent should be suspected?",
+      "short_vignette": "Febrile man with shock and thrombocytopenia; rash on wrists/ankles with palms/soles after tick exposure—agent?",
+      "stem": "Which pathogen best explains his illness given the rash distribution after tick exposure?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Rickettsia rickettsii",
+          "correct": true,
+          "why": "RMSF classically causes fever, severe systemic symptoms, and a maculopapular rash that begins at the wrists/ankles and spreads to involve palms/soles. Rickettsia rickettsii is an obligate intracellular organism transmitted by ixodid ticks.",
+          "would_make_right": "Add that the rash becomes petechial and continues to spread centrally from wrists/ankles."
+        },
+        {
+          "letter": "B",
+          "text": "Borrelia burgdorferi",
+          "correct": false,
+          "why": "Lyme disease typically causes erythema migrans (a slowly expanding lesion) and may later involve neurologic or cardiac manifestations. It does not classically produce a rash initially centered on wrists/ankles with palms/soles.",
+          "would_make_right": "Change the rash to a single enlarging annular erythematous lesion at the bite site."
+        },
+        {
+          "letter": "C",
+          "text": "Babesia microti",
+          "correct": false,
+          "why": "Babesiosis presents with fever and can cause hemolytic anemia with malaria-like symptoms. Rash is not the classic defining feature, and thrombocytopenia pattern with wrist/ankle-centered rash suggests RMSF instead.",
+          "would_make_right": "Replace thrombocytopenia with hemolytic anemia evidence (eg, falling hemoglobin with elevated indirect bilirubin)."
+        },
+        {
+          "letter": "D",
+          "text": "Anaplasma phagocytophilum",
+          "correct": false,
+          "why": "Anaplasmosis typically causes fever, leukopenia, and thrombocytopenia after tick exposure, but the characteristic RMSF rash involving wrists/ankles and palms/soles is not typical.",
+          "would_make_right": "Change exam to prominent leukopenia and omit the wrist/ankle/palms-sole rash distribution."
+        },
+        {
+          "letter": "E",
+          "text": "Ehrlichia chaffeensis",
+          "correct": false,
+          "why": "Ehrlichiosis can cause fever and thrombocytopenia, sometimes with rash. However, the classic RMSF distribution (initial wrists/ankles with palms/soles) points more specifically to R. rickettsii.",
+          "would_make_right": "Specify a different rash description (eg, maculopapular rash without the classic RMSF wrist/ankle/palm/sole pattern)."
+        }
+      ],
+      "rule": "In RMSF, after tick exposure, expect severe systemic illness with a rash that starts on wrists/ankles and spreads to palms/soles.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Infectious Diseases: Rickettsial Infections",
+        "CDC RMSF clinical overview"
+      ],
+      "id": "id-rocky-mountain-spotted-fever-don-t-confuse-rmsf",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-09",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Rabies Pathogenesis",
+      "difficulty": 2,
+      "hook": "This patient’s hydrophobia may be mistaken for meningitis, but rabies spreads by nerve uptake.",
+      "key_finding": "Ascending paresthesia after animal bite",
+      "vignette": "A 34-year-old man is brought to the ED after being bitten by a stray dog 2 months ago. He initially had pain and tingling at the bite site that slowly moved up his arm. Now he has fever 38.6 C (101.5 F), severe throat spasms with attempts to drink water, and agitation. Vitals show HR 118/min, BP 136/84 mmHg, RR 22/min. Lumbar puncture reveals CSF: WBC 12/mm3, protein 70 mg/dL, glucose 68 mg/dL. No rash is present. Based on his prior exposure and neurologic pattern, what is the key step in rabies infection?",
+      "short_vignette": "Dog bite 2 months ago; ascending paresthesia; hydrophobia and agitation. CSF mildly elevated. Which pathogenesis step occurs?",
+      "stem": "What key pathophysiologic step explains his progressive neurologic symptoms?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Virus binds nicotinic acetylcholine receptors at the neuromuscular junction",
+          "correct": false,
+          "why": "Rabies targets the nervous system through peripheral nerve endings and retrograde axonal transport, not the neuromuscular junction receptors.",
+          "would_make_right": "Change the history to a contaminated wound from botulinum toxin with descending flaccid paralysis and normal bite-related nerve symptoms."
+        },
+        {
+          "letter": "B",
+          "text": "Virus replicates locally in skeletal muscle before entering the bloodstream",
+          "correct": false,
+          "why": "Rabies classically enters peripheral nerves and travels to the CNS; the bloodstream is not the primary route driving progression.",
+          "would_make_right": "Add findings of widespread viremia with systemic symptoms preceding any neurologic signs, such as persistent high fevers with negative bite-to-nerve progression."
+        },
+        {
+          "letter": "C",
+          "text": "Virus enters peripheral nerves and travels retrograde to the CNS",
+          "correct": true,
+          "why": "After an animal bite, rabies infects peripheral nerve endings and uses retrograde axonal transport to reach the brain and spinal cord.",
+          "would_make_right": "Keep the dog bite, ascending paresthesias, and hydrophobia; ensure onset follows exposure by weeks to months consistent with retrograde transport."
+        },
+        {
+          "letter": "D",
+          "text": "Immune complex deposition causes vasculitic CNS injury",
+          "correct": false,
+          "why": "Rabies is caused by direct viral infection of neurons; immune complex vasculitis would suggest a different mechanism and presentation.",
+          "would_make_right": "Replace the bite story with new-onset systemic autoimmune disease and add evidence of glomerulonephritis or palpable purpura."
+        },
+        {
+          "letter": "E",
+          "text": "Viral antigen is presented by MHC I, driving cytotoxic T-cell destruction of neurons",
+          "correct": false,
+          "why": "While adaptive immunity may contribute to inflammation, the defining mechanism of rabies symptoms is nerve entry and retrograde transport to the CNS.",
+          "would_make_right": "Add severe immunodeficiency without retrograde nerve progression, and describe primary opportunistic viral encephalitis rather than classic rabies exposure."
+        }
+      ],
+      "rule": "Rabies progresses from peripheral nerve entry to the CNS via retrograde axonal transport after an animal bite.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neuroanatomy/Neuropathology; Microbiology & Infectious Diseases (Rabies section)",
+        "CDC rabies overview (pathogenesis via peripheral nerves and retrograde transport)"
+      ],
+      "id": "neuro-rabies-pathogenesis-this-patient-s-hyd",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-09",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Warfarin Anticoagulation Mechanism",
+      "difficulty": 2,
+      "hook": "He says warfarin works by quickly blocking thrombin in the clot—what mechanism explains the delayed effect?",
+      "key_finding": "Falls factor II, VII, IX, X",
+      "vignette": "A 67-year-old man with a mechanical mitral valve is started on oral warfarin. His baseline INR is 1.0. Two days later his INR is 1.3, and he develops no bleeding. A technician notes factor VII activity has decreased to 25% of baseline. Vital signs are stable: BP 124/78 mmHg, HR 84/min. A separate lab check shows factor II activity is 70% of baseline and factor X activity is 60%. What change most directly accounts for warfarin’s anticoagulant effect over time?",
+      "short_vignette": "After starting warfarin, factor VII drops first; INR rises slowly because multiple vitamin K–dependent factors fall at different rates.",
+      "stem": "Which process best explains warfarin’s time-dependent anticoagulant effect on INR?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Decreased hepatic synthesis of vitamin K–dependent factors II, VII, IX, and X",
+          "correct": true,
+          "why": "Warfarin inhibits vitamin K epoxide reductase, preventing activation of vitamin K–dependent clotting factors. Factors with shorter half-lives (especially VII) decrease first, producing a gradual INR rise.",
+          "would_make_right": "Add a follow-up stating factor VII normalizes faster than factor II without warfarin, and INR rises only after several days."
+        },
+        {
+          "letter": "B",
+          "text": "Direct inhibition of thrombin’s enzymatic activity",
+          "correct": false,
+          "why": "Direct thrombin inhibitors produce rapid anticoagulation and would increase INR quickly after administration. The vignette shows a delayed INR rise over days.",
+          "would_make_right": "Change the vignette to show INR rises within hours of the first dose and thrombin activity falls promptly."
+        },
+        {
+          "letter": "C",
+          "text": "Immediate depletion of circulating clotting factors already present in plasma",
+          "correct": false,
+          "why": "Warfarin does not remove existing factors immediately; it reduces new synthesis. The vignette shows factor activities decline at differing rates, not an immediate uniform drop.",
+          "would_make_right": "Set baseline activities to normal and show all factors (II, VII, IX, X) fall to low levels within the first 24 hours."
+        },
+        {
+          "letter": "D",
+          "text": "Blocking platelet aggregation by inhibiting the ADP receptor",
+          "correct": false,
+          "why": "ADP receptor blockers act on platelet function, not vitamin K–dependent coagulation factor synthesis. They would not account for factor activity changes or INR trends.",
+          "would_make_right": "Replace the labs with platelet aggregation findings and show unchanged factor II, VII, IX, and X activities."
+        },
+        {
+          "letter": "E",
+          "text": "Promotion of endogenous fibrinolysis by converting plasminogen to plasmin",
+          "correct": false,
+          "why": "Enhancing fibrinolysis does not reduce vitamin K–dependent factor levels and does not primarily drive INR via factor synthesis. The vignette specifically reports decreased factor activities.",
+          "would_make_right": "Include elevated D-dimer and demonstrate stable vitamin K–dependent factor activities despite bleeding risk."
+        }
+      ],
+      "rule": "Warfarin’s anticoagulant effect is delayed because it prevents activation of vitamin K–dependent clotting factor synthesis.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Anticoagulants and Thrombolytics",
+        "Warfarin mechanism: vitamin K epoxide reductase inhibition (vitamin K antagonists)"
+      ],
+      "id": "pharm-warfarin-anticoagulation-mechanism-he-says-warfarin-w",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-09",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

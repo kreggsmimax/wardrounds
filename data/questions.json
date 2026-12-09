@@ -9027,6 +9027,183 @@
         "date": "2026-12-09",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Cushing Syndrome Pathophysiology",
+      "difficulty": 3,
+      "hook": "This patient’s cortisol is high, but which lab pattern proves ACTH-independent disease?",
+      "key_finding": "Low ACTH with adrenal enlargement",
+      "vignette": "A 47-year-old woman presents with central weight gain, violaceous striae, and proximal muscle weakness for 8 months. She has hypertension and mild hypokalemia. Vitals show BP 162/96 mmHg, HR 88/min, and BMI 31 kg/m^2. Labs: serum potassium 3.1 mEq/L, fasting glucose 118 mg/dL. Late-night salivary cortisol is elevated, and a 1-mg overnight dexamethasone test fails to suppress cortisol. Morning plasma ACTH is 4 pg/mL (reference 10–60). MRI shows a unilateral right adrenal mass 3.2 cm.",
+      "short_vignette": "Cushing syndrome confirmed by failed dexamethasone suppression; ACTH is low and MRI shows adrenal mass. Most consistent with ACTH-independent disease.",
+      "stem": "Which result best explains this patient’s Cushing syndrome mechanism?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Autonomous cortisol secretion suppresses ACTH",
+          "correct": true,
+          "why": "Low ACTH with adrenal imaging showing an adrenal mass indicates ACTH-independent Cushing syndrome from adrenal pathology. Autonomous cortisol output suppresses the pituitary via negative feedback.",
+          "would_make_right": "Change the vignette to include an adrenal adenoma/hyperplasia plus low ACTH, keeping failed dexamethasone suppression."
+        },
+        {
+          "letter": "B",
+          "text": "Pituitary corticotroph hyperplasia drives ACTH secretion",
+          "correct": false,
+          "why": "In Cushing disease (ACTH-dependent), ACTH would be normal or elevated rather than suppressed. Imaging would be expected to show a pituitary lesion.",
+          "would_make_right": "Replace ACTH 4 pg/mL with elevated ACTH and add a pituitary microadenoma on MRI."
+        },
+        {
+          "letter": "C",
+          "text": "Ectopic ACTH secretion from a small-cell lung tumor",
+          "correct": false,
+          "why": "Ectopic ACTH causes ACTH to be high, not low. The vignette lacks evidence of ectopic malignancy and instead points to a primary adrenal mass.",
+          "would_make_right": "Add a lung mass and change ACTH to markedly elevated levels."
+        },
+        {
+          "letter": "D",
+          "text": "Primary adrenal failure causing elevated ACTH levels",
+          "correct": false,
+          "why": "Primary adrenal insufficiency would present with low cortisol and high ACTH, the opposite of this patient’s confirmed hypercortisolism with low ACTH.",
+          "would_make_right": "Change late-night cortisol to low and ACTH to elevated, matching adrenal failure rather than Cushing syndrome."
+        },
+        {
+          "letter": "E",
+          "text": "Glucocorticoid receptor insensitivity increases ACTH despite high cortisol",
+          "correct": false,
+          "why": "Glucocorticoid resistance typically shows lack of feedback—so ACTH would be elevated or inappropriately normal, not suppressed. The vignette demonstrates ACTH suppression.",
+          "would_make_right": "Keep cortisol high but change ACTH from 4 pg/mL to elevated, and add features consistent with glucocorticoid resistance."
+        }
+      ],
+      "rule": "In Cushing syndrome, ACTH distinguishes ACTH-independent adrenal causes (low ACTH) from ACTH-dependent causes (normal/high ACTH).",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrinology (Cushing syndrome/ACTH-dependent vs ACTH-independent)",
+        "Endocrine Society clinical practice guideline (Cushing syndrome diagnostic evaluation)"
+      ],
+      "id": "endocrine-cushing-syndrome-pathophysiology-this-patient-s-cor",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-09",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "id",
+      "topic": "HIV and Opportunistic Infections",
+      "difficulty": 2,
+      "hook": "HIV patients with low CD4 should not automatically get TB therapy if the presentation suggests pneumocystis.",
+      "key_finding": "Diffuse ground-glass opacities",
+      "vignette": "A 38-year-old man with known HIV stops taking antiretroviral therapy. He has 3 weeks of progressive dry cough and shortness of breath. He denies fever and has no hemoptysis. Vitals: T 37.1°C (98.8°F), HR 112/min, RR 32/min, BP 118/76 mmHg, SpO2 87% on room air. Labs: CD4 count 48 cells/µL. Chest CT shows bilateral diffuse ground-glass opacities. Serum lactate dehydrogenase is elevated. He asks which opportunistic infection is most likely causing his symptoms.",
+      "short_vignette": "HIV with CD4 48, progressive dry cough, hypoxemia, bilateral ground-glass CT: which opportunistic infection?",
+      "stem": "Which opportunistic infection most likely explains his presentation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pneumocystis jirovecii pneumonia",
+          "correct": true,
+          "why": "Low CD4 counts strongly predispose to Pneumocystis jirovecii pneumonia. The combination of progressive dry cough, hypoxemia, and bilateral ground-glass opacities is classic.",
+          "would_make_right": "Add a bronchoalveolar lavage with silver stain or PCR positive for Pneumocystis organisms."
+        },
+        {
+          "letter": "B",
+          "text": "Mycobacterium tuberculosis",
+          "correct": false,
+          "why": "TB more often presents with constitutional symptoms, fever, and may show cavitary disease or tree-in-bud patterns rather than diffuse ground-glass opacities.",
+          "would_make_right": "Change the CT to show upper-lobe cavitation and add positive sputum AFB smear."
+        },
+        {
+          "letter": "C",
+          "text": "Coccidioides immitis pneumonia",
+          "correct": false,
+          "why": "Coccidioidomycosis is geographic and typically associated with endemic exposure; the vignette lacks exposure history and shows Pneumocystis-typical imaging.",
+          "would_make_right": "Add recent travel to an endemic desert region and include serology (complement fixation) positive for Coccidioides."
+        },
+        {
+          "letter": "D",
+          "text": "Histoplasma capsulatum pneumonia",
+          "correct": false,
+          "why": "Disseminated histoplasmosis can occur in immunocompromised patients, but the presentation and CT description here fit Pneumocystis more closely.",
+          "would_make_right": "Add disseminated findings (e.g., hepatosplenomegaly) and urine antigen positive for Histoplasma."
+        },
+        {
+          "letter": "E",
+          "text": "Varicella-zoster virus pneumonitis",
+          "correct": false,
+          "why": "VZV pneumonitis often follows a vesicular rash or reactivation history; the vignette lacks rash and presents with typical Pneumocystis features at low CD4.",
+          "would_make_right": "Add recent vesicular skin lesions or a dermatomal rash preceding respiratory symptoms."
+        }
+      ],
+      "rule": "In advanced HIV, opportunistic infections correlate with CD4 level and characteristic imaging patterns.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Immunology/ID: HIV and Opportunistic Infections",
+        "CDC/NIH Opportunistic Infections Guidelines"
+      ],
+      "id": "id-hiv-and-opportunistic-infections-hiv-patients-with-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-09",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Rabies Pathophysiology",
+      "difficulty": 3,
+      "hook": "A patient with hydrophobia is sometimes mistaken for bacterial meningitis—what mechanism best explains symptoms?",
+      "key_finding": "Infected neurons via retrograde axonal transport",
+      "vignette": "A 34-year-old man is brought to the ED after a dog bite 7 weeks ago. He reports worsening anxiety, fever 38.6 C (101.5 F), and painful spasms when trying to drink water. Exam shows marked agitation and photophobia. Vitals are HR 118/min, BP 132/78 mm Hg, RR 20/min, SpO2 99% on room air. Lumbar puncture shows lymphocytic pleocytosis: WBC 220/µL with no bacteria on Gram stain. Which process is most responsible for the progression from bite to brain symptoms?",
+      "short_vignette": "Dog bite 7 weeks ago. Fever, agitation, painful spasms with water. CSF lymphocytic, no bacteria. What process reaches brain?",
+      "stem": "Which process best explains rabies progression from a bite to brain involvement?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Retrograde axonal transport of virus within peripheral nerves",
+          "correct": true,
+          "why": "Rabies virus enters at the bite site, replicates locally, then travels to the CNS by retrograde transport along peripheral nerves. This produces progressive encephalitis with classic hydrophobia due to neuronal involvement.",
+          "would_make_right": "Change the vignette to mention a bite on the hand followed by progressive neurologic symptoms starting near the bitten limb before spreading to the brain."
+        },
+        {
+          "letter": "B",
+          "text": "Hematogenous spread with primary replication in blood-borne macrophages",
+          "correct": false,
+          "why": "Rabies is acquired through peripheral inoculation and characteristically involves neuron-to-CNS travel rather than early replication in circulating macrophages. The stem’s timing and hydrophobia fit neuronal transport.",
+          "would_make_right": "Change the vignette to describe immunosuppression with clear viremia symptoms immediately after exposure, plus lack of nerve-related progression (eg, no localized bite-site onset)."
+        },
+        {
+          "letter": "C",
+          "text": "Spread by cerebrospinal fluid seeding from a bacterial meningeal focus",
+          "correct": false,
+          "why": "That mechanism would predict bacterial meningitis features such as neutrophil-predominant CSF and organisms on Gram stain or culture. The vignette instead shows lymphocytic pleocytosis and no bacteria.",
+          "would_make_right": "Change CSF to neutrophils predominating (eg, WBC with many neutrophils) and include positive Gram stain for bacteria."
+        },
+        {
+          "letter": "D",
+          "text": "Myelin destruction from autoantibody-mediated demyelination in the CNS",
+          "correct": false,
+          "why": "Autoimmune demyelination causes neurologic deficits but does not explain hydrophobia after an animal bite. The exposure history and CSF profile are not consistent with antibody-mediated demyelination.",
+          "would_make_right": "Change the vignette to remove animal exposure and instead describe progressive focal deficits with MRI demyelinating lesions typical of autoimmune processes."
+        },
+        {
+          "letter": "E",
+          "text": "Direct toxin-mediated inhibition of neurotransmitter release from synaptic terminals",
+          "correct": false,
+          "why": "Rabies causes encephalitis from viral infection of the nervous system, not a toxin that immediately blocks neurotransmitter release. The gradual progression over weeks supports viral neuronal transport.",
+          "would_make_right": "Change the vignette to an acute foodborne exposure with rapid onset (hours) of descending paralysis and no encephalitic course."
+        }
+      ],
+      "rule": "Rabies symptoms reflect viral entry into peripheral nerves and retrograde transport to the CNS, causing progressive encephalitis.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Rabies",
+        "CDC Rabies Facts / Mechanism of infection"
+      ],
+      "id": "neuro-rabies-pathophysiology-a-patient-with-hyd",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-09",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

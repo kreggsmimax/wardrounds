@@ -1,0 +1,999 @@
+1
+00:00:00,100 --> 00:00:01,434
+This is Ward Rounds.
+
+2
+00:00:01,668 --> 00:00:03,713
+Step 1, question by question.
+
+3
+00:00:03,945 --> 00:00:05,845
+Today's set has 3 questions.
+
+4
+00:00:06,076 --> 00:00:08,201
+Pause whenever you need to, and commit to
+
+5
+00:00:08,221 --> 00:00:10,161
+an answer before the explanation.
+
+6
+00:00:11,200 --> 00:00:13,864
+Don’t confuse aortic regurgitation’s bounding
+
+7
+00:00:13,884 --> 00:00:16,812
+pulse with aortic stenosis’s delayed, weak
+
+8
+00:00:16,832 --> 00:00:19,234
+pulse. This one is cardiology.
+
+9
+00:00:19,466 --> 00:00:20,695
+Question 1 of 3.
+
+10
+00:00:22,033 --> 00:00:24,711
+A 62-year-old man presents with worsening
+
+11
+00:00:24,731 --> 00:00:27,473
+shortness of breath when lying flat and fatigue.
+
+12
+00:00:27,707 --> 00:00:30,555
+He reports palpitations and says his pulse feels
+
+13
+00:00:30,575 --> 00:00:36,357
+“strong and pounding.” Vitals: BP 170/60 mm Hg,
+
+14
+00:00:36,549 --> 00:00:42,279
+HR 96/min, RR 18/min, SpO2 97% on room
+
+15
+00:00:42,299 --> 00:00:42,849
+air.
+
+16
+00:00:43,717 --> 00:00:46,355
+Exam shows a high-pitched blowing diastolic
+
+17
+00:00:46,375 --> 00:00:48,631
+murmur along the left sternal border that
+
+18
+00:00:48,651 --> 00:00:50,551
+increases when leaning forward.
+
+19
+00:00:50,782 --> 00:00:52,960
+Peripheral pulses are brisk with a bounding
+
+20
+00:00:52,980 --> 00:00:55,947
+quality. Bedside ultrasound shows early
+
+21
+00:00:55,967 --> 00:00:58,538
+diastolic backflow into the left ventricle.
+
+22
+00:00:58,769 --> 00:01:00,235
+Labs are not remarkable.
+
+23
+00:01:01,283 --> 00:01:03,052
+Here is the finding that decides it.
+
+24
+00:01:03,283 --> 00:01:05,683
+Wide pulse pressure; bounding pulses
+
+25
+00:01:06,396 --> 00:01:08,903
+Which physical sign best supports aortic
+
+26
+00:01:08,923 --> 00:01:11,625
+regurgitation rather than aortic stenosis?
+
+27
+00:01:12,319 --> 00:01:14,776
+Pause here. Commit to an answer before the
+
+28
+00:01:14,796 --> 00:01:15,722
+explanation.
+
+29
+00:01:20,236 --> 00:01:21,623
+The answer is A.
+
+30
+00:01:21,789 --> 00:01:23,874
+Bounding peripheral pulses with wide pulse
+
+31
+00:01:23,894 --> 00:01:24,544
+pressure.
+
+32
+00:01:25,256 --> 00:01:28,131
+Option A. Bounding peripheral pulses with wide
+
+33
+00:01:28,151 --> 00:01:31,107
+pulse pressure. Aortic regurgitation causes
+
+34
+00:01:31,127 --> 00:01:33,173
+increased stroke volume and rapid
+
+35
+00:01:33,193 --> 00:01:36,134
+forward-to-backflow dynamics, producing wide
+
+36
+00:01:36,154 --> 00:01:38,277
+pulse pressure and bounding pulses.
+
+37
+00:01:38,509 --> 00:01:41,252
+This contrasts with aortic stenosis, where
+
+38
+00:01:41,272 --> 00:01:44,002
+reduced forward flow causes weak, delayed
+
+39
+00:01:44,022 --> 00:01:44,738
+pulses.
+
+40
+00:01:45,740 --> 00:01:48,864
+Option B. Delayed, low-amplitude carotid
+
+41
+00:01:48,884 --> 00:01:51,970
+upstroke. A delayed, low-amplitude upstroke
+
+42
+00:01:51,990 --> 00:01:54,562
+reflects fixed outflow obstruction from aortic
+
+43
+00:01:54,582 --> 00:01:57,759
+stenosis. In regurgitation, the pulse pressure
+
+44
+00:01:57,779 --> 00:01:59,705
+is widened rather than diminished.
+
+45
+00:01:59,937 --> 00:02:01,654
+For B to be the answer, you would
+
+46
+00:02:01,674 --> 00:02:04,180
+need this: Change the murmur description to a
+
+47
+00:02:04,200 --> 00:02:06,746
+harsh systolic crescendo-decrescendo at the
+
+48
+00:02:06,766 --> 00:02:09,154
+right upper sternal border and make pulses
+
+49
+00:02:09,174 --> 00:02:11,127
+delayed with narrowed pulse pressure.
+
+50
+00:02:12,123 --> 00:02:15,682
+Option C. Single loud S2 with absent S2
+
+51
+00:02:15,702 --> 00:02:18,764
+after exertion. A single loud S2 and
+
+52
+00:02:18,784 --> 00:02:22,211
+absent/worsened S2 after exertion are not
+
+53
+00:02:22,231 --> 00:02:25,224
+characteristic of primary aortic regurgitation
+
+54
+00:02:25,244 --> 00:02:28,658
+findings. The hallmark here is diastolic murmur
+
+55
+00:02:28,678 --> 00:02:30,170
+and widened pulse pressure.
+
+56
+00:02:30,402 --> 00:02:32,185
+For C to be the answer, you would
+
+57
+00:02:32,205 --> 00:02:35,290
+need this: Remove the diastolic murmur and add
+
+58
+00:02:35,310 --> 00:02:37,856
+clear findings consistent with severe aortic
+
+59
+00:02:37,876 --> 00:02:41,527
+stenosis physiology (e.g., syncope plus delayed
+
+60
+00:02:41,547 --> 00:02:42,749
+carotid upstroke).
+
+61
+00:02:43,790 --> 00:02:46,375
+Option D. Pulses that become weaker during
+
+62
+00:02:46,395 --> 00:02:49,035
+sustained handgrip. This pattern suggests
+
+63
+00:02:49,055 --> 00:02:51,601
+impaired forward flow dynamics typical of
+
+64
+00:02:51,621 --> 00:02:54,113
+obstructive lesions, not regurgitation.
+
+65
+00:02:54,345 --> 00:02:56,864
+Aortic regurgitation classically produces
+
+66
+00:02:56,884 --> 00:02:59,666
+bounding pulses. For D to be the answer,
+
+67
+00:02:59,779 --> 00:03:02,009
+you would need this: Add a vignette statement
+
+68
+00:03:02,029 --> 00:03:04,930
+describing obstructive physiology and convert
+
+69
+00:03:04,950 --> 00:03:07,851
+diastolic murmur to systolic ejection murmur
+
+70
+00:03:07,871 --> 00:03:09,403
+with narrow pulse pressure.
+
+71
+00:03:10,690 --> 00:03:13,801
+Option E. Paradoxical splitting of S2 with
+
+72
+00:03:13,821 --> 00:03:16,195
+inspiratory closure of pulmonic valve.
+
+73
+00:03:16,429 --> 00:03:19,528
+Paradoxical splitting of S2 is associated with
+
+74
+00:03:19,548 --> 00:03:22,238
+right-sided conduction delays or other causes of
+
+75
+00:03:22,258 --> 00:03:25,343
+abnormal timing, not the specific hemodynamic
+
+76
+00:03:25,363 --> 00:03:27,724
+signature of aortic regurgitation.
+
+77
+00:03:27,955 --> 00:03:29,659
+For E to be the answer, you would
+
+78
+00:03:29,679 --> 00:03:32,870
+need this: Change the cardiac exam to emphasize
+
+79
+00:03:32,890 --> 00:03:35,896
+paradoxical splitting of S2 and right-sided
+
+80
+00:03:35,916 --> 00:03:38,514
+findings, while eliminating the diastolic
+
+81
+00:03:38,534 --> 00:03:39,763
+regurgitant murmur.
+
+82
+00:03:40,823 --> 00:03:43,592
+In aortic regurgitation, look for diastolic
+
+83
+00:03:43,612 --> 00:03:46,329
+backflow signs causing wide pulse pressure and
+
+84
+00:03:46,349 --> 00:03:47,499
+bounding pulses.
+
+85
+00:03:48,158 --> 00:03:49,980
+He asks whether he should stop meds when
+
+86
+00:03:50,000 --> 00:03:53,506
+glucose is high—testing insulin versus GLP-1
+
+87
+00:03:53,526 --> 00:03:55,703
+action. This one is endocrine.
+
+88
+00:03:55,934 --> 00:03:57,229
+Question 2 of 3.
+
+89
+00:03:57,939 --> 00:04:01,195
+A 58-year-old man with type 2 diabetes presents
+
+90
+00:04:01,215 --> 00:04:04,248
+after starting therapy with a weekly GLP-1
+
+91
+00:04:04,268 --> 00:04:07,514
+receptor agonist. He reports improved appetite
+
+92
+00:04:07,534 --> 00:04:12,711
+and weight loss. Vitals are T 37.0°C, HR
+
+93
+00:04:12,731 --> 00:04:19,565
+78/min, BP 128/76 mmHg, RR 14/min.
+
+94
+00:04:20,806 --> 00:04:24,615
+Fasting glucose is 118 mg/dL and HbA1c is
+
+95
+00:04:24,635 --> 00:04:24,935
+7.1%. He asks if this drug should be
+
+96
+00:04:24,635 --> 00:04:24,935
+stopped because his glucose is already near
+
+97
+00:04:24,635 --> 00:04:24,935
+goal. No history of pancreatitis or diabetic
+
+98
+00:04:24,635 --> 00:04:24,935
+ketoacidosis. No renal dysfunction is present
+
+99
+00:04:24,635 --> 00:04:25,185
+(creatinine 0.9 mg/dL).
+
+100
+00:04:43,772 --> 00:04:45,541
+Here is the finding that decides it.
+
+101
+00:04:45,775 --> 00:04:49,228
+Elevated GLP-1 effect; increased insulin
+
+102
+00:04:49,950 --> 00:04:52,917
+Which mechanism best explains why his GLP-1
+
+103
+00:04:52,937 --> 00:04:55,614
+receptor agonist still improves glycemia?
+
+104
+00:04:56,314 --> 00:04:58,771
+Pause here. Commit to an answer before the
+
+105
+00:04:58,791 --> 00:04:59,717
+explanation.
+
+106
+00:05:04,281 --> 00:05:05,602
+The answer is A.
+
+107
+00:05:05,979 --> 00:05:08,630
+Increases glucose-dependent insulin secretion
+
+108
+00:05:08,650 --> 00:05:11,563
+via GLP-1 receptor activation.
+
+109
+00:05:12,270 --> 00:05:15,606
+Option A. Increases glucose-dependent insulin
+
+110
+00:05:15,626 --> 00:05:19,105
+secretion via GLP-1 receptor activation.
+
+111
+00:05:19,339 --> 00:05:22,529
+GLP-1 receptor agonists enhance insulin
+
+112
+00:05:22,549 --> 00:05:25,239
+secretion only when glucose is elevated,
+
+113
+00:05:25,378 --> 00:05:28,291
+improving postprandial and overall glycemia.
+
+114
+00:05:28,523 --> 00:05:31,214
+Their ongoing benefit is consistent with reduced
+
+115
+00:05:31,234 --> 00:05:34,082
+HbA1c and weight loss rather than a need
+
+116
+00:05:34,102 --> 00:05:36,278
+to stop once glucose normalizes.
+
+117
+00:05:37,470 --> 00:05:40,556
+Option B. Causes insulin-independent glucose
+
+118
+00:05:40,576 --> 00:05:43,199
+uptake into muscle by activating GLUT4.
+
+119
+00:05:43,434 --> 00:05:46,019
+GLUT4 activation is the key mechanism of
+
+120
+00:05:46,039 --> 00:05:50,228
+thiazolidinediones, not GLP-1 receptor agonists.
+
+121
+00:05:50,460 --> 00:05:53,953
+The vignette focuses on GLP-1 therapy and weight
+
+122
+00:05:53,973 --> 00:05:56,189
+loss effects typical of incretins.
+
+123
+00:05:56,420 --> 00:05:58,177
+For B to be the answer, you would
+
+124
+00:05:58,197 --> 00:06:00,256
+need this: Replace the drug with a
+
+125
+00:06:00,276 --> 00:06:02,914
+thiazolidinedione and add signs of fluid
+
+126
+00:06:02,934 --> 00:06:05,557
+retention (eg, new ankle edema).
+
+127
+00:06:06,554 --> 00:06:09,481
+Option C. Inhibits intestinal brush border
+
+128
+00:06:09,501 --> 00:06:12,099
+alpha-glucosidases to block carbohydrate
+
+129
+00:06:12,119 --> 00:06:15,257
+absorption. Alpha-glucosidase inhibitors reduce
+
+130
+00:06:15,277 --> 00:06:18,205
+postprandial carbohydrate absorption but do not
+
+131
+00:06:18,225 --> 00:06:20,428
+primarily produce the weight-loss pattern
+
+132
+00:06:20,448 --> 00:06:22,862
+described with GLP-1 therapy.
+
+133
+00:06:23,093 --> 00:06:26,862
+The stem explicitly says GLP-1 receptor agonist.
+
+134
+00:06:27,093 --> 00:06:28,784
+For C to be the answer, you would
+
+135
+00:06:28,804 --> 00:06:31,797
+need this: Change the drug name to acarbose
+
+136
+00:06:31,817 --> 00:06:34,928
+and add prominent post-meal gas/diarrhea with
+
+137
+00:06:34,948 --> 00:06:36,848
+high postprandial glucose.
+
+138
+00:06:38,004 --> 00:06:41,536
+Option D. Reduces hepatic gluconeogenesis by
+
+139
+00:06:41,556 --> 00:06:44,407
+decreasing cAMP-mediated signaling. This
+
+140
+00:06:44,427 --> 00:06:46,157
+describes metformin’s effect through
+
+141
+00:06:46,177 --> 00:06:48,828
+AMP-activated pathways that ultimately reduce
+
+142
+00:06:48,848 --> 00:06:52,736
+gluconeogenesis. The patient is on a GLP-1
+
+143
+00:06:52,756 --> 00:06:55,736
+receptor agonist, making metformin mechanism
+
+144
+00:06:55,756 --> 00:06:58,499
+inapplicable. For D to be the answer, you
+
+145
+00:06:58,519 --> 00:07:00,802
+would need this: Change the medication to
+
+146
+00:07:00,822 --> 00:07:03,618
+metformin and include evidence of elevated
+
+147
+00:07:03,638 --> 00:07:07,144
+lactate risk (eg, advanced renal impairment) to
+
+148
+00:07:07,164 --> 00:07:08,683
+test metformin safety.
+
+149
+00:07:09,704 --> 00:07:13,223
+Option E. Increases urinary glucose excretion by
+
+150
+00:07:13,243 --> 00:07:16,551
+blocking renal sodium-glucose cotransporter-2.
+
+151
+00:07:16,785 --> 00:07:20,213
+SGLT2 inhibitors promote glucosuria and lower
+
+152
+00:07:20,233 --> 00:07:23,909
+glucose without being GLP-1 receptor agonists.
+
+153
+00:07:24,141 --> 00:07:26,463
+The vignette’s weight-loss and incretin framing
+
+154
+00:07:26,483 --> 00:07:29,198
+points away from SGLT2 inhibition.
+
+155
+00:07:29,430 --> 00:07:31,081
+For E to be the answer, you would
+
+156
+00:07:31,101 --> 00:07:34,042
+need this: Change the drug to an SGLT2
+
+157
+00:07:34,062 --> 00:07:36,752
+inhibitor and add recurrent genital mycotic
+
+158
+00:07:36,772 --> 00:07:39,764
+infections or osmotic diuresis symptoms.
+
+159
+00:07:40,904 --> 00:07:44,185
+If a therapy is a GLP-1 receptor agonist,
+
+160
+00:07:44,285 --> 00:07:47,028
+expect glucose-dependent insulin secretion and
+
+161
+00:07:47,048 --> 00:07:49,330
+weight loss via incretin effects.
+
+162
+00:07:50,031 --> 00:07:52,840
+A cyanotic newborn can be misdiagnosed as
+
+163
+00:07:52,860 --> 00:07:55,603
+pulmonary disease; ask what lesion causes
+
+164
+00:07:55,623 --> 00:07:57,799
+parallel rather than series flow.
+
+165
+00:07:58,033 --> 00:07:59,657
+This one is cardiology.
+
+166
+00:07:59,889 --> 00:08:01,249
+Question 3 of 3.
+
+167
+00:08:02,264 --> 00:08:05,573
+A 2-day-old male newborn has persistent cyanosis
+
+168
+00:08:05,593 --> 00:08:07,322
+since birth and poor feeding.
+
+169
+00:08:07,556 --> 00:08:15,707
+Vitals: T 36.8°C, HR 160/min, RR 52/min, BP
+
+170
+00:08:15,727 --> 00:08:18,339
+62/38 mmHg. Pulse oximetry shows SpO2 78% on
+
+171
+00:08:18,359 --> 00:08:18,659
+room air. Exam reveals a loud single S2;
+
+172
+00:08:18,359 --> 00:08:18,909
+there is no wheezing.
+
+173
+00:08:28,081 --> 00:08:30,600
+Chest radiograph shows increased pulmonary
+
+174
+00:08:30,620 --> 00:08:33,612
+vascular markings and a narrow mediastinum.
+
+175
+00:08:33,844 --> 00:08:37,100
+Echocardiography demonstrates the aorta arising
+
+176
+00:08:37,120 --> 00:08:39,166
+from the right ventricle and the pulmonary
+
+177
+00:08:39,186 --> 00:08:41,494
+artery arising from the left ventricle.
+
+178
+00:08:41,725 --> 00:08:44,153
+What underlying physiology best explains why
+
+179
+00:08:44,173 --> 00:08:47,139
+cyanosis is present immediately after birth?
+
+180
+00:08:48,197 --> 00:08:49,966
+Here is the finding that decides it.
+
+181
+00:08:50,200 --> 00:08:53,113
+Two parallel circuits: mixed only via shunt
+
+182
+00:08:53,768 --> 00:08:56,169
+In this newborn with transposition of the great
+
+183
+00:08:56,189 --> 00:08:58,854
+arteries, what physiologic problem causes
+
+184
+00:08:58,874 --> 00:09:00,432
+immediate cyanosis?
+
+185
+00:09:01,134 --> 00:09:03,591
+Pause here. Commit to an answer before the
+
+186
+00:09:03,611 --> 00:09:04,537
+explanation.
+
+187
+00:09:09,101 --> 00:09:10,515
+The answer is A.
+
+188
+00:09:10,733 --> 00:09:13,095
+Systemic and pulmonary blood circulate in
+
+189
+00:09:13,115 --> 00:09:15,778
+parallel, requiring a shunt for mixing.
+
+190
+00:09:16,486 --> 00:09:19,716
+Option A. Systemic and pulmonary blood circulate
+
+191
+00:09:19,736 --> 00:09:22,492
+in parallel, requiring a shunt for mixing.
+
+192
+00:09:22,726 --> 00:09:24,837
+In transposition, the great arteries are
+
+193
+00:09:24,857 --> 00:09:26,982
+switched, so the right ventricle sends
+
+194
+00:09:27,002 --> 00:09:29,930
+deoxygenated blood to systemic circulation and
+
+195
+00:09:29,950 --> 00:09:32,495
+the left ventricle sends oxygenated blood back
+
+196
+00:09:32,515 --> 00:09:35,640
+to the lungs. Effective oxygen delivery depends
+
+197
+00:09:35,660 --> 00:09:37,468
+on mixing via ASD/VSD/PDA.
+
+198
+00:09:40,653 --> 00:09:43,804
+Option B. Left ventricular outflow obstruction
+
+199
+00:09:43,824 --> 00:09:46,000
+prevents forward flow to the lungs.
+
+200
+00:09:46,235 --> 00:09:48,465
+That mechanism would reduce pulmonary blood
+
+201
+00:09:48,485 --> 00:09:51,267
+flow, leading to poor lung perfusion rather than
+
+202
+00:09:51,287 --> 00:09:54,740
+increased/normal pulmonary vascular markings.
+
+203
+00:09:54,971 --> 00:09:57,346
+It would not explain aorta arising from the
+
+204
+00:09:57,366 --> 00:09:59,950
+right ventricle. For B to be the answer,
+
+205
+00:10:00,142 --> 00:10:02,741
+you would need this: Replace the echo findings
+
+206
+00:10:02,761 --> 00:10:06,030
+with “subvalvular or valvular left-sided outflow
+
+207
+00:10:06,050 --> 00:10:08,451
+obstruction” and remove the great-artery
+
+208
+00:10:08,471 --> 00:10:09,121
+switching.
+
+209
+00:10:10,186 --> 00:10:13,337
+Option C. Pulmonary artery supplies systemic
+
+210
+00:10:13,357 --> 00:10:15,573
+circulation due to ductal constriction.
+
+211
+00:10:15,807 --> 00:10:18,603
+Ductal constriction can worsen cyanosis in some
+
+212
+00:10:18,623 --> 00:10:21,064
+congenital lesions by reducing mixing through
+
+213
+00:10:21,084 --> 00:10:24,064
+PDA, but it does not explain the anatomic
+
+214
+00:10:24,084 --> 00:10:25,944
+swapping of the great arteries.
+
+215
+00:10:26,176 --> 00:10:28,445
+The vignette’s echocardiogram directly
+
+216
+00:10:28,465 --> 00:10:31,024
+identifies the cause. For C to be the
+
+217
+00:10:31,044 --> 00:10:33,630
+answer, you would need this: Add anechoic
+
+218
+00:10:33,650 --> 00:10:35,787
+statement that great arteries are normally
+
+219
+00:10:35,807 --> 00:10:39,037
+connected, and specify “PDA closure leads to
+
+220
+00:10:39,057 --> 00:10:41,682
+sudden cyanotic deterioration” without
+
+221
+00:10:41,702 --> 00:10:42,352
+switching.
+
+222
+00:10:43,453 --> 00:10:46,512
+Option D. Complete separation of circulations
+
+223
+00:10:46,532 --> 00:10:48,985
+eliminates any need for atrial mixing.
+
+224
+00:10:49,219 --> 00:10:51,422
+Complete separation would cause profound
+
+225
+00:10:51,442 --> 00:10:54,475
+hypoxemia if oxygenated blood cannot reach
+
+226
+00:10:54,495 --> 00:10:58,054
+systemic circulation. Cyanosis immediately after
+
+227
+00:10:58,074 --> 00:11:00,527
+birth indicates that mixing is inadequate.
+
+228
+00:11:00,758 --> 00:11:02,515
+For D to be the answer, you would
+
+229
+00:11:02,535 --> 00:11:04,883
+need this: Modify the vignette to show a
+
+230
+00:11:04,903 --> 00:11:09,501
+large VSD/ASD with near-normal oxygen saturation
+
+231
+00:11:09,521 --> 00:11:11,738
+from birth, contradicting isolated
+
+232
+00:11:11,758 --> 00:11:13,961
+parallel-circulation without mixing.
+
+233
+00:11:15,020 --> 00:11:17,923
+Option E. Right ventricular failure reduces
+
+234
+00:11:17,943 --> 00:11:20,120
+pulmonary blood flow after birth.
+
+235
+00:11:20,351 --> 00:11:23,055
+Early pulmonary hypoperfusion would typically
+
+236
+00:11:23,075 --> 00:11:25,659
+present with decreased pulmonary vascularity.
+
+237
+00:11:25,891 --> 00:11:28,542
+In transposition, increased oxygenated blood
+
+238
+00:11:28,562 --> 00:11:31,029
+recirculates to the lungs while deoxygenated
+
+239
+00:11:31,049 --> 00:11:33,489
+blood goes systemically. For E to be the
+
+240
+00:11:33,509 --> 00:11:36,173
+answer, you would need this: Change the chest
+
+241
+00:11:36,193 --> 00:11:38,831
+radiograph description to “decreased pulmonary
+
+242
+00:11:38,851 --> 00:11:41,818
+vascular markings” and provide echo evidence of
+
+243
+00:11:41,838 --> 00:11:44,897
+primary right-sided cardiomyopathy instead of
+
+244
+00:11:44,917 --> 00:11:46,093
+arterial switching.
+
+245
+00:11:47,036 --> 00:11:49,727
+In transposition of the great arteries, switched
+
+246
+00:11:49,747 --> 00:11:52,714
+great vessels create parallel circulations, so
+
+247
+00:11:52,734 --> 00:11:55,331
+survival depends on mixing through shunts.
+
+248
+00:11:56,050 --> 00:12:00,388
+Next: Aortic stenosis. Same format, same honesty
+
+249
+00:12:00,408 --> 00:12:01,742
+about the wrong answers.
+
+250
+00:12:01,974 --> 00:12:03,782
+Subscribe so you don't miss it.

@@ -9204,6 +9204,301 @@
         "date": "2026-12-09",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Cushing Syndrome",
+      "difficulty": 2,
+      "hook": "Severe muscle weakness plus hypertension might seem like primary adrenal failure—what hormone pattern should confirm Cushing?",
+      "key_finding": "Low ACTH with elevated cortisol",
+      "vignette": "A 46-year-old woman presents with easy bruising, proximal muscle weakness, and new-onset hypertension. She reports recent weight gain with facial rounding and purple striae. Vitals: BP 158/96 mmHg, HR 86/min. Labs show: morning serum cortisol 28 µg/dL and a low ACTH level of 3 pg/mL. 24-hour urine free cortisol is elevated at 220 µg/day. She takes no exogenous glucocorticoids. What diagnosis mechanism best fits this hormone profile?",
+      "short_vignette": "46F with cushingoid features: high urine free cortisol, high morning cortisol, and low ACTH—what mechanism is most likely?",
+      "stem": "Which mechanism most directly explains the elevated cortisol with low ACTH?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pituitary ACTH-secreting adenoma driving bilateral adrenal hypercortisolism",
+          "correct": false,
+          "why": "Pituitary-driven Cushing disease causes ACTH to be elevated or inappropriately normal, not suppressed.",
+          "would_make_right": "Change ACTH to be elevated or inappropriately normal (eg, ACTH 80 pg/mL) while keeping cortisol elevated."
+        },
+        {
+          "letter": "B",
+          "text": "Ectopic ACTH secretion from a nonpituitary tumor",
+          "correct": false,
+          "why": "Ectopic ACTH typically produces elevated ACTH levels, not a low ACTH value.",
+          "would_make_right": "Change ACTH to be high (eg, ACTH 150 pg/mL) and add evidence of a nonpituitary tumor (eg, small-cell lung cancer)."
+        },
+        {
+          "letter": "C",
+          "text": "Autonomous adrenal cortisol production causing negative feedback on ACTH",
+          "correct": true,
+          "why": "Primary adrenal disease increases cortisol, which suppresses ACTH via negative feedback, matching the low ACTH and high cortisol pattern.",
+          "would_make_right": "Keep cortisol and urine free cortisol elevated, keep ACTH low, and specify adrenal imaging shows unilateral or bilateral adrenal masses."
+        },
+        {
+          "letter": "D",
+          "text": "Hypothalamic failure to secrete CRH leading to low ACTH and low cortisol",
+          "correct": false,
+          "why": "Hypothalamic CRH deficiency would decrease ACTH and cortisol, opposite to the elevated cortisol seen here.",
+          "would_make_right": "Reverse the labs to show low cortisol (eg, morning cortisol 3 µg/dL) with low ACTH."
+        },
+        {
+          "letter": "E",
+          "text": "Autoimmune destruction of the adrenal cortex causing adrenal insufficiency",
+          "correct": false,
+          "why": "Adrenal insufficiency causes low cortisol with high ACTH; the vignette shows elevated cortisol and suppressed ACTH.",
+          "would_make_right": "Change cortisol to be low (eg, morning cortisol 2 µg/dL) and ACTH to be high (eg, ACTH 200 pg/mL)."
+        }
+      ],
+      "rule": "In Cushing syndrome, the ACTH level distinguishes primary adrenal (low ACTH) from pituitary/ectopic ACTH (high or inappropriate ACTH).",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrinology (Cushing syndrome; ACTH-dependent vs ACTH-independent)",
+        "Endocrine Society guideline on diagnosis of Cushing syndrome (ACTH-based classification)"
+      ],
+      "id": "endocrine-cushing-syndrome-severe-muscle-weak",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-09",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Antituberculous Drugs Mechanisms",
+      "difficulty": 2,
+      "hook": "This patient improves, so choose rifampin—but rifampin isn’t the one blocking bacterial DNA synthesis.",
+      "key_finding": "Rifamycin: RNA polymerase inhibition",
+      "vignette": "A 34-year-old man with pulmonary tuberculosis is started on standard therapy. After 2 weeks, sputum smear decreases and fever improves. He is not pregnant and has no liver failure. His baseline labs show ALT 28 U/L and bilirubin 0.8 mg/dL. You are asked which drug in his regimen directly inhibits bacterial RNA polymerase, reducing mycobacterial transcription. Which drug is this?",
+      "short_vignette": "TB treatment started; after 2 weeks, improving symptoms. Which regimen drug directly inhibits bacterial RNA polymerase?",
+      "stem": "Which antituberculous drug directly inhibits bacterial RNA polymerase?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Rifampin",
+          "correct": true,
+          "why": "Rifampin (a rifamycin) binds bacterial DNA-dependent RNA polymerase, inhibiting transcription in mycobacteria.",
+          "would_make_right": "Add that the targeted mechanism is direct inhibition of bacterial transcription via RNA polymerase."
+        },
+        {
+          "letter": "B",
+          "text": "Isoniazid",
+          "correct": false,
+          "why": "Isoniazid requires activation by mycobacterial KatG and then inhibits synthesis of mycolic acids (cell wall).",
+          "would_make_right": "Change the question to ask which drug inhibits mycolic acid synthesis after activation by KatG."
+        },
+        {
+          "letter": "C",
+          "text": "Pyrazinamide",
+          "correct": false,
+          "why": "Pyrazinamide is active in acidic environments; its mechanism involves conversion by bacterial enzymes to an active form that disrupts membrane energetics and function.",
+          "would_make_right": "Add that the vignette emphasizes activity in acidic, intracellular environments to point toward pyrazinamide."
+        },
+        {
+          "letter": "D",
+          "text": "Ethambutol",
+          "correct": false,
+          "why": "Ethambutol inhibits arabinosyl transferases involved in mycobacterial cell wall arabinogalactan synthesis.",
+          "would_make_right": "Modify the question to ask which drug inhibits arabinogalactan cell-wall synthesis."
+        },
+        {
+          "letter": "E",
+          "text": "Streptomycin",
+          "correct": false,
+          "why": "Streptomycin (an aminoglycoside) inhibits protein synthesis by binding the 30S ribosomal subunit, not RNA polymerase.",
+          "would_make_right": "Change the mechanism requested to inhibition of bacterial protein synthesis at the 30S ribosome."
+        }
+      ],
+      "rule": "Match antituberculous drugs to their mechanism: rifamycins inhibit RNA polymerase; isoniazid blocks mycolic acid synthesis.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Antimicrobial Drugs (Antitubercular Drugs)",
+        "CDC/ATS TB Treatment Overview (rifampin mechanism overview)"
+      ],
+      "id": "pharm-antituberculous-drugs-mechanisms-this-patient-impro",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-09",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Cyclosporine Mechanism",
+      "difficulty": 2,
+      "hook": "Cyclosporine blocks IL-2 by a calcineurin-dependent pathway, not mTOR—what does it do intracellularly?",
+      "key_finding": "Binds cyclophilin; inhibits calcineurin",
+      "vignette": "A 42-year-old woman with rheumatoid arthritis begins an immunosuppressive medication after inadequate response to other agents. One week later, she develops mild paresthesias and her serum creatinine rises from 0.9 to 1.3 mg/dL. Her blood pressure is 138/86 mmHg. She asks why her immune system is suppressed. Labs show normal CBC and no evidence of infection. Which intracellular target explains this drug’s T-cell immunosuppressive effect?",
+      "short_vignette": "RA patient started on cyclosporine; asks mechanism. Creatinine rises. Explain intracellular T-cell suppression mechanism.",
+      "stem": "What is the intracellular target of cyclosporine that mediates its T-cell immunosuppressive effect?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Inhibits calcineurin, preventing NFAT-mediated IL-2 transcription",
+          "correct": true,
+          "why": "Cyclosporine forms a complex with cyclophilin that inhibits calcineurin. This blocks NFAT activation and decreases IL-2 transcription, reducing T-cell proliferation.",
+          "would_make_right": "Change the vignette to mention decreased IL-2 production and impaired T-cell proliferation after therapy."
+        },
+        {
+          "letter": "B",
+          "text": "Inhibits mTOR, preventing IL-2-driven T-cell progression from G1 to S",
+          "correct": false,
+          "why": "mTOR inhibition is the mechanism of tacrolimus/sirolimus-type drugs in the mTOR pathway, not cyclosporine’s calcineurin target.",
+          "would_make_right": "Replace the drug with sirolimus or emphasize mTOR inhibition causing impaired cell-cycle progression via S phase arrest."
+        },
+        {
+          "letter": "C",
+          "text": "Blocks CD28 costimulation, preventing T-cell activation by antigen-presenting cells",
+          "correct": false,
+          "why": "Blocking CD28 costimulation is not cyclosporine’s mechanism and would be associated with different biologic agents targeting T-cell activation signals.",
+          "would_make_right": "Include a medication history of a CTLA-4–Ig or anti-CD28 approach and describe effects on costimulation."
+        },
+        {
+          "letter": "D",
+          "text": "Depletes B cells by inhibiting CD20, reducing antibody-mediated immunity",
+          "correct": false,
+          "why": "CD20 blockade depletes B cells and primarily affects antibody production, which is not how cyclosporine suppresses T-cell activity.",
+          "would_make_right": "Replace cyclosporine with rituximab and add findings consistent with B-cell depletion (eg, low immunoglobulins)."
+        },
+        {
+          "letter": "E",
+          "text": "Activates adenosine A2A receptors, decreasing cytokine release from all immune cells",
+          "correct": false,
+          "why": "A2A receptor activation is not cyclosporine’s intracellular immunosuppressive pathway and would not specifically reflect calcineurin/NFAT inhibition.",
+          "would_make_right": "Add a medication that increases extracellular adenosine effects and describe cytokine suppression via A2A signaling."
+        }
+      ],
+      "rule": "Cyclosporine suppresses T-cell activation by inhibiting calcineurin, reducing IL-2 transcription via NFAT.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - <section>",
+        "Immunosuppressants (Calcineurin inhibitors) pharmacology review"
+      ],
+      "id": "pharm-cyclosporine-mechanism-cyclosporine-block",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-09",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Organophosphate Toxicity",
+      "difficulty": 3,
+      "hook": "He seems to have cholinergic symptoms, but he doesn’t have muscarinic-only poisoning—think about nicotinic too.",
+      "key_finding": "Fasciculations plus bronchorrhea",
+      "vignette": "A 28-year-old farm worker develops sudden weakness and increased secretions after accidentally spraying organophosphate insecticide. On arrival, he is drooling and coughing up copious mucus. His vitals are T 37.0°C, HR 118/min, BP 128/76 mmHg, RR 26/min, and SpO2 93% on room air. Pupils are pinpoint. Lung exam reveals diffuse rhonchi. He has muscle twitching in the forearms and then generalized weakness. Labs show venous cholinesterase activity of 20% of normal. Serum electrolytes are within normal limits. Which therapeutic target best explains his symptoms?",
+      "short_vignette": "Organophosphate exposure with pinpoint pupils, bronchorrhea, fasciculations, and low cholinesterase suggests AChE inhibition causing excess ACh at all receptors.",
+      "stem": "Which mechanism best explains his cholinergic toxidrome and neuromuscular symptoms?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Inhibition of acetylcholinesterase causing increased acetylcholine at nicotinic and muscarinic synapses",
+          "correct": true,
+          "why": "Organophosphates irreversibly inhibit acetylcholinesterase, increasing acetylcholine at both muscarinic and nicotinic sites. This produces bronchorrhea, miosis, fasciculations, and muscle weakness.",
+          "would_make_right": "Replace the vignette’s insecticide exposure with a confirmed organophosphate exposure and keep low cholinesterase activity; the answer remains acetylcholinesterase inhibition."
+        },
+        {
+          "letter": "B",
+          "text": "Activation of muscarinic receptors with selective bronchoconstriction and miosis",
+          "correct": false,
+          "why": "Direct muscarinic agonism would not specifically produce fasciculations and neuromuscular weakness from nicotinic receptor overstimulation. It also would not lower cholinesterase activity.",
+          "would_make_right": "Change the vignette to show no muscle twitching and normal cholinesterase activity; then a pure muscarinic problem could be considered."
+        },
+        {
+          "letter": "C",
+          "text": "Competitive antagonism at nicotinic receptors causing weakness without affecting secretions",
+          "correct": false,
+          "why": "Nicotine receptor blockade can cause weakness, but it would not explain pinpoint pupils and bronchorrhea driven by muscarinic excess. It also does not account for reduced cholinesterase activity.",
+          "would_make_right": "Add that pupils are dilated rather than pinpoint and that bronchorrhea is absent; also remove the low cholinesterase finding."
+        },
+        {
+          "letter": "D",
+          "text": "Blockade of acetylcholine release from presynaptic terminals",
+          "correct": false,
+          "why": "Reducing acetylcholine release would cause a dry, weak presentation rather than excess secretions, miosis, and fasciculations. Low acetylcholinesterase activity would not be expected.",
+          "would_make_right": "Alter the vignette to include dry mouth and absent bronchorrhea with normal cholinesterase activity."
+        },
+        {
+          "letter": "E",
+          "text": "Inhibition of sodium-potassium ATPase leading to hyperkalemia and muscle paralysis",
+          "correct": false,
+          "why": "This would primarily cause electrolyte-driven cardiac and skeletal muscle effects (classically hyperkalemia), not a cholinergic toxidrome with miosis and bronchorrhea. The labs here show normal electrolytes and low cholinesterase.",
+          "would_make_right": "Replace the low cholinesterase activity with hyperkalemia and change symptoms to bradyarrhythmias and GI upset without miosis or bronchorrhea."
+        }
+      ],
+      "rule": "In organophosphate poisoning, low acetylcholinesterase activity with secretions, miosis, and fasciculations points to excess acetylcholine at nicotinic and muscarinic receptors.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology (Cholinergic Agonists/Antagonists) and Toxicology",
+        "USMLE-style toxicology teaching: organophosphate acetylcholinesterase inhibition"
+      ],
+      "id": "pharm-organophosphate-toxicity-he-seems-to-have-c",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-09",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Subarachnoid Hemorrhage",
+      "difficulty": 3,
+      "hook": "This headache is sudden—don’t confuse meningitis with subarachnoid hemorrhage.",
+      "key_finding": "CSF: RBCs with xanthochromia",
+      "vignette": "A 52-year-old woman is brought to the ED for a sudden, worst-thought headache that began 30 minutes ago while standing. She reports brief nausea but no focal weakness. Exam shows nuchal rigidity. T 38.1 C, BP 168/96 mmHg, HR 102/min, RR 18/min, SpO2 99% on room air. Noncontrast head CT done immediately is negative. Lumbar puncture shows opening pressure 26 cm H2O; CSF has 15,000 RBCs/mm3 and xanthochromia. Gram stain and cultures are negative.",
+      "short_vignette": "Sudden worst headache, negative CT, LP shows many RBCs and xanthochromia—point to subarachnoid hemorrhage.",
+      "stem": "Which CSF result best supports the diagnosis despite a negative initial CT?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Xanthochromia with numerous RBCs",
+          "correct": true,
+          "why": "Ruptured cerebral aneurysm causes blood in the subarachnoid space; CSF becomes xanthochromic as hemoglobin degrades. High RBC counts with xanthochromia support subarachnoid hemorrhage even when early CT is negative.",
+          "would_make_right": "Change the CSF description to high RBCs (eg, >10,000/mm3) plus xanthochromia; keep CT negative and headache sudden."
+        },
+        {
+          "letter": "B",
+          "text": "Low RBCs with normal appearance",
+          "correct": false,
+          "why": "Normal-appearing CSF without RBCs argues against acute bleeding into the subarachnoid space. Subarachnoid hemorrhage should leave blood products in CSF.",
+          "would_make_right": "Replace CSF findings with near-zero RBCs and no xanthochromia; then subarachnoid hemorrhage would be unlikely."
+        },
+        {
+          "letter": "C",
+          "text": "Markedly elevated neutrophils with negative organisms",
+          "correct": false,
+          "why": "Neutrophil-predominant CSF with negative cultures suggests bacterial meningitis or early partially treated infection. It does not specifically indicate blood breakdown products.",
+          "would_make_right": "Change CSF to clear neutrophilic pleocytosis with low/normal RBCs and no xanthochromia; then meningitis would fit better."
+        },
+        {
+          "letter": "D",
+          "text": "High lymphocytes with normal glucose and protein",
+          "correct": false,
+          "why": "This pattern suggests viral meningitis or other inflammatory causes, not subarachnoid hemorrhage. Subarachnoid hemorrhage produces xanthochromia from hemoglobin breakdown.",
+          "would_make_right": "Modify CSF to lymphocyte predominance with normal glucose/protein and no xanthochromia; make presentation more subacute."
+        },
+        {
+          "letter": "E",
+          "text": "Elevated opening pressure with elevated protein but no RBCs",
+          "correct": false,
+          "why": "Elevated protein without RBCs indicates a non-hemorrhagic process and does not confirm bleeding into the CSF. For subarachnoid hemorrhage, RBCs and xanthochromia are expected.",
+          "would_make_right": "Alter CSF to exclude RBCs and xanthochromia while keeping protein elevated; SAH confirmation would fail."
+        }
+      ],
+      "rule": "In suspected subarachnoid hemorrhage, CSF xanthochromia with many RBCs confirms blood breakdown products even if early CT is negative.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurology: Subarachnoid Hemorrhage",
+        "ACEP Clinical Policy: Aneurysmal Subarachnoid Hemorrhage evaluation"
+      ],
+      "id": "neuro-subarachnoid-hemorrhage-this-headache-is-s",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-09",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

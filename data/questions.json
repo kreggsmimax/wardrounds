@@ -9499,6 +9499,301 @@
         "date": "2026-12-09",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "renal",
+      "topic": "ACE Inhibitors Versus ARBs",
+      "difficulty": 2,
+      "hook": "You stop the ACE inhibitor and switch to an ARB—will the cough still resolve quickly?",
+      "key_finding": "ACE inhibitor increases bradykinin",
+      "vignette": "A 58-year-old man with hypertension is started on lisinopril. Two weeks later, he develops a persistent, dry cough and mild sore throat without fever. Vitals are: BP 138/86 mmHg, HR 78/min, RR 16/min, SpO2 99% on room air. Lung exam shows no wheezes or crackles. He reports no smoking history and no recent upper respiratory infection. After discontinuing lisinopril, you consider starting an ARB. Serum creatinine is 1.0 mg/dL and potassium is 4.5 mEq/L prior to any medication change.",
+      "short_vignette": "Dry cough begins 2 weeks after lisinopril; no infection signs. Creatinine and potassium normal. Switch to ARB—expect cough mechanism change?",
+      "stem": "Which medication change best addresses the cough mechanism seen with ACE inhibitors?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Start an ARB such as losartan",
+          "correct": true,
+          "why": "ACE inhibitors increase bradykinin by inhibiting its breakdown, causing a dry cough. ARBs do not increase bradykinin and typically avoid this adverse effect.",
+          "would_make_right": "Replace the plan to start another ACE inhibitor with starting losartan after stopping lisinopril."
+        },
+        {
+          "letter": "B",
+          "text": "Resume lisinopril at a lower dose",
+          "correct": false,
+          "why": "Reducing the dose may improve tolerability but does not remove the bradykinin-mediated mechanism responsible for the cough. The question asks for the best change to address the mechanism.",
+          "would_make_right": "If the vignette instead described bradykinin not being implicated (eg, already on an ARB), resuming lisinopril would not fit."
+        },
+        {
+          "letter": "C",
+          "text": "Add a neprilysin inhibitor to the ACE inhibitor",
+          "correct": false,
+          "why": "Neprilysin inhibition increases natriuretic peptides and can worsen cough by affecting peptide metabolism; it does not counter the bradykinin mechanism of ACE inhibition.",
+          "would_make_right": "Change the vignette to specify that the cough is from a non–bradykinin pathway and neprilysin inhibition would be relevant."
+        },
+        {
+          "letter": "D",
+          "text": "Switch to a direct renin inhibitor such as aliskiren",
+          "correct": false,
+          "why": "Direct renin inhibitors do not share the ACE pathway that increases bradykinin via ACE inhibition. However, the most testable and definitive mechanism-based change for ACE-inhibitor cough is switching to an ARB, not aliskiren.",
+          "would_make_right": "Modify the stem to ask specifically about bradykinin effects among ACEi/ARB vs direct renin inhibitors and that ARBs are unavailable."
+        },
+        {
+          "letter": "E",
+          "text": "Continue lisinopril and add an H1 antihistamine",
+          "correct": false,
+          "why": "ACE-inhibitor cough is not primarily histamine-mediated. Antihistamines do not address the bradykinin increase driving the cough.",
+          "would_make_right": "Change the vignette to describe an allergic rhinitis pattern (itching, sneezing, watery eyes) rather than bradykinin-type cough."
+        }
+      ],
+      "rule": "ACE inhibitors cause cough by increasing bradykinin; ARBs avoid bradykinin accumulation.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiovascular: ACE Inhibitors and ARBs",
+        "Mechanism of adverse effects (bradykinin-mediated cough)"
+      ],
+      "id": "renal-ace-inhibitors-versus-arbs-you-stop-the-ace-i",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-10",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "renal",
+      "topic": "Thiazide Diuretics and Hypokalemic Metabolic Alkalosis",
+      "difficulty": 2,
+      "hook": "He feels weak after starting a diuretic—was it an aldosterone problem?",
+      "key_finding": "Low K+: metabolic alkalosis",
+      "vignette": "A 58-year-old man with hypertension presents with 2 days of increasing muscle weakness and cramping. Vitals: BP 138/86 mmHg, HR 78/min, RR 16/min, afebrile. Serum labs show Na 138 mEq/L, K 3.0 mEq/L, Cl 98 mEq/L, HCO3− 33 mEq/L, creatinine 1.0 mg/dL. He began chlorthalidone 1 week ago after clinic follow-up. Urinalysis is otherwise unremarkable. Which electrolyte disturbance best explains his symptoms? ",
+      "short_vignette": "After starting chlorthalidone, patient has K 3.0 and HCO3− 33. Most likely hypokalemia causing weakness with metabolic alkalosis.",
+      "stem": "Which finding best explains his weakness after starting a thiazide diuretic?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hypokalemia due to increased distal Na delivery",
+          "correct": true,
+          "why": "Thiazides inhibit NaCl reabsorption in the early distal convoluted tubule, increasing Na delivery to the collecting duct. This enhances Na reabsorption via ENaC and promotes K+ secretion, causing hypokalemic metabolic alkalosis.",
+          "would_make_right": "Add to the vignette that the patient has chlorthalidone-related increased urine potassium loss and unchanged kidney function."
+        },
+        {
+          "letter": "B",
+          "text": "Hyperkalemia due to decreased aldosterone effect",
+          "correct": false,
+          "why": "Decreased aldosterone would cause low ENaC activity in the collecting duct, leading to hyperkalemia and metabolic acidosis. The vignette shows hypokalemia with metabolic alkalosis instead.",
+          "would_make_right": "Change K to 5.8 mEq/L and HCO3− to 18 mEq/L, and state he is taking an aldosterone antagonist."
+        },
+        {
+          "letter": "C",
+          "text": "Hyponatremia due to excess ADH from nausea",
+          "correct": false,
+          "why": "SIADH typically produces euvolemic hyponatremia with inappropriately concentrated urine. The vignette shows normal Na 138 mEq/L and a potassium/alkalosis pattern.",
+          "would_make_right": "Change Na to 124 mEq/L and add concentrated urine with low serum osmolality."
+        },
+        {
+          "letter": "D",
+          "text": "Hypercalcemia due to decreased calcium excretion",
+          "correct": false,
+          "why": "Thiazides increase calcium reabsorption in the distal tubule, so they are associated with hypercalcemia. But the patient’s decisive abnormality is hypokalemia with metabolic alkalosis driving his symptoms.",
+          "would_make_right": "Include serum Ca 12.0 mg/dL and remove the potassium/alkalosis abnormalities."
+        },
+        {
+          "letter": "E",
+          "text": "Acidosis due to increased anion excretion from proximal RTA",
+          "correct": false,
+          "why": "Proximal RTA causes non-anion gap metabolic acidosis, not metabolic alkalosis. The vignette specifically shows increased HCO3− and low K+.",
+          "would_make_right": "Change HCO3− to 16 mEq/L with a normal anion gap and add evidence of proximal bicarbonate wasting."
+        }
+      ],
+      "rule": "Thiazides cause hypokalemic metabolic alkalosis by blocking NaCl reabsorption, increasing distal Na delivery and K+ secretion.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Diuretics",
+        "USMLE/Review: Thiazide adverse effects (hypokalemia, metabolic alkalosis)"
+      ],
+      "id": "renal-thiazide-diuretics-and-hypokalemic-metab-he-feels-weak-afte",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-10",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Aminoglycoside Toxicity",
+      "difficulty": 2,
+      "hook": "They hear aminoglycosides are nephrotoxic like loop diuretics—so which patient marker matters most?",
+      "key_finding": "New hearing loss with vestibular symptoms",
+      "vignette": "A 46-year-old man with gram-negative sepsis has been receiving gentamicin for 10 days. He reports new difficulty hearing and a spinning sensation when standing. Vitals: T 38.1 C, HR 108/min, BP 112/68 mmHg, RR 18/min, SpO2 98% on room air. Serum creatinine is 1.1 mg/dL compared with 1.0 mg/dL one week ago. Audiology performed today shows reduced high-frequency hearing. Which adverse effect is aminoglycoside therapy most directly causing in this scenario?",
+      "short_vignette": "After 10 days of gentamicin, patient develops hearing loss and vertigo with normal creatinine—what toxicity is most likely?",
+      "stem": "Which aminoglycoside adverse effect best explains his symptoms?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ototoxicity from vestibular and cochlear hair cell damage",
+          "correct": true,
+          "why": "Aminoglycosides can accumulate in inner ear hair cells, causing vestibular dysfunction (vertigo) and sensorineural hearing loss, often with prolonged therapy.",
+          "would_make_right": "Keep the gentamicin course at 10 days and add audiology-confirmed sensorineural hearing loss with vertigo; keep creatinine stable."
+        },
+        {
+          "letter": "B",
+          "text": "Nephrotoxicity from proximal tubule injury causing rising creatinine",
+          "correct": false,
+          "why": "Aminoglycosides can cause nephrotoxicity, but this vignette shows minimal creatinine change and emphasizes vestibular/cochlear symptoms.",
+          "would_make_right": "Increase creatinine to 2.0 mg/dL with reduced urine output while removing the vertigo/hearing-loss emphasis."
+        },
+        {
+          "letter": "C",
+          "text": "Hypersensitivity reaction causing wheezing and urticaria",
+          "correct": false,
+          "why": "Hypersensitivity can occur with many antibiotics, but vestibular symptoms and hearing loss point to a direct ototoxic mechanism rather than allergy.",
+          "would_make_right": "Add diffuse urticaria and wheezing temporally after starting gentamicin, and replace vertigo/hearing loss with anaphylaxis-type symptoms."
+        },
+        {
+          "letter": "D",
+          "text": "Cytotoxic injury causing bone marrow suppression and pancytopenia",
+          "correct": false,
+          "why": "Bone marrow suppression is not a hallmark adverse effect of aminoglycosides and is not supported by the clinical story.",
+          "would_make_right": "Include new fevers, bruising, and lab evidence of pancytopenia (eg, low WBC and platelets), not hearing/vertigo."
+        },
+        {
+          "letter": "E",
+          "text": "Cholinesterase inhibition causing bradycardia and miosis",
+          "correct": false,
+          "why": "Aminoglycosides do not cause cholinesterase inhibition; miosis and bradycardia suggest a different toxin class.",
+          "would_make_right": "Add pinpoint pupils, salivation, and bradycardia shortly after exposure to a cholinergic agent, not after gentamicin days."
+        }
+      ],
+      "rule": "Aminoglycosides cause ototoxicity and nephrotoxicity; vestibular symptoms and sensorineural hearing loss suggest inner-ear hair cell injury.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Antimicrobial Drugs (Aminoglycosides)",
+        "ID: Aminoglycoside adverse effects (ototoxicity vs nephrotoxicity)"
+      ],
+      "id": "pharm-aminoglycoside-toxicity-they-hear-aminogly",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-10",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Benzodiazepine Mechanism",
+      "difficulty": 2,
+      "hook": "He says, “Benzodiazepines directly block GABA receptors,” but what do they actually do?",
+      "key_finding": "Increased GABA-A chloride channel opening",
+      "vignette": "A 45-year-old man with alcohol withdrawal is given a benzodiazepine. One hour later, his tremor and agitation improve. Vitals show heart rate 104/min, BP 132/78 mmHg, and temperature 37.0°C. He becomes calmer without respiratory depression. Which receptor-level change best explains the anxiolysis? ",
+      "short_vignette": "Alcohol withdrawal improves after a benzodiazepine. Choose the correct receptor-level effect on inhibitory signaling.",
+      "stem": "Which receptor-level effect best explains benzodiazepine anxiolysis in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Enhances GABA-A receptor opening of chloride channels",
+          "correct": true,
+          "why": "Benzodiazepines bind allosterically to GABA-A receptors, increasing the frequency of chloride channel opening when GABA is present. This augments inhibitory neurotransmission and reduces CNS hyperexcitability.",
+          "would_make_right": "Add a brief note that the drug increases GABA-mediated chloride influx at GABA-A receptors."
+        },
+        {
+          "letter": "B",
+          "text": "Blocks GABA-A receptors to prevent inhibitory signaling",
+          "correct": false,
+          "why": "Blocking GABA-A receptors would decrease inhibition, worsening agitation and potentially causing seizures. The vignette shows improvement, not deterioration.",
+          "would_make_right": "Change the vignette so symptoms worsen and the patient develops seizures after “benzodiazepine” administration."
+        },
+        {
+          "letter": "C",
+          "text": "Inhibits NMDA receptors to decrease glutamate activity",
+          "correct": false,
+          "why": "NMDA inhibition is characteristic of drugs like ketamine, not benzodiazepines. The question tests the specific benzodiazepine mechanism at GABA-A.",
+          "would_make_right": "Replace “benzodiazepine” with ketamine and ask about NMDA receptor effects."
+        },
+        {
+          "letter": "D",
+          "text": "Opens nicotinic acetylcholine channels to increase excitation",
+          "correct": false,
+          "why": "Opening excitatory nicotinic channels would increase CNS activity. The patient’s symptoms improve, indicating increased inhibition rather than excitation.",
+          "would_make_right": "Change the drug in the vignette to a nicotinic agonist and describe worsening anxiety or tremor."
+        },
+        {
+          "letter": "E",
+          "text": "Inhibits monoamine oxidase to raise synaptic serotonin and norepinephrine",
+          "correct": false,
+          "why": "MAO inhibition increases monoamines and is not the mechanism of benzodiazepines. It would not rapidly control alcohol-withdrawal agitation via GABA-A modulation.",
+          "would_make_right": "Change the medication to an MAOI and ask about increased monoamine availability."
+        }
+      ],
+      "rule": "Benzodiazepines allosterically enhance GABA-A–mediated inhibition by increasing chloride channel opening frequency.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Psychopharmacology / Benzodiazepines",
+        "USMLE Step 1 pharmacology overview (GABA-A allosteric modulators)"
+      ],
+      "id": "pharm-benzodiazepine-mechanism-he-says-benzodiaze",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-10",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Organophosphate Poisoning",
+      "difficulty": 3,
+      "hook": "A patient looks like cholinergic crisis, but which enzyme must be blocked to worsen acetylcholine effects?",
+      "key_finding": "Decreased acetylcholinesterase activity",
+      "vignette": "A 34-year-old man is brought to the ED after swallowing an unknown pesticide. He is diaphoretic and salivating, with pinpoint pupils. Vitals: BP 96/60 mmHg, HR 118/min, RR 10/min, T 37.0°C. Exam shows diffuse wheezing and fasciculations. He has copious thin secretions and intermittent vomiting. Arterial blood gas shows mild hypoxemia. Serum cholinesterase activity is markedly decreased compared with reference values. Which mechanism best explains his symptoms?",
+      "short_vignette": "After pesticide ingestion: salivation, bronchorrhea, miosis, brady/tachycardia, fasciculations; cholinesterase activity is markedly decreased.",
+      "stem": "Which mechanism best explains the decreased cholinesterase activity in this organophosphate poisoning?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Irreversible phosphorylation of acetylcholinesterase",
+          "correct": true,
+          "why": "Organophosphates inhibit acetylcholinesterase by phosphorylating the active site, preventing acetylcholine breakdown and causing a cholinergic crisis.",
+          "would_make_right": "Change the vignette to state cholinesterase inhibition is irreversible and follows a phosphorylated acetylcholinesterase active site pattern."
+        },
+        {
+          "letter": "B",
+          "text": "Competitive antagonism at nicotinic acetylcholine receptors",
+          "correct": false,
+          "why": "Nicotine receptor antagonism would produce weakness and respiratory failure without the prominent secretions and miosis typical of excess acetylcholine.",
+          "would_make_right": "Replace the vignette findings with primarily flaccid paralysis and minimal secretions/miosis, while keeping normal acetylcholinesterase activity."
+        },
+        {
+          "letter": "C",
+          "text": "Increased acetylcholinesterase synthesis via gene transcription upregulation",
+          "correct": false,
+          "why": "Upregulating acetylcholinesterase would increase acetylcholine breakdown, opposing the cholinergic toxidrome and contradicting the decreased enzyme activity.",
+          "would_make_right": "Change the vignette to report increased cholinesterase activity and absence of cholinergic signs."
+        },
+        {
+          "letter": "D",
+          "text": "Blockade of muscarinic receptors causing dry secretions",
+          "correct": false,
+          "why": "Muscarinic blockade would lead to anticholinergic effects like dry mouth, mydriasis, and decreased bronchial secretions rather than bronchorrhea and miosis.",
+          "would_make_right": "Change the vignette to show mydriasis and dry mucous membranes with no bronchorrhea, and keep cholinesterase normal."
+        },
+        {
+          "letter": "E",
+          "text": "Inhibition of acetylcholine synthesis in presynaptic neurons",
+          "correct": false,
+          "why": "Reducing acetylcholine synthesis would blunt cholinergic symptoms; it would not produce decreased acetylcholinesterase activity.",
+          "would_make_right": "Change the vignette to report decreased choline/acetylcholine synthesis markers with normal acetylcholinesterase activity and less cholinergic toxicity."
+        }
+      ],
+      "rule": "Organophosphates cause cholinergic crisis by irreversibly inhibiting acetylcholinesterase, leading to excess acetylcholine at synapses.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Cholinergic Drugs and Poisonings",
+        "First Aid for the USMLE Step 1 - Toxicology: Organophosphates"
+      ],
+      "id": "pharm-organophosphate-poisoning-a-patient-looks-li",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-10",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

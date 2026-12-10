@@ -1,0 +1,319 @@
+{
+  "brand": "WARD ROUNDS",
+  "handle": "@wardrounds",
+  "timestamp": "20261210_184554",
+  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261210_184554.mp4",
+  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261210_184554_short.mp4",
+  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261210_184554.jpg",
+  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261210_184554.srt",
+  "title": "USMLE Step 1: “Her cycles are irregular and she’s hirsute—so you start… — 3 Questions",
+  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · PCOS Pathogenesis\n04:00  Q2 · Post-Streptococcal Glomerulonephritis\n08:00  Q3 · Osteoporosis\n\nSOURCES\n· First Aid for the USMLE Step 1 - Endocrine: Polycystic Ovary Syndrome\n· Rotterdam criteria for PCOS (hyperandrogenism + ovulatory dysfunction; other causes excluded)\n· First Aid for the USMLE Step 1 - Renal Pathology\n· Immunology: Hypersensitivity Reactions (Type III)\n· First Aid for the USMLE Step 1 - Endocrinology: Osteoporosis; Vitamin D deficiency\n· USPSTF/Endocrine Society guidance (general screening and management principles)\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
+  "tags": [
+    "usmle",
+    "usmle step 1",
+    "step 1",
+    "medical education",
+    "med school",
+    "question bank",
+    "medical student",
+    "vignette",
+    "pcos pathogenesis",
+    "ob/gyn",
+    "post-streptococcal glomerulonephritis",
+    "nephrology",
+    "osteoporosis",
+    "endocrine"
+  ],
+  "hashtags": "#usmle #step1 #medschool #medicaleducation #obgyn",
+  "duration_seconds": 674.28,
+  "minutes": 11.24,
+  "render_minutes": 16.2,
+  "scenes": [
+    {
+      "index": 0,
+      "kind": "titlecard",
+      "seconds": 11.1,
+      "beat": "USMLE STEP 1"
+    },
+    {
+      "index": 1,
+      "kind": "titlecard",
+      "seconds": 9.55,
+      "beat": "QUESTION 1 OF 3"
+    },
+    {
+      "index": 2,
+      "kind": "prose",
+      "seconds": 25.13,
+      "beat": "THE VIGNETTE 1/2"
+    },
+    {
+      "index": 3,
+      "kind": "prose",
+      "seconds": 23.97,
+      "beat": "THE VIGNETTE 2/2"
+    },
+    {
+      "index": 4,
+      "kind": "keyfind",
+      "seconds": 5.53,
+      "beat": "THE FINDING THAT DECIDES IT"
+    },
+    {
+      "index": 5,
+      "kind": "prose",
+      "seconds": 4.9,
+      "beat": "THE QUESTION"
+    },
+    {
+      "index": 6,
+      "kind": "options",
+      "seconds": 4.11,
+      "beat": "PICK YOUR ANSWER"
+    },
+    {
+      "index": 7,
+      "kind": "pause",
+      "seconds": 3.86,
+      "beat": ""
+    },
+    {
+      "index": 8,
+      "kind": "reveal",
+      "seconds": 6.36,
+      "beat": "THE ANSWER"
+    },
+    {
+      "index": 9,
+      "kind": "elim",
+      "seconds": 19.27,
+      "beat": "WHY B IS RIGHT"
+    },
+    {
+      "index": 10,
+      "kind": "elim",
+      "seconds": 26.3,
+      "beat": "WHY A IS WRONG"
+    },
+    {
+      "index": 11,
+      "kind": "elim",
+      "seconds": 25.93,
+      "beat": "WHY C IS WRONG"
+    },
+    {
+      "index": 12,
+      "kind": "elim",
+      "seconds": 28.9,
+      "beat": "WHY D IS WRONG"
+    },
+    {
+      "index": 13,
+      "kind": "elim",
+      "seconds": 35.9,
+      "beat": "WHY E IS WRONG"
+    },
+    {
+      "index": 14,
+      "kind": "prose",
+      "seconds": 9.1,
+      "beat": "THE RULE"
+    },
+    {
+      "index": 15,
+      "kind": "titlecard",
+      "seconds": 10.06,
+      "beat": "QUESTION 2 OF 3"
+    },
+    {
+      "index": 16,
+      "kind": "prose",
+      "seconds": 23.33,
+      "beat": "THE VIGNETTE 1/2"
+    },
+    {
+      "index": 17,
+      "kind": "prose",
+      "seconds": 19.67,
+      "beat": "THE VIGNETTE 2/2"
+    },
+    {
+      "index": 18,
+      "kind": "keyfind",
+      "seconds": 5.02,
+      "beat": "THE FINDING THAT DECIDES IT"
+    },
+    {
+      "index": 19,
+      "kind": "prose",
+      "seconds": 5.2,
+      "beat": "THE QUESTION"
+    },
+    {
+      "index": 20,
+      "kind": "options",
+      "seconds": 4.11,
+      "beat": "PICK YOUR ANSWER"
+    },
+    {
+      "index": 21,
+      "kind": "pause",
+      "seconds": 3.86,
+      "beat": ""
+    },
+    {
+      "index": 22,
+      "kind": "reveal",
+      "seconds": 5.34,
+      "beat": "THE ANSWER"
+    },
+    {
+      "index": 23,
+      "kind": "elim",
+      "seconds": 18.53,
+      "beat": "WHY A IS RIGHT"
+    },
+    {
+      "index": 24,
+      "kind": "elim",
+      "seconds": 28.3,
+      "beat": "WHY B IS WRONG"
+    },
+    {
+      "index": 25,
+      "kind": "elim",
+      "seconds": 30.43,
+      "beat": "WHY C IS WRONG"
+    },
+    {
+      "index": 26,
+      "kind": "elim",
+      "seconds": 28.83,
+      "beat": "WHY D IS WRONG"
+    },
+    {
+      "index": 27,
+      "kind": "elim",
+      "seconds": 29.57,
+      "beat": "WHY E IS WRONG"
+    },
+    {
+      "index": 28,
+      "kind": "prose",
+      "seconds": 7.29,
+      "beat": "THE RULE"
+    },
+    {
+      "index": 29,
+      "kind": "titlecard",
+      "seconds": 11.67,
+      "beat": "QUESTION 3 OF 3"
+    },
+    {
+      "index": 30,
+      "kind": "prose",
+      "seconds": 17.07,
+      "beat": "THE VIGNETTE 1/2"
+    },
+    {
+      "index": 31,
+      "kind": "prose",
+      "seconds": 20.93,
+      "beat": "THE VIGNETTE 2/2"
+    },
+    {
+      "index": 32,
+      "kind": "keyfind",
+      "seconds": 5.64,
+      "beat": "THE FINDING THAT DECIDES IT"
+    },
+    {
+      "index": 33,
+      "kind": "prose",
+      "seconds": 6.25,
+      "beat": "THE QUESTION"
+    },
+    {
+      "index": 34,
+      "kind": "options",
+      "seconds": 4.11,
+      "beat": "PICK YOUR ANSWER"
+    },
+    {
+      "index": 35,
+      "kind": "pause",
+      "seconds": 3.86,
+      "beat": ""
+    },
+    {
+      "index": 36,
+      "kind": "reveal",
+      "seconds": 6.6,
+      "beat": "THE ANSWER"
+    },
+    {
+      "index": 37,
+      "kind": "elim",
+      "seconds": 20.87,
+      "beat": "WHY A IS RIGHT"
+    },
+    {
+      "index": 38,
+      "kind": "elim",
+      "seconds": 22.9,
+      "beat": "WHY B IS WRONG"
+    },
+    {
+      "index": 39,
+      "kind": "elim",
+      "seconds": 22.37,
+      "beat": "WHY C IS WRONG"
+    },
+    {
+      "index": 40,
+      "kind": "elim",
+      "seconds": 26.2,
+      "beat": "WHY D IS WRONG"
+    },
+    {
+      "index": 41,
+      "kind": "elim",
+      "seconds": 29.17,
+      "beat": "WHY E IS WRONG"
+    },
+    {
+      "index": 42,
+      "kind": "prose",
+      "seconds": 8.76,
+      "beat": "THE RULE"
+    },
+    {
+      "index": 43,
+      "kind": "outro",
+      "seconds": 8.43,
+      "beat": "NEXT"
+    }
+  ],
+  "caption_cues": 226,
+  "questions": [
+    {
+      "id": "obgyn-pcos-pathogenesis-her-cycles-are-irr",
+      "system": "obgyn",
+      "topic": "PCOS Pathogenesis",
+      "correct": "B"
+    },
+    {
+      "id": "renal-post-streptococcal-glomerulonephritis-this-patient-s-cou",
+      "system": "renal",
+      "topic": "Post-Streptococcal Glomerulonephritis",
+      "correct": "A"
+    },
+    {
+      "id": "endocrine-osteoporosis-why-is-this-patien",
+      "system": "endocrine",
+      "topic": "Osteoporosis",
+      "correct": "A"
+    }
+  ],
+  "privacy": "public"
+}

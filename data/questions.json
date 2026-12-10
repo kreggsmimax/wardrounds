@@ -9794,6 +9794,183 @@
         "date": "2026-12-10",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "renal",
+      "topic": "Hyperkalemia and ECG Changes",
+      "difficulty": 2,
+      "hook": "“These peaked T waves mean hyperkalemia—right, even if the patient has bradycardia?”",
+      "key_finding": "Widened QRS with sine-wave pattern",
+      "vignette": "A 62-year-old man with chronic kidney disease presents with weakness and intermittent palpitations. Vitals show BP 132/78 mmHg, HR 38/min, RR 16/min, and O2 saturation 99% on room air. ECG demonstrates progressive abnormalities. Labs show potassium 6.7 mEq/L, creatinine 4.2 mg/dL, and bicarbonate 18 mEq/L. He has no chest pain. Which ECG change is most consistent with his potassium level and risk of fatal arrhythmia?",
+      "short_vignette": "CKD patient with K 6.7 mEq/L has weakness and HR 38/min; ECG shows progressive conduction slowing—what classic high-K change fits?",
+      "stem": "Which ECG change best indicates severe hyperkalemia risk?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Peaked, narrow-based T waves",
+          "correct": false,
+          "why": "Peaked T waves can occur with mild hyperkalemia, but they do not represent the severe-stage conduction disturbances described in the vignette. Students confusing early with late ECG changes will select this.",
+          "would_make_right": "Change the potassium in the vignette to 5.6 mEq/L and describe ECG with only peaked T waves."
+        },
+        {
+          "letter": "B",
+          "text": "ST-segment elevation in contiguous leads",
+          "correct": false,
+          "why": "This reflects acute myocardial infarction, not hyperkalemia. The mechanism and clinical context are different.",
+          "would_make_right": "Change the vignette to include chest pain and troponin elevation, and make the ECG show contiguous ST elevation."
+        },
+        {
+          "letter": "C",
+          "text": "Widened QRS complexes merging into a sine-wave pattern",
+          "correct": true,
+          "why": "Severe hyperkalemia causes progressive depolarization abnormalities: peaked T waves can precede PR prolongation, then QRS widening, and eventually a sine-wave pattern with high arrhythmic risk.",
+          "would_make_right": "Keep potassium at 6.7 mEq/L (or higher) and describe ECG progression to QRS widening with loss of normal waveform morphology."
+        },
+        {
+          "letter": "D",
+          "text": "Absent P waves with a regular ventricular rhythm",
+          "correct": false,
+          "why": "Absent P waves with a regular rhythm suggests atrial arrhythmias or AV/conduction patterns unrelated to the hallmark membrane instability sequence of hyperkalemia. This tests misunderstanding of the classic K+ ECG progression.",
+          "would_make_right": "Change ECG description to atrial flutter with variable block and match labs to a non-hyperkalemic cause of AV conduction issues."
+        },
+        {
+          "letter": "E",
+          "text": "Progressive QT interval shortening",
+          "correct": false,
+          "why": "QT interval shortening is not the typical defining ECG change for hyperkalemia severity. Students confusing potassium-driven conduction changes with calcium-related repolarization errors will pick this.",
+          "would_make_right": "Include hypercalcemia labs and an ECG showing characteristic QT shortening rather than hyperkalemic waveform progression."
+        }
+      ],
+      "rule": "In hyperkalemia, ECG abnormalities progress from peaked T waves to PR prolongation, then QRS widening and sine-wave in severe cases.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiovascular System (ECG Abnormalities) / Renal (Hyperkalemia)",
+        "KDIGO (CKD/hyperkalemia clinical management background)"
+      ],
+      "id": "renal-hyperkalemia-and-ecg-changes-these-peaked-t-wav",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-10",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Vancomycin Nephrotoxicity",
+      "difficulty": 2,
+      "hook": "Is this AKI from vancomycin caused by IgE-mediated allergy instead of tubular toxicity?",
+      "key_finding": "Rising creatinine after vancomycin",
+      "vignette": "A 62-year-old man is hospitalized for MRSA pneumonia. Day 4 of IV vancomycin, he develops fever and worsening fatigue. Vitals: T 38.1°C, HR 98/min, BP 132/78 mmHg. He has no rash, wheezing, or hypotension. Labs: serum creatinine rises from 0.9 mg/dL to 2.2 mg/dL, BUN 26 mg/dL, and urinalysis shows granular casts. Vancomycin trough is high at 26 mcg/mL. Which mechanism best explains his kidney injury?",
+      "short_vignette": "After day 4 vancomycin with high trough, creatinine rises to 2.2 and urinalysis shows granular casts.",
+      "stem": "What mechanism most directly causes this patient’s vancomycin-associated acute kidney injury?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Immune complex deposition causing glomerulonephritis",
+          "correct": false,
+          "why": "Vancomycin nephrotoxicity is classically tubular injury with high troughs, not immune complex GN. Glomerulonephritis would suggest hematuria and RBC casts, not granular casts from tubular necrosis.",
+          "would_make_right": "Add painless hematuria with RBC casts and low complement; keep creatinine rising despite normal trough."
+        },
+        {
+          "letter": "B",
+          "text": "IgE-mediated type I hypersensitivity leading to ATN",
+          "correct": false,
+          "why": "Type I allergy would present with rash, bronchospasm, or hypotension soon after exposure. ATN from vancomycin is not driven by IgE.",
+          "would_make_right": "Add urticaria and wheezing with sudden hypotension shortly after each infusion, while keeping trough normal."
+        },
+        {
+          "letter": "C",
+          "text": "Proximal tubular epithelial injury from vancomycin accumulation",
+          "correct": true,
+          "why": "Vancomycin can cause dose- and trough-related nephrotoxicity by direct tubular toxicity (ATN), often with granular casts and rising creatinine.",
+          "would_make_right": "Keep the rising creatinine, high trough, and granular casts as written; no other changes needed."
+        },
+        {
+          "letter": "D",
+          "text": "Reversible inhibition of aldosterone synthesis causing prerenal azotemia",
+          "correct": false,
+          "why": "Aldosterone synthesis inhibition would not produce granular casts and would present with findings of mineralocorticoid deficiency, not vancomycin trough–related ATN.",
+          "would_make_right": "Add hyperkalemia with low bicarbonate and no urinary granular casts; trough would not be elevated."
+        },
+        {
+          "letter": "E",
+          "text": "Cholestatic injury causing elevated alkaline phosphatase and pruritus",
+          "correct": false,
+          "why": "Vancomycin nephrotoxicity is a kidney issue, not primary cholestasis. Cholestatic patterns would show jaundice and elevated cholestatic liver enzymes.",
+          "would_make_right": "Add jaundice and elevated alkaline phosphatase and bilirubin while creatinine remains stable."
+        }
+      ],
+      "rule": "Vancomycin nephrotoxicity is typically dose/trough-related tubular injury (ATN), not an allergic reaction.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology (Antibiotics: Vancomycin) and Renal physiology/ATN",
+        "IDSA guideline for MRSA (general vancomycin monitoring concepts)"
+      ],
+      "id": "pharm-vancomycin-nephrotoxicity-is-this-aki-from-v",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-10",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Opioid Mechanism and Toxicity",
+      "difficulty": 2,
+      "hook": "He says, “Naloxone is useful only for opioid overdose”—but the patient’s lungs don’t match that story.",
+      "key_finding": "Miosis with hypoventilation and hypercapnia",
+      "vignette": "A 34-year-old man is brought to the emergency department after being found unresponsive at home. He is difficult to arouse. Vitals: blood pressure 118/72 mmHg, heart rate 92/min, respiratory rate 6/min, oxygen saturation 88% on room air. Pupils are pinpoint. Arterial blood gas shows pH 7.26, PaCO2 66 mmHg, PaO2 58 mmHg. A urine toxicology screen is pending. Which medication should be administered immediately to reverse the opioid effects?",
+      "short_vignette": "Unresponsive man with RR 6/min, pinpoint pupils, pH 7.26, PaCO2 66—what drug reverses opioid toxicity now?",
+      "stem": "Which medication is the most appropriate immediate treatment to reverse opioid toxicity?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Naloxone",
+          "correct": true,
+          "why": "Naloxone is a competitive opioid receptor antagonist at mu receptors and rapidly reverses opioid-induced respiratory depression and CNS effects.",
+          "would_make_right": "Include the same opioid-toxicity vignette features (pinpoint pupils, hypoventilation, hypercapnic acidosis) and ask for naloxone as the immediate reversal agent."
+        },
+        {
+          "letter": "B",
+          "text": "Flumazenil",
+          "correct": false,
+          "why": "Flumazenil is a benzodiazepine receptor antagonist; it would not reverse opioid-mediated respiratory depression or pinpoint pupils.",
+          "would_make_right": "Change the vignette to benzodiazepine toxication (e.g., ingestion history, no miosis, and presentation consistent with GABA-A withdrawal) and ask about flumazenil."
+        },
+        {
+          "letter": "C",
+          "text": "Atropine",
+          "correct": false,
+          "why": "Atropine treats symptomatic bradycardia via muscarinic blockade; it does not reverse opioid receptor-mediated hypoventilation.",
+          "would_make_right": "Replace opioid signs with isolated bradycardia (normal respiratory drive and no pinpoint pupils/hypercapnia) and ask about atropine for heart-rate support."
+        },
+        {
+          "letter": "D",
+          "text": "Physostigmine",
+          "correct": false,
+          "why": "Physostigmine increases acetylcholine by inhibiting acetylcholinesterase; it is used for anticholinergic toxidrome, not opioid toxicity.",
+          "would_make_right": "Change the vignette to anticholinergic poisoning findings (e.g., dry skin, urinary retention, delirium, absent bowel sounds) and ask about physostigmine."
+        },
+        {
+          "letter": "E",
+          "text": "Albuterol",
+          "correct": false,
+          "why": "Albuterol is a beta-2 agonist bronchodilator; it would not correct opioid-induced CNS respiratory depression or pinpoint pupils.",
+          "would_make_right": "Change the vignette to primary bronchospasm (wheezing, normal mental status) and ask about bronchodilator therapy."
+        }
+      ],
+      "rule": "In suspected opioid toxicity with respiratory depression, recognize pinpoint pupils and hypercapnia as mu-receptor effects requiring an antagonist.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Opioid Analgesics and Antagonists",
+        "Opioid overdose management (toxicology review principles)"
+      ],
+      "id": "pharm-opioid-mechanism-and-toxicity-he-says-naloxone-i",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-10",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

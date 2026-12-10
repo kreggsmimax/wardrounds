@@ -1,0 +1,903 @@
+1
+00:00:00,100 --> 00:00:01,434
+This is Ward Rounds.
+
+2
+00:00:01,668 --> 00:00:03,713
+Step 1, question by question.
+
+3
+00:00:03,945 --> 00:00:05,845
+Today's set has 3 questions.
+
+4
+00:00:06,076 --> 00:00:08,201
+Pause whenever you need to, and commit to
+
+5
+00:00:08,221 --> 00:00:10,161
+an answer before the explanation.
+
+6
+00:00:11,200 --> 00:00:13,771
+“Her cycles are irregular and she’s hirsute—so
+
+7
+00:00:14,121 --> 00:00:16,867
+you start thinking about thyroid disease.” This
+
+8
+00:00:16,887 --> 00:00:20,050
+one is ob/gyn. Question 1 of 3.
+
+9
+00:00:20,745 --> 00:00:23,883
+A 27-year-old woman presents for evaluation of
+
+10
+00:00:23,903 --> 00:00:26,579
+irregular menses and new facial hair growth.
+
+11
+00:00:26,813 --> 00:00:29,254
+She reports her last three menstrual periods
+
+12
+00:00:29,274 --> 00:00:31,990
+were 11, 8, and 6 months ago.
+
+13
+00:00:32,221 --> 00:00:34,517
+She has acne and increased coarse hair on
+
+14
+00:00:34,537 --> 00:00:41,753
+her chin. Vitals: BP 118/74 mmHg, HR 78/min,
+
+15
+00:00:42,011 --> 00:00:44,674
+BMI 32 kg/m2.
+
+16
+00:00:45,878 --> 00:00:50,332
+Labs show total testosterone 92 ng/dL (reference
+
+17
+00:00:50,352 --> 00:00:54,950
+15–70), free androgen index elevated, and TSH
+
+18
+00:00:54,970 --> 00:01:00,081
+2.1 mIU/L (reference 0.4–4.0).
+
+19
+00:01:00,315 --> 00:01:02,979
+Pelvic ultrasound demonstrates enlarged ovaries
+
+20
+00:01:02,999 --> 00:01:05,399
+with multiple small peripheral follicles.
+
+21
+00:01:05,631 --> 00:01:08,045
+She has no galactorrhea and no Cushingoid
+
+22
+00:01:08,065 --> 00:01:08,834
+features.
+
+23
+00:01:09,845 --> 00:01:11,613
+Here is the finding that decides it.
+
+24
+00:01:11,848 --> 00:01:14,656
+Oligomenorrhea with clinical hyperandrogenism
+
+25
+00:01:15,373 --> 00:01:17,761
+Which finding best supports a diagnosis of
+
+26
+00:01:17,781 --> 00:01:19,576
+polycystic ovary syndrome?
+
+27
+00:01:20,274 --> 00:01:22,730
+Pause here. Commit to an answer before the
+
+28
+00:01:22,750 --> 00:01:23,677
+explanation.
+
+29
+00:01:28,241 --> 00:01:29,457
+The answer is B.
+
+30
+00:01:29,691 --> 00:01:32,434
+An androgen pattern with elevated free androgen
+
+31
+00:01:32,454 --> 00:01:33,894
+index and hirsutism.
+
+32
+00:01:34,555 --> 00:01:37,903
+Option B. An androgen pattern with elevated free
+
+33
+00:01:37,923 --> 00:01:39,863
+androgen index and hirsutism.
+
+34
+00:01:40,094 --> 00:01:42,890
+PCOS is characterized by hyperandrogenism
+
+35
+00:01:42,910 --> 00:01:46,088
+(clinical and/or biochemical) plus ovulatory
+
+36
+00:01:46,108 --> 00:01:48,784
+dysfunction. The vignette provides both:
+
+37
+00:01:49,029 --> 00:01:52,863
+hirsutism/acne and elevated androgen markers.
+
+38
+00:01:53,872 --> 00:01:56,837
+Option A. Elevated serum TSH.
+
+39
+00:01:57,072 --> 00:01:59,789
+This points toward primary thyroid dysfunction
+
+40
+00:01:59,809 --> 00:02:02,117
+as a cause of menstrual irregularity and
+
+41
+00:02:02,137 --> 00:02:04,657
+hyperandrogen-like symptoms. The vignette
+
+42
+00:02:04,677 --> 00:02:07,064
+explicitly shows normal TSH.
+
+43
+00:02:07,295 --> 00:02:08,973
+For A to be the answer, you would
+
+44
+00:02:08,993 --> 00:02:13,223
+need this: Change TSH to 8.5 mIU/L with
+
+45
+00:02:13,243 --> 00:02:15,789
+compatible thyroid symptoms and remove the
+
+46
+00:02:15,809 --> 00:02:19,195
+elevated testosterone/androgen index.
+
+47
+00:02:20,172 --> 00:02:23,361
+Option C. Galactorrhea with elevated prolactin.
+
+48
+00:02:23,595 --> 00:02:26,154
+Hyperprolactinemia can cause ovulatory
+
+49
+00:02:26,174 --> 00:02:29,246
+dysfunction and amenorrhea, but PCOS is not
+
+50
+00:02:29,266 --> 00:02:31,864
+defined by prolactin-mediated symptoms.
+
+51
+00:02:32,095 --> 00:02:34,101
+The vignette states no galactorrhea.
+
+52
+00:02:34,332 --> 00:02:36,075
+For C to be the answer, you would
+
+53
+00:02:36,095 --> 00:02:39,075
+need this: Add galactorrhea and set prolactin
+
+54
+00:02:39,095 --> 00:02:42,760
+elevated (eg, 120 ng/mL) while making androgen
+
+55
+00:02:42,780 --> 00:02:43,330
+levels normal.
+
+56
+00:02:46,105 --> 00:02:49,269
+Option D. Low BMI with complete absence of
+
+57
+00:02:49,289 --> 00:02:53,127
+ovarian follicles. Underweight/low gonadotropin
+
+58
+00:02:53,147 --> 00:02:55,811
+states or ovarian failure would suggest other
+
+59
+00:02:55,831 --> 00:02:58,864
+etiologies of amenorrhea. PCOS typically has
+
+60
+00:02:58,884 --> 00:03:01,443
+ovarian polycystic morphology rather than
+
+61
+00:03:01,463 --> 00:03:04,350
+follicle absence. For D to be the answer,
+
+62
+00:03:04,410 --> 00:03:08,719
+you would need this: Change BMI to 17
+
+63
+00:03:08,739 --> 00:03:09,039
+kg/m2 and make pelvic ultrasound show ovarian
+
+64
+00:03:08,739 --> 00:03:09,289
+insufficiency/absent follicles.
+
+65
+00:03:15,005 --> 00:03:19,130
+Option E. Mildly elevated 17-hydroxyprogesterone
+
+66
+00:03:19,150 --> 00:03:20,958
+with virilization in childhood.
+
+67
+00:03:21,192 --> 00:03:23,856
+This suggests nonclassic congenital adrenal
+
+68
+00:03:23,876 --> 00:03:26,790
+hyperplasia, which can mimic PCOS by causing
+
+69
+00:03:26,810 --> 00:03:29,513
+hyperandrogenism and irregular menses.
+
+70
+00:03:29,744 --> 00:03:32,053
+The vignette focuses on adult onset with
+
+71
+00:03:32,073 --> 00:03:35,093
+polycystic ovarian morphology and does not
+
+72
+00:03:35,113 --> 00:03:37,487
+provide steroid precursor evidence.
+
+73
+00:03:37,718 --> 00:03:39,435
+For E to be the answer, you would
+
+74
+00:03:39,455 --> 00:03:42,593
+need this: Add childhood onset virilization and
+
+75
+00:03:42,613 --> 00:03:46,422
+include markedly elevated 17-hydroxyprogesterone
+
+76
+00:03:46,442 --> 00:03:48,882
+with results consistent with congenital adrenal
+
+77
+00:03:48,902 --> 00:03:49,842
+hyperplasia.
+
+78
+00:03:50,905 --> 00:03:53,398
+In PCOS, menstrual irregularity plus
+
+79
+00:03:53,418 --> 00:03:55,989
+hyperandrogenism is the core combination—exclude
+
+80
+00:03:56,616 --> 00:03:59,305
+mimics like thyroid and prolactin disorders.
+
+81
+00:04:00,009 --> 00:04:02,726
+This patient’s cough is over—now think immune
+
+82
+00:04:02,746 --> 00:04:06,120
+complex GN, not ongoing bacterial infection.
+
+83
+00:04:06,354 --> 00:04:07,833
+This one is nephrology.
+
+84
+00:04:08,064 --> 00:04:09,359
+Question 2 of 3.
+
+85
+00:04:10,065 --> 00:04:12,571
+An 8-year-old boy presents 2 weeks after a
+
+86
+00:04:12,591 --> 00:04:15,399
+sore throat that resolved without antibiotics.
+
+87
+00:04:15,633 --> 00:04:18,442
+He now has periorbital swelling and cola-colored
+
+88
+00:04:18,462 --> 00:04:23,929
+urine. Vitals are T 37.1 C, BP 148/92
+
+89
+00:04:23,949 --> 00:04:29,140
+mmHg, HR 98/min. Urinalysis shows 3+ blood with
+
+90
+00:04:29,160 --> 00:04:32,139
+dysmorphic RBCs and red blood cell casts.
+
+91
+00:04:33,398 --> 00:04:37,815
+Serum creatinine is 1.1 mg/dL.
+
+92
+00:04:37,835 --> 00:04:40,486
+Serum albumin is 3.0 g/dL.
+
+93
+00:04:40,506 --> 00:04:43,894
+Complement studies show C3 is low at 45
+
+94
+00:04:43,914 --> 00:04:48,196
+mg/dL. Throat culture is negative.
+
+95
+00:04:48,427 --> 00:04:50,802
+What is the most likely underlying mechanism of
+
+96
+00:04:50,822 --> 00:04:51,867
+his kidney injury?
+
+97
+00:04:53,065 --> 00:04:54,833
+Here is the finding that decides it.
+
+98
+00:04:55,068 --> 00:04:57,389
+Low complement with RBC casts
+
+99
+00:04:58,082 --> 00:05:00,365
+What mechanism best explains this child’s
+
+100
+00:05:00,385 --> 00:05:02,587
+post-streptococcal kidney findings?
+
+101
+00:05:03,285 --> 00:05:05,741
+Pause here. Commit to an answer before the
+
+102
+00:05:05,761 --> 00:05:06,688
+explanation.
+
+103
+00:05:11,252 --> 00:05:12,599
+The answer is A.
+
+104
+00:05:12,857 --> 00:05:15,021
+Immune complex deposition with complement
+
+105
+00:05:15,041 --> 00:05:15,889
+activation.
+
+106
+00:05:16,594 --> 00:05:19,285
+Option A. Immune complex deposition with
+
+107
+00:05:19,305 --> 00:05:22,103
+complement activation. Post-streptococcal
+
+108
+00:05:22,123 --> 00:05:24,221
+glomerulonephritis is a type III
+
+109
+00:05:24,241 --> 00:05:27,208
+hypersensitivity reaction. Streptococcal
+
+110
+00:05:27,228 --> 00:05:29,616
+antigens trigger immune complex deposition in
+
+111
+00:05:29,636 --> 00:05:32,234
+glomeruli and consumption of complement,
+
+112
+00:05:32,439 --> 00:05:34,089
+especially low C3.
+
+113
+00:05:35,127 --> 00:05:38,884
+Option B. Anti-GBM antibodies causing linear
+
+114
+00:05:38,904 --> 00:05:42,005
+basement membrane injury. Anti-GBM disease
+
+115
+00:05:42,025 --> 00:05:44,768
+causes rapidly progressive GN with linear
+
+116
+00:05:44,788 --> 00:05:47,465
+staining and typically severe pulmonary-renal
+
+117
+00:05:47,485 --> 00:05:50,399
+syndrome features. The classic post-infectious
+
+118
+00:05:50,419 --> 00:05:53,373
+timing with low C3 points to immune complex
+
+119
+00:05:53,393 --> 00:05:56,109
+disease instead. For B to be the answer,
+
+120
+00:05:56,209 --> 00:05:59,057
+you would need this: Add hemoptysis and specify
+
+121
+00:05:59,077 --> 00:06:02,267
+linear IgG deposition on immunofluorescence.
+
+122
+00:06:03,427 --> 00:06:07,210
+Option C. ANCA-mediated necrotizing GN with
+
+123
+00:06:07,230 --> 00:06:10,344
+pauci-immune inflammation. ANCA-associated
+
+124
+00:06:10,364 --> 00:06:13,318
+vasculitis is characterized by pauci-immune
+
+125
+00:06:13,338 --> 00:06:16,805
+necrotizing GN and often has systemic vasculitic
+
+126
+00:06:16,825 --> 00:06:19,528
+symptoms; complement levels are not typically
+
+127
+00:06:19,548 --> 00:06:22,805
+low. Timing after pharyngitis with low C3
+
+128
+00:06:22,825 --> 00:06:25,660
+supports immune complexes. For C to be the
+
+129
+00:06:25,680 --> 00:06:28,449
+answer, you would need this: Add constitutional
+
+130
+00:06:28,469 --> 00:06:31,239
+symptoms and require a positive c-ANCA with
+
+131
+00:06:31,259 --> 00:06:32,830
+pauci-immune findings.
+
+132
+00:06:33,861 --> 00:06:37,183
+Option D. Antibody-dependent cytotoxicity of
+
+133
+00:06:37,203 --> 00:06:40,685
+podocytes by IgE. Podocyte injury in GN is
+
+134
+00:06:40,705 --> 00:06:43,474
+not mediated by IgE cytotoxicity.
+
+135
+00:06:43,705 --> 00:06:46,633
+IgE mechanisms more closely relate to immediate
+
+136
+00:06:46,653 --> 00:06:49,435
+hypersensitivity conditions and do not explain
+
+137
+00:06:49,455 --> 00:06:52,316
+low C3 and post-streptococcal timing.
+
+138
+00:06:52,548 --> 00:06:54,304
+For D to be the answer, you would
+
+139
+00:06:54,324 --> 00:06:57,133
+need this: Replace the post-infectious story
+
+140
+00:06:57,153 --> 00:06:59,738
+with an acute allergic trigger and add elevated
+
+141
+00:06:59,758 --> 00:07:01,553
+IgE with normal C3.
+
+142
+00:07:02,694 --> 00:07:05,858
+Option E. Steroid-responsive nephrotic syndrome
+
+143
+00:07:05,878 --> 00:07:08,663
+from podocyte effacement. Nephrotic syndrome
+
+144
+00:07:08,683 --> 00:07:10,979
+from podocyte effacement presents with heavy
+
+145
+00:07:10,999 --> 00:07:13,821
+proteinuria and edema, not cola urine with
+
+146
+00:07:13,841 --> 00:07:16,715
+dysmorphic RBCs and RBC casts.
+
+147
+00:07:16,947 --> 00:07:20,045
+Low C3 suggests glomerulonephritis rather than
+
+148
+00:07:20,065 --> 00:07:22,808
+primary nephrotic syndromes. For E to be the
+
+149
+00:07:22,828 --> 00:07:25,085
+answer, you would need this: Change the
+
+150
+00:07:25,105 --> 00:07:28,348
+urinalysis to show 4+ protein with bland urine
+
+151
+00:07:28,368 --> 00:07:31,083
+sediment and remove RBC casts.
+
+152
+00:07:32,261 --> 00:07:35,030
+Post-streptococcal GN is a type III immune
+
+153
+00:07:35,050 --> 00:07:38,254
+complex reaction with low C3 and glomerular
+
+154
+00:07:38,274 --> 00:07:38,858
+bleeding.
+
+155
+00:07:39,553 --> 00:07:41,862
+“Why is this patient’s fracture risk rising
+
+156
+00:07:41,882 --> 00:07:45,154
+despite normal calcium intake?”—think vitamin D
+
+157
+00:07:45,174 --> 00:07:47,838
+versus calcium replacement. This one is
+
+158
+00:07:47,858 --> 00:07:50,166
+endocrine. Question 3 of 3.
+
+159
+00:07:51,169 --> 00:07:54,228
+A 72-year-old woman presents after a low-trauma
+
+160
+00:07:54,248 --> 00:07:57,347
+fall. She reports months of dull proximal muscle
+
+161
+00:07:57,367 --> 00:07:59,767
+pain and difficulty rising from a chair.
+
+162
+00:07:59,998 --> 00:08:02,610
+Vitals are normal. Dual-energy x-ray
+
+163
+00:08:02,630 --> 00:08:06,294
+absorptiometry shows a T-score of -2.8 at the
+
+164
+00:08:06,314 --> 00:08:07,227
+femoral neck.
+
+165
+00:08:08,286 --> 00:08:11,634
+Labs show calcium 9.4 mg/dL, phosphorus 3.2
+
+166
+00:08:11,654 --> 00:08:11,954
+mg/dL, alkaline phosphatase 210 U/L, and
+
+167
+00:08:11,654 --> 00:08:11,954
+25-hydroxy vitamin D 12 ng/mL.
+
+168
+00:08:11,654 --> 00:08:11,954
+She has no history of malignancy.
+
+169
+00:08:11,654 --> 00:08:12,204
+She takes a multivitamin but avoids sunlight.
+
+170
+00:08:29,169 --> 00:08:30,938
+Here is the finding that decides it.
+
+171
+00:08:31,169 --> 00:08:34,148
+25-hydroxy vitamin D deficiency
+
+172
+00:08:34,813 --> 00:08:37,728
+Which deficiency best explains her osteoporosis
+
+173
+00:08:37,748 --> 00:08:40,398
+risk and elevated alkaline phosphatase?
+
+174
+00:08:41,111 --> 00:08:43,568
+Pause here. Commit to an answer before the
+
+175
+00:08:43,588 --> 00:08:44,514
+explanation.
+
+176
+00:08:49,078 --> 00:08:50,386
+The answer is A.
+
+177
+00:08:50,684 --> 00:08:53,900
+Low 25-hydroxy vitamin D causing impaired
+
+178
+00:08:53,920 --> 00:08:54,978
+mineralization.
+
+179
+00:08:55,674 --> 00:08:59,589
+Option A. Low 25-hydroxy vitamin D causing
+
+180
+00:08:59,609 --> 00:09:02,749
+impaired mineralization. Vitamin D deficiency
+
+181
+00:09:02,769 --> 00:09:05,710
+reduces intestinal calcium absorption and leads
+
+182
+00:09:05,730 --> 00:09:08,381
+to defective bone mineralization, raising
+
+183
+00:09:08,401 --> 00:09:11,419
+osteoid production and alkaline phosphatase.
+
+184
+00:09:11,651 --> 00:09:14,275
+Normal calcium does not rule out vitamin D
+
+185
+00:09:14,295 --> 00:09:15,222
+deficiency.
+
+186
+00:09:16,541 --> 00:09:19,679
+Option B. Low parathyroid hormone causing
+
+187
+00:09:19,699 --> 00:09:23,076
+decreased bone turnover. Low PTH would reduce
+
+188
+00:09:23,096 --> 00:09:25,655
+bone resorption and typically lower alkaline
+
+189
+00:09:25,675 --> 00:09:27,773
+phosphatase rather than increase it.
+
+190
+00:09:28,004 --> 00:09:29,682
+For B to be the answer, you would
+
+191
+00:09:29,702 --> 00:09:32,326
+need this: Replace the elevated alkaline
+
+192
+00:09:32,346 --> 00:09:35,221
+phosphatase with low alkaline phosphatase and
+
+193
+00:09:35,241 --> 00:09:38,075
+add hypocalcemia with low PTH.
+
+194
+00:09:39,391 --> 00:09:42,634
+Option C. Excess estrogen leading to decreased
+
+195
+00:09:42,654 --> 00:09:45,910
+osteoclast activity. Excess estrogen protects
+
+196
+00:09:45,930 --> 00:09:48,503
+against bone loss by decreasing osteoclast
+
+197
+00:09:48,523 --> 00:09:51,595
+activity, so it would not produce osteoporosis
+
+198
+00:09:51,615 --> 00:09:53,410
+at this age. For C to be the
+
+199
+00:09:53,430 --> 00:09:55,858
+answer, you would need this: Add current
+
+200
+00:09:55,878 --> 00:09:58,568
+estrogen replacement and show markedly improved
+
+201
+00:09:58,588 --> 00:10:00,738
+bone density compared with baseline.
+
+202
+00:10:01,808 --> 00:10:05,498
+Option D. Celiac disease causing iron deficiency
+
+203
+00:10:05,518 --> 00:10:08,751
+microcytosis. Celiac disease can cause
+
+204
+00:10:08,771 --> 00:10:11,973
+malabsorption and contribute to osteoporosis,
+
+205
+00:10:12,100 --> 00:10:13,830
+but the prompt specifically gives key
+
+206
+00:10:13,850 --> 00:10:16,803
+biochemistry for vitamin D deficiency, not
+
+207
+00:10:16,823 --> 00:10:19,829
+microcytic anemia. For D to be the answer,
+
+208
+00:10:19,929 --> 00:10:22,409
+you would need this: Add GI symptoms and
+
+209
+00:10:22,429 --> 00:10:24,935
+iron studies showing microcytic anemia with
+
+210
+00:10:24,955 --> 00:10:26,973
+positive celiac serology.
+
+211
+00:10:28,008 --> 00:10:31,330
+Option E. Multiple myeloma causing lytic lesions
+
+212
+00:10:31,350 --> 00:10:33,210
+from plasma cell infiltration.
+
+213
+00:10:33,445 --> 00:10:36,306
+Multiple myeloma classically causes bone pain
+
+214
+00:10:36,326 --> 00:10:38,517
+with lytic lesions and typically abnormal
+
+215
+00:10:38,537 --> 00:10:41,675
+calcium and/or renal findings, not isolated
+
+216
+00:10:41,695 --> 00:10:44,345
+vitamin D deficiency with normal calcium.
+
+217
+00:10:44,576 --> 00:10:46,332
+For E to be the answer, you would
+
+218
+00:10:46,352 --> 00:10:50,227
+need this: Include anemia, hypercalcemia, renal
+
+219
+00:10:50,247 --> 00:10:52,753
+dysfunction, and imaging showing lytic bone
+
+220
+00:10:52,773 --> 00:10:54,871
+lesions with abnormal SPEP/UPEP.
+
+221
+00:10:57,174 --> 00:11:00,391
+In osteoporosis risk evaluation, vitamin D
+
+222
+00:11:00,411 --> 00:11:03,339
+deficiency can drive bone demineralization even
+
+223
+00:11:03,359 --> 00:11:05,232
+when serum calcium is normal.
+
+224
+00:11:05,929 --> 00:11:10,267
+Next: Aortic stenosis. Same format, same honesty
+
+225
+00:11:10,287 --> 00:11:11,621
+about the wrong answers.
+
+226
+00:11:11,853 --> 00:11:13,661
+Subscribe so you don't miss it.

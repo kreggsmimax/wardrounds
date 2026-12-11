@@ -9971,6 +9971,301 @@
         "date": "2026-12-10",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "renal",
+      "topic": "Thiazide Diuretics",
+      "difficulty": 2,
+      "hook": "You think thiazides mainly increase urine sodium by blocking collecting-duct sodium reabsorption—what’s the key site?",
+      "key_finding": "Decreased NaCl reabsorption in DCT",
+      "vignette": "A 58-year-old man with newly diagnosed hypertension reports muscle cramps. Vitals are BP 162/94 mmHg, HR 76/min, RR 16/min, T 36.8 C. Labs show Na 138 mEq/L, K 3.0 mEq/L, creatinine 0.9 mg/dL, and serum bicarbonate 31 mEq/L. Urinalysis shows urine Na of 38 mEq/L after starting therapy. Which mechanism best explains the diuretic’s effect in this setting?",
+      "short_vignette": "58M on thiazide: K low and bicarbonate high; urine Na rises. Ask for exact nephron site of action.",
+      "stem": "Which nephron segment and transporter does a thiazide diuretic primarily inhibit?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Na-Cl cotransporter in the distal convoluted tubule",
+          "correct": true,
+          "why": "Thiazides inhibit the Na-Cl cotransporter (NCC) in the distal convoluted tubule, increasing sodium delivery downstream and promoting kaliuresis. The associated hypokalemic metabolic alkalosis and mild rise in urine sodium fit this mechanism.",
+          "would_make_right": "Replace the vignette’s urinary finding with 'increased urine Na after starting therapy' and keep hypokalemia/metabolic alkalosis; this would still support NCC inhibition."
+        },
+        {
+          "letter": "B",
+          "text": "Epithelial sodium channel in the collecting duct principal cells",
+          "correct": false,
+          "why": "ENaC blockade (e.g., amiloride) typically causes hyperkalemia rather than hypokalemia. The vignette’s low K argues against collecting-duct ENaC inhibition.",
+          "would_make_right": "Change serum potassium to 5.4 mEq/L and add 'no metabolic alkalosis' to make ENaC blockade plausible."
+        },
+        {
+          "letter": "C",
+          "text": "Na/K/2Cl cotransporter in the thick ascending limb",
+          "correct": false,
+          "why": "Loop diuretics inhibit the thick ascending limb NKCC2, which is strongly associated with more profound diuresis and a different electrolyte pattern than typical thiazide effects. The question specifically targets thiazides.",
+          "would_make_right": "Add a history of severe volume overload/edema requiring rapid, marked diuresis and specify a more pronounced decline in urine output response consistent with a loop diuretic."
+        },
+        {
+          "letter": "D",
+          "text": "Proton pump in gastric parietal cells",
+          "correct": false,
+          "why": "A gastric proton pump has no role in renal sodium reabsorption. The electrolyte abnormalities described are renal, not GI acid-base related to PPIs.",
+          "would_make_right": "Introduce prominent epigastric symptoms and remove hypokalemia/hyperbicarbonatemia to shift away from a renal diuretic mechanism."
+        },
+        {
+          "letter": "E",
+          "text": "Carbonic anhydrase in the proximal convoluted tubule",
+          "correct": false,
+          "why": "Proximal carbonic anhydrase inhibition causes bicarbonaturia leading to metabolic acidosis, not metabolic alkalosis. The vignette shows high bicarbonate.",
+          "would_make_right": "Set serum bicarbonate to 18 mEq/L and add 'metabolic acidosis' to support proximal carbonic anhydrase inhibition."
+        }
+      ],
+      "rule": "Thiazides inhibit the distal convoluted tubule Na-Cl cotransporter, causing natriuresis and often hypokalemic metabolic alkalosis.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Renal Physiology/Diuretics",
+        "BRS Physiology or pharmacology diuretics mechanism review"
+      ],
+      "id": "renal-thiazide-diuretics-you-think-thiazide",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-11",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Statins Mechanism",
+      "difficulty": 2,
+      "hook": "This patient with elevated LDL needs statins, not bile acid sequestrants—mechanism matters, right?",
+      "key_finding": "↑ hepatic LDL receptor expression",
+      "vignette": "A 52-year-old man with hyperlipidemia has fasting lipid testing showing LDL-C 190 mg/dL and triglycerides 120 mg/dL. He asks why his physician chose a drug that \"blocks cholesterol production.\" His past medical history is otherwise unremarkable. Vitals are normal: HR 76/min, BP 128/78 mmHg. Liver enzymes are mildly elevated: AST 55 U/L, ALT 62 U/L. No muscle pain is reported. Which molecular effect best explains how this therapy lowers LDL-C?",
+      "short_vignette": "52M with LDL 190 mg/dL asks about “blocking cholesterol production”; mild AST/ALT elevation; no myalgias.",
+      "stem": "Which molecular effect most explains statin-mediated LDL-C lowering?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increased hepatic LDL receptor expression",
+          "correct": true,
+          "why": "Statins inhibit HMG-CoA reductase, decreasing hepatic cholesterol and triggering SREBP-mediated upregulation of LDL receptors. More LDL receptors increase LDL uptake from blood, lowering LDL-C.",
+          "would_make_right": "Keep LDL-C 190 mg/dL with no contraindications and ask for the mechanism at the level of the LDL receptor after HMG-CoA reductase inhibition."
+        },
+        {
+          "letter": "B",
+          "text": "Decreased intestinal cholesterol absorption by binding bile salts",
+          "correct": false,
+          "why": "Bile acid sequestrants increase fecal bile acid loss and cholesterol catabolism rather than inhibiting HMG-CoA reductase. Their mechanism is not direct suppression of cholesterol synthesis.",
+          "would_make_right": "Change the drug choice in the stem to a bile acid sequestrant and include a description of increased fecal bile acid excretion."
+        },
+        {
+          "letter": "C",
+          "text": "Direct inhibition of pancreatic cholesterol esterification",
+          "correct": false,
+          "why": "Pancreatic esterification is targeted by orlistat, which is primarily used for weight loss. Statins do not inhibit digestive cholesterol esterification.",
+          "would_make_right": "Modify the vignette to discuss a weight-loss medication acting in the gut, then ask for the target involved in esterification."
+        },
+        {
+          "letter": "D",
+          "text": "Reduced VLDL secretion by increasing lipoprotein lipase activity",
+          "correct": false,
+          "why": "Increasing lipoprotein lipase activity and enhancing clearance of TG-rich particles is a different mechanism characteristic of other agents. Statins mainly lower LDL-C via LDL receptor upregulation from reduced cholesterol synthesis.",
+          "would_make_right": "Replace the lipid problem focus with markedly elevated triglycerides and ask about TG clearance mechanisms tied to lipoprotein lipase."
+        },
+        {
+          "letter": "E",
+          "text": "Increased LDL-C by upregulating hepatic cholesterol synthesis",
+          "correct": false,
+          "why": "Statins reduce cholesterol synthesis. Upregulating cholesterol synthesis would tend to reduce LDL receptor expression through negative feedback, increasing LDL-C.",
+          "would_make_right": "Flip the intended drug effect by describing a medication that increases HMG-CoA reductase activity and ask how LDL-C would change."
+        }
+      ],
+      "rule": "Statins lower LDL-C by inhibiting HMG-CoA reductase, which increases hepatic LDL receptor expression and LDL uptake.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiovascular Pharmacology (Statins) and Cholesterol Metabolism",
+        "ACC/AHA Guideline on the Management of Blood Cholesterol (overview of statin mechanism)"
+      ],
+      "id": "pharm-statins-mechanism-this-patient-with-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-11",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Heparin Mechanism",
+      "difficulty": 2,
+      "hook": "Heparin is a thrombolytic—how else could it help a blocked artery?",
+      "key_finding": "Activated PTT increases",
+      "vignette": "A 62-year-old man is admitted with a painful, swelling left leg and no history of bleeding. Ultrasound shows an acute deep venous thrombosis. Heparin is started. One hour later, he reports no new symptoms, but laboratory testing shows prolonged activated partial thromboplastin time. Vitals are stable: BP 128/76 mmHg, HR 92/min, RR 16/min, SpO2 99% on room air. CBC shows platelets 260,000/µL and hemoglobin 13.8 g/dL. Creatinine is 0.9 mg/dL.",
+      "short_vignette": "62M with DVT started on heparin; 1 hour later aPTT is prolonged and platelets are normal.",
+      "stem": "Which mechanism explains heparin’s immediate effect on coagulation tests?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Catalyzes antithrombin inhibition of thrombin and factor Xa",
+          "correct": true,
+          "why": "Heparin rapidly enhances antithrombin activity, inhibiting thrombin (IIa) and factor Xa, producing an immediate rise in aPTT.",
+          "would_make_right": "No change needed; keep heparin and the vignette’s prolonged aPTT."
+        },
+        {
+          "letter": "B",
+          "text": "Directly converts plasminogen to plasmin",
+          "correct": false,
+          "why": "This describes thrombolytics (eg, alteplase) and would target fibrin clots, not primarily prolong aPTT via antithrombin pathways.",
+          "would_make_right": "Change the intervention from heparin to a fibrinolytic drug and add that fibrin degradation products are elevated."
+        },
+        {
+          "letter": "C",
+          "text": "Inhibits vitamin K epoxide reductase in the liver",
+          "correct": false,
+          "why": "Vitamin K antagonists (eg, warfarin) affect factor synthesis and do not immediately prolong aPTT after initiation like heparin.",
+          "would_make_right": "Replace heparin with warfarin and add that the INR increases over several days."
+        },
+        {
+          "letter": "D",
+          "text": "Blocks platelet aggregation by inhibiting the COX pathway",
+          "correct": false,
+          "why": "COX inhibition prevents platelet aggregation, but it does not explain a rapid increase in aPTT or heparin’s mechanism.",
+          "would_make_right": "Change to aspirin use and provide bleeding risk related to platelet function, not prolonged aPTT."
+        },
+        {
+          "letter": "E",
+          "text": "Promotes clotting by increasing thrombin generation through factor activation",
+          "correct": false,
+          "why": "Heparin is anticoagulant; it does not increase thrombin generation or shorten aPTT.",
+          "would_make_right": "Flip the lab trend so aPTT becomes shortened or add features of hypercoagulability."
+        }
+      ],
+      "rule": "Heparin’s rapid anticoagulant effect is mediated by enhancing antithrombin inhibition of thrombin and factor Xa, prolonging aPTT.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Anticoagulants",
+        "ACC/AHA guideline concepts (anticoagulant mechanisms)"
+      ],
+      "id": "pharm-heparin-mechanism-heparin-is-a-throm",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-11",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Aminoglycoside Ototoxicity",
+      "difficulty": 3,
+      "hook": "The viewer hears, “Why does this antibiotic mainly damage hearing rather than balance?”",
+      "key_finding": "Sensorineural hearing loss, high-frequency",
+      "vignette": "A 68-year-old man is hospitalized with Gram-negative sepsis and started on IV aminoglycoside therapy. On day 5, he reports new difficulty hearing and ringing in both ears. He denies vertigo or gait instability. Vitals are T 38.1°C, HR 96/min, BP 128/74 mmHg. Audiology shows decreased hearing in the high-frequency range. Serum creatinine is 1.0 mg/dL. Which mechanism best explains his symptom?",
+      "short_vignette": "Day 5 aminoglycosides: bilateral tinnitus and high-frequency sensorineural hearing loss without vertigo; normal creatinine.",
+      "stem": "What mechanism best explains his aminoglycoside-related hearing symptoms?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Accumulation in inner-ear hair cells causing free radical injury",
+          "correct": true,
+          "why": "Aminoglycosides can concentrate in cochlear hair cells and damage them, producing tinnitus and high-frequency sensorineural hearing loss.",
+          "would_make_right": "Add worsening high-frequency sensorineural hearing and tinnitus after aminoglycoside exposure, with no focal neurologic deficits."
+        },
+        {
+          "letter": "B",
+          "text": "Inhibition of cell wall synthesis in cochlear supporting cells",
+          "correct": false,
+          "why": "Aminoglycosides do not inhibit bacterial cell wall synthesis; that mechanism is characteristic of beta-lactams and vancomycin.",
+          "would_make_right": "Change the antibiotic to a beta-lactam (eg, nafcillin) while keeping the same inner-ear symptoms."
+        },
+        {
+          "letter": "C",
+          "text": "Blockade of neuromuscular transmission by competitive nicotinic antagonism",
+          "correct": false,
+          "why": "This describes nondepolarizing neuromuscular blockade (eg, curare-like agents). Aminoglycosides can affect neuromuscular function, but the vignette is specifically cochlear symptoms.",
+          "would_make_right": "Replace tinnitus/hearing loss with new weakness, inability to breathe deeply, and decreased respiratory drive on the same day."
+        },
+        {
+          "letter": "D",
+          "text": "Direct vestibular hair cell destruction causing vertigo and nystagmus",
+          "correct": false,
+          "why": "Vestibular toxicity causes balance problems/vertigo. The vignette explicitly denies vertigo and focuses on hearing changes.",
+          "would_make_right": "Add vertigo and abnormal gait with nystagmus while removing the tinnitus/hearing-loss emphasis."
+        },
+        {
+          "letter": "E",
+          "text": "Chelation of iron required for bacterial DNA gyrase activity",
+          "correct": false,
+          "why": "Chelation of iron is the hallmark of tetracyclines only in specific contexts and does not match aminoglycoside mechanisms or the inner-ear toxicity pattern.",
+          "would_make_right": "Change the antibiotic to a tetracycline and specify photosensitivity or teeth/bone effects rather than auditory symptoms."
+        }
+      ],
+      "rule": "Aminoglycoside ototoxicity presents as tinnitus and high-frequency sensorineural hearing loss due to inner-ear hair cell injury.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Antimicrobial Agents",
+        "USMLE Step 1 pharmacology review notes"
+      ],
+      "id": "pharm-aminoglycoside-ototoxicity-the-viewer-hears-w",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-11",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Benzodiazepines Mechanism",
+      "difficulty": 2,
+      "hook": "They ask for the antidote, but benzodiazepines should be stopped with flumazenil, not naloxone.",
+      "key_finding": "Respirations slow; pinpoint pupils absent",
+      "vignette": "A 34-year-old man is found unresponsive in a dorm room after reportedly taking several pills for anxiety. His breathing is shallow at 8/min, pulse is 92/min, BP is 118/72 mmHg, and oxygen saturation is 91% on room air. Pupils are 4 mm and reactive. A bedside glucose is 96 mg/dL. He has no history of opioid use. Which medication would reverse his sedation if his toxidrome is due to benzodiazepine overdose?",
+      "short_vignette": "Unresponsive man with shallow respirations, reactive pupils, and suspected benzodiazepine overdose—what reverses sedation?",
+      "stem": "Which medication would best reverse his sedation from benzodiazepine overdose?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Flumazenil",
+          "correct": true,
+          "why": "Flumazenil competitively antagonizes benzodiazepines at the GABA-A receptor benzodiazepine binding site, reversing their CNS depressant effects.",
+          "would_make_right": "Change the vignette to state the pills are benzodiazepines (e.g., “alprazolam”), with no opioid exposure; keep shallow respirations and reactive pupils."
+        },
+        {
+          "letter": "B",
+          "text": "Naloxone",
+          "correct": false,
+          "why": "Naloxone reverses opioid-induced respiratory depression via opioid receptor antagonism, not benzodiazepine-mediated GABA-A effects.",
+          "would_make_right": "Replace the suspected drug with an opioid (e.g., “took oxycodone”) and add classic opioid features; then naloxone would become correct."
+        },
+        {
+          "letter": "C",
+          "text": "Romiplostim",
+          "correct": false,
+          "why": "Romiplostim is a thrombopoietin receptor agonist used for chronic immune thrombocytopenia, unrelated to benzodiazepine receptor pharmacology.",
+          "would_make_right": "Add severe thrombocytopenia with bleeding while removing the overdose story; romiplostim might become relevant."
+        },
+        {
+          "letter": "D",
+          "text": "Physostigmine",
+          "correct": false,
+          "why": "Physostigmine is an acetylcholinesterase inhibitor for anticholinergic toxicity, not a reversal agent for benzodiazepines.",
+          "would_make_right": "Change the presentation to anticholinergic findings (e.g., mydriasis, dry skin, absent bowel sounds) and specify anticholinergic ingestion."
+        },
+        {
+          "letter": "E",
+          "text": "Ethanol",
+          "correct": false,
+          "why": "Ethanol is not a therapeutic benzodiazepine antagonist; it would worsen CNS depression rather than reverse it.",
+          "would_make_right": "State this is alcohol intoxication with no benzodiazepines and ask about maintenance/management; ethanol would still not be a reversal agent, so the vignette would need a different stem."
+        }
+      ],
+      "rule": "For drug-induced CNS depression, identify the receptor target; a true antidote competes at that specific site.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Benzodiazepines and Flumazenil",
+        "USMLE-style pharmacology receptor antagonism principle"
+      ],
+      "id": "pharm-benzodiazepines-mechanism-they-ask-for-the-a",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-11",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

@@ -194,6 +194,21 @@
       "id": "endocrine-osteoporosis-why-is-this-patien",
       "date": "2026-12-10",
       "topic": "Osteoporosis"
+    },
+    {
+      "id": "heme-chronic-myeloid-leukemia-this-question-test",
+      "date": "2026-12-11",
+      "topic": "Chronic Myeloid Leukemia"
+    },
+    {
+      "id": "endocrine-pheochromocytoma-think-pheochromocy",
+      "date": "2026-12-11",
+      "topic": "Pheochromocytoma"
+    },
+    {
+      "id": "pharm-organophosphate-poisoning-a-patient-looks-li",
+      "date": "2026-12-11",
+      "topic": "Organophosphate Poisoning"
     }
   ]
 }

@@ -1,0 +1,855 @@
+1
+00:00:00,100 --> 00:00:01,434
+This is Ward Rounds.
+
+2
+00:00:01,668 --> 00:00:03,713
+Step 1, question by question.
+
+3
+00:00:03,945 --> 00:00:05,845
+Today's set has 3 questions.
+
+4
+00:00:06,076 --> 00:00:08,201
+Pause whenever you need to, and commit to
+
+5
+00:00:08,221 --> 00:00:10,161
+an answer before the explanation.
+
+6
+00:00:11,167 --> 00:00:14,831
+This question tests BCR-ABL–driven leukemia, not
+
+7
+00:00:14,851 --> 00:00:17,343
+a purely reactive leukocytosis.
+
+8
+00:00:17,577 --> 00:00:19,175
+This one is hematology.
+
+9
+00:00:19,406 --> 00:00:20,635
+Question 1 of 3.
+
+10
+00:00:21,867 --> 00:00:24,597
+A 45-year-old man presents with fatigue and
+
+11
+00:00:24,617 --> 00:00:27,981
+early satiety. Exam shows mild splenomegaly
+
+12
+00:00:28,001 --> 00:00:34,257
+without lymphadenopathy. Vitals: T 37.0°C, HR
+
+13
+00:00:34,277 --> 00:00:39,532
+88/min, BP 126/78 mmHg.
+
+14
+00:00:40,633 --> 00:00:48,033
+CBC: WBC 165,000/µL with left shift (myelocytes,
+
+15
+00:00:48,068 --> 00:00:53,048
+metamyelocytes), hemoglobin 10.2 g/dL, platelets
+
+16
+00:00:53,068 --> 00:00:58,379
+520,000/µL. Peripheral smear shows numerous
+
+17
+00:00:58,399 --> 00:01:01,405
+granulocytic precursors. Serum lactate
+
+18
+00:01:01,425 --> 00:01:04,419
+dehydrogenase is elevated. Bone marrow FISH
+
+19
+00:01:04,439 --> 00:01:08,931
+demonstrates a t(9;22) BCR-ABL fusion.
+
+20
+00:01:10,033 --> 00:01:11,802
+Here is the finding that decides it.
+
+21
+00:01:12,036 --> 00:01:14,936
+Philadelphia chromosome: BCR-ABL fusion
+
+22
+00:01:15,654 --> 00:01:18,595
+Which molecular abnormality most directly drives
+
+23
+00:01:18,615 --> 00:01:20,067
+his disease process?
+
+24
+00:01:20,764 --> 00:01:23,221
+Pause here. Commit to an answer before the
+
+25
+00:01:23,241 --> 00:01:24,167
+explanation.
+
+26
+00:01:28,731 --> 00:01:30,000
+The answer is A.
+
+27
+00:01:30,271 --> 00:01:34,975
+t(9;22) creating BCR-ABL tyrosine kinase fusion
+
+28
+00:01:34,995 --> 00:01:35,658
+protein.
+
+29
+00:01:36,372 --> 00:01:41,208
+Option A. t(9;22) creating BCR-ABL tyrosine
+
+30
+00:01:41,228 --> 00:01:44,658
+kinase fusion protein. Chronic myeloid leukemia
+
+31
+00:01:44,678 --> 00:01:47,697
+is driven by the BCR-ABL fusion protein, which
+
+32
+00:01:47,717 --> 00:01:50,434
+constitutively activates tyrosine kinase
+
+33
+00:01:50,454 --> 00:01:52,934
+signaling and promotes uncontrolled myeloid
+
+34
+00:01:52,954 --> 00:01:53,893
+proliferation.
+
+35
+00:01:54,939 --> 00:02:00,261
+Option B. t(8;14) involving MYC overexpression
+
+36
+00:02:00,281 --> 00:02:03,066
+in B lymphocytes. That translocation is
+
+37
+00:02:03,086 --> 00:02:05,763
+classically associated with Burkitt lymphoma,
+
+38
+00:02:06,047 --> 00:02:08,356
+not a myeloid proliferation syndrome with
+
+39
+00:02:08,376 --> 00:02:11,197
+basophilic granulocytes and splenomegaly.
+
+40
+00:02:11,428 --> 00:02:13,145
+For B to be the answer, you would
+
+41
+00:02:13,165 --> 00:02:16,065
+need this: Replace the FISH result with t(8;14)
+
+42
+00:02:17,771 --> 00:02:20,106
+and change labs to show predominantly malignant
+
+43
+00:02:20,126 --> 00:02:21,092
+lymphoblasts.
+
+44
+00:02:22,106 --> 00:02:26,638
+Option C. JAK2 V617F mutation causing
+
+45
+00:02:26,658 --> 00:02:30,325
+cytokine-independent myeloproliferation. JAK2
+
+46
+00:02:30,345 --> 00:02:33,996
+V617F is associated with myeloproliferative
+
+47
+00:02:34,016 --> 00:02:37,220
+neoplasms like polycythemia vera and essential
+
+48
+00:02:37,240 --> 00:02:41,127
+thrombocythemia, not CML driven by BCR-ABL.
+
+49
+00:02:41,358 --> 00:02:43,115
+For C to be the answer, you would
+
+50
+00:02:43,135 --> 00:02:46,457
+need this: Change the molecular test to JAK2
+
+51
+00:02:46,477 --> 00:02:50,733
+V617F positivity and remove the BCR-ABL fusion
+
+52
+00:02:50,753 --> 00:02:51,350
+finding.
+
+53
+00:02:52,406 --> 00:02:55,095
+Option D. Philadelphia chromosome–independent
+
+54
+00:02:55,919 --> 00:03:00,214
+activation of p53 by TP53 mutation.
+
+55
+00:03:00,448 --> 00:03:04,124
+TP53 mutations alter tumor suppressor function
+
+56
+00:03:04,145 --> 00:03:06,823
+but do not explain the defining, Philadelphia
+
+57
+00:03:06,843 --> 00:03:09,769
+chromosome–associated driver of CML.
+
+58
+00:03:10,000 --> 00:03:11,717
+For D to be the answer, you would
+
+59
+00:03:11,737 --> 00:03:14,244
+need this: Substitute the FISH finding with a
+
+60
+00:03:14,264 --> 00:03:17,744
+TP53 mutation and eliminate any mention of
+
+61
+00:03:17,764 --> 00:03:18,314
+t(9;22)/BCR-ABL.
+
+62
+00:03:22,306 --> 00:03:25,601
+Option E. Autosomal deletion of chromosome 5
+
+63
+00:03:25,621 --> 00:03:29,288
+causing impaired granulopoiesis. Chromosome 5
+
+64
+00:03:29,308 --> 00:03:31,657
+deletions are more consistent with syndromes
+
+65
+00:03:31,677 --> 00:03:34,091
+like myelodysplastic changes rather than the
+
+66
+00:03:34,111 --> 00:03:36,669
+specific leukemic driver of CML.
+
+67
+00:03:36,900 --> 00:03:38,670
+For E to be the answer, you would
+
+68
+00:03:38,690 --> 00:03:41,537
+need this: Replace the FISH result with del(5q)
+
+69
+00:03:42,769 --> 00:03:44,986
+and adjust the clinical picture toward dysplasia
+
+70
+00:03:45,006 --> 00:03:47,998
+rather than BCR-ABL–positive disease.
+
+71
+00:03:49,139 --> 00:03:52,144
+CML is defined by the BCR-ABL fusion
+
+72
+00:03:52,165 --> 00:03:54,474
+(Philadelphia chromosome), which causes
+
+73
+00:03:54,494 --> 00:03:56,973
+constitutive tyrosine kinase signaling.
+
+74
+00:03:57,685 --> 00:04:00,585
+Think pheochromocytoma, not anxiety—paroxysms
+
+75
+00:04:01,290 --> 00:04:04,626
+with tachycardia, diaphoresis, and hypertension
+
+76
+00:04:04,646 --> 00:04:07,232
+point elsewhere. This one is endocrine.
+
+77
+00:04:07,464 --> 00:04:08,759
+Question 2 of 3.
+
+78
+00:04:09,885 --> 00:04:12,510
+A 42-year-old man is brought to the ED
+
+79
+00:04:12,530 --> 00:04:14,931
+after sudden episodes of severe headache and
+
+80
+00:04:14,951 --> 00:04:16,482
+sweating over 2 months.
+
+81
+00:04:16,717 --> 00:04:19,736
+During attacks, he becomes visibly anxious, has
+
+82
+00:04:19,756 --> 00:04:22,525
+palpitations, and his blood pressure spikes.
+
+83
+00:04:22,756 --> 00:04:28,314
+Vitals at presentation show BP 198/112 mm Hg
+
+84
+00:04:28,414 --> 00:04:32,697
+and HR 126/min; between episodes his BP
+
+85
+00:04:32,717 --> 00:04:36,682
+normalizes to 128/78 mm Hg.
+
+86
+00:04:37,685 --> 00:04:42,376
+Labs during attack: glucose 132 mg/dL, mild
+
+87
+00:04:42,396 --> 00:04:42,696
+leukocytosis, and plasma free metanephrines
+
+88
+00:04:42,396 --> 00:04:42,696
+elevated. No chest pain, no dyspnea, and ECG
+
+89
+00:04:42,396 --> 00:04:42,696
+shows sinus tachycardia. He is scheduled for
+
+90
+00:04:42,396 --> 00:04:42,696
+surgery after localization. What medication
+
+91
+00:04:42,396 --> 00:04:42,696
+class is most appropriate to begin before
+
+92
+00:04:42,396 --> 00:04:42,696
+alpha-blockade to prevent unopposed alpha
+
+93
+00:04:42,396 --> 00:04:42,946
+stimulation?
+
+94
+00:05:02,585 --> 00:05:04,353
+Here is the finding that decides it.
+
+95
+00:05:04,588 --> 00:05:07,185
+Episodic hypertension with diaphoresis
+
+96
+00:05:07,881 --> 00:05:10,282
+Which medication class should be started first
+
+97
+00:05:10,302 --> 00:05:12,348
+to avoid worsening hypertension during
+
+98
+00:05:12,368 --> 00:05:14,228
+pheochromocytoma management?
+
+99
+00:05:14,941 --> 00:05:17,397
+Pause here. Commit to an answer before the
+
+100
+00:05:17,417 --> 00:05:18,344
+explanation.
+
+101
+00:05:22,908 --> 00:05:24,203
+The answer is B.
+
+102
+00:05:24,526 --> 00:05:26,058
+Alpha-adrenergic blocker.
+
+103
+00:05:26,764 --> 00:05:29,335
+Option B. Alpha-adrenergic blocker.
+
+104
+00:05:29,569 --> 00:05:32,273
+First-line management requires alpha-blockade to
+
+105
+00:05:32,293 --> 00:05:34,918
+prevent catecholamine-driven vasoconstriction
+
+106
+00:05:34,938 --> 00:05:35,930
+and hypertension.
+
+107
+00:05:36,634 --> 00:05:39,009
+Option A. Beta-blocker without prior
+
+108
+00:05:39,029 --> 00:05:41,905
+alpha-blockade. In pheochromocytoma,
+
+109
+00:05:42,084 --> 00:05:44,827
+beta-blockade first can leave alpha-mediated
+
+110
+00:05:44,847 --> 00:05:47,261
+vasoconstriction unopposed, worsening
+
+111
+00:05:47,281 --> 00:05:50,011
+hypertension. For A to be the answer, you
+
+112
+00:05:50,031 --> 00:05:52,498
+would need this: Change the management plan to
+
+113
+00:05:52,518 --> 00:05:54,761
+“start alpha-blocker first, then add
+
+114
+00:05:54,781 --> 00:05:57,352
+beta-blocker,” while keeping the same vignette.
+
+115
+00:05:58,367 --> 00:06:01,557
+Option C. Inhaled short-acting beta-agonist.
+
+116
+00:06:01,791 --> 00:06:04,600
+Beta-agonists increase sympathetic effects and
+
+117
+00:06:04,620 --> 00:06:07,350
+can increase heart rate and worsen hypertension
+
+118
+00:06:07,370 --> 00:06:09,862
+rather than counter catecholamine excess.
+
+119
+00:06:10,094 --> 00:06:11,784
+For C to be the answer, you would
+
+120
+00:06:11,804 --> 00:06:14,205
+need this: Change the question to “to treat
+
+121
+00:06:14,225 --> 00:06:16,495
+associated bronchospasm” and add
+
+122
+00:06:16,515 --> 00:06:19,362
+wheezing/bronchial constriction symptoms.
+
+123
+00:06:20,401 --> 00:06:22,853
+Option D. Muscarinic agonist.
+
+124
+00:06:23,088 --> 00:06:25,186
+Muscarinic agonists do not address
+
+125
+00:06:25,206 --> 00:06:27,239
+alpha-mediated vasoconstriction from
+
+126
+00:06:27,259 --> 00:06:30,211
+catecholamine excess in pheochromocytoma.
+
+127
+00:06:30,443 --> 00:06:32,225
+For D to be the answer, you would
+
+128
+00:06:32,245 --> 00:06:34,910
+need this: Add a vignette focused on urinary
+
+129
+00:06:34,930 --> 00:06:37,568
+retention due to postoperative anticholinergic
+
+130
+00:06:37,588 --> 00:06:39,777
+use, not pheochromocytoma.
+
+131
+00:06:40,834 --> 00:06:43,352
+Option E. Glucocorticoid therapy.
+
+132
+00:06:43,587 --> 00:06:46,659
+Steroids are not first-line for pheochromocytoma
+
+133
+00:06:46,679 --> 00:06:49,435
+control and do not block catecholamine receptors
+
+134
+00:06:49,455 --> 00:06:52,198
+responsible for hypertension. For E to be the
+
+135
+00:06:52,218 --> 00:06:54,988
+answer, you would need this: Change the vignette
+
+136
+00:06:55,008 --> 00:06:57,843
+to adrenal insufficiency with hypotension and
+
+137
+00:06:57,863 --> 00:07:00,856
+hyperkalemia; then glucocorticoids would become
+
+138
+00:07:00,876 --> 00:07:01,658
+appropriate.
+
+139
+00:07:02,701 --> 00:07:06,010
+In pheochromocytoma, block alpha receptors first
+
+140
+00:07:06,030 --> 00:07:08,206
+to prevent unopposed vasoconstriction.
+
+141
+00:07:08,925 --> 00:07:11,747
+A patient looks like cholinergic crisis, but
+
+142
+00:07:11,767 --> 00:07:13,734
+which enzyme must be blocked to worsen
+
+143
+00:07:13,754 --> 00:07:17,196
+acetylcholine effects? This one is pharmacology.
+
+144
+00:07:17,427 --> 00:07:18,788
+Question 3 of 3.
+
+145
+00:07:19,858 --> 00:07:22,746
+A 34-year-old man is brought to the ED
+
+146
+00:07:22,766 --> 00:07:25,232
+after swallowing an unknown pesticide.
+
+147
+00:07:25,466 --> 00:07:28,367
+He is diaphoretic and salivating, with pinpoint
+
+148
+00:07:28,387 --> 00:07:35,696
+pupils. Vitals: BP 96/60 mmHg, HR 118/min, RR
+
+149
+00:07:35,716 --> 00:07:41,643
+10/min, T 37.0°C. Exam shows diffuse wheezing
+
+150
+00:07:41,663 --> 00:07:42,958
+and fasciculations.
+
+151
+00:07:44,025 --> 00:07:46,584
+He has copious thin secretions and intermittent
+
+152
+00:07:46,604 --> 00:07:49,336
+vomiting. Arterial blood gas shows mild
+
+153
+00:07:49,356 --> 00:07:52,928
+hypoxemia. Serum cholinesterase activity is
+
+154
+00:07:52,948 --> 00:07:55,165
+markedly decreased compared with reference
+
+155
+00:07:55,185 --> 00:07:57,902
+values. Which mechanism best explains his
+
+156
+00:07:57,922 --> 00:07:58,664
+symptoms?
+
+157
+00:07:59,691 --> 00:08:01,460
+Here is the finding that decides it.
+
+158
+00:08:01,694 --> 00:08:04,265
+Decreased acetylcholinesterase activity
+
+159
+00:08:04,963 --> 00:08:07,180
+Which mechanism best explains the decreased
+
+160
+00:08:07,200 --> 00:08:10,035
+cholinesterase activity in this organophosphate
+
+161
+00:08:10,055 --> 00:08:10,758
+poisoning?
+
+162
+00:08:11,466 --> 00:08:13,923
+Pause here. Commit to an answer before the
+
+163
+00:08:13,943 --> 00:08:14,869
+explanation.
+
+164
+00:08:19,433 --> 00:08:20,820
+The answer is A.
+
+165
+00:08:20,881 --> 00:08:22,690
+Irreversible phosphorylation of
+
+166
+00:08:22,710 --> 00:08:24,333
+acetylcholinesterase.
+
+167
+00:08:25,054 --> 00:08:27,876
+Option A. Irreversible phosphorylation of
+
+168
+00:08:27,896 --> 00:08:31,419
+acetylcholinesterase. Organophosphates inhibit
+
+169
+00:08:31,439 --> 00:08:33,998
+acetylcholinesterase by phosphorylating the
+
+170
+00:08:34,018 --> 00:08:37,313
+active site, preventing acetylcholine breakdown
+
+171
+00:08:37,333 --> 00:08:39,575
+and causing a cholinergic crisis.
+
+172
+00:08:40,588 --> 00:08:44,081
+Option B. Competitive antagonism at nicotinic
+
+173
+00:08:44,101 --> 00:08:47,162
+acetylcholine receptors. Nicotine receptor
+
+174
+00:08:47,182 --> 00:08:49,439
+antagonism would produce weakness and
+
+175
+00:08:49,459 --> 00:08:51,728
+respiratory failure without the prominent
+
+176
+00:08:51,748 --> 00:08:54,149
+secretions and miosis typical of excess
+
+177
+00:08:54,169 --> 00:08:56,965
+acetylcholine. For B to be the answer, you
+
+178
+00:08:56,985 --> 00:08:59,570
+would need this: Replace the vignette findings
+
+179
+00:08:59,590 --> 00:09:02,320
+with primarily flaccid paralysis and minimal
+
+180
+00:09:02,340 --> 00:09:05,347
+secretions/miosis, while keeping normal
+
+181
+00:09:05,367 --> 00:09:07,280
+acetylcholinesterase activity.
+
+182
+00:09:08,288 --> 00:09:11,241
+Option C. Increased acetylcholinesterase
+
+183
+00:09:11,261 --> 00:09:14,306
+synthesis via gene transcription upregulation.
+
+184
+00:09:14,540 --> 00:09:17,283
+Upregulating acetylcholinesterase would increase
+
+185
+00:09:17,303 --> 00:09:19,810
+acetylcholine breakdown, opposing the
+
+186
+00:09:19,830 --> 00:09:22,297
+cholinergic toxidrome and contradicting the
+
+187
+00:09:22,317 --> 00:09:25,218
+decreased enzyme activity. For C to be the
+
+188
+00:09:25,238 --> 00:09:27,823
+answer, you would need this: Change the vignette
+
+189
+00:09:27,843 --> 00:09:30,705
+to report increased cholinesterase activity and
+
+190
+00:09:30,725 --> 00:09:32,717
+absence of cholinergic signs.
+
+191
+00:09:33,788 --> 00:09:36,715
+Option D. Blockade of muscarinic receptors
+
+192
+00:09:36,735 --> 00:09:39,915
+causing dry secretions. Muscarinic blockade
+
+193
+00:09:39,935 --> 00:09:42,244
+would lead to anticholinergic effects like dry
+
+194
+00:09:42,264 --> 00:09:45,244
+mouth, mydriasis, and decreased bronchial
+
+195
+00:09:45,264 --> 00:09:48,335
+secretions rather than bronchorrhea and miosis.
+
+196
+00:09:48,567 --> 00:09:50,244
+For D to be the answer, you would
+
+197
+00:09:50,264 --> 00:09:53,112
+need this: Change the vignette to show mydriasis
+
+198
+00:09:53,132 --> 00:09:55,756
+and dry mucous membranes with no bronchorrhea,
+
+199
+00:09:55,935 --> 00:09:57,796
+and keep cholinesterase normal.
+
+200
+00:09:58,821 --> 00:10:02,038
+Option E. Inhibition of acetylcholine synthesis
+
+201
+00:10:02,058 --> 00:10:05,435
+in presynaptic neurons. Reducing acetylcholine
+
+202
+00:10:05,455 --> 00:10:08,251
+synthesis would blunt cholinergic symptoms; it
+
+203
+00:10:08,271 --> 00:10:10,817
+would not produce decreased acetylcholinesterase
+
+204
+00:10:10,837 --> 00:10:13,238
+activity. For E to be the answer, you
+
+205
+00:10:13,258 --> 00:10:15,804
+would need this: Change the vignette to report
+
+206
+00:10:15,824 --> 00:10:18,962
+decreased choline/acetylcholine synthesis
+
+207
+00:10:18,982 --> 00:10:21,343
+markers with normal acetylcholinesterase
+
+208
+00:10:21,363 --> 00:10:24,092
+activity and less cholinergic toxicity.
+
+209
+00:10:25,121 --> 00:10:28,048
+Organophosphates cause cholinergic crisis by
+
+210
+00:10:28,068 --> 00:10:31,087
+irreversibly inhibiting acetylcholinesterase,
+
+211
+00:10:31,253 --> 00:10:34,060
+leading to excess acetylcholine at synapses.
+
+212
+00:10:34,782 --> 00:10:39,120
+Next: Aortic stenosis. Same format, same honesty
+
+213
+00:10:39,140 --> 00:10:40,474
+about the wrong answers.
+
+214
+00:10:40,706 --> 00:10:42,514
+Subscribe so you don't miss it.

@@ -1,0 +1,76 @@
+1
+00:00:00,100 --> 00:00:02,158
+This question tests
+BCR-ABL–driven
+
+2
+00:00:02,561 --> 00:00:04,883
+leukemia, not a
+purely reactive
+
+3
+00:00:04,903 --> 00:00:06,276
+leukocytosis.
+
+4
+00:00:06,998 --> 00:00:10,674
+45M with marked
+leukocytosis, basophilia,
+
+5
+00:00:10,932 --> 00:00:13,715
+splenomegaly; smear
+shows granulocytic
+
+6
+00:00:13,735 --> 00:00:18,806
+precursors; FISH reveals
+t(9;22) BCR-ABL.
+
+7
+00:00:20,031 --> 00:00:21,960
+Pause. Pick
+your answer.
+
+8
+00:00:25,536 --> 00:00:26,805
+The answer is A.
+
+9
+00:00:27,076 --> 00:00:31,424
+t(9;22) creating
+BCR-ABL tyrosine kinase
+
+10
+00:00:31,444 --> 00:00:32,463
+fusion protein.
+
+11
+00:00:33,177 --> 00:00:36,183
+CML is defined by
+the BCR-ABL fusion
+
+12
+00:00:36,204 --> 00:00:38,513
+(Philadelphia
+chromosome), which causes
+
+13
+00:00:38,533 --> 00:00:41,012
+constitutive tyrosine
+kinase signaling.
+
+14
+00:00:41,723 --> 00:00:44,019
+The full breakdown,
+with all four wrong
+
+15
+00:00:44,039 --> 00:00:45,611
+answers and what
+would have made each
+
+16
+00:00:45,631 --> 00:00:47,518
+one correct, is
+on the channel.

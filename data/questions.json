@@ -10266,6 +10266,183 @@
         "date": "2026-12-11",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "cardiology",
+      "topic": "HFrEF Neurohormonal Blockade",
+      "difficulty": 3,
+      "hook": "This patient’s symptoms improve, but which mechanism is deficient in HFrEF?",
+      "key_finding": "Low EF with elevated BNP",
+      "vignette": "A 67-year-old man has progressive dyspnea on exertion and orthopnea for 3 months. He reports waking at night short of breath. Exam shows bibasilar crackles and an S3 gallop. Vitals are T 36.8°C, HR 92/min, BP 98/64 mm Hg, RR 22/min, SpO2 94% on room air. ECG shows sinus rhythm with Q waves. Echocardiography demonstrates an ejection fraction of 25%. BNP is 980 pg/mL. Which pathophysiologic change best explains why ACE inhibitors improve outcomes in heart failure with reduced ejection fraction?",
+      "short_vignette": "67M with dyspnea, S3, EF 25%, BNP 980; ask which mechanism explains outcome benefit of ACE inhibitors in HFrEF.",
+      "stem": "Which pathophysiologic change best explains outcome improvement with ACE inhibitors in HFrEF?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Reduced angiotensin II–mediated vasoconstriction and aldosterone secretion",
+          "correct": true,
+          "why": "ACE inhibitors decrease conversion of angiotensin I to angiotensin II, lowering vasoconstriction and aldosterone-driven sodium and water retention. This blunts neurohormonal activation that worsens remodeling and congestion in HFrEF.",
+          "would_make_right": "Keep the vignette with EF 25% and BNP 980, and add that ACE inhibitor therapy lowers BP and reduces edema over weeks."
+        },
+        {
+          "letter": "B",
+          "text": "Increased cardiac output by prolonging ventricular repolarization",
+          "correct": false,
+          "why": "Prolonging repolarization increases QT interval and is characteristic of antiarrhythmics, not ACE inhibitor benefit. HFrEF outcome improvement is not explained by altered repolarization.",
+          "would_make_right": "Change the therapy to an antiarrhythmic and add new QT-prolongation; that would make a repolarization mechanism relevant."
+        },
+        {
+          "letter": "C",
+          "text": "Blocking β1 receptors to reduce renin release from juxtaglomerular cells",
+          "correct": false,
+          "why": "β-blockers decrease sympathetic stimulation and reduce renin release, but that is a different drug class than ACE inhibitors. The question asks specifically why ACE inhibitors improve outcomes.",
+          "would_make_right": "Replace ACE inhibitor with a β-blocker in the vignette and add bradycardia as a finding; then β1 blockade could be correct."
+        },
+        {
+          "letter": "D",
+          "text": "Decreasing preload by antagonizing aldosterone at the mineralocorticoid receptor",
+          "correct": false,
+          "why": "Mineralocorticoid receptor antagonists (e.g., spironolactone/eplerenone) block aldosterone’s receptor effects. ACE inhibitors act upstream by reducing angiotensin II formation.",
+          "would_make_right": "Change the drug to a mineralocorticoid receptor antagonist and include hyperkalemia on labs; that would make aldosterone receptor blockade correct."
+        },
+        {
+          "letter": "E",
+          "text": "Increasing contractility by enhancing intracellular calcium availability",
+          "correct": false,
+          "why": "Increasing intracellular calcium is characteristic of inotropes (e.g., digoxin mechanism via altered Na/K-ATPase) rather than ACE inhibitors. ACE inhibitors primarily improve remodeling and neurohormonal dysregulation.",
+          "would_make_right": "Add that the patient is treated with an inotrope and that arrhythmias or digoxin level issues are present; then calcium availability could be tested."
+        }
+      ],
+      "rule": "In HFrEF, improved outcomes with ACE inhibitors come from suppressing the angiotensin II–aldosterone neurohormonal cascade.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiovascular Pharmacology",
+        "2017 ACC/AHA Heart Failure Guideline (neurohormonal antagonism concept)"
+      ],
+      "id": "cardiology-hfref-neurohormonal-blockade-this-patient-s-sym",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-11",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "renal",
+      "topic": "Hyperkalemia: Cellular Shift vs True Renal Failure",
+      "difficulty": 3,
+      "hook": "A patient’s potassium rises after insulin is withheld—don’t confuse redistribution with impaired kidney excretion.",
+      "key_finding": "Normal creatinine with severe hyperkalemia",
+      "vignette": "A 54-year-old man with end-stage renal disease receives hemodialysis on a Monday, then misses the next session. He presents the following day with weakness and ECG changes. Vitals: BP 128/76 mmHg, HR 98/min, RR 16/min, afebrile. Labs: potassium 6.6 mEq/L, creatinine 3.1 mg/dL (stable from baseline), BUN 38 mg/dL, bicarbonate 24 mEq/L. ECG shows peaked T waves. He reports no muscle trauma and has no acidosis. Potassium improves after emergent insulin administration. What mechanism best explains the rapid potassium decrease?",
+      "short_vignette": "Missed dialysis but creatinine stable; insulin rapidly lowers K+ with peaked T waves—mechanism is cellular uptake, not renal clearance.",
+      "stem": "What mechanism best explains the rapid potassium decrease after insulin administration?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Insulin stimulates Na-K ATPase to shift K+ into cells",
+          "correct": true,
+          "why": "Insulin increases activity of the Na-K ATPase in skeletal muscle and liver, promoting intracellular K+ uptake. This causes a rapid fall in serum potassium without needing renal excretion.",
+          "would_make_right": "Change the vignette to show marked hyperglycemia with insulin withheld and no worsening renal function, then insulin is given and potassium rapidly normalizes."
+        },
+        {
+          "letter": "B",
+          "text": "Insulin increases renal K+ excretion by raising aldosterone",
+          "correct": false,
+          "why": "Aldosterone-mediated renal excretion is a slower process and would not explain a rapid potassium decline within minutes. The vignette also provides no evidence of aldosterone change.",
+          "would_make_right": "Add a new lab showing a rapid rise in aldosterone after insulin with corresponding increased urinary potassium excretion."
+        },
+        {
+          "letter": "C",
+          "text": "Insulin promotes intestinal potassium elimination by stimulating GI secretion",
+          "correct": false,
+          "why": "Insulin does not acutely increase GI potassium elimination. The expected effect would not produce a rapid serum potassium decrease in this setting.",
+          "would_make_right": "Add a history of receiving an intestinal potassium-binding agent or severe diarrhea temporally linked to potassium improvement."
+        },
+        {
+          "letter": "D",
+          "text": "Insulin directly blocks voltage-gated potassium channels in myocytes",
+          "correct": false,
+          "why": "Voltage-gated potassium channel blockade would not be an insulin effect. The classic rapid hypokalemic mechanism of insulin is enhanced Na-K ATPase–mediated cellular uptake.",
+          "would_make_right": "Replace insulin administration with a medication that is known to block specific potassium channels, and keep the rest of the vignette the same."
+        },
+        {
+          "letter": "E",
+          "text": "Insulin causes potassium to precipitate in the plasma as crystals",
+          "correct": false,
+          "why": "Potassium does not crystallize from insulin treatment. Serum potassium changes are due to redistribution or excretion, not precipitation.",
+          "would_make_right": "Introduce a specific crystal-precipitation disorder and show that insulin alters that process, which is inconsistent with the presented data."
+        }
+      ],
+      "rule": "Hyperkalemia management depends on whether potassium is from cellular shift (rapid insulin effect) or from impaired excretion (slower renal effect).",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Renal: Potassium Disorders",
+        "First Aid for the USMLE Step 1 - Pharmacology: Insulin Effects"
+      ],
+      "id": "renal-hyperkalemia-cellular-shift-vs-true-rena-a-patient-s-potass",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-11",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "id",
+      "topic": "Lyme Disease",
+      "difficulty": 3,
+      "hook": "Don’t confuse Lyme with a viral exanthem—erythema migrans points to the correct mechanism and therapy target.",
+      "key_finding": "Erythema migrans expands centrifugally",
+      "vignette": "A 32-year-old man presents with a slowly enlarging rash on his left thigh that started 7 days ago. He reports a tick bite while hiking 2 weeks earlier and notes mild fatigue but no cough or sore throat. On exam, the rash measures 6 cm and is expanding, with central clearing. Vitals are T 37.9°C, HR 92/min, BP 122/78 mmHg, RR 14/min. CBC shows WBC 6,200/µL. He later develops new left-sided facial weakness. No medication allergies.",
+      "short_vignette": "After tick bite, expanding rash with central clearing plus facial palsy suggests Lyme; key is erythema migrans.",
+      "stem": "Which finding in this patient best supports Lyme disease rather than a nonspecific viral rash?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Rash that expands centrifugally with central clearing",
+          "correct": true,
+          "why": "Erythema migrans is characteristic for early localized Lyme disease caused by Borrelia burgdorferi. The expanding ring with central clearing is the classic clinical pattern.",
+          "would_make_right": "Increase the rash size from 2 cm to 8 cm over several days and document central clearing after the tick bite."
+        },
+        {
+          "letter": "B",
+          "text": "Multiple blanching papules that appear simultaneously on both arms",
+          "correct": false,
+          "why": "Simultaneous, symmetric blanching papules suggest a viral exanthem or contact dermatitis rather than erythema migrans. Lyme rash classically enlarges over time, often at the bite site.",
+          "would_make_right": "Change the rash to a rapidly resolving symmetric eruption that appears all at once after fever, without central clearing or expansion."
+        },
+        {
+          "letter": "C",
+          "text": "Petechiae that do not blanch after pressing",
+          "correct": false,
+          "why": "Nonblanching petechiae indicate a vascular or platelet process (e.g., thrombocytopenia) rather than erythema migrans. The vignette shows no systemic hematologic abnormalities.",
+          "would_make_right": "Add thrombocytopenia (platelets 55,000/µL) and describe diffuse nonblanching petechiae."
+        },
+        {
+          "letter": "D",
+          "text": "Painful vesicles with unilateral dermatomal distribution",
+          "correct": false,
+          "why": "Unilateral dermatomal vesicles are typical for herpes zoster, not Lyme disease. Lyme erythema migrans is typically an expanding patch or plaque at the tick bite site.",
+          "would_make_right": "Change the rash to a painful unilateral vesicular band with strict dermatomal boundaries and no prior tick bite."
+        },
+        {
+          "letter": "E",
+          "text": "Tender erythematous nodules with overlying urticaria",
+          "correct": false,
+          "why": "Tender nodules with urticaria would suggest other inflammatory conditions (e.g., panniculitis or hypersensitivity reactions) rather than the hallmark expanding erythema migrans lesion.",
+          "would_make_right": "Replace the expanding ring lesion with migratory tender nodules that are accompanied by transient hives."
+        }
+      ],
+      "rule": "Erythema migrans is diagnosed clinically when a tick-bite–associated rash expands centrifugally (often with central clearing).",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Infectious Disease (Lyme disease)",
+        "CDC Lyme disease clinical recognition"
+      ],
+      "id": "id-lyme-disease-don-t-confuse-lyme",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-11",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

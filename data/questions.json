@@ -10738,6 +10738,183 @@
         "date": "2026-12-12",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "SSRI Adverse Effects",
+      "difficulty": 2,
+      "hook": "This SSRI patient is dizzy from a low sodium—what mechanism explains it?",
+      "key_finding": "Serum Na 124 mEq/L after SSRI",
+      "vignette": "A 62-year-old woman started sertraline 2 weeks ago for depression. She now reports fatigue, lightheadedness when standing, and mild headache. Vitals are T 37.1 C, BP 118/72 mmHg, HR 86/min, and RR 16/min. Labs show serum sodium 124 mEq/L, serum osmolality 265 mOsm/kg, and urine osmolality 520 mOsm/kg. She is not taking diuretics, and her creatinine is 0.9 mg/dL. What is the most likely mechanism of her hyponatremia?",
+      "short_vignette": "After starting sertraline, 2 weeks later she develops symptomatic hypotonic hyponatremia with inappropriately concentrated urine.",
+      "stem": "What is the most likely mechanism of her hyponatremia after starting sertraline?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increased ADH release causing SIADH",
+          "correct": true,
+          "why": "SSRIs can precipitate SIADH, leading to hypotonic hyponatremia and inappropriately concentrated urine.",
+          "would_make_right": "Add serum uric acid 210 mg/dL and note euvolemic exam to reinforce SIADH pattern."
+        },
+        {
+          "letter": "B",
+          "text": "Reduced aldosterone leading to salt wasting",
+          "correct": false,
+          "why": "Salt wasting from low aldosterone would be expected to present with hyperkalemia and typically signs of volume depletion.",
+          "would_make_right": "Change labs to include K+ 5.8 mEq/L and low blood pressure with orthostatic tachycardia."
+        },
+        {
+          "letter": "C",
+          "text": "Osmotic diuresis from uncontrolled hyperglycemia",
+          "correct": false,
+          "why": "Osmotic diuresis causes hyponatremia by water shifts but would require marked hyperglycemia and glycosuria.",
+          "would_make_right": "Provide glucose 480 mg/dL with positive urine glucose and ketones."
+        },
+        {
+          "letter": "D",
+          "text": "Increased urinary sodium loss from loop diuretic use",
+          "correct": false,
+          "why": "Loop diuretics can cause hyponatremia, but the vignette states she is not taking diuretics.",
+          "would_make_right": "Add that she started furosemide 1 week ago with urine sodium elevated."
+        },
+        {
+          "letter": "E",
+          "text": "Adrenal insufficiency causing hyponatremia and hyperkalemia",
+          "correct": false,
+          "why": "Adrenal insufficiency typically causes hypotension, fatigue, and hyperkalemia—not the SSRI-timed SIADH pattern described.",
+          "would_make_right": "Change presentation to include vomiting and provide K+ 6.2 mEq/L with morning cortisol low."
+        }
+      ],
+      "rule": "In a patient with recent SSRI use and hypotonic euvolemic hyponatremia with concentrated urine, think SIADH.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Antidepressants",
+        "Diagnostic approach to hyponatremia (SIADH pattern)"
+      ],
+      "id": "pharm-ssri-adverse-effects-this-ssri-patient-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-12",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Multiple Sclerosis",
+      "difficulty": 3,
+      "hook": "This looks like a single inflammatory brain event, but which MRI pattern supports multiple sclerosis?",
+      "key_finding": "Dissemination in time and space",
+      "vignette": "A 29-year-old woman develops blurry vision in her right eye followed by numbness and weakness in her left leg. Symptoms improve over weeks, then return with new neurologic deficits 3 months later. Exam shows decreased visual acuity and a left-sided sensory deficit. Vital signs are normal. MRI brain with gadolinium shows multiple periventricular lesions, and cervical spine MRI shows two separate cord lesions. Repeat MRI 3 months later demonstrates new enhancing lesions in addition to prior nonenhancing plaques. Lumbar puncture reveals oligoclonal bands. No infectious prodrome is reported.",
+      "short_vignette": "Woman with vision loss then leg numbness improves, then returns. MRI shows periventricular + cord lesions and new enhancing lesions months later.",
+      "stem": "Which MRI feature most directly supports the diagnosis of multiple sclerosis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "New enhancing lesions on repeat MRI after 3 months",
+          "correct": true,
+          "why": "Multiple sclerosis requires dissemination in time: new lesions appearing at different times. Active demyelination is suggested by new gadolinium-enhancing lesions on follow-up.",
+          "would_make_right": "State that the 3-month follow-up MRI shows additional new gadolinium-enhancing lesions not present previously."
+        },
+        {
+          "letter": "B",
+          "text": "A single large enhancing brain lesion causing mass effect",
+          "correct": false,
+          "why": "A solitary mass-like enhancing lesion with mass effect suggests another process and does not demonstrate dissemination in space. Multiple sclerosis is characterized by multiple lesions in characteristic locations.",
+          "would_make_right": "Change the vignette so MRI shows only one lesion total with no additional lesions elsewhere."
+        },
+        {
+          "letter": "C",
+          "text": "Nonenhancing periventricular lesions without any new lesions later",
+          "correct": false,
+          "why": "Nonenhancing lesions alone do not show dissemination in time because they imply no new active demyelination on follow-up.",
+          "would_make_right": "Modify the follow-up MRI result to show only the same nonenhancing lesions with no new enhancement."
+        },
+        {
+          "letter": "D",
+          "text": "Cervical cord lesion without any brain lesions",
+          "correct": false,
+          "why": "Multiple sclerosis requires dissemination in space, typically involving both brain and spinal cord lesions. Restricting lesions to the cord alone fails this criterion.",
+          "would_make_right": "Alter imaging so brain MRI shows no lesions, with cord lesions only."
+        },
+        {
+          "letter": "E",
+          "text": "Enhancing lesions that resolve completely within days",
+          "correct": false,
+          "why": "Rapid, complete resolution over days is not the typical pattern supporting dissemination in time and space for multiple sclerosis. MS lesions evolve over weeks-months and show new lesions over time.",
+          "would_make_right": "Add that repeat MRI within days shows complete disappearance of enhancements with no interval new lesions."
+        }
+      ],
+      "rule": "For multiple sclerosis, look for lesions in different CNS locations and evidence they occur at different times.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurology; Demyelinating Disorders",
+        "McDonald diagnostic criteria for Multiple Sclerosis (dissemination in space and time)"
+      ],
+      "id": "neuro-multiple-sclerosis-this-looks-like-a-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-12",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Lambert-Eaton Syndrome",
+      "difficulty": 2,
+      "hook": "This patient’s weakness improves after exercise, but the key is presynaptic Ca2+ channel autoantibodies.",
+      "key_finding": "Incremental CMAP after high-frequency stimulation",
+      "vignette": "A 63-year-old man reports worsening proximal leg weakness and difficulty rising from a chair for 3 months. He says his symptoms improve for a short time after he starts moving. Exam shows decreased deep tendon reflexes and mild autonomic symptoms: dry mouth. Vitals are T 37.0 C, HR 88/min, BP 128/74 mm Hg, RR 14/min, SpO2 98% on room air. Serum sodium is 139 mEq/L and glucose is 96 mg/dL. Electromyography demonstrates low baseline compound muscle action potential amplitude that increases with repetitive nerve stimulation.",
+      "short_vignette": "Older man with proximal weakness that improves with use; low baseline CMAP that increases on repetitive stimulation.",
+      "stem": "Which mechanism best explains the EMG finding in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Autoantibodies reduce presynaptic Ca2+ influx, decreasing acetylcholine release",
+          "correct": true,
+          "why": "Lambert-Eaton syndrome is a presynaptic neuromuscular junction disorder due to antibodies against presynaptic voltage-gated Ca2+ channels. Reduced Ca2+ entry lowers acetylcholine release at baseline but can improve with repetitive stimulation, producing an incremental CMAP.",
+          "would_make_right": "Add that high-frequency stimulation transiently increases Ca2+-dependent acetylcholine release, matching the observed incremental CMAP."
+        },
+        {
+          "letter": "B",
+          "text": "Autoantibodies block postsynaptic nicotinic acetylcholine receptors",
+          "correct": false,
+          "why": "Blocking postsynaptic nicotinic receptors is myasthenia gravis, not Lambert-Eaton syndrome. In myasthenia gravis, the deficit is primarily at the postsynaptic receptor, leading to different EMG patterns without the classic incremental response described here.",
+          "would_make_right": "Change the EMG to show decremental responses at low-frequency stimulation rather than incremental CMAP with repetitive stimulation."
+        },
+        {
+          "letter": "C",
+          "text": "Destruction of motor neurons causes lower motor neuron signs without synaptic improvement",
+          "correct": false,
+          "why": "Motor neuron diseases produce weakness from axonal loss and do not show the characteristic presynaptic facilitation seen in Lambert-Eaton syndrome after repetitive stimulation. The vignette specifically ties findings to neuromuscular junction synaptic transmission.",
+          "would_make_right": "Replace the EMG description with evidence of denervation (eg, fibrillation potentials) and remove the exercise-improves-history."
+        },
+        {
+          "letter": "D",
+          "text": "Defective acetylcholinesterase increases acetylcholine at rest and worsens with use",
+          "correct": false,
+          "why": "Increased acetylcholine at the synapse would tend to enhance transmission, not produce a baseline low CMAP with improvement after use. The described incremental facilitation aligns with impaired Ca2+-dependent release that recovers with repetitive activity.",
+          "would_make_right": "Add that symptoms worsen with repeated activity and that testing shows persistently high synaptic activity rather than an incremental CMAP."
+        },
+        {
+          "letter": "E",
+          "text": "Impaired myelin formation slows conduction, producing a uniform decrement on EMG",
+          "correct": false,
+          "why": "Demyelination alters conduction velocity and does not explain an incremental increase in CMAP amplitude with repetitive stimulation. The vignette’s EMG pattern points to synaptic transmission at the presynaptic terminal.",
+          "would_make_right": "Replace the key EMG finding with markedly slowed nerve conduction velocities without incremental CMAP after repetitive stimulation."
+        }
+      ],
+      "rule": "In Lambert-Eaton syndrome, presynaptic Ca2+ channel autoantibodies cause low baseline release that improves with repetitive stimulation, yielding incremental CMAP.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neuromuscular Junction Disorders (Lambert-Eaton syndrome)",
+        "NINDS or neurology review on neuromuscular transmission and repetitive nerve stimulation patterns"
+      ],
+      "id": "pharm-lambert-eaton-syndrome-this-patient-s-wea",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-12",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

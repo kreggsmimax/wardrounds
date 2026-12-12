@@ -10915,6 +10915,301 @@
         "date": "2026-12-12",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "id",
+      "topic": "Malaria Life Cycle and Transmission",
+      "difficulty": 2,
+      "hook": "Symptoms came after travel; don’t assume malaria spreads person-to-person.",
+      "key_finding": "No rash; thick and thin smear",
+      "vignette": "A 28-year-old woman presents with daily fevers and chills that began 12 days after returning from rural West Africa. She reports headaches and malaise but no cough. Vitals: T 39.6°C (103.3°F), HR 112/min, BP 110/70 mmHg, RR 18/min, SpO2 99% on room air. CBC shows Hb 10.2 g/dL and platelets 90,000/µL. A thick and thin blood smear reveals multiple ring-shaped intraerythrocytic forms. What is the most likely route by which this infection was acquired?",
+      "short_vignette": "Traveler develops periodic fevers; blood smear shows ring forms. How was infection acquired?",
+      "stem": "Which route most likely led to her infection?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Mosquito bite introducing Plasmodium sporozoites",
+          "correct": true,
+          "why": "Ring forms in RBCs indicate Plasmodium has completed liver-stage development and is now in erythrocytes. The initiating event is inoculation of sporozoites by an infected Anopheles mosquito.",
+          "would_make_right": "Change vignette to mention an Anopheles mosquito bite or nocturnal exposure during the trip; keep ring forms on smear."
+        },
+        {
+          "letter": "B",
+          "text": "Direct person-to-person spread through casual contact",
+          "correct": false,
+          "why": "Malaria does not spread via casual contact; there is no mechanism for routine transmission between people. Inoculation requires a vector (or less commonly blood transfusion).",
+          "would_make_right": "Add a history of transfusion with fresh blood from an infected donor immediately before symptoms, and keep the smear finding."
+        },
+        {
+          "letter": "C",
+          "text": "Ingestion of contaminated water containing Plasmodium cysts",
+          "correct": false,
+          "why": "Plasmodium is not typically acquired by waterborne ingestion. The lifecycle requires a mosquito vector for transmission to humans.",
+          "would_make_right": "Replace travel details with exposure to contaminated water and remove the travel-to-rural-anopheline context; smear could still be ring forms."
+        },
+        {
+          "letter": "D",
+          "text": "Sexual transmission of mature parasites from one partner to another",
+          "correct": false,
+          "why": "Sexual transmission is not a recognized route for malaria. The parasites in humans circulate in blood, but sexual contact is not the established transmission pathway.",
+          "would_make_right": "Specify receipt of an infected blood transfusion rather than sexual exposure, while keeping ring forms on smear."
+        },
+        {
+          "letter": "E",
+          "text": "Latent infection reactivating without a new vector exposure",
+          "correct": false,
+          "why": "While relapse can occur with certain species via liver hypnozoites, the vignette lacks evidence of prior malaria or earlier infection. The most likely acquisition after a recent trip is vector inoculation.",
+          "would_make_right": "Add prior history of malaria in the distant past with incomplete treatment; then relapse without recent mosquito exposure would be more plausible."
+        }
+      ],
+      "rule": "Malaria is acquired when an infected Anopheles mosquito inoculates sporozoites that later appear as ring forms in red blood cells.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Malaria",
+        "CDC Malaria Transmission"
+      ],
+      "id": "id-malaria-life-cycle-and-transmission-symptoms-came-afte",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-12",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Vancomycin Mechanism",
+      "difficulty": 3,
+      "hook": "Vancomycin targets cell-wall synthesis, not protein synthesis—what exactly is inhibited?",
+      "key_finding": "Binds D-Ala-D-Ala, blocks transpeptidation",
+      "vignette": "A 62-year-old man is hospitalized with fever and worsening painful erythema over a hemodialysis catheter site. He is started on empiric antibiotics after cultures are obtained. Two days later, his white blood cell count decreases and local tenderness improves. He has no history of penicillin allergy. Serum creatinine is 2.8 mg/dL (baseline 1.2), so the team plans dose adjustments. A peripheral smear shows no drug-induced cytopenias. Which molecular step is vancomycin primarily blocking to kill bacteria?",
+      "short_vignette": "Dialysis patient improves on vancomycin; kidney function worsens. Ask which molecular cell-wall step is inhibited.",
+      "stem": "Which molecular step does vancomycin primarily inhibit in bacteria?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cross-linking of peptidoglycan via inhibition of D-Ala-D-Ala polymer extension",
+          "correct": true,
+          "why": "Vancomycin binds the D-Ala-D-Ala termini of cell-wall precursors, preventing formation of cross-links by blocking transglycosylation/transpeptidation-related steps. This directly inhibits peptidoglycan assembly in actively growing bacteria.",
+          "would_make_right": "The vignette would explicitly mention gram-positive infection and vancomycin’s binding to D-Ala-D-Ala at the cell-wall precursor termini."
+        },
+        {
+          "letter": "B",
+          "text": "30S ribosomal initiation complex formation",
+          "correct": false,
+          "why": "Inhibition of ribosomal initiation is characteristic of aminoglycosides (and tetracyclines/macrolides at other ribosomal steps), not vancomycin. Vancomycin does not target bacterial protein synthesis.",
+          "would_make_right": "The vignette would need to specify a drug like gentamicin or include a clue about translation inhibition at the 30S subunit."
+        },
+        {
+          "letter": "C",
+          "text": "DNA gyrase activity",
+          "correct": false,
+          "why": "DNA gyrase inhibition is the mechanism of fluoroquinolones. Vancomycin’s bactericidal activity is mediated by blocking cell-wall synthesis, not DNA replication.",
+          "would_make_right": "The vignette would need to state the patient is receiving a fluoroquinolone (eg, levofloxacin) or describe supercoiling inhibition."
+        },
+        {
+          "letter": "D",
+          "text": "Folate synthesis via dihydropteroate synthase",
+          "correct": false,
+          "why": "That mechanism is specific to sulfonamides. Vancomycin does not inhibit folate pathways; it binds cell-wall precursor termini.",
+          "would_make_right": "The vignette would change to discuss trimethoprim-sulfamethoxazole use and folate pathway blockade."
+        },
+        {
+          "letter": "E",
+          "text": "Cell membrane permeability by forming pores",
+          "correct": false,
+          "why": "Pore formation is associated with agents like daptomycin (membrane depolarization/insertions) or polymyxins (membrane disruption). Vancomycin inhibits cell-wall synthesis rather than directly forming pores.",
+          "would_make_right": "The vignette would need to specify daptomycin (or polymyxin) therapy and a membrane-depolarization/pore-forming clue."
+        }
+      ],
+      "rule": "Vancomycin binds the D-Ala-D-Ala termini of peptidoglycan precursors to block bacterial cell-wall cross-linking.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Antimicrobial Drugs",
+        "CDC/IDSA guideline updates on management of catheter-related infection (for clinical context)"
+      ],
+      "id": "pharm-vancomycin-mechanism-vancomycin-targets",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-12",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Opioid Receptor Effects",
+      "difficulty": 3,
+      "hook": "He says, 'Opioids can’t cause urinary retention—only constipation—right?'",
+      "key_finding": "Decreased GI motility; urinary retention",
+      "vignette": "A 62-year-old man with chronic osteoarthritis is brought to the ED for progressive confusion and difficulty urinating after starting an opioid several days ago. He is afebrile. Vitals: T 36.9 C, HR 86/min, BP 138/78 mmHg, RR 10/min, SpO2 96% on room air. Exam shows pinpoint pupils and decreased bowel sounds. Bladder scan shows 650 mL retained urine. Labs: serum creatinine 1.0 mg/dL, electrolytes normal. Which opioid effect best explains his urinary retention?",
+      "short_vignette": "62M on new opioid: pinpoint pupils, RR 10, constipation, bladder scan 650 mL. Which receptor effect causes urinary retention?",
+      "stem": "What opioid mechanism best explains his urinary retention?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Reduced detrusor muscle contraction via μ-receptor activation",
+          "correct": true,
+          "why": "Opioids activate μ receptors in the brain and spinal cord to decrease parasympathetic outflow to the bladder, reducing detrusor contraction and promoting urinary retention.",
+          "would_make_right": "Change the vignette to include a normal abdominal exam without obstruction and an isolated finding of high post-void residual after opioid initiation."
+        },
+        {
+          "letter": "B",
+          "text": "Increased detrusor contraction via κ-receptor stimulation",
+          "correct": false,
+          "why": "κ-receptor–mediated effects do not cause increased detrusor contraction in typical opioid toxicity; the expected clinical problem is retention, not facilitation of urination.",
+          "would_make_right": "Swap the symptom to urinary urgency/incontinence and add findings consistent with detrusor overactivity after opioid use."
+        },
+        {
+          "letter": "C",
+          "text": "Blockade of sympathetic α1 receptors in the bladder neck",
+          "correct": false,
+          "why": "α1 blockade would relax the bladder neck and generally worsen hypotension rather than cause retention. His vitals do not suggest such a mechanism.",
+          "would_make_right": "Replace urinary retention with easy urine flow and add signs of postural hypotension after starting an α1 blocker."
+        },
+        {
+          "letter": "D",
+          "text": "Direct urethral smooth muscle relaxation causing incontinence",
+          "correct": false,
+          "why": "Relaxing urethral smooth muscle would be expected to cause incontinence, not large post-void residual volume.",
+          "would_make_right": "Change the vignette to report inability to control urination with low bladder scan volumes."
+        },
+        {
+          "letter": "E",
+          "text": "NMDA receptor antagonism leading to hyperactive bladder",
+          "correct": false,
+          "why": "NMDA antagonism is not an opioid mechanism and would not be the expected cause of urinary retention with constipation and pinpoint pupils.",
+          "would_make_right": "Add exposure to ketamine/dextromethorphan with dissociative symptoms and remove constipation/pinpoint pupils."
+        }
+      ],
+      "rule": "Opioid μ-receptor activation increases sphincter tone and decreases bladder emptying, causing constipation and urinary retention.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology (Opioids; adverse effects: constipation, urinary retention)",
+        "USMLE Pharmacology guidance (opioid receptor effects on GI and urinary tract)"
+      ],
+      "id": "pharm-opioid-receptor-effects-he-says-opioids-ca",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-12",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "SSRIs Mechanism",
+      "difficulty": 2,
+      "hook": "A friend claims SSRIs work by increasing norepinephrine release—what mechanism do they actually use?",
+      "key_finding": "↓ presynaptic serotonin reuptake",
+      "vignette": "A 28-year-old woman presents with major depressive disorder and anxiety. Vitals are normal: T 37.0°C, HR 78/min, BP 118/72 mmHg, RR 14/min. She reports decreased energy and sleep difficulty for 6 months. After starting an SSRI, she begins to improve over the next 2 weeks. There is no evidence of mania. Serum electrolytes, CBC, and thyroid-stimulating hormone are within normal limits.",
+      "short_vignette": "A 28-year-old starts an SSRI and improves over 2 weeks; question asks its mechanism.",
+      "stem": "Which mechanism best explains how SSRIs improve her depressive symptoms?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Inhibit presynaptic serotonin reuptake",
+          "correct": true,
+          "why": "SSRIs block the serotonin transporter (SERT) on presynaptic neurons, increasing synaptic serotonin. This leads to downstream adaptive changes that improve mood after days to weeks.",
+          "would_make_right": "Change the question to ask about the effect on SERT specifically, matching the described time course after SSRI initiation."
+        },
+        {
+          "letter": "B",
+          "text": "Increase presynaptic norepinephrine release",
+          "correct": false,
+          "why": "That describes tricyclic antidepressants’ net catecholamine effects and/or SNRIs rather than SSRI-specific action. The vignette specifies an SSRI.",
+          "would_make_right": "Replace 'SSRI' in the vignette with 'SNRI' and ask about serotonin vs norepinephrine effects."
+        },
+        {
+          "letter": "C",
+          "text": "Block dopamine receptors in the mesolimbic pathway",
+          "correct": false,
+          "why": "Dopamine receptor blockade is characteristic of antipsychotics, which are used for psychosis, not first-line treatment of major depression. Nothing in the vignette suggests psychotic symptoms.",
+          "would_make_right": "Add hallucinations and delusions requiring antipsychotic treatment, and change the question focus to dopamine receptor antagonism."
+        },
+        {
+          "letter": "D",
+          "text": "Inhibit monoamine oxidase A in the synaptic cleft",
+          "correct": false,
+          "why": "MAO inhibitors increase monoamines by preventing breakdown, but they are not SSRIs. The vignette explicitly involves an SSRI.",
+          "would_make_right": "Change the medication to 'MAOI' and ask about preventing monoamine degradation by MAO-A."
+        },
+        {
+          "letter": "E",
+          "text": "Reduce serotonin receptor signaling by antagonizing 5-HT2A receptors",
+          "correct": false,
+          "why": "Serotonin receptor antagonism is not the core mechanism of SSRIs. A key SSRI effect is increased serotonin availability via SERT inhibition.",
+          "would_make_right": "Replace the drug with a serotonergic antagonist like trazodone and ask specifically about 5-HT2A antagonism."
+        }
+      ],
+      "rule": "SSRIs improve depression mainly by blocking SERT, increasing synaptic serotonin over time.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Antidepressants (SSRIs)",
+        "Standard pharmacology references on SSRI mechanism of action (SERT inhibition)"
+      ],
+      "id": "pharm-ssris-mechanism-a-friend-claims-ss",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-12",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Ischemic Stroke",
+      "difficulty": 3,
+      "hook": "“Head CT was normal—so his stroke symptoms must be from something other than ischemia, right?”",
+      "key_finding": "Diffusion MRI shows acute restriction",
+      "vignette": "A 68-year-old man arrives 90 minutes after sudden right arm weakness and slurred speech. He is afebrile. Vitals: BP 168/92 mmHg, HR 86/min, RR 16/min, O2 sat 98% on room air. Noncontrast head CT shows no hemorrhage. Labs show normal platelets and glucose 102 mg/dL. Neurologic exam shows right facial droop, pronator drift, and decreased sensation on the right. Diffusion-weighted MRI demonstrates restricted diffusion in the left internal capsule. He has no headache, neck stiffness, or seizure activity.",
+      "short_vignette": "Noncontrast CT is normal, but diffusion MRI shows restricted diffusion—confirming ischemic stroke within hours.",
+      "stem": "Which imaging finding best confirms this patient’s symptoms are due to ischemic stroke?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "No abnormality on diffusion-weighted MRI",
+          "correct": false,
+          "why": "In ischemic stroke, diffusion-weighted MRI typically shows restricted diffusion soon after symptom onset. A normal study would argue against acute ischemia explaining the deficits.",
+          "would_make_right": "Change the vignette to report diffusion-weighted MRI shows no restricted diffusion."
+        },
+        {
+          "letter": "B",
+          "text": "Increased signal on diffusion-weighted MRI",
+          "correct": false,
+          "why": "Ischemia causes restricted diffusion, which appears as increased signal on diffusion-weighted imaging. However, the key distinction is that the finding should be described as restricted diffusion, not just generic increased signal.",
+          "would_make_right": "Change the vignette to specify 'restricted diffusion' versus merely 'increased signal'—or include an ADC description consistent with restriction."
+        },
+        {
+          "letter": "C",
+          "text": "Restricted diffusion on diffusion-weighted MRI",
+          "correct": true,
+          "why": "Restricted diffusion on diffusion-weighted MRI is sensitive for acute ischemic stroke, detecting cytotoxic edema within minutes to hours.",
+          "would_make_right": "Update the vignette to state explicitly that diffusion-weighted MRI shows restricted diffusion with a corresponding low ADC value."
+        },
+        {
+          "letter": "D",
+          "text": "Increased signal limited to CSF spaces on CT",
+          "correct": false,
+          "why": "CT evaluation of CSF spaces suggests subarachnoid processes, not cytotoxic edema from ischemia. This would not localize an acute infarct to a vascular territory.",
+          "would_make_right": "Modify the vignette so imaging shows isolated CSF-space abnormalities without focal parenchymal restricted diffusion."
+        },
+        {
+          "letter": "E",
+          "text": "Peripheral ring enhancement on MRI with surrounding edema",
+          "correct": false,
+          "why": "Ring enhancement with edema suggests a lesion such as an abscess or tumor rather than an acute vascular infarct. Enhancement patterns are not the defining early confirmation for ischemic stroke.",
+          "would_make_right": "Change the vignette to include fever and MRI showing ring-enhancing lesion with abscess features, not restricted diffusion in a vascular territory."
+        }
+      ],
+      "rule": "In acute ischemic stroke, diffusion-weighted MRI detects early cytotoxic edema even when noncontrast CT is normal.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neuroanatomy/Stroke & Imaging",
+        "ACR Appropriateness Criteria: Suspected Acute Stroke (MRI DWI vs CT)"
+      ],
+      "id": "neuro-ischemic-stroke-head-ct-was-normal",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-12",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

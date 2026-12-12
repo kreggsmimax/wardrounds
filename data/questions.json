@@ -10443,6 +10443,301 @@
         "date": "2026-12-11",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Statins and LDL Reduction",
+      "difficulty": 2,
+      "hook": "They confuse statins with drugs that cause muscle cramps directly, instead of lowering LDL by altering synthesis.",
+      "key_finding": "↑ LDL receptors: decreased plasma LDL",
+      "vignette": "A 58-year-old man with hypercholesterolemia has no liver disease. He is started on a statin. After 6 weeks, his lipid panel shows LDL-C decreased from 190 mg/dL to 105 mg/dL. His AST/ALT remain within normal limits. He reports mild, symmetric muscle aches without weakness. Which mechanism most directly explains the LDL-C reduction seen with this statin?",
+      "short_vignette": "Statin lowered LDL from 190 to 105 with normal AST/ALT; question asks mechanism explaining LDL drop.",
+      "stem": "Which mechanism most directly explains the LDL-C reduction seen with this statin?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increased hepatic LDL receptor expression due to decreased cholesterol synthesis",
+          "correct": true,
+          "why": "Statins inhibit HMG-CoA reductase, reducing hepatic cholesterol synthesis. This upregulates LDL receptors and increases LDL uptake from plasma.",
+          "would_make_right": "Keep the same LDL drop (190 to 105) and normal AST/ALT; specify hepatic HMG-CoA reductase inhibition or decreased mevalonate production."
+        },
+        {
+          "letter": "B",
+          "text": "Decreased triglyceride production by inhibiting ApoB-100 synthesis in hepatocytes",
+          "correct": false,
+          "why": "ApoB-100 synthesis inhibition would primarily target triglyceride-rich lipoproteins, not the classic LDL receptor–mediated LDL reduction.",
+          "would_make_right": "Change the primary change to markedly decreased triglycerides with relatively smaller LDL change, and mention ApoB-100 suppression."
+        },
+        {
+          "letter": "C",
+          "text": "Increased bile acid excretion by blocking intestinal bile acid reabsorption",
+          "correct": false,
+          "why": "Bile acid sequestrants lower LDL by increasing fecal bile acids, forcing hepatic conversion of cholesterol to bile acids. This is not the mechanism of statins.",
+          "would_make_right": "Replace the drug with a bile acid sequestrant and add constipation and elevated stool bile acids; keep LDL reduction similar."
+        },
+        {
+          "letter": "D",
+          "text": "Reduced LDL-C by inhibiting cholesterol absorption in the small intestine",
+          "correct": false,
+          "why": "Ezetimibe lowers LDL by blocking intestinal cholesterol absorption via NPC1L1. Statins act by inhibiting cholesterol synthesis in the liver.",
+          "would_make_right": "Swap the medication for ezetimibe and add signs of reduced intestinal cholesterol absorption."
+        },
+        {
+          "letter": "E",
+          "text": "Lowered LDL-C by increasing lipoprotein lipase activity in peripheral tissues",
+          "correct": false,
+          "why": "Increasing lipoprotein lipase activity primarily reduces triglycerides. Statins primarily lower LDL through LDL receptor upregulation.",
+          "would_make_right": "Change the outcome to major triglyceride reduction with less LDL change, and reference enhanced lipoprotein lipase activity."
+        }
+      ],
+      "rule": "Statins lower LDL by inhibiting hepatic cholesterol synthesis, which upregulates LDL receptors.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: HMG-CoA Reductase Inhibitors (Statins)",
+        "ACC/AHA cholesterol guideline overview (LDL-lowering mechanism focus)"
+      ],
+      "id": "pharm-statins-and-ldl-reduction-they-confuse-stati",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-12",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Lithium Toxicity Management",
+      "difficulty": 3,
+      "hook": "She’s confused—should you give furosemide, or first correct the sodium deficit?",
+      "key_finding": "Dehydration causing elevated lithium",
+      "vignette": "A 45-year-old woman presents with confusion and slurred speech after 2 days of vomiting and poor oral intake. Vitals are T 37.2°C, HR 108/min, BP 98/64 mm Hg, RR 18/min. Labs show Na 132 mEq/L, creatinine 1.6 mg/dL, BUN 34 mg/dL. Serum lithium is 2.1 mEq/L. Urinalysis shows concentrated urine and she is clinically volume depleted. ECG shows no acute ischemic changes. She takes lithium for bipolar disorder and recently missed doses only after becoming ill.",
+      "short_vignette": "Confusion with vomiting, dehydration, creatinine up, lithium 2.1 mEq/L—what initial management reverses toxicity?",
+      "stem": "What immediate treatment best addresses this patient’s lithium toxicity?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Administer normal saline to restore volume",
+          "correct": true,
+          "why": "Lithium toxicity is exacerbated by sodium loss and volume depletion because lithium is reabsorbed via the proximal tubule with sodium. Restoring volume and sodium enhances renal lithium clearance.",
+          "would_make_right": "Add that she is clinically hypovolemic with poor intake; ensure prompt IV isotonic fluids is chosen."
+        },
+        {
+          "letter": "B",
+          "text": "Start a loop diuretic to increase lithium excretion",
+          "correct": false,
+          "why": "Loop diuretics can worsen volume depletion and paradoxically increase lithium reabsorption when sodium delivery is reduced. This reflects the misunderstanding that “diuresis” alone always increases clearance.",
+          "would_make_right": "Remove dehydration evidence (normal BP, euvolemia) and add that lithium level rises despite adequate hydration; then diuresis might be reconsidered."
+        },
+        {
+          "letter": "C",
+          "text": "Give activated charcoal to bind lithium in the gut",
+          "correct": false,
+          "why": "Activated charcoal primarily helps with agents that are present in the gastrointestinal tract and are well adsorbed. Lithium distribution is largely systemic after absorption.",
+          "would_make_right": "Change the vignette to a very recent ingestion within a short time window and add evidence of ongoing GI content."
+        },
+        {
+          "letter": "D",
+          "text": "Administer flumazenil to reverse sedation",
+          "correct": false,
+          "why": "Flumazenil reverses benzodiazepines, not lithium. The confusion is metabolic/toxicology from lithium, not opioid or benzodiazepine effect.",
+          "would_make_right": "Include a history of benzodiazepine overdose with pinpoint pupils and a known exposure; then flumazenil could become correct."
+        },
+        {
+          "letter": "E",
+          "text": "Treat with naloxone for altered mental status",
+          "correct": false,
+          "why": "Naloxone reverses opioid-induced respiratory depression/altered mental status, not lithium toxicity. The stem does not describe opioid exposure or hypoventilation.",
+          "would_make_right": "Add opioid exposure with hypoventilation and miosis; then naloxone would be appropriate."
+        }
+      ],
+      "rule": "In lithium toxicity, correct sodium and volume depletion first to reduce proximal tubular reabsorption and enhance clearance.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Psychopharmacology / Lithium",
+        "First Aid for the USMLE Step 1 - Poisoning and Overdose (Lithium)"
+      ],
+      "id": "pharm-lithium-toxicity-management-she-s-confused-sho",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-12",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Autonomic Receptor Pharmacology",
+      "difficulty": 2,
+      "hook": "A patient asks if a drug that blocks alpha-1 receptors would also dilate pupils.",
+      "key_finding": "Alpha-1 blockade: mydriasis absent",
+      "vignette": "A 62-year-old man has benign prostatic hyperplasia and takes an alpha-1 blocker. After starting therapy, he reports dizziness when standing and inability to obtain clear near vision. Vitals show BP 92/60 mmHg standing and 130/80 mmHg supine; HR 78/min. He also undergoes a bedside eye exam: pupils are unchanged compared with baseline. Which medication mechanism explains the orthostatic symptoms?",
+      "short_vignette": "Alpha-1 blocker causes orthostatic hypotension via peripheral vasodilation; pupils do not change if only alpha-1 is blocked.",
+      "stem": "Which autonomic receptor mechanism best explains his orthostatic hypotension?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Block alpha-1 receptors on vascular smooth muscle",
+          "correct": true,
+          "why": "Alpha-1 receptor stimulation normally causes vasoconstriction. Blocking alpha-1 shifts to vasodilation, producing orthostatic hypotension.",
+          "would_make_right": "Change the vignette to include widened pulse pressure with clear improvement in dizziness when the alpha-1 blocker is discontinued."
+        },
+        {
+          "letter": "B",
+          "text": "Block beta-1 receptors in the heart",
+          "correct": false,
+          "why": "Beta-1 blockade primarily decreases heart rate and contractility, not causing immediate peripheral vasodilation. Orthostatic hypotension would not be the primary effect.",
+          "would_make_right": "Change the vignette to include bradycardia (eg, HR 48/min) and reduced cardiac output symptoms rather than orthostatic vasodilation."
+        },
+        {
+          "letter": "C",
+          "text": "Block muscarinic receptors in the eye",
+          "correct": false,
+          "why": "Muscarinic blockade affects accommodation and can cause mydriasis, but would not primarily explain orthostatic hypotension from peripheral vascular smooth muscle.",
+          "would_make_right": "Change the vignette to show worsening near vision with new mydriasis while orthostatic vitals remain stable."
+        },
+        {
+          "letter": "D",
+          "text": "Stimulate alpha-2 receptors in the central nervous system",
+          "correct": false,
+          "why": "Central alpha-2 stimulation reduces sympathetic outflow and typically causes decreased blood pressure, but it would not match the classic peripheral alpha-1 blockade symptom pattern described for this medication use.",
+          "would_make_right": "Change the vignette to include sedation and bradycardia along with hypotension, suggesting central sympathetic reduction rather than peripheral vasodilation."
+        },
+        {
+          "letter": "E",
+          "text": "Stimulate beta-2 receptors in vascular smooth muscle",
+          "correct": false,
+          "why": "Beta-2 stimulation causes vasodilation, but beta-2 receptor activation is not the mechanism that explains orthostatic hypotension from an alpha-1 blocker. The vignette explicitly ties symptoms to an alpha-1 blocker.",
+          "would_make_right": "Change the vignette to specify a beta-2 agonist for a respiratory condition instead of an alpha-1 blocker."
+        }
+      ],
+      "rule": "For autonomic receptors, alpha-1 blockade reduces peripheral vasoconstriction and causes orthostatic hypotension.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology (Autonomic Pharmacology)",
+        "BRS Physiology/Pharmacology notes on autonomic receptor effects"
+      ],
+      "id": "pharm-autonomic-receptor-pharmacology-a-patient-asks-if-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-12",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Epidural Hematoma",
+      "difficulty": 3,
+      "hook": "This patient’s normal pupils will tempt you to miss the classic epidural “lucid interval” timeline.",
+      "key_finding": "Brief lucid interval then worsening coma",
+      "vignette": "A 22-year-old man is brought to the ED after a bicycle fall with brief loss of consciousness. He fully wakes up and talks to family for 45 minutes, then develops increasing headache and confusion. Vitals: BP 150/90 mmHg, HR 52/min, RR 10/min, T 36.8°C. Exam shows an enlarged left pupil that becomes sluggish. CT head without contrast demonstrates a biconvex, lens-shaped extra-axial collection. What immediate next step is most appropriate?",
+      "short_vignette": "After brief LOC then 45 minutes of lucidity, he worsens with anisocoria and bradycardia; CT shows lens-shaped epidural hematoma.",
+      "stem": "Which immediate management best addresses this CT finding and clinical deterioration?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Immediate neurosurgical decompression",
+          "correct": true,
+          "why": "Epidural hematoma can rapidly cause fatal herniation; the biconvex extra-axial collection with deterioration after a lucid interval warrants urgent decompression.",
+          "would_make_right": "Change CT description to biconvex extra-axial hematoma with worsening consciousness; keep the lucid interval and anisocoria."
+        },
+        {
+          "letter": "B",
+          "text": "Start IV acyclovir for suspected viral encephalitis",
+          "correct": false,
+          "why": "Viral encephalitis does not produce a lens-shaped extra-axial mass effect on CT after trauma, nor does it explain a lucid interval followed by rapid herniation signs.",
+          "would_make_right": "Replace CT with diffuse temporal lobe edema and add fever, CSF lymphocytic pleocytosis, and no traumatic collection."
+        },
+        {
+          "letter": "C",
+          "text": "Administer desmopressin to reverse possible von Willebrand disease",
+          "correct": false,
+          "why": "A bleeding disorder is not suggested by the presentation; imaging shows an acute traumatic epidural hematoma requiring mechanical decompression, not correction of a chronic hemostatic defect.",
+          "would_make_right": "Add history of mucocutaneous bleeding and abnormal coagulation/platelet function labs, and CT showing no mass effect or traumatic collection."
+        },
+        {
+          "letter": "D",
+          "text": "Give high-dose IV mannitol and observe without surgery",
+          "correct": false,
+          "why": "Osmotherapy may temporize increased ICP, but epidural hematoma typically needs urgent surgical evacuation; observation alone risks irreversible herniation.",
+          "would_make_right": "Modify vignette to show a small, stable epidural hematoma without neurological decline and no herniation signs."
+        },
+        {
+          "letter": "E",
+          "text": "Perform lumbar puncture to evaluate for subarachnoid hemorrhage",
+          "correct": false,
+          "why": "Lumbar puncture is not appropriate when CT has already identified an extra-axial hematoma with mass effect after trauma; it would delay definitive management.",
+          "would_make_right": "Remove the CT hematoma finding and instead describe a negative CT with severe sudden-onset headache consistent with subarachnoid hemorrhage."
+        }
+      ],
+      "rule": "After head trauma, a lucid interval followed by rapid deterioration suggests epidural hematoma requiring urgent decompression.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurology: Head Trauma / Increased Intracranial Pressure",
+        "ATLS / Neurocritical Care guidelines (epidural hematoma management)"
+      ],
+      "id": "neuro-epidural-hematoma-this-patient-s-nor",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-12",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Subdural Hematoma",
+      "difficulty": 3,
+      "hook": "He says, “This is from small veins,” but that would mislocalize the bleeding—what vessel ruptures?",
+      "key_finding": "Bridging veins between cortex and dura",
+      "vignette": "A 68-year-old man with progressive confusion after a minor fall 3 days ago presents with headache and worsening drowsiness. Vitals: T 37.0°C, HR 96/min, BP 158/92 mmHg, RR 14/min, SpO2 99% on room air. Neuro exam shows right-sided weakness and delayed speech. Noncontrast CT of the head demonstrates a crescent-shaped collection along the left cerebral hemisphere crossing suture lines. He takes no anticoagulants. Labs: platelet count 210,000/µL, INR 1.0, aPTT 30 seconds.",
+      "short_vignette": "68M after minor fall: confusion, crescent CT crossing sutures. Which vessel is most commonly torn?",
+      "stem": "Which vessel rupture best explains this patient’s subdural hematoma?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Bridging veins traversing the subdural space from cortex to dural venous sinuses",
+          "correct": true,
+          "why": "Subdural hematomas classically result from tearing of cortical bridging veins, producing a crescent-shaped bleed that can cross suture lines.",
+          "would_make_right": "Keep the CT finding as crescent-shaped and crossing sutures, and the fall history; specify worsening after minor trauma."
+        },
+        {
+          "letter": "B",
+          "text": "Anterior cerebral artery perforators within the subarachnoid space",
+          "correct": false,
+          "why": "Anterior cerebral artery perforators are associated with subarachnoid hemorrhage, not subdural hematoma.",
+          "would_make_right": "Change CT to show blood in the basal cisterns/subarachnoid space rather than a crescent collection."
+        },
+        {
+          "letter": "C",
+          "text": "Middle meningeal artery branches between skull and dura",
+          "correct": false,
+          "why": "Middle meningeal artery injury causes epidural hematoma, which is typically biconvex and does not cross suture lines.",
+          "would_make_right": "Change CT to a biconvex (lens-shaped) collection that does not cross sutures."
+        },
+        {
+          "letter": "D",
+          "text": "Veins draining into the cavernous sinus causing a retinal venous hemorrhage",
+          "correct": false,
+          "why": "Cavernous sinus drainage relates to specific venous structures and ophthalmic findings, not the classic crescent subdural presentation.",
+          "would_make_right": "Add cranial nerve III/IV/VI palsies and proptosis with CT evidence centered on the cavernous sinus."
+        },
+        {
+          "letter": "E",
+          "text": "Cortical arterioles supplying the pia mater",
+          "correct": false,
+          "why": "Cortical arterioles supplying pia are more consistent with intraparenchymal bleeding or other intracranial hemorrhage patterns, not typical subdural bridging-vein tearing.",
+          "would_make_right": "Change CT to show intraparenchymal hematoma rather than a crescent-shaped subdural collection."
+        }
+      ],
+      "rule": "A crescent-shaped CT hematoma crossing sutures after trauma points to bridging-vein rupture in the subdural space.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neuroanatomy/Neurology (Intracranial Hemorrhage: Subdural vs Epidural)",
+        "UpToDate / Radiopaedia (subdural hematoma imaging and causes: bridging vein)"
+      ],
+      "id": "neuro-subdural-hematoma-he-says-this-is-fr",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-12",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

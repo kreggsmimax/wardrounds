@@ -1,13 +1,13 @@
 {
   "brand": "WARD ROUNDS",
   "handle": "@wardrounds",
-  "timestamp": "20261212_184735",
-  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261212_184735.mp4",
-  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261212_184735_short.mp4",
-  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261212_184735.jpg",
-  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261212_184735.srt",
-  "title": "USMLE Step 1: HIV patients with low CD4 should not automatically get TB… — 3 Questions",
-  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · HIV and Opportunistic Infections\n04:00  Q2 · Hemophilia A\n08:00  Q3 · ACE Inhibitors Versus ARBs\n\nSOURCES\n· First Aid for the USMLE Step 1 - Immunology/ID: HIV and Opportunistic Infections\n· CDC/NIH Opportunistic Infections Guidelines\n· First Aid for the USMLE Step 1 - Coagulation Disorders\n· USMLE Step 1 Hematology: Hemophilias and Mixing Studies\n· First Aid for the USMLE Step 1 - Cardiovascular: ACE Inhibitors and ARBs\n· Mechanism of adverse effects (bradykinin-mediated cough)\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
+  "timestamp": "20261213_181102",
+  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261213_181102.mp4",
+  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261213_181102_short.mp4",
+  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261213_181102.jpg",
+  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261213_181102.srt",
+  "title": "USMLE Step 1: Low reticulocytes make you think “iron deficiency,” but… — 3 Questions",
+  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Aplastic Anemia\n04:00  Q2 · Acute Pancreatitis Diagnosis\n08:00  Q3 · Congenital Adrenal Hyperplasia\n\nSOURCES\n· First Aid for the USMLE Step 1 - Hematology/Oncology (Aplastic Anemia)\n· StatPearls: Aplastic Anemia (bone marrow findings)\n· First Aid for the USMLE Step 1 - GI Disorders\n· ACG guideline for acute pancreatitis (diagnostic criteria: 2 of 3)\n· First Aid for the USMLE Step 1 - Adrenal Gland Disorders\n· Endocrinology review: Congenital adrenal hyperplasia (21-hydroxylase) features\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
   "tags": [
     "usmle",
     "usmle step 1",
@@ -17,52 +17,52 @@
     "question bank",
     "medical student",
     "vignette",
-    "hiv and opportunistic infections",
-    "infectious disease",
-    "hemophilia a",
+    "aplastic anemia",
     "hematology",
-    "ace inhibitors versus arbs",
-    "nephrology"
+    "acute pancreatitis diagnosis",
+    "gastroenterology",
+    "congenital adrenal hyperplasia",
+    "endocrine"
   ],
-  "hashtags": "#usmle #step1 #medschool #medicaleducation #id",
-  "duration_seconds": 656.48,
-  "minutes": 10.94,
-  "render_minutes": 16.66,
+  "hashtags": "#usmle #step1 #medschool #medicaleducation #heme",
+  "duration_seconds": 700.18,
+  "minutes": 11.67,
+  "render_minutes": 15.86,
   "scenes": [
     {
       "index": 0,
       "kind": "titlecard",
-      "seconds": 11.17,
+      "seconds": 11.1,
       "beat": "USMLE STEP 1"
     },
     {
       "index": 1,
       "kind": "titlecard",
-      "seconds": 12.07,
+      "seconds": 11.13,
       "beat": "QUESTION 1 OF 3"
     },
     {
       "index": 2,
       "kind": "prose",
-      "seconds": 29.3,
+      "seconds": 34.93,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 3,
       "kind": "prose",
-      "seconds": 17.03,
+      "seconds": 18.17,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 4,
       "kind": "keyfind",
-      "seconds": 4.85,
+      "seconds": 5.34,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 5,
       "kind": "prose",
-      "seconds": 4.67,
+      "seconds": 4.6,
       "beat": "THE QUESTION"
     },
     {
@@ -80,73 +80,73 @@
     {
       "index": 8,
       "kind": "reveal",
-      "seconds": 4.07,
+      "seconds": 5.76,
       "beat": "THE ANSWER"
     },
     {
       "index": 9,
       "kind": "elim",
-      "seconds": 16.43,
+      "seconds": 18.9,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 10,
       "kind": "elim",
-      "seconds": 22.87,
+      "seconds": 31.97,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 11,
       "kind": "elim",
-      "seconds": 24.33,
+      "seconds": 35.53,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 12,
       "kind": "elim",
-      "seconds": 23.17,
+      "seconds": 33.9,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 13,
       "kind": "elim",
-      "seconds": 23.7,
+      "seconds": 29.97,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 14,
       "kind": "prose",
-      "seconds": 7.62,
+      "seconds": 9.1,
       "beat": "THE RULE"
     },
     {
       "index": 15,
       "kind": "titlecard",
-      "seconds": 11.1,
+      "seconds": 11.4,
       "beat": "QUESTION 2 OF 3"
     },
     {
       "index": 16,
       "kind": "prose",
-      "seconds": 14.2,
+      "seconds": 23.47,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 17,
       "kind": "prose",
-      "seconds": 37.3,
+      "seconds": 18.17,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 18,
       "kind": "keyfind",
-      "seconds": 5.39,
+      "seconds": 6.18,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 19,
       "kind": "prose",
-      "seconds": 4.6,
+      "seconds": 4.76,
       "beat": "THE QUESTION"
     },
     {
@@ -164,73 +164,73 @@
     {
       "index": 22,
       "kind": "reveal",
-      "seconds": 3.79,
+      "seconds": 5.32,
       "beat": "THE ANSWER"
     },
     {
       "index": 23,
       "kind": "elim",
-      "seconds": 18.2,
-      "beat": "WHY A IS RIGHT"
+      "seconds": 15.87,
+      "beat": "WHY C IS RIGHT"
     },
     {
       "index": 24,
       "kind": "elim",
-      "seconds": 30.03,
-      "beat": "WHY B IS WRONG"
+      "seconds": 31.97,
+      "beat": "WHY A IS WRONG"
     },
     {
       "index": 25,
       "kind": "elim",
-      "seconds": 33.67,
-      "beat": "WHY C IS WRONG"
+      "seconds": 27.5,
+      "beat": "WHY B IS WRONG"
     },
     {
       "index": 26,
       "kind": "elim",
-      "seconds": 25.5,
+      "seconds": 25.63,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 27,
       "kind": "elim",
-      "seconds": 29.7,
+      "seconds": 25.97,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 28,
       "kind": "prose",
-      "seconds": 7.97,
+      "seconds": 12.0,
       "beat": "THE RULE"
     },
     {
       "index": 29,
       "kind": "titlecard",
-      "seconds": 9.34,
+      "seconds": 9.45,
       "beat": "QUESTION 3 OF 3"
     },
     {
       "index": 30,
       "kind": "prose",
-      "seconds": 25.33,
+      "seconds": 22.2,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 31,
       "kind": "prose",
-      "seconds": 18.97,
+      "seconds": 22.9,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 32,
       "kind": "keyfind",
-      "seconds": 5.41,
+      "seconds": 4.99,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 33,
       "kind": "prose",
-      "seconds": 5.78,
+      "seconds": 4.41,
       "beat": "THE QUESTION"
     },
     {
@@ -248,43 +248,43 @@
     {
       "index": 36,
       "kind": "reveal",
-      "seconds": 4.04,
+      "seconds": 4.44,
       "beat": "THE ANSWER"
     },
     {
       "index": 37,
       "kind": "elim",
-      "seconds": 14.43,
+      "seconds": 17.97,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 38,
       "kind": "elim",
-      "seconds": 26.77,
+      "seconds": 31.63,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 39,
       "kind": "elim",
-      "seconds": 26.83,
+      "seconds": 30.03,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 40,
       "kind": "elim",
-      "seconds": 33.3,
+      "seconds": 25.03,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 41,
       "kind": "elim",
-      "seconds": 24.33,
+      "seconds": 24.97,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 42,
       "kind": "prose",
-      "seconds": 6.88,
+      "seconds": 11.17,
       "beat": "THE RULE"
     },
     {
@@ -294,24 +294,24 @@
       "beat": "NEXT"
     }
   ],
-  "caption_cues": 216,
+  "caption_cues": 230,
   "questions": [
     {
-      "id": "id-hiv-and-opportunistic-infections-hiv-patients-with-",
-      "system": "id",
-      "topic": "HIV and Opportunistic Infections",
-      "correct": "A"
-    },
-    {
-      "id": "heme-hemophilia-a-he-tells-you-his-b",
+      "id": "heme-aplastic-anemia-low-reticulocytes-",
       "system": "heme",
-      "topic": "Hemophilia A",
+      "topic": "Aplastic Anemia",
       "correct": "A"
     },
     {
-      "id": "renal-ace-inhibitors-versus-arbs-you-stop-the-ace-i",
-      "system": "renal",
-      "topic": "ACE Inhibitors Versus ARBs",
+      "id": "gi-acute-pancreatitis-diagnosis-he-says-only-one-t",
+      "system": "gi",
+      "topic": "Acute Pancreatitis Diagnosis",
+      "correct": "C"
+    },
+    {
+      "id": "endocrine-congenital-adrenal-hyperplasia-this-patient-s-low",
+      "system": "endocrine",
+      "topic": "Congenital Adrenal Hyperplasia",
       "correct": "A"
     }
   ],

@@ -11505,6 +11505,183 @@
         "date": "2026-12-13",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "id",
+      "topic": "Malaria: RBC Lysis and Jaundice",
+      "difficulty": 2,
+      "hook": "Is the jaundice from liver failure instead of hemolysis during malaria?",
+      "key_finding": "Elevated indirect bilirubin with hemolysis",
+      "vignette": "A 28-year-old man returns from a rural trip to West Africa. Two weeks later he develops fever with chills every other day, severe headache, and fatigue. On exam he appears icteric and is mildly tachycardic. Vitals: T 39.6 C, HR 112/min, BP 110/70 mmHg, RR 18/min, O2 sat 99% on room air. Labs: total bilirubin 4.8 mg/dL, direct bilirubin 0.6 mg/dL, AST 38 U/L, ALT 32 U/L, LDH 980 U/L, haptoglobin low, and peripheral smear shows ring forms in erythrocytes. Which cause best explains his jaundice?",
+      "short_vignette": "After travel, episodic fevers and ring forms. He is icteric with high LDH and low haptoglobin—what causes the jaundice?",
+      "stem": "Which mechanism best explains his jaundice in malaria?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hemolysis of infected RBCs causing predominantly indirect bilirubin",
+          "correct": true,
+          "why": "Malaria causes destruction of RBCs during the erythrocytic stage. This releases hemoglobin that is converted to unconjugated (indirect) bilirubin, with low haptoglobin and high LDH.",
+          "would_make_right": "Change the vignette so bilirubin is mostly indirect (high total with low direct), with elevated LDH and low haptoglobin consistent with hemolysis; the option would remain correct."
+        },
+        {
+          "letter": "B",
+          "text": "Hepatocyte necrosis from direct parasitic invasion causing elevated transaminases",
+          "correct": false,
+          "why": "This would be expected to raise AST/ALT substantially if the main process were hepatocyte necrosis. His transaminases are near normal and the key evidence supports hemolysis.",
+          "would_make_right": "Increase AST/ALT dramatically (for example, several hundred units) and add findings of hepatocellular injury (eg, coagulopathy) while removing smear evidence of RBC infection."
+        },
+        {
+          "letter": "C",
+          "text": "Cholestasis due to bile duct obstruction from malaria",
+          "correct": false,
+          "why": "Bile duct obstruction produces a cholestatic pattern with predominantly conjugated (direct) bilirubin and typically elevated alkaline phosphatase. His direct bilirubin is low and the pattern is hemolytic.",
+          "would_make_right": "Add elevated alkaline phosphatase and high direct bilirubin with a cholestatic profile, and describe clinical findings of obstruction; then this could fit."
+        },
+        {
+          "letter": "D",
+          "text": "Impaired glucuronidation in liver leading to isolated indirect bilirubin",
+          "correct": false,
+          "why": "Gilbert-like disorders cause benign, nonhemolytic unconjugated hyperbilirubinemia. Malaria-specific hemolysis markers (high LDH, low haptoglobin, ring forms) are present.",
+          "would_make_right": "Remove smear ring forms and hemolysis markers (normal LDH/haptoglobin) while keeping isolated mild indirect hyperbilirubinemia; then this could become correct."
+        },
+        {
+          "letter": "E",
+          "text": "Renal failure causing bilirubin retention and predominantly direct bilirubin",
+          "correct": false,
+          "why": "Renal failure does not typically cause a hemolysis pattern or direct-predominant bilirubin elevations. The vignette provides clear hemolytic evidence instead.",
+          "would_make_right": "Add markedly elevated creatinine/uremia with low urine output and remove evidence of hemolysis (normal LDH/haptoglobin) to shift the cause toward retention."
+        }
+      ],
+      "rule": "In malaria, look for erythrocytic hemolysis: elevated LDH, low haptoglobin, and predominantly indirect bilirubin.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Microbiology/Parasitology: Malaria",
+        "First Aid for the USMLE Step 1 - Pathology/General: Hemolysis and bilirubin metabolism"
+      ],
+      "id": "id-malaria-rbc-lysis-and-jaundice-is-the-jaundice-fr",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-13",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "cardiology",
+      "topic": "Beta Blockers: Bradycardia and AV Block",
+      "difficulty": 2,
+      "hook": "“I’m bradycardic after starting a beta blocker—so it must be an AV node problem, right?”",
+      "key_finding": "PR prolongation with sinus bradycardia",
+      "vignette": "A 62-year-old man with stable angina started metoprolol. One week later he reports lightheadedness and fatigue. Vitals show BP 128/74 mmHg and HR 46/min. ECG demonstrates sinus bradycardia with a PR interval of 240 ms. Labs show normal electrolytes: Na 140 mEq/L, K 4.1 mEq/L, and Mg 2.0 mg/dL. He has no fever and no new neurologic deficits. Which mechanism best explains his ECG change after beta blocker therapy?",
+      "short_vignette": "Week after metoprolol: HR 46/min, PR 240 ms, electrolytes normal. What beta-blocker mechanism explains AV nodal conduction slowing?",
+      "stem": "Which beta blocker effect best explains his prolonged PR interval?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Decreased AV nodal conduction velocity via β1 blockade",
+          "correct": true,
+          "why": "β1 blockade in the heart reduces sympathetic input to the AV node, slowing phase 4 depolarization and decreasing conduction velocity, which prolongs PR interval.",
+          "would_make_right": "If the vignette noted AV block symptoms soon after metoprolol and ECG showed PR prolongation without other findings, this option would remain correct; changing ECG to shorter PR would make it less fitting."
+        },
+        {
+          "letter": "B",
+          "text": "Increased AV nodal conduction via enhanced sympathetic tone",
+          "correct": false,
+          "why": "Beta blockers reduce sympathetic tone rather than increase it, so AV nodal conduction should not speed up.",
+          "would_make_right": "If the vignette instead described tachycardia and a shortened PR interval after starting therapy, this option could be plausible."
+        },
+        {
+          "letter": "C",
+          "text": "Reduced ventricular contractility causing retrograde atrial stretch",
+          "correct": false,
+          "why": "Reduced contractility primarily affects stroke volume and cardiac output, not AV nodal conduction timing reflected by PR interval.",
+          "would_make_right": "If the ECG abnormality were new atrial fibrillation rather than PR prolongation (with variable R-R), this option would better match the scenario."
+        },
+        {
+          "letter": "D",
+          "text": "Direct blockage of the His-Purkinje system leading to wide QRS",
+          "correct": false,
+          "why": "Beta blockers do not typically produce conduction disease localized to the His-Purkinje system with a widened QRS; PR prolongation suggests AV nodal delay.",
+          "would_make_right": "If the ECG showed a new wide QRS with complete heart block after the drug, then a His-Purkinje mechanism could be more appropriate."
+        },
+        {
+          "letter": "E",
+          "text": "Compensatory renin release causing electrolyte shifts that prolong PR",
+          "correct": false,
+          "why": "Renin release affects blood pressure and volume status rather than acutely prolonging PR via AV nodal conduction; electrolytes are normal here.",
+          "would_make_right": "If the vignette showed hypokalemia or hypermagnesemia concurrent with drug initiation and ECG PR prolongation, electrolyte-related explanations could compete."
+        }
+      ],
+      "rule": "Beta blockers slow AV nodal conduction (↑PR) by decreasing sympathetic β1 stimulation of the heart.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiovascular Drugs (Beta Blockers)",
+        "ACLS/Pharmacology principles: β1 effects on AV node"
+      ],
+      "id": "cardiology-beta-blockers-bradycardia-and-av-block-i-m-bradycardic-af",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-13",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Statins: HMG-CoA Reductase Inhibition",
+      "difficulty": 2,
+      "hook": "The patient’s cholesterol dropped—so you assume statins work by increasing cholesterol absorption?",
+      "key_finding": "Low LDL via increased hepatic LDL receptors",
+      "vignette": "A 62-year-old man with hyperlipidemia started statin therapy. After 6 weeks, his LDL cholesterol decreased from 168 mg/dL to 98 mg/dL. He asks why his levels improved. He has no abdominal pain or diarrhea, and his liver enzymes are mildly elevated to 55 U/L. Vitals: BP 128/76 mmHg, HR 72/min. Lipid panel shows unchanged triglycerides at 140 mg/dL. Which mechanism best explains the LDL reduction?",
+      "short_vignette": "LDL falls after statin; triglycerides unchanged. Which mechanism explains increased hepatic LDL receptor activity?",
+      "stem": "Which mechanism best explains this patient's statin-associated LDL reduction?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Inhibits HMG-CoA reductase, increasing hepatic LDL receptor expression",
+          "correct": true,
+          "why": "Statins decrease hepatic cholesterol synthesis, leading to upregulation of LDL receptors and increased LDL clearance from blood.",
+          "would_make_right": "Keep the vignette focused on LDL reduction; the correct option would remain best if LDL remains the primary changed lipid fraction."
+        },
+        {
+          "letter": "B",
+          "text": "Increases intestinal cholesterol absorption by enhancing NPC1L1 activity",
+          "correct": false,
+          "why": "Enhancing absorption would raise serum LDL rather than lower it. This misunderstands the site and direction of effect.",
+          "would_make_right": "Change the lipid pattern so LDL increases and add a drug history consistent with intestinal cholesterol absorption enhancement."
+        },
+        {
+          "letter": "C",
+          "text": "Activates lipoprotein lipase to hydrolyze chylomicrons and VLDL",
+          "correct": false,
+          "why": "Activating lipoprotein lipase primarily lowers triglycerides (chylomicrons/VLDL), not LDL. The vignette shows triglycerides are unchanged.",
+          "would_make_right": "Modify the vignette so triglycerides fall substantially (eg, 140 to 60 mg/dL) while LDL changes minimally."
+        },
+        {
+          "letter": "D",
+          "text": "Binds bile acids in the intestine, reducing fecal and increasing LDL synthesis",
+          "correct": false,
+          "why": "Bile acid sequestration reduces cholesterol pool availability, generally increases bile acid excretion and lowers LDL, not increases synthesis via binding that increases LDL production.",
+          "would_make_right": "Replace statin with a bile acid sequestrant history and adjust the vignette to show increased GI-related side effects typical of that class."
+        },
+        {
+          "letter": "E",
+          "text": "Blocks LDL uptake by hepatocytes, preventing receptor-mediated endocytosis",
+          "correct": false,
+          "why": "Blocking LDL uptake would worsen hyperlipidemia, increasing LDL rather than decreasing it.",
+          "would_make_right": "Change the vignette outcome so LDL rises after treatment, consistent with impaired hepatic LDL clearance."
+        }
+      ],
+      "rule": "Statins lower LDL by decreasing hepatic cholesterol synthesis, which increases LDL receptor expression and LDL clearance.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiovascular Pharmacology",
+        "ACC/AHA cholesterol guideline (mechanism-focused summary)"
+      ],
+      "id": "pharm-statins-hmg-coa-reductase-inhibition-the-patient-s-chol",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-13",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

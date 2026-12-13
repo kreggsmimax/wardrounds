@@ -1,0 +1,919 @@
+1
+00:00:00,100 --> 00:00:01,434
+This is Ward Rounds.
+
+2
+00:00:01,668 --> 00:00:03,713
+Step 1, question by question.
+
+3
+00:00:03,945 --> 00:00:05,845
+Today's set has 3 questions.
+
+4
+00:00:06,076 --> 00:00:08,201
+Pause whenever you need to, and commit to
+
+5
+00:00:08,221 --> 00:00:10,161
+an answer before the explanation.
+
+6
+00:00:11,200 --> 00:00:13,825
+Low reticulocytes make you think “iron
+
+7
+00:00:13,845 --> 00:00:16,430
+deficiency,” but the bone marrow signal gives it
+
+8
+00:00:16,450 --> 00:00:19,655
+away—what is it? This one is hematology.
+
+9
+00:00:19,887 --> 00:00:21,116
+Question 1 of 3.
+
+10
+00:00:22,283 --> 00:00:24,948
+A 28-year-old woman presents with 3 weeks of
+
+11
+00:00:24,968 --> 00:00:28,131
+fatigue, recurrent mouth ulcers, and bruising.
+
+12
+00:00:28,362 --> 00:00:37,539
+Vitals: T 37.6°C, HR 112/min, BP 110/68 mmHg,
+
+13
+00:00:37,704 --> 00:00:45,000
+RR 16/min. CBC shows hemoglobin 7.2 g/dL, WBC
+
+14
+00:00:45,020 --> 00:00:50,315
+1.1 ×10^3/µL, platelets 18 ×10^3/µL.
+
+15
+00:00:52,046 --> 00:00:54,895
+Peripheral smear shows normocytic indices and no
+
+16
+00:00:54,915 --> 00:00:56,091
+abnormal cells.
+
+17
+00:00:57,267 --> 00:01:00,931
+Reticulocyte count is 0.3% and absolute
+
+18
+00:01:00,951 --> 00:01:04,512
+reticulocytes are low. Serum B12 and folate are
+
+19
+00:01:04,532 --> 00:01:07,460
+normal. Bone marrow aspiration demonstrates
+
+20
+00:01:07,480 --> 00:01:10,210
+markedly hypocellular marrow with increased fat
+
+21
+00:01:10,230 --> 00:01:13,183
+spaces. Which diagnosis best explains her
+
+22
+00:01:13,203 --> 00:01:14,353
+pancytopenia?
+
+23
+00:01:15,433 --> 00:01:17,202
+Here is the finding that decides it.
+
+24
+00:01:17,436 --> 00:01:20,073
+Bone marrow: hypocellular, fatty
+
+25
+00:01:20,775 --> 00:01:23,255
+Which bone marrow process is most consistent
+
+26
+00:01:23,275 --> 00:01:24,675
+with her pancytopenia?
+
+27
+00:01:25,374 --> 00:01:27,831
+Pause here. Commit to an answer before the
+
+28
+00:01:27,851 --> 00:01:28,777
+explanation.
+
+29
+00:01:33,341 --> 00:01:34,636
+The answer is A.
+
+30
+00:01:34,881 --> 00:01:37,374
+Replacement of hematopoietic stem cells with
+
+31
+00:01:37,394 --> 00:01:38,399
+fatty stroma.
+
+32
+00:01:39,051 --> 00:01:42,189
+Option A. Replacement of hematopoietic stem
+
+33
+00:01:42,209 --> 00:01:43,715
+cells with fatty stroma.
+
+34
+00:01:43,946 --> 00:01:47,202
+Aplastic anemia is characterized by hypocellular
+
+35
+00:01:47,222 --> 00:01:49,952
+bone marrow due to failure of hematopoietic stem
+
+36
+00:01:49,972 --> 00:01:52,859
+cells, often with increased fat spaces.
+
+37
+00:01:53,091 --> 00:01:55,610
+This matches pancytopenia with very low
+
+38
+00:01:55,630 --> 00:01:56,886
+reticulocytes.
+
+39
+00:01:57,951 --> 00:02:01,221
+Option B. Rapid destruction of antibody-coated
+
+40
+00:02:01,241 --> 00:02:02,470
+platelets in the spleen.
+
+41
+00:02:02,701 --> 00:02:05,708
+This describes immune thrombocytopenia, which
+
+42
+00:02:05,728 --> 00:02:08,667
+typically causes isolated thrombocytopenia.
+
+43
+00:02:08,899 --> 00:02:11,497
+The vignette shows pancytopenia with low
+
+44
+00:02:11,517 --> 00:02:14,115
+reticulocytes and hypocellular marrow.
+
+45
+00:02:14,346 --> 00:02:16,102
+For B to be the answer, you would
+
+46
+00:02:16,122 --> 00:02:18,616
+need this: If the vignette changed labs to
+
+47
+00:02:18,636 --> 00:02:23,616
+platelets 18 ×10^3/µL with normal hemoglobin and
+
+48
+00:02:23,636 --> 00:02:27,892
+WBC, and marrow was normal/hypercellular, then
+
+49
+00:02:27,912 --> 00:02:28,983
+this would be correct.
+
+50
+00:02:29,918 --> 00:02:32,727
+Option C. Clonal marrow proliferation with
+
+51
+00:02:32,747 --> 00:02:35,450
+myeloid maturation arrest and blasts.
+
+52
+00:02:35,681 --> 00:02:38,635
+Myelodysplastic syndromes or acute leukemia
+
+53
+00:02:38,655 --> 00:02:41,214
+would show dysplastic cells or blasts and a
+
+54
+00:02:41,234 --> 00:02:44,174
+hypercellular or dysplastic marrow pattern
+
+55
+00:02:44,194 --> 00:02:46,477
+rather than markedly hypocellular fatty
+
+56
+00:02:46,497 --> 00:02:49,135
+replacement. The reticulocyte suppression can
+
+57
+00:02:49,155 --> 00:02:51,740
+overlap, but the marrow description is the key
+
+58
+00:02:51,760 --> 00:02:54,516
+discriminator. For C to be the answer, you
+
+59
+00:02:54,536 --> 00:02:56,793
+would need this: If the vignette replaced the
+
+60
+00:02:56,813 --> 00:02:59,569
+hypocellular marrow with a hypercellular marrow
+
+61
+00:02:59,589 --> 00:03:03,780
+containing ≥20% blasts, this would become
+
+62
+00:03:03,800 --> 00:03:04,450
+correct.
+
+63
+00:03:05,501 --> 00:03:08,310
+Option D. Defective heme synthesis causing
+
+64
+00:03:08,330 --> 00:03:10,993
+microcytic anemia with high RDW.
+
+65
+00:03:11,228 --> 00:03:13,945
+Iron deficiency anemia classically produces
+
+66
+00:03:13,965 --> 00:03:17,668
+microcytosis and often elevated RDW, not
+
+67
+00:03:17,688 --> 00:03:20,352
+pancytopenia with profound leukopenia and
+
+68
+00:03:20,372 --> 00:03:23,787
+thrombocytopenia. Aplastic anemia is a marrow
+
+69
+00:03:23,807 --> 00:03:26,733
+production failure. For D to be the answer,
+
+70
+00:03:26,886 --> 00:03:28,918
+you would need this: If the vignette showed
+
+71
+00:03:28,938 --> 00:03:32,405
+low MCV with normal WBC and platelets and
+
+72
+00:03:32,425 --> 00:03:34,826
+a marrow with iron deficiency but preserved
+
+73
+00:03:34,846 --> 00:03:37,576
+cellularity, this would fit iron deficiency
+
+74
+00:03:37,596 --> 00:03:38,312
+instead.
+
+75
+00:03:39,351 --> 00:03:42,502
+Option E. Abnormal hemoglobin formation leading
+
+76
+00:03:42,522 --> 00:03:44,672
+to target cells and hemolysis.
+
+77
+00:03:44,904 --> 00:03:47,555
+Hemoglobinopathies cause characteristic smear
+
+78
+00:03:47,575 --> 00:03:49,542
+findings and often hemolysis with
+
+79
+00:03:49,562 --> 00:03:53,226
+reticulocytosis, not hypocellular fatty marrow
+
+80
+00:03:53,246 --> 00:03:56,200
+and pancytopenia. The smear and reticulocyte
+
+81
+00:03:56,220 --> 00:03:58,384
+count oppose this. For E to be the
+
+82
+00:03:58,404 --> 00:04:01,029
+answer, you would need this: If the vignette
+
+83
+00:04:01,049 --> 00:04:03,831
+added elevated reticulocytes and a smear with
+
+84
+00:04:03,851 --> 00:04:06,778
+target cells plus normal marrow cellularity,
+
+85
+00:04:07,036 --> 00:04:08,357
+this would become plausible.
+
+86
+00:04:09,368 --> 00:04:12,309
+Pancytopenia with very low reticulocytes and
+
+87
+00:04:12,329 --> 00:04:15,598
+hypocellular (fatty) marrow indicates failure of
+
+88
+00:04:15,618 --> 00:04:17,768
+hematopoietic stem cell production.
+
+89
+00:04:18,472 --> 00:04:20,873
+He says, 'Only one test matters for
+
+90
+00:04:20,893 --> 00:04:23,294
+pancreatitis,' but you must use the full
+
+91
+00:04:23,314 --> 00:04:25,836
+diagnostic criteria. This one is
+
+92
+00:04:25,856 --> 00:04:28,769
+gastroenterology. Question 2 of 3.
+
+93
+00:04:29,872 --> 00:04:32,313
+A 42-year-old man presents with severe
+
+94
+00:04:32,333 --> 00:04:35,207
+epigastric pain radiating to the back and nausea
+
+95
+00:04:35,227 --> 00:04:36,049
+for 2 days. He drinks alcohol daily.
+
+96
+00:04:36,069 --> 00:04:36,369
+Vitals: T 38.2 C (100.8 F), HR 102/min,
+
+97
+00:04:36,069 --> 00:04:36,369
+BP 128/76 mm Hg.
+
+98
+00:04:36,069 --> 00:04:36,369
+Exam shows epigastric tenderness without
+
+99
+00:04:36,069 --> 00:04:36,619
+guarding.
+
+100
+00:04:53,289 --> 00:04:57,557
+Labs show AST 70 U/L, ALT 65 U/L,
+
+101
+00:04:58,539 --> 00:05:02,913
+and serum lipase 920 U/L (laboratory upper limit
+
+102
+00:05:02,933 --> 00:05:07,228
+200 U/L). Abdominal ultrasound shows gallstones.
+
+103
+00:05:07,460 --> 00:05:09,782
+How should pancreatitis be diagnosed in this
+
+104
+00:05:09,802 --> 00:05:10,439
+patient?
+
+105
+00:05:11,455 --> 00:05:13,224
+Here is the finding that decides it.
+
+106
+00:05:13,455 --> 00:05:14,592
+Serum lipase ≥ 3× upper limit
+
+107
+00:05:17,683 --> 00:05:20,150
+Which finding best supports the diagnosis of
+
+108
+00:05:20,170 --> 00:05:21,741
+acute pancreatitis?
+
+109
+00:05:22,445 --> 00:05:24,902
+Pause here. Commit to an answer before the
+
+110
+00:05:24,922 --> 00:05:25,848
+explanation.
+
+111
+00:05:30,362 --> 00:05:31,710
+The answer is C.
+
+112
+00:05:32,007 --> 00:05:35,039
+Serum lipase 4.6× the upper limit.
+
+113
+00:05:35,731 --> 00:05:40,013
+Option C. Serum lipase 4.6× the upper limit.
+
+114
+00:05:40,247 --> 00:05:44,385
+Serum lipase is elevated to ≥3× the upper
+
+115
+00:05:44,405 --> 00:05:47,503
+limit, which is a core diagnostic criterion for
+
+116
+00:05:47,523 --> 00:05:49,753
+acute pancreatitis when consistent with
+
+117
+00:05:49,773 --> 00:05:50,529
+symptoms.
+
+118
+00:05:51,548 --> 00:05:56,027
+Option A. Serum amylase 1.5× the upper limit.
+
+119
+00:05:56,259 --> 00:05:59,317
+Mild elevations of amylase can occur with many
+
+120
+00:05:59,337 --> 00:06:01,541
+conditions and are not specific for acute
+
+121
+00:06:01,561 --> 00:06:05,186
+pancreatitis. The diagnostic criterion requires
+
+122
+00:06:05,206 --> 00:06:08,395
+lipase or amylase elevated to at least 3×
+
+123
+00:06:08,640 --> 00:06:10,475
+the upper limit. For A to be the
+
+124
+00:06:10,495 --> 00:06:13,449
+answer, you would need this: Change lipase to
+
+125
+00:06:13,469 --> 00:06:17,660
+920 U/L with ULN 200 while amylase remains
+
+126
+00:06:17,680 --> 00:06:21,107
+only 1.5×; then amylase would not be the
+
+127
+00:06:21,127 --> 00:06:22,487
+best supportive finding.
+
+128
+00:06:23,515 --> 00:06:27,125
+Option B. Serum lipase 2× the upper limit.
+
+129
+00:06:27,357 --> 00:06:30,060
+A 2× elevation does not meet the usual
+
+130
+00:06:30,080 --> 00:06:32,428
+threshold used for diagnostic support.
+
+131
+00:06:32,659 --> 00:06:35,310
+The criterion is at least 3× the upper
+
+132
+00:06:35,330 --> 00:06:37,454
+limit in the appropriate clinical setting.
+
+133
+00:06:37,686 --> 00:06:39,416
+For B to be the answer, you would
+
+134
+00:06:39,436 --> 00:06:42,639
+need this: Lower the reported lipase to 400
+
+135
+00:06:42,659 --> 00:06:47,389
+U/L (2× ULN 200) while keeping symptoms; then
+
+136
+00:06:47,409 --> 00:06:50,020
+pancreatitis would be less strongly supported.
+
+137
+00:06:51,015 --> 00:06:53,995
+Option D. Normal serum lipase with mild
+
+138
+00:06:54,015 --> 00:06:57,455
+epigastric tenderness. Normal pancreatic enzymes
+
+139
+00:06:57,475 --> 00:07:00,455
+argue against acute pancreatitis, especially in
+
+140
+00:07:00,475 --> 00:07:02,902
+the absence of imaging-confirming findings.
+
+141
+00:07:03,133 --> 00:07:05,507
+Tenderness alone is not diagnostic.
+
+142
+00:07:05,738 --> 00:07:07,442
+For D to be the answer, you would
+
+143
+00:07:07,462 --> 00:07:10,232
+need this: Change lipase to normal and add
+
+144
+00:07:10,252 --> 00:07:12,717
+imaging evidence of pancreatic inflammation;
+
+145
+00:07:12,962 --> 00:07:15,704
+then imaging-based criteria could become best.
+
+146
+00:07:16,698 --> 00:07:19,402
+Option E. Gallstones on ultrasound without
+
+147
+00:07:19,422 --> 00:07:22,273
+enzyme elevation. Gallstones can be present
+
+148
+00:07:22,293 --> 00:07:25,431
+without pancreatitis. Diagnosis requires
+
+149
+00:07:25,451 --> 00:07:28,286
+clinical features and/or enzyme elevation to
+
+150
+00:07:28,306 --> 00:07:31,233
+meet diagnostic criteria. For E to be the
+
+151
+00:07:31,253 --> 00:07:34,325
+answer, you would need this: Keep gallstones but
+
+152
+00:07:34,345 --> 00:07:39,167
+raise lipase to ≥3× ULN; then enzyme elevation
+
+153
+00:07:39,187 --> 00:07:41,601
+would support diagnosis as in the vignette.
+
+154
+00:07:42,665 --> 00:07:45,539
+Acute pancreatitis is diagnosed when typical
+
+155
+00:07:45,559 --> 00:07:49,552
+symptoms plus ≥3× upper-limit lipase/amylase
+
+156
+00:07:50,665 --> 00:07:52,908
+and/or characteristic imaging findings are
+
+157
+00:07:52,928 --> 00:07:53,591
+present.
+
+158
+00:07:54,665 --> 00:07:57,066
+This patient’s low cortisol mimics adrenal
+
+159
+00:07:57,086 --> 00:08:00,236
+insufficiency, but the key is androgen excess.
+
+160
+00:08:00,470 --> 00:08:01,830
+This one is endocrine.
+
+161
+00:08:02,062 --> 00:08:03,423
+Question 3 of 3.
+
+162
+00:08:04,117 --> 00:08:07,136
+A 9-day-old phenotypic female infant is brought
+
+163
+00:08:07,156 --> 00:08:09,530
+for poor feeding and recurrent vomiting.
+
+164
+00:08:09,764 --> 00:08:12,809
+Parents report progressive lethargy since day 3.
+
+165
+00:08:13,040 --> 00:08:22,086
+Vitals show T 36.9°C, HR 168/min, BP 62/38
+
+166
+00:08:22,106 --> 00:08:22,656
+mmHg, and glucose 48 mg/dL.
+
+167
+00:08:26,317 --> 00:08:29,441
+On exam, external genitalia are virilized with
+
+168
+00:08:29,461 --> 00:08:32,125
+clitoromegaly and fused labial folds.
+
+169
+00:08:32,359 --> 00:08:40,470
+Labs: Na+ 127 mEq/L, K+ 6.2 mEq/L, and
+
+170
+00:08:40,490 --> 00:08:43,694
+serum 17-hydroxyprogesterone is markedly
+
+171
+00:08:43,714 --> 00:08:46,839
+elevated. Which enzyme deficiency best explains
+
+172
+00:08:46,859 --> 00:08:47,969
+this presentation?
+
+173
+00:08:49,217 --> 00:08:50,985
+Here is the finding that decides it.
+
+174
+00:08:51,219 --> 00:08:53,514
+Newborn with ambiguous genitalia
+
+175
+00:08:54,161 --> 00:08:56,496
+Which enzyme deficiency most explains this
+
+176
+00:08:56,516 --> 00:08:57,916
+patient’s presentation?
+
+177
+00:08:58,624 --> 00:09:01,080
+Pause here. Commit to an answer before the
+
+178
+00:09:01,100 --> 00:09:02,026
+explanation.
+
+179
+00:09:06,591 --> 00:09:07,859
+The answer is A.
+
+180
+00:09:08,012 --> 00:09:10,320
+21-hydroxylase deficiency.
+
+181
+00:09:10,977 --> 00:09:14,232
+Option A. 21-hydroxylase deficiency.
+
+182
+00:09:14,464 --> 00:09:17,588
+21-hydroxylase deficiency causes decreased
+
+183
+00:09:17,608 --> 00:09:20,444
+cortisol and aldosterone with increased adrenal
+
+184
+00:09:20,464 --> 00:09:22,838
+androgen production, leading to virilized
+
+185
+00:09:22,858 --> 00:09:26,865
+genitalia. Elevated 17-hydroxyprogesterone is
+
+186
+00:09:26,885 --> 00:09:27,956
+characteristic.
+
+187
+00:09:28,993 --> 00:09:32,354
+Option B. 11β-hydroxylase deficiency.
+
+188
+00:09:32,588 --> 00:09:36,187
+11β-hydroxylase deficiency decreases cortisol
+
+189
+00:09:36,207 --> 00:09:39,752
+and increases 11-deoxycorticosterone, causing
+
+190
+00:09:39,772 --> 00:09:43,147
+hypertension and hypokalemia—not hyperkalemic
+
+191
+00:09:43,167 --> 00:09:46,450
+salt wasting. Virilization can occur, but the
+
+192
+00:09:46,470 --> 00:09:48,343
+electrolyte pattern would differ.
+
+193
+00:09:48,575 --> 00:09:50,384
+For B to be the answer, you would
+
+194
+00:09:50,404 --> 00:09:54,029
+need this: Change vitals/labs to hypertension
+
+195
+00:09:54,049 --> 00:09:58,397
+(e.g., BP 92/58) and hypokalemia instead of
+
+196
+00:09:58,417 --> 00:09:59,528
+hyperkalemia.
+
+197
+00:10:00,577 --> 00:10:04,371
+Option C. 17α-hydroxylase deficiency.
+
+198
+00:10:04,603 --> 00:10:08,557
+17α-hydroxylase deficiency reduces sex steroid
+
+199
+00:10:08,577 --> 00:10:10,807
+and cortisol synthesis and increases
+
+200
+00:10:10,827 --> 00:10:13,517
+mineralocorticoid precursors, causing
+
+201
+00:10:13,537 --> 00:10:16,596
+hypertension and hypokalemia. It does not
+
+202
+00:10:16,616 --> 00:10:20,320
+produce elevated androgens/virilization. For C
+
+203
+00:10:20,340 --> 00:10:22,411
+to be the answer, you would need this:
+
+204
+00:10:22,590 --> 00:10:24,832
+Change the phenotype to absent puberty/sexual
+
+205
+00:10:25,669 --> 00:10:28,412
+infantilism and replace hyperkalemia with
+
+206
+00:10:28,432 --> 00:10:29,595
+hypokalemia.
+
+207
+00:10:30,660 --> 00:10:33,784
+Option D. Aldosterone synthase deficiency.
+
+208
+00:10:34,018 --> 00:10:36,879
+Aldosterone synthase deficiency would cause salt
+
+209
+00:10:36,899 --> 00:10:39,340
+wasting and hypotension, but it would not
+
+210
+00:10:39,360 --> 00:10:41,972
+explain virilized genitalia with markedly
+
+211
+00:10:41,992 --> 00:10:45,827
+elevated 17-hydroxyprogesterone. For D to be the
+
+212
+00:10:45,847 --> 00:10:48,643
+answer, you would need this: Remove genital
+
+213
+00:10:48,663 --> 00:10:50,827
+virilization findings and replace the
+
+214
+00:10:50,847 --> 00:10:53,879
+17-hydroxyprogesterone result with normal
+
+215
+00:10:53,899 --> 00:10:54,628
+values.
+
+216
+00:10:55,643 --> 00:10:58,267
+Option E. Aromatase deficiency.
+
+217
+00:10:58,499 --> 00:11:01,097
+Aromatase deficiency impairs conversion of
+
+218
+00:11:01,117 --> 00:11:03,531
+androgens to estrogens, leading to estrogen
+
+219
+00:11:03,551 --> 00:11:05,992
+deficiency and delayed development rather than
+
+220
+00:11:06,012 --> 00:11:08,623
+neonatal salt-wasting adrenal crisis with
+
+221
+00:11:08,643 --> 00:11:12,386
+elevated 17-hydroxyprogesterone. For E to be the
+
+222
+00:11:12,406 --> 00:11:15,163
+answer, you would need this: Change the timeline
+
+223
+00:11:15,183 --> 00:11:17,663
+to later pubertal failure and include no
+
+224
+00:11:17,683 --> 00:11:19,464
+electrolyte abnormalities.
+
+225
+00:11:20,610 --> 00:11:23,735
+In classic CAH, look for androgen excess plus
+
+226
+00:11:23,755 --> 00:11:26,444
+cortisol/aldosterone deficiency—21-hydroxylase
+
+227
+00:11:27,847 --> 00:11:30,786
+causes high 17-hydroxyprogesterone.
+
+228
+00:11:31,827 --> 00:11:36,165
+Next: Aortic stenosis. Same format, same honesty
+
+229
+00:11:36,185 --> 00:11:37,519
+about the wrong answers.
+
+230
+00:11:37,750 --> 00:11:39,558
+Subscribe so you don't miss it.

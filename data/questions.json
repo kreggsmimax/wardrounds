@@ -11210,6 +11210,301 @@
         "date": "2026-12-12",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "heme",
+      "topic": "Folate Deficiency",
+      "difficulty": 2,
+      "hook": "He drinks little but has macrocytosis—don’t blame B12 deficiency without the decisive clue.",
+      "key_finding": "Methylmalonic acid: normal",
+      "vignette": "A 28-year-old woman presents with fatigue and sore tongue for 2 weeks. She is vegetarian and has a 6-week history of poor appetite with minimal food intake. Exam shows mild glossitis and diffuse pallor. Vitals: T 37.0°C, HR 98/min, BP 112/70 mmHg, RR 16/min, SpO2 99% on room air. Labs: Hb 9.6 g/dL, MCV 118 fL, WBC 3,200/mm3, platelets 140,000/mm3. Serum folate is low. Serum vitamin B12 is borderline. Which lab result best distinguishes folate deficiency from vitamin B12 deficiency?",
+      "short_vignette": "Vegetarian with low folate, pancytopenia, MCV 118 fL. B12 borderline—what test separates folate vs B12 deficiency?",
+      "stem": "Which lab result best distinguishes folate deficiency from vitamin B12 deficiency?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Elevated methylmalonic acid",
+          "correct": false,
+          "why": "Elevated methylmalonic acid indicates impaired conversion of methylmalonyl-CoA to succinyl-CoA, which occurs in vitamin B12 deficiency. Folate deficiency alone does not cause this metabolic block.",
+          "would_make_right": "Replace the vignette’s low serum folate with normal folate and make vitamin B12 clearly low; the patient would then have elevated methylmalonic acid."
+        },
+        {
+          "letter": "B",
+          "text": "Normal methylmalonic acid",
+          "correct": true,
+          "why": "In folate deficiency, DNA synthesis is impaired, but methylmalonyl-CoA metabolism remains intact because B12-dependent enzymes function normally. Thus methylmalonic acid is normal.",
+          "would_make_right": "Keep folate low and B12 borderline/adequate; confirm methylmalonic acid is normal to support folate deficiency."
+        },
+        {
+          "letter": "C",
+          "text": "Elevated homocysteine with normal methylmalonic acid",
+          "correct": false,
+          "why": "Homocysteine can be elevated in both folate and B12 deficiencies because both impair remethylation to methionine. The discriminating marker is methylmalonic acid.",
+          "would_make_right": "Add a specific homocysteine result for both deficiencies; but methylmalonic acid must be normal for folate deficiency to remain the correct answer."
+        },
+        {
+          "letter": "D",
+          "text": "Presence of anti-intrinsic factor antibodies",
+          "correct": false,
+          "why": "Anti-intrinsic factor antibodies suggest pernicious anemia, a cause of vitamin B12 deficiency due to autoimmune destruction of intrinsic factor production. This would not be expected in isolated folate deficiency from poor intake.",
+          "would_make_right": "Make the patient older with autoimmune history and explicitly state anti-intrinsic factor antibodies positive; that would shift the diagnosis toward B12 deficiency."
+        },
+        {
+          "letter": "E",
+          "text": "Iron deficiency indices: low ferritin and high RDW",
+          "correct": false,
+          "why": "Low ferritin and high RDW indicate iron deficiency anemia, which causes microcytosis (low MCV), not macrocytosis.",
+          "would_make_right": "Change the MCV from 118 fL to 70–80 fL and add low ferritin; then iron deficiency would become the best explanation."
+        }
+      ],
+      "rule": "If vitamin B12 deficiency is suspected, methylmalonic acid rises; folate deficiency causes megaloblastic anemia with normal methylmalonic acid.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Hematology: Megaloblastic Anemias",
+        "USMLE/biochem correlation of methylmalonic acid vs homocysteine"
+      ],
+      "id": "heme-folate-deficiency-he-drinks-little-b",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-13",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Anthracycline Cardiotoxicity",
+      "difficulty": 3,
+      "hook": "They mistake dose-independent acute toxicity for anthracycline dose-related chronic cardiomyopathy.",
+      "key_finding": "Decreased LVEF after cumulative exposure",
+      "vignette": "A 52-year-old woman with metastatic breast cancer received several months of IV doxorubicin. She now reports progressive exertional dyspnea. Vitals are T 37.1°C, HR 102/min, BP 132/78 mmHg, RR 18/min, SpO2 96% on room air. ECG shows low voltage with diffuse T-wave changes. Echocardiography reveals LVEF 35% and global hypokinesis; prior baseline LVEF was 60% before chemotherapy. She is afebrile and has no new murmurs. Labs show normal troponin and BNP of 420 pg/mL. Which prior therapy best explains her current heart failure?",
+      "short_vignette": "Cancer patient on doxorubicin develops global hypokinesis and LVEF drop after cumulative therapy—most consistent with anthracycline cardiomyopathy.",
+      "stem": "Which prior therapy best explains her current heart failure?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cumulative doxorubicin exposure causing dose-related dilated cardiomyopathy",
+          "correct": true,
+          "why": "Anthracyclines (eg, doxorubicin) cause cardiomyopathy that is classically dose-dependent and may present months to years after exposure. The finding of a new marked LVEF drop with global hypokinesis supports this mechanism.",
+          "would_make_right": "Add: 'She received a high cumulative doxorubicin dose' while keeping the same LVEF drop."
+        },
+        {
+          "letter": "B",
+          "text": "Cyclophosphamide causing acute hemorrhagic myocarditis",
+          "correct": false,
+          "why": "Cyclophosphamide toxicity classically involves hemorrhagic cystitis via acrolein, not dose-related chronic dilated cardiomyopathy. The vignette emphasizes global hypokinesis with an LVEF decline after anthracycline treatment.",
+          "would_make_right": "Change vignette to include: dysuria/hematuria and remove the doxorubicin exposure and new LVEF decline."
+        },
+        {
+          "letter": "C",
+          "text": "5-fluorouracil causing coronary vasospasm leading to NSTEMI",
+          "correct": false,
+          "why": "Fluoropyrimidines more often cause acute coronary spasm and ischemic syndromes, typically with ischemic ECG changes and troponin elevation. Here, troponin is normal and the pattern is global systolic dysfunction.",
+          "would_make_right": "Replace labs: 'Troponin elevated' and add: 'ECG shows ischemic ST changes with chest pain during infusion.'"
+        },
+        {
+          "letter": "D",
+          "text": "Herceptin causing reversible type 1 cardiomyopathy from erbB2 blockade",
+          "correct": false,
+          "why": "Trastuzumab (Herceptin) can cause cardiomyopathy, but it is more often reversible and associated with concurrent cardiotoxic risk; the question targets anthracycline cardiomyopathy mechanism. The stem specifically identifies doxorubicin use.",
+          "would_make_right": "Change the chemotherapy to: 'She received trastuzumab' and keep LVEF decline temporally linked to treatment."
+        },
+        {
+          "letter": "E",
+          "text": "Cisplatin causing volume overload from nephrotic-range protein loss",
+          "correct": false,
+          "why": "Cisplatin primarily causes nephrotoxicity leading to electrolyte disturbances and reduced renal function, not a direct dose-related decline in LVEF due to cardiomyopathy. The vignette shows normal-appearing labs aside from BNP and describes global hypokinesis.",
+          "would_make_right": "Add: 'Creatinine increased and urinalysis shows heavy proteinuria' and remove the doxorubicin history."
+        }
+      ],
+      "rule": "Anthracyclines cause dose-related cardiomyopathy presenting as progressive systolic dysfunction.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Antineoplastic Agents (Anthracyclines)",
+        "NCI/ASCO general guidance on anthracycline cardiotoxicity (dose-dependent risk)"
+      ],
+      "id": "pharm-anthracycline-cardiotoxicity-they-mistake-dose-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-13",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Amyotrophic Lateral Sclerosis",
+      "difficulty": 3,
+      "hook": "It’s tempting to blame peripheral nerve injury alone, but this patient has both UMN and LMN signs?",
+      "key_finding": "Mix of UMN and LMN deficits",
+      "vignette": "A 58-year-old man develops progressive weakness over 8 months. He reports difficulty climbing stairs and frequent tripping, along with muscle twitching in both arms. On exam, his speech is nasal and he has a hyperactive gag reflex. Muscle strength is reduced in the hands and legs. Deep tendon reflexes are brisk and clonus is present at the ankles. He also has muscle atrophy with fasciculations in the forearms. Sensation to light touch and pinprick is intact. MRI of the cervical spine shows no cord compression. EMG demonstrates active denervation in multiple limb muscles.",
+      "short_vignette": "Progressive weakness with fasciculations plus brisk reflexes and clonus; sensation intact; EMG shows denervation in multiple regions.",
+      "stem": "Which finding best supports a diagnosis of amyotrophic lateral sclerosis rather than isolated peripheral neuropathy?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Brisk reflexes and ankle clonus with intact sensation",
+          "correct": true,
+          "why": "UMN involvement produces hyperreflexia and clonus. Intact sensation argues against a primary peripheral neuropathy.",
+          "would_make_right": "Keep fasciculations/atrophy and add documented clonus with brisk reflexes while explicitly stating normal sensation."
+        },
+        {
+          "letter": "B",
+          "text": "Reduced reflexes with decreased sensation to pinprick",
+          "correct": false,
+          "why": "Reduced reflexes and sensory loss suggest peripheral neuropathy. ALS should show UMN signs like hyperreflexia rather than global sensory impairment.",
+          "would_make_right": "Replace clonus/brisk reflexes with hypoactive reflexes and add loss of pinprick sensation."
+        },
+        {
+          "letter": "C",
+          "text": "Lower motor neuron signs limited to one body region",
+          "correct": false,
+          "why": "ALS typically progresses with involvement of multiple body regions. Focal LMN-limited findings suggest a localized lesion or motor radiculopathy.",
+          "would_make_right": "Change EMG to active denervation only in one contiguous region and remove UMN signs."
+        },
+        {
+          "letter": "D",
+          "text": "Upper motor neuron signs without any muscle fasciculations",
+          "correct": false,
+          "why": "ALS requires both UMN and LMN degeneration. UMN-only disease would not explain fasciculations and atrophy.",
+          "would_make_right": "Remove fasciculations and muscle atrophy from the exam while keeping brisk reflexes and clonus."
+        },
+        {
+          "letter": "E",
+          "text": "Normal EMG studies despite progressive weakness",
+          "correct": false,
+          "why": "ALS should show electrophysiologic evidence of denervation and reinnervation. Normal EMG would contradict motor neuron disease.",
+          "would_make_right": "Replace the EMG result with normal conduction and no denervation findings."
+        }
+      ],
+      "rule": "ALS is suggested by progressive motor weakness with both UMN and LMN signs and preserved sensation.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neuroanatomy and Neurologic Disorders",
+        "USMLE Step 1 Review Resources (ALS clinical features: UMN+LMN)"
+      ],
+      "id": "neuro-amyotrophic-lateral-sclerosis-it-s-tempting-to-b",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-13",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Parkinson Disease Dopaminergic Deficit",
+      "difficulty": 2,
+      "hook": "He’s stiff and tremoring—don’t confuse Parkinson disease with a brainstem stroke pattern, right?",
+      "key_finding": "Resting tremor and cogwheel rigidity",
+      "vignette": "A 68-year-old man presents with a 2-year history of resting tremor that improves with voluntary movement. He has progressive bradykinesia and a shuffling gait. On exam, he has cogwheel rigidity in the right upper extremity. Vital signs are normal: HR 78/min, BP 132/76 mmHg, RR 14/min, SpO2 99% on room air. A noncontrast CT head shows no acute hemorrhage. Labs include normal CBC, CMP, and TSH. What specific neurotransmitter system is primarily deficient in his condition?",
+      "short_vignette": "68-year-old man: resting tremor, bradykinesia, shuffling gait, cogwheel rigidity; CT normal. Neurotransmitter system primarily deficient?",
+      "stem": "Which neurotransmitter system is primarily deficient in Parkinson disease?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Dopamine in the nigrostriatal pathway",
+          "correct": true,
+          "why": "Parkinson disease results from degeneration of dopaminergic neurons in the substantia nigra pars compacta, decreasing dopamine input to the striatum. This causes bradykinesia, resting tremor, and rigidity.",
+          "would_make_right": "Add MRI showing substantia nigra neuronal loss and describe worsening bradykinesia with rest tremor; the question would still target nigrostriatal dopamine loss."
+        },
+        {
+          "letter": "B",
+          "text": "Acetylcholine in the striatum",
+          "correct": false,
+          "why": "Parkinson disease features relative cholinergic excess due to dopamine loss, but the primary deficit is dopaminergic. Students who choose this confuse secondary neurotransmitter imbalance with primary degeneration.",
+          "would_make_right": "Change the vignette to include a condition with primary cholinergic neuron loss (eg, proven selective basal forebrain cholinergic degeneration) and remove Parkinson features like resting tremor."
+        },
+        {
+          "letter": "C",
+          "text": "GABA in the basal ganglia",
+          "correct": false,
+          "why": "GABAergic neurons contribute to basal ganglia output, but Parkinson disease is defined by dopaminergic nigrostriatal neuron degeneration, not primary GABA loss. This tests an incorrect assumption that all basal ganglia disorders are caused by GABA deficiency.",
+          "would_make_right": "Modify the vignette to describe a disorder characterized by primary GABA synthesis failure in basal ganglia; keep the Parkinson-like motor symptoms only if the diagnosis explicitly changes."
+        },
+        {
+          "letter": "D",
+          "text": "Glutamate in the cortex",
+          "correct": false,
+          "why": "Glutamate is important for excitatory signaling, but Parkinson disease is not primarily a cortical glutamate deficiency. This reflects misunderstanding of the specific pathway involved.",
+          "would_make_right": "Alter the vignette to show primary cortical injury (eg, focal cortical lesion causing seizures) and eliminate characteristic Parkinson findings like cogwheel rigidity."
+        },
+        {
+          "letter": "E",
+          "text": "Serotonin in the raphe nuclei",
+          "correct": false,
+          "why": "Serotonin pathways can be altered in neurodegenerative disease, but Parkinson disease is classically due to nigrostriatal dopamine deficiency. This tests confusing mood neurotransmitter alterations with the motor syndrome mechanism.",
+          "would_make_right": "Revise the vignette to emphasize a disorder primarily affecting raphe nuclei with serotonin deficiency causing prominent mood/cognitive symptoms rather than bradykinesia and resting tremor."
+        }
+      ],
+      "rule": "Parkinson disease causes degeneration of nigrostriatal dopaminergic neurons, leading to dopamine deficiency and basal ganglia motor dysfunction.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurology: Parkinson Disease",
+        "Harrison’s Online or Robbins Basic Pathology (Parkinson disease overview)"
+      ],
+      "id": "neuro-parkinson-disease-dopaminergic-deficit-he-s-stiff-and-tre",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-13",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Huntington Disease",
+      "difficulty": 3,
+      "hook": "Hearing chorea doesn’t automatically mean Parkinson disease.",
+      "key_finding": "CAG repeat expansion in HTT",
+      "vignette": "A 42-year-old man reports progressive involuntary fidgeting for 2 years and worsening trouble coordinating his work tasks. His wife notes personality changes and irritability. He has difficulty maintaining his posture while walking. Vitals are normal: BP 118/72 mmHg, HR 82/min. Neurologic exam shows irregular, dance-like movements and impaired smooth pursuit eye movements. Cognitive screening shows declining executive function. MRI reveals caudate atrophy. A blood test for a trinucleotide repeat disorder shows an increased number of CAG repeats in the huntingtin gene.",
+      "short_vignette": "42M with chorea, psychiatric changes, caudate atrophy, and elevated CAG repeats—confirming Huntington disease.",
+      "stem": "Which genetic finding best explains this patient’s symptoms?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "CAG trinucleotide repeat expansion in the HTT gene",
+          "correct": true,
+          "why": "Huntington disease is caused by an expanded CAG repeat in the huntingtin (HTT) gene, leading to toxic gain-of-function in neurons.",
+          "would_make_right": "Replace the vignette’s genetic test with “increased CAG repeats in the HTT gene” (already present) and keep caudate atrophy and chorea unchanged."
+        },
+        {
+          "letter": "B",
+          "text": "A loss-of-function mutation in the SNCA gene",
+          "correct": false,
+          "why": "Parkinson disease involves impaired dopaminergic signaling and α-synuclein (SNCA) associations, but it is not caused by SNCA loss-of-function nor described by CAG repeat expansion.",
+          "would_make_right": "Change the MRI to substantia nigra involvement and revise the genetic test to a SNCA mutation specifically causing α-synuclein dysfunction."
+        },
+        {
+          "letter": "C",
+          "text": "CGG repeat expansion in the FMR1 gene",
+          "correct": false,
+          "why": "CGG repeat expansion in FMR1 causes fragile X syndrome, which presents with intellectual disability and does not explain adult-onset chorea and caudate atrophy.",
+          "would_make_right": "Change the vignette to an adolescent with intellectual disability and revise imaging/genetics to confirm FMR1 CGG expansion."
+        },
+        {
+          "letter": "D",
+          "text": "Expansion of GAA repeats in the FXN gene",
+          "correct": false,
+          "why": "GAA repeat expansion in FXN causes Friedreich ataxia with progressive gait ataxia and cardiomyopathy, not chorea with caudate atrophy.",
+          "would_make_right": "Replace the involuntary chorea with progressive ataxia and add neuropathy/cardiomyopathy; revise the genetic test to GAA repeats in FXN."
+        },
+        {
+          "letter": "E",
+          "text": "CTG trinucleotide repeat contraction in the DMPK gene",
+          "correct": false,
+          "why": "Myotonic dystrophy is due to CTG repeat expansion (classically), not contraction, and it features myotonia and muscle weakness rather than Huntington chorea and psychiatric decline.",
+          "would_make_right": "Change the presentation to muscle grip myotonia and revise the genetic test to CTG repeat expansion in DMPK."
+        }
+      ],
+      "rule": "Adult-onset chorea with caudate atrophy suggests Huntington disease, which is caused by HTT CAG repeat expansion.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurodegenerative Disorders",
+        "Huntington disease genetics (CAG repeat expansion in HTT) standard review"
+      ],
+      "id": "neuro-huntington-disease-hearing-chorea-doe",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-13",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

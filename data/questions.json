@@ -11682,6 +11682,301 @@
         "date": "2026-12-13",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "renal",
+      "topic": "Hyperkalemia Mechanisms",
+      "difficulty": 3,
+      "hook": "“Potassium is high—so it must be from kidney failure, right?”",
+      "key_finding": "Pseudohyperkalemia on repeat sample",
+      "vignette": "A 28-year-old man is brought to the ED for palpitations. Vitals: BP 128/78 mmHg, HR 98/min, RR 16/min, T 36.8°C, SpO2 99% on room air. ECG shows peaked T waves. Labs from venipuncture show serum potassium 7.2 mEq/L, creatinine 0.9 mg/dL, BUN 12 mg/dL, and normal anion gap. Repeat potassium from a new blood draw using minimal tourniquet time and prompt processing is 4.6 mEq/L. He has no history of kidney disease and no medications associated with hyperkalemia.",
+      "short_vignette": "He has peaked T waves and K=7.2, but repeat sample shows K=4.6 with normal creatinine.",
+      "stem": "Which finding most strongly supports pseudohyperkalemia rather than true hyperkalemia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Repeat potassium normalizes using minimal tourniquet time",
+          "correct": true,
+          "why": "Pseudohyperkalemia commonly results from hemolysis or traumatic collection and resolves when blood is collected and processed carefully. True hyperkalemia from impaired excretion would not normalize immediately on repeat with the same patient.",
+          "would_make_right": "Keep ECG peaked T waves but make repeat potassium 4.6 mEq/L after careful collection."
+        },
+        {
+          "letter": "B",
+          "text": "Creatinine is normal on both laboratory draws",
+          "correct": false,
+          "why": "Normal creatinine argues against chronic kidney failure, but pseudohyperkalemia is supported by a change in measured potassium with improved specimen handling. Normal creatinine alone does not explain why the first potassium was falsely high.",
+          "would_make_right": "Make the repeat sample still 7.2 mEq/L despite careful collection, leaving creatinine normal."
+        },
+        {
+          "letter": "C",
+          "text": "ECG shows peaked T waves",
+          "correct": false,
+          "why": "Peaked T waves indicate true hyperkalemic effects on cardiac conduction, but they cannot distinguish pseudohyperkalemia from true hyperkalemia by themselves. The key is whether the potassium measurement artifact resolves on repeat testing.",
+          "would_make_right": "Keep repeat potassium at 7.2 mEq/L after careful collection despite peaked T waves."
+        },
+        {
+          "letter": "D",
+          "text": "BUN is 12 mg/dL and anion gap is normal",
+          "correct": false,
+          "why": "These values help assess renal function and metabolic status, but they do not identify specimen-related potassium release. Pseudohyperkalemia is determined by improved specimen handling and normalization of potassium.",
+          "would_make_right": "Change repeat potassium to remain elevated while keeping BUN and anion gap unchanged."
+        },
+        {
+          "letter": "E",
+          "text": "The patient has palpitations but no kidney disease history",
+          "correct": false,
+          "why": "Absence of kidney disease history lowers the likelihood of impaired excretion but does not prove pseudohyperkalemia. The vignette must show that the potassium value was artifactually elevated.",
+          "would_make_right": "Keep repeat potassium elevated at 7.2 mEq/L while preserving normal creatinine and no kidney history."
+        }
+      ],
+      "rule": "If potassium is unexpectedly high, confirm with careful repeat sampling before assuming true hyperkalemia.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Renal and Electrolytes",
+        "General clinical laboratory specimen handling principles (hemolysis/traumatic draw)"
+      ],
+      "id": "renal-hyperkalemia-mechanisms-potassium-is-high-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-14",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "cardiology",
+      "topic": "Beta Blockers in Heart Failure Exacerbation",
+      "difficulty": 3,
+      "hook": "Beta blockers acutely worsen shock—so you should stop them immediately, right?",
+      "key_finding": "Pulmonary edema with low BP",
+      "vignette": "A 67-year-old man with chronic heart failure with reduced ejection fraction is brought to the ED for worsening shortness of breath. Vitals show BP 88/54 mmHg, HR 52/min, RR 28/min, and SpO2 88% on room air. Exam reveals diffuse crackles and an S3. Labs show normal creatinine and lactate 1.2 mmol/L. A chest X-ray shows pulmonary edema. He reports taking carvedilol daily but missed his dose only yesterday. In the ED, IV diuretics improve his oxygenation modestly within 30 minutes.",
+      "short_vignette": "HF patient with pulmonary edema, SBP 88, HR 52. After initial diuresis improves oxygenation, what beta-blocker action?",
+      "stem": "After stabilization with diuresis, what should you do regarding his beta blocker?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Continue carvedilol at the current dose once oxygenation improves",
+          "correct": true,
+          "why": "In acute decompensated HFrEF, beta blockers are not automatically discontinued unless there is clear cardiogenic shock or severe intolerance. Modest hemodynamic improvement after initial stabilization supports continuing therapy.",
+          "would_make_right": "Change vignette to show SBP rising to 102 mmHg after diuresis with no signs of escalating shock, and oxygenation improves further."
+        },
+        {
+          "letter": "B",
+          "text": "Stop carvedilol permanently because beta blockers always cause acute decompensation",
+          "correct": false,
+          "why": "This confuses chronic benefit with an incorrect blanket rule. Beta blockers reduce mortality in HFrEF and are not universally contraindicated in acute exacerbations.",
+          "would_make_right": "Add worsening cardiogenic shock: rising lactate (eg, 4.5 mmol/L) and escalating need for vasopressors despite initial therapy."
+        },
+        {
+          "letter": "C",
+          "text": "Switch immediately to an intravenous beta blocker infusion for rapid titration",
+          "correct": false,
+          "why": "There is no indication to start IV beta-blocker titration here; management priorities in acute decompensation are oxygenation, volume status, and hemodynamics, not initiating IV beta blockade.",
+          "would_make_right": "Change vignette to atrial fibrillation with RVR and persistent tachycardia where rate control with beta blockade would be specifically indicated."
+        },
+        {
+          "letter": "D",
+          "text": "Hold carvedilol only because the heart rate is 52/min",
+          "correct": false,
+          "why": "Bradycardia alone does not mandate stopping if there is no evidence of worsening shock or severe intolerance. The vignette shows lactate is normal and he stabilizes after diuresis.",
+          "would_make_right": "Replace HR 52/min with symptomatic bradycardia (eg, syncope or worsening mental status) and persistent hypotension."
+        },
+        {
+          "letter": "E",
+          "text": "Give high-dose beta agonist therapy to counteract the carvedilol effect",
+          "correct": false,
+          "why": "Beta agonists are not used to “reverse” outpatient beta-blocker effects in HFrEF decompensation. The goal is appropriate stabilization rather than pharmacologic antagonism.",
+          "would_make_right": "Include signs of refractory shock despite standard measures requiring vasopressors, prompting evaluation of beta-blocker toxicity or overdose."
+        }
+      ],
+      "rule": "In HFrEF, beta blockers are generally continued during acute decompensation unless there is clear cardiogenic shock or severe intolerance.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiovascular: Heart Failure (Pharmacology overview)",
+        "ACC/AHA guideline-based heart failure management principles"
+      ],
+      "id": "cardiology-beta-blockers-in-heart-failure-exacerbat-beta-blockers-acut",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-14",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Aminoglycoside Mechanism",
+      "difficulty": 2,
+      "hook": "This patient’s kidney injury after antibiotics is not from allergy—what mechanism is most affected?",
+      "key_finding": "Proximal tubular nephrotoxicity",
+      "vignette": "A 62-year-old man is hospitalized for complicated gram-negative pneumonia. He is started on an aminoglycoside. After 5 days, he reports worsening fatigue and reduced urine output. Vitals show BP 118/76 mmHg and pulse 92/min. Serum creatinine rises from 0.9 to 2.1 mg/dL. Urinalysis shows granular casts. Which medication mechanism explains the high renal risk in this setting?",
+      "short_vignette": "After 5 days of aminoglycoside therapy, creatinine rises with granular casts—what mechanism causes proximal tubular injury?",
+      "stem": "Which aminoglycoside mechanism best explains the patient’s renal injury risk?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Inhibition of bacterial 30S initiation complex formation",
+          "correct": false,
+          "why": "This is one way aminoglycosides inhibit protein synthesis, but it does not directly explain proximal tubular nephrotoxicity. The question targets the drug’s mechanism of kidney injury, not its antibacterial target.",
+          "would_make_right": "Change the vignette to hearing loss, then ask about irreversible hair cell damage from aminoglycosides to highlight ototoxicity."
+        },
+        {
+          "letter": "B",
+          "text": "Selective binding to 16S rRNA causing misreading of mRNA",
+          "correct": false,
+          "why": "This is the correct antibacterial mechanism, but the vignette’s decisive feature is renal toxicity (granular casts from proximal tubules). The concept tested is toxin accumulation, not translational misreading.",
+          "would_make_right": "Change the stem to ask what mechanism drives the antibacterial effect, keeping creatinine stable and removing kidney findings."
+        },
+        {
+          "letter": "C",
+          "text": "Accumulation in proximal tubular cells leading to phospholipidosis and cell injury",
+          "correct": true,
+          "why": "Aminoglycosides are filtered and taken up by proximal tubular cells, causing nephrotoxicity. This matches the rise in creatinine and granular casts indicating tubular injury.",
+          "would_make_right": "Add urine N-acetyl-β-D-glucosaminidase positivity or worsening tubular injury while keeping proximal tubule findings consistent; then this option remains correct."
+        },
+        {
+          "letter": "D",
+          "text": "Immune complex deposition causing glomerulonephritis",
+          "correct": false,
+          "why": "Immune complex GN would be suggested by hematuria with RBC casts and nephritic syndrome, not granular casts from proximal tubular injury. The vignette points to tubular damage.",
+          "would_make_right": "Replace granular casts with dysmorphic RBCs and RBC casts, add hypertension, and reduce complement to make immune GN plausible."
+        },
+        {
+          "letter": "E",
+          "text": "Alteration of coagulation causing intracapillary thrombosis in renal microvasculature",
+          "correct": false,
+          "why": "Microvascular thrombosis would produce systemic findings (e.g., thrombocytopenia, hemolysis) and is not the typical renal toxicity pattern of aminoglycosides. The vignette lacks hematologic clues.",
+          "would_make_right": "Add low platelets, schistocytes, and elevated LDH to shift the mechanism toward microangiopathic thrombosis."
+        }
+      ],
+      "rule": "Aminoglycosides can be selectively toxic to proximal tubules, causing granular casts and rising creatinine.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology (Antibiotics: Aminoglycosides)",
+        "Nephrotoxicity mechanism (textbook pharmacology notes)"
+      ],
+      "id": "pharm-aminoglycoside-mechanism-this-patient-s-kid",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-14",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Chemotherapy Toxicity: Cisplatin Nephrotoxicity",
+      "difficulty": 3,
+      "hook": "He has new tinnitus and rising creatinine—don’t confuse nephrotoxicity with ototoxicity.",
+      "key_finding": "Creatinine rising after cisplatin",
+      "vignette": "A 56-year-old man with testicular cancer received cisplatin 10 days ago. He now reports ringing in both ears and burning pain in his feet. Vital signs are normal. Labs show creatinine 1.9 mg/dL (baseline 0.9), BUN 22 mg/dL, and urinalysis with muddy brown granular casts. Serum potassium is 3.1 mEq/L. Which side effect mechanism best explains his kidney findings?",
+      "short_vignette": "After cisplatin: creatinine up, muddy brown casts, hypokalemia. Question asks mechanism of nephrotoxicity.",
+      "stem": "What mechanism best explains his cisplatin-associated kidney injury?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Proximal tubule damage from reactive oxygen species",
+          "correct": true,
+          "why": "Cisplatin accumulates in renal proximal tubule cells, causing direct tubular toxicity and oxidative injury, leading to acute tubular injury. Muddy brown granular casts and AKI shortly after therapy support this.",
+          "would_make_right": "Add a sentence stating cisplatin started 7–14 days before AKI with muddy brown granular casts and elevated creatinine; this already matches, confirming the choice."
+        },
+        {
+          "letter": "B",
+          "text": "Immune-mediated interstitial nephritis from beta-lactam contamination",
+          "correct": false,
+          "why": "Immune interstitial nephritis presents with eosinophiluria, pyuria, and often systemic allergic features. The vignette shows muddy brown granular casts and cisplatin timing.",
+          "would_make_right": "Change urinalysis to show eosinophils and WBC casts, and add rash/fever; then interstitial nephritis would become plausible."
+        },
+        {
+          "letter": "C",
+          "text": "Crystal deposition causing obstructive uropathy",
+          "correct": false,
+          "why": "Crystal nephropathy typically causes flank pain, hematuria, and imaging evidence of obstruction, often in tumor lysis. The patient’s rapid creatinine rise with granular casts after cisplatin suggests tubular injury, not obstruction.",
+          "would_make_right": "Add severe flank pain with ultrasound showing hydronephrosis and urinalysis with crystals; this would shift to obstructive/crystal causes."
+        },
+        {
+          "letter": "D",
+          "text": "Inhibition of dihydrofolate reductase leading to megaloblastic anemia and AKI",
+          "correct": false,
+          "why": "Dihydrofolate reductase inhibitors cause myelosuppression and mucositis, not acute tubular injury with muddy brown casts. The presentation is specifically temporally linked to cisplatin.",
+          "would_make_right": "Replace cisplatin with methotrexate and add pancytopenia and macrocytosis; then folate pathway toxicity would fit."
+        },
+        {
+          "letter": "E",
+          "text": "Glomerular basement membrane injury from immune complexes",
+          "correct": false,
+          "why": "Immune complex glomerulonephritis would present with hematuria, proteinuria, dysmorphic RBCs, and hypertension. The vignette highlights tubular casts and hypokalemia consistent with tubular dysfunction.",
+          "would_make_right": "Add cola-colored urine, dysmorphic RBCs, significant proteinuria, and rising blood pressure; that would support glomerular injury."
+        }
+      ],
+      "rule": "When chemotherapy causes AKI with muddy brown granular casts soon after dosing, think direct tubular toxicity rather than obstruction or immune glomerular disease.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Chemotherapy and Side Effects (Nephrotoxicity/Ototoxicity/Neuropathy section)",
+        "KDIGO Acute Kidney Injury guideline (casts and tubular injury general concept)"
+      ],
+      "id": "pharm-chemotherapy-toxicity-cisplatin-nephroto-he-has-new-tinnitu",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-14",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Selective Serotonin Reuptake Inhibitors",
+      "difficulty": 2,
+      "hook": "SSRIs treat depression without affecting sexual function, right?",
+      "key_finding": "New onset anorgasmia after starting SSRI",
+      "vignette": "A 32-year-old woman presents with worsening depressive symptoms despite no change in severity of her underlying mood disorder. Three weeks ago, her clinician started an SSRI for major depressive disorder. She now reports decreased libido and difficulty achieving orgasm. Vitals are normal: BP 118/74 mmHg, HR 76/min, T 36.8°C. Labs including TSH are normal. She denies substance use, neurologic deficits, and suicidal intent; her mood symptoms are otherwise improving. The only notable new issue is sexual dysfunction after medication initiation.",
+      "short_vignette": "32F started SSRI 3 weeks ago for depression. Now decreased libido and anorgasmia; TSH normal; mood improving otherwise.",
+      "stem": "Which expected effect best explains her new sexual dysfunction after starting an SSRI?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increased synaptic serotonin causing delayed sexual arousal",
+          "correct": true,
+          "why": "SSRIs increase synaptic serotonin by inhibiting reuptake, and sexual dysfunction (e.g., delayed orgasm, decreased libido) is a common adverse effect. The timing shortly after initiation and normal labs support this medication effect.",
+          "would_make_right": "Change the vignette to specify decreased orgasm intensity and delayed orgasm beginning within 1–4 weeks of SSRI initiation while mood improves."
+        },
+        {
+          "letter": "B",
+          "text": "Dopamine blockade in the mesolimbic pathway causing hyperprolactinemia",
+          "correct": false,
+          "why": "Dopamine blockade is characteristic of antipsychotics and can cause galactorrhea and amenorrhea via hyperprolactinemia. The vignette centers on SSRI initiation and sexual dysfunction without endocrine features.",
+          "would_make_right": "Add galactorrhea and markedly elevated prolactin; and change the medication to a dopamine antagonist."
+        },
+        {
+          "letter": "C",
+          "text": "Anticholinergic effects causing decreased lubrication and blurred vision",
+          "correct": false,
+          "why": "Anticholinergics cause dry mouth, urinary retention, and blurred vision, not the classic serotonin-related delay in orgasm. The prompt focuses on SSRI initiation rather than anticholinergic drug exposure.",
+          "would_make_right": "Add prominent dry mouth, urinary retention, and blurred vision; and change the medication to a highly anticholinergic agent."
+        },
+        {
+          "letter": "D",
+          "text": "Alpha-1 blockade causing orthostatic hypotension and syncope during arousal",
+          "correct": false,
+          "why": "Alpha-1 blockade leads to orthostatic hypotension and dizziness, not anorgasmia or decreased libido. Her vitals are stable and the symptom is specifically sexual dysfunction after starting an SSRI.",
+          "would_make_right": "Include orthostatic BP drops with dizziness or fainting; and switch the drug to an alpha-1 blocker."
+        },
+        {
+          "letter": "E",
+          "text": "GABA-A receptor potentiation causing sedation that resolves after discontinuation",
+          "correct": false,
+          "why": "GABA-A potentiation (e.g., benzodiazepines) causes sedation and anxiolysis, not typically delayed orgasm as the primary presenting issue. The vignette highlights improving mood and targeted sexual side effects shortly after SSRI start.",
+          "would_make_right": "Add prominent daytime somnolence as the main new complaint; and replace SSRI with a benzodiazepine."
+        }
+      ],
+      "rule": "SSRIs increase synaptic serotonin and commonly cause sexual dysfunction soon after initiation due to altered serotonergic signaling.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Psychopharmacology",
+        "SSRI adverse effects (standard Step 1 pharmacology references)"
+      ],
+      "id": "pharm-selective-serotonin-reuptake-inhibitors-ssris-treat-depres",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-14",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

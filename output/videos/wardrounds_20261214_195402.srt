@@ -1,0 +1,915 @@
+1
+00:00:00,100 --> 00:00:01,434
+This is Ward Rounds.
+
+2
+00:00:01,668 --> 00:00:03,713
+Step 1, question by question.
+
+3
+00:00:03,945 --> 00:00:05,845
+Today's set has 3 questions.
+
+4
+00:00:06,076 --> 00:00:08,201
+Pause whenever you need to, and commit to
+
+5
+00:00:08,221 --> 00:00:10,161
+an answer before the explanation.
+
+6
+00:00:11,217 --> 00:00:13,934
+A clinician thinks low O2 saturation in a
+
+7
+00:00:13,954 --> 00:00:17,447
+newborn always means pneumonia—what PDA sign
+
+8
+00:00:17,467 --> 00:00:20,026
+confirms shunt physiology? This one is
+
+9
+00:00:20,046 --> 00:00:22,564
+cardiology. Question 1 of 3.
+
+10
+00:00:23,567 --> 00:00:26,310
+A 2-day-old term male newborn develops poor
+
+11
+00:00:26,330 --> 00:00:28,269
+feeding and mild tachypnea.
+
+12
+00:00:28,504 --> 00:00:31,365
+He has an audible continuous “machinery” murmur
+
+13
+00:00:31,385 --> 00:00:33,759
+best at the left infraclavicular area.
+
+14
+00:00:33,990 --> 00:00:42,772
+Vitals: HR 168/min, RR 54/min, BP 68/35 mmHg.
+
+15
+00:00:43,783 --> 00:00:47,736
+Pulse oximetry shows SpO2 90% on room air.
+
+16
+00:00:47,968 --> 00:00:50,763
+Chest radiograph reveals cardiomegaly and
+
+17
+00:00:50,783 --> 00:00:53,381
+increased pulmonary vascular markings.
+
+18
+00:00:53,612 --> 00:00:56,290
+An echocardiogram demonstrates a left-to-right
+
+19
+00:00:56,310 --> 00:00:58,960
+shunt through a persistent ductus arteriosus.
+
+20
+00:00:59,967 --> 00:01:01,735
+Here is the finding that decides it.
+
+21
+00:01:01,969 --> 00:01:04,146
+Continuous machinery murmur at left
+
+22
+00:01:04,845 --> 00:01:07,325
+Which auscultatory finding most specifically
+
+23
+00:01:07,345 --> 00:01:09,863
+supports patent ductus arteriosus?
+
+24
+00:01:10,559 --> 00:01:13,015
+Pause here. Commit to an answer before the
+
+25
+00:01:13,035 --> 00:01:13,961
+explanation.
+
+26
+00:01:18,476 --> 00:01:19,811
+The answer is A.
+
+27
+00:01:19,831 --> 00:01:22,258
+Continuous machinery murmur best at left
+
+28
+00:01:22,278 --> 00:01:23,731
+infraclavicular area.
+
+29
+00:01:24,375 --> 00:01:27,249
+Option A. Continuous machinery murmur best at
+
+30
+00:01:27,269 --> 00:01:30,420
+left infraclavicular area. PDA produces
+
+31
+00:01:30,440 --> 00:01:32,920
+turbulent blood flow between the aorta and
+
+32
+00:01:32,940 --> 00:01:35,880
+pulmonary artery throughout the cardiac cycle,
+
+33
+00:01:36,006 --> 00:01:38,157
+classically described as a continuous
+
+34
+00:01:38,177 --> 00:01:41,157
+“machinery” murmur. The left infraclavicular
+
+35
+00:01:41,177 --> 00:01:43,735
+location matches typical auscultation.
+
+36
+00:01:44,758 --> 00:01:47,935
+Option B. Systolic crescendo-decrescendo murmur
+
+37
+00:01:47,955 --> 00:01:49,619
+radiating to the carotids.
+
+38
+00:01:49,853 --> 00:01:52,596
+This pattern is classic for aortic stenosis due
+
+39
+00:01:52,616 --> 00:01:54,582
+to narrowed outflow during systole.
+
+40
+00:01:54,813 --> 00:01:57,846
+A PDA causes flow throughout both systole and
+
+41
+00:01:57,866 --> 00:02:00,596
+diastole. For B to be the answer, you
+
+42
+00:02:00,616 --> 00:02:02,885
+would need this: Change the echo to show
+
+43
+00:02:02,905 --> 00:02:06,200
+valvular aortic stenosis with no ductal patency;
+
+44
+00:02:06,458 --> 00:02:08,727
+then carotid radiation would become the best
+
+45
+00:02:08,747 --> 00:02:09,345
+answer.
+
+46
+00:02:10,525 --> 00:02:13,715
+Option C. Holosystolic murmur that increases
+
+47
+00:02:13,735 --> 00:02:16,876
+with Valsalva. Holosystolic murmurs that change
+
+48
+00:02:16,896 --> 00:02:19,678
+with Valsalva suggest dynamic obstruction or
+
+49
+00:02:19,698 --> 00:02:23,415
+mitral regurgitation physiology. PDA does not
+
+50
+00:02:23,435 --> 00:02:25,823
+produce a Valsalva-dependent holosystolic
+
+51
+00:02:25,843 --> 00:02:28,349
+murmur. For C to be the answer, you
+
+52
+00:02:28,369 --> 00:02:30,981
+would need this: Alter the vignette to include
+
+53
+00:02:31,001 --> 00:02:34,270
+echo evidence of hypertrophic cardiomyopathy or
+
+54
+00:02:34,290 --> 00:02:37,047
+mitral regurgitation; then Valsalva-dependent
+
+55
+00:02:37,067 --> 00:02:39,480
+holosystolic murmur could be correct.
+
+56
+00:02:40,475 --> 00:02:43,665
+Option D. Diastolic decrescendo murmur at the
+
+57
+00:02:43,685 --> 00:02:46,718
+left sternal border. A diastolic decrescendo
+
+58
+00:02:46,738 --> 00:02:49,705
+murmur is typical of aortic regurgitation from
+
+59
+00:02:49,725 --> 00:02:51,796
+backflow during diastole only.
+
+60
+00:02:52,027 --> 00:02:54,705
+PDA generates a continuous murmur spanning
+
+61
+00:02:54,725 --> 00:02:57,389
+systole and diastole. For D to be the
+
+62
+00:02:57,409 --> 00:02:59,915
+answer, you would need this: Replace the
+
+63
+00:02:59,935 --> 00:03:03,442
+echocardiogram finding with aortic regurgitation
+
+64
+00:03:03,462 --> 00:03:06,297
+and remove ductal shunt; then a diastolic
+
+65
+00:03:06,317 --> 00:03:08,033
+decrescendo murmur would fit.
+
+66
+00:03:09,058 --> 00:03:12,156
+Option E. Ejection click followed by a late
+
+67
+00:03:12,176 --> 00:03:14,208
+systolic murmur at the apex.
+
+68
+00:03:14,442 --> 00:03:16,356
+An ejection click with a murmur at the
+
+69
+00:03:16,376 --> 00:03:19,053
+apex suggests mitral valve pathology.
+
+70
+00:03:19,284 --> 00:03:21,777
+PDA is characterized by continuous
+
+71
+00:03:21,797 --> 00:03:24,567
+machinery-like flow, not an ejection click at
+
+72
+00:03:24,587 --> 00:03:27,092
+the apex. For E to be the answer,
+
+73
+00:03:27,205 --> 00:03:29,777
+you would need this: Modify the vignette echo
+
+74
+00:03:29,797 --> 00:03:32,804
+to show mitral valve prolapse; then the ejection
+
+75
+00:03:32,824 --> 00:03:35,251
+click and late systolic murmur would become
+
+76
+00:03:35,271 --> 00:03:35,921
+correct.
+
+77
+00:03:36,991 --> 00:03:40,090
+A patent ductus arteriosus causes a continuous
+
+78
+00:03:40,110 --> 00:03:42,550
+machinery murmur because flow persists through
+
+79
+00:03:42,570 --> 00:03:44,589
+both systole and diastole.
+
+80
+00:03:45,255 --> 00:03:47,709
+He says warfarin works by quickly blocking
+
+81
+00:03:47,729 --> 00:03:50,498
+thrombin in the clot—what mechanism explains the
+
+82
+00:03:50,518 --> 00:03:53,326
+delayed effect? This one is pharmacology.
+
+83
+00:03:53,558 --> 00:03:54,853
+Question 2 of 3.
+
+84
+00:03:56,272 --> 00:03:59,647
+A 67-year-old man with a mechanical mitral valve
+
+85
+00:03:59,667 --> 00:04:01,369
+is started on oral warfarin.
+
+86
+00:04:01,604 --> 00:04:04,372
+His baseline INR is 1.0.
+
+87
+00:04:04,604 --> 00:04:07,755
+Two days later his INR is 1.3, and
+
+88
+00:04:07,775 --> 00:04:09,214
+he develops no bleeding.
+
+89
+00:04:09,446 --> 00:04:12,189
+A technician notes factor VII activity has
+
+90
+00:04:12,209 --> 00:04:14,767
+decreased to 25% of baseline.
+
+91
+00:04:15,939 --> 00:04:22,011
+Vital signs are stable: BP 124/78 mmHg, HR
+
+92
+00:04:22,031 --> 00:04:25,632
+84/min. A separate lab check shows factor II
+
+93
+00:04:25,652 --> 00:04:29,132
+activity is 70% of baseline and factor X
+
+94
+00:04:29,152 --> 00:04:32,684
+activity is 60%. What change most directly
+
+95
+00:04:32,704 --> 00:04:35,237
+accounts for warfarin’s anticoagulant effect
+
+96
+00:04:35,257 --> 00:04:35,999
+over time?
+
+97
+00:04:37,039 --> 00:04:38,807
+Here is the finding that decides it.
+
+98
+00:04:39,041 --> 00:04:42,560
+Falls factor II, VII, IX, X
+
+99
+00:04:43,263 --> 00:04:45,466
+Which process best explains warfarin’s
+
+100
+00:04:45,486 --> 00:04:48,413
+time-dependent anticoagulant effect on INR?
+
+101
+00:04:49,116 --> 00:04:51,572
+Pause here. Commit to an answer before the
+
+102
+00:04:51,592 --> 00:04:52,518
+explanation.
+
+103
+00:04:57,083 --> 00:04:58,575
+The answer is A.
+
+104
+00:04:58,859 --> 00:05:01,036
+Decreased hepatic synthesis of vitamin
+
+105
+00:05:01,056 --> 00:05:05,759
+K–dependent factors II, VII, IX, and X.
+
+106
+00:05:06,465 --> 00:05:09,629
+Option A. Decreased hepatic synthesis of vitamin
+
+107
+00:05:09,649 --> 00:05:14,312
+K–dependent factors II, VII, IX, and X.
+
+108
+00:05:14,465 --> 00:05:17,746
+Warfarin inhibits vitamin K epoxide reductase,
+
+109
+00:05:17,912 --> 00:05:20,233
+preventing activation of vitamin K–dependent
+
+110
+00:05:20,794 --> 00:05:23,316
+clotting factors. Factors with shorter
+
+111
+00:05:23,336 --> 00:05:26,644
+half-lives (especially VII) decrease first,
+
+112
+00:05:26,717 --> 00:05:29,025
+producing a gradual INR rise.
+
+113
+00:05:30,065 --> 00:05:32,821
+Option B. Direct inhibition of thrombin’s
+
+114
+00:05:32,841 --> 00:05:35,824
+enzymatic activity. Direct thrombin inhibitors
+
+115
+00:05:35,844 --> 00:05:38,745
+produce rapid anticoagulation and would increase
+
+116
+00:05:38,765 --> 00:05:41,059
+INR quickly after administration.
+
+117
+00:05:41,291 --> 00:05:43,666
+The vignette shows a delayed INR rise over
+
+118
+00:05:43,686 --> 00:05:46,034
+days. For B to be the answer, you
+
+119
+00:05:46,054 --> 00:05:48,376
+would need this: Change the vignette to show
+
+120
+00:05:48,396 --> 00:05:51,074
+INR rises within hours of the first dose
+
+121
+00:05:51,094 --> 00:05:53,336
+and thrombin activity falls promptly.
+
+122
+00:05:54,398 --> 00:05:57,510
+Option C. Immediate depletion of circulating
+
+123
+00:05:57,530 --> 00:06:00,101
+clotting factors already present in plasma.
+
+124
+00:06:00,335 --> 00:06:02,789
+Warfarin does not remove existing factors
+
+125
+00:06:02,809 --> 00:06:05,485
+immediately; it reduces new synthesis.
+
+126
+00:06:05,716 --> 00:06:08,381
+The vignette shows factor activities decline at
+
+127
+00:06:08,401 --> 00:06:11,274
+differing rates, not an immediate uniform drop.
+
+128
+00:06:11,506 --> 00:06:13,196
+For C to be the answer, you would
+
+129
+00:06:13,216 --> 00:06:16,157
+need this: Set baseline activities to normal and
+
+130
+00:06:16,177 --> 00:06:20,617
+show all factors (II, VII, IX, X) fall
+
+131
+00:06:20,637 --> 00:06:23,261
+to low levels within the first 24 hours.
+
+132
+00:06:24,215 --> 00:06:27,142
+Option D. Blocking platelet aggregation by
+
+133
+00:06:27,162 --> 00:06:29,194
+inhibiting the ADP receptor.
+
+134
+00:06:29,425 --> 00:06:32,707
+ADP receptor blockers act on platelet function,
+
+135
+00:06:32,899 --> 00:06:35,997
+not vitamin K–dependent coagulation factor
+
+136
+00:06:36,017 --> 00:06:38,681
+synthesis. They would not account for factor
+
+137
+00:06:38,701 --> 00:06:41,075
+activity changes or INR trends.
+
+138
+00:06:41,307 --> 00:06:43,050
+For D to be the answer, you would
+
+139
+00:06:43,070 --> 00:06:45,642
+need this: Replace the labs with platelet
+
+140
+00:06:45,662 --> 00:06:48,287
+aggregation findings and show unchanged factor
+
+141
+00:06:48,307 --> 00:06:51,773
+II, VII, IX, and X activities.
+
+142
+00:06:52,931 --> 00:06:56,214
+Option E. Promotion of endogenous fibrinolysis
+
+143
+00:06:56,234 --> 00:06:58,502
+by converting plasminogen to plasmin.
+
+144
+00:06:58,737 --> 00:07:01,559
+Enhancing fibrinolysis does not reduce vitamin
+
+145
+00:07:01,579 --> 00:07:04,874
+K–dependent factor levels and does not primarily
+
+146
+00:07:04,894 --> 00:07:07,558
+drive INR via factor synthesis.
+
+147
+00:07:07,789 --> 00:07:10,059
+The vignette specifically reports decreased
+
+148
+00:07:10,079 --> 00:07:13,097
+factor activities. For E to be the answer,
+
+149
+00:07:13,263 --> 00:07:16,269
+you would need this: Include elevated D-dimer
+
+150
+00:07:16,289 --> 00:07:18,518
+and demonstrate stable vitamin K–dependent
+
+151
+00:07:19,131 --> 00:07:21,926
+factor activities despite bleeding risk.
+
+152
+00:07:22,998 --> 00:07:25,636
+Warfarin’s anticoagulant effect is delayed
+
+153
+00:07:25,656 --> 00:07:27,820
+because it prevents activation of vitamin
+
+154
+00:07:27,840 --> 00:07:30,766
+K–dependent clotting factor synthesis.
+
+155
+00:07:31,475 --> 00:07:33,757
+This patient’s symptoms worsen with use—don’t
+
+156
+00:07:34,159 --> 00:07:36,375
+confuse it with a muscle injury pattern.
+
+157
+00:07:36,609 --> 00:07:38,009
+This one is neurology.
+
+158
+00:07:38,241 --> 00:07:39,601
+Question 3 of 3.
+
+159
+00:07:40,250 --> 00:07:43,006
+A 34-year-old woman reports 3 months of
+
+160
+00:07:43,026 --> 00:07:45,283
+intermittent double vision and drooping eyelids
+
+161
+00:07:45,303 --> 00:07:46,821
+that are worse later in the day.
+
+162
+00:07:47,053 --> 00:07:49,638
+Over the past week she also has difficulty
+
+163
+00:07:49,658 --> 00:07:51,427
+chewing and getting through meals before
+
+164
+00:07:51,447 --> 00:07:54,322
+becoming fatigued. She denies fever, weight
+
+165
+00:07:54,342 --> 00:07:56,374
+loss, or new medications.
+
+166
+00:07:57,317 --> 00:08:02,769
+Vitals are normal: T 36.8 C, HR 84/min,
+
+167
+00:08:02,988 --> 00:08:08,032
+BP 118/72 mmHg, RR 16/min.
+
+168
+00:08:08,277 --> 00:08:11,455
+Neuro exam shows fatigable ptosis after repeated
+
+169
+00:08:11,475 --> 00:08:14,494
+upward gaze. Strength is reduced but normal at
+
+170
+00:08:14,514 --> 00:08:18,599
+rest. Repetitive nerve stimulation shows a 35%
+
+171
+00:08:18,619 --> 00:08:20,981
+drop in compound muscle action potential
+
+172
+00:08:21,001 --> 00:08:23,309
+amplitude after 3 stimulations.
+
+173
+00:08:24,300 --> 00:08:26,068
+Here is the finding that decides it.
+
+174
+00:08:26,303 --> 00:08:28,847
+Decremental response on nerve stimulation
+
+175
+00:08:29,549 --> 00:08:31,845
+Which diagnostic finding best supports the
+
+176
+00:08:31,865 --> 00:08:33,594
+suspected diagnosis?
+
+177
+00:08:34,311 --> 00:08:36,767
+Pause here. Commit to an answer before the
+
+178
+00:08:36,787 --> 00:08:37,714
+explanation.
+
+179
+00:08:42,278 --> 00:08:43,665
+The answer is A.
+
+180
+00:08:43,923 --> 00:08:46,337
+Decremental amplitude on repetitive nerve
+
+181
+00:08:46,357 --> 00:08:47,244
+stimulation.
+
+182
+00:08:47,945 --> 00:08:51,109
+Option A. Decremental amplitude on repetitive
+
+183
+00:08:51,129 --> 00:08:54,059
+nerve stimulation. Myasthenia gravis is a
+
+184
+00:08:54,079 --> 00:08:56,967
+postsynaptic neuromuscular junction disorder due
+
+185
+00:08:56,987 --> 00:08:59,677
+to impaired acetylcholine receptor function,
+
+186
+00:08:59,816 --> 00:09:01,704
+producing a decrement with repetitive
+
+187
+00:09:01,724 --> 00:09:02,585
+stimulation.
+
+188
+00:09:03,645 --> 00:09:06,730
+Option B. Increased amplitude on repetitive
+
+189
+00:09:06,750 --> 00:09:09,492
+nerve stimulation after 3 stimulations.
+
+190
+00:09:09,727 --> 00:09:12,430
+An increased amplitude suggests facilitation
+
+191
+00:09:12,450 --> 00:09:14,707
+patterns typical of different neuromuscular
+
+192
+00:09:14,727 --> 00:09:17,351
+disorders and is not the classically expected
+
+193
+00:09:17,371 --> 00:09:19,574
+response in myasthenia gravis.
+
+194
+00:09:19,806 --> 00:09:21,457
+For B to be the answer, you would
+
+195
+00:09:21,477 --> 00:09:23,864
+need this: Change the results to show an
+
+196
+00:09:23,884 --> 00:09:26,403
+increase rather than a decrement in amplitude.
+
+197
+00:09:27,428 --> 00:09:30,632
+Option C. Demyelinating sensory neuropathy with
+
+198
+00:09:30,652 --> 00:09:33,816
+absent H-reflex. Absent H-reflex and
+
+199
+00:09:33,836 --> 00:09:36,329
+demyelinating sensory findings point toward
+
+200
+00:09:36,349 --> 00:09:38,790
+peripheral neuropathy mechanisms rather than a
+
+201
+00:09:38,810 --> 00:09:41,565
+neuromuscular junction transmission failure.
+
+202
+00:09:41,797 --> 00:09:43,461
+For C to be the answer, you would
+
+203
+00:09:43,481 --> 00:09:46,198
+need this: Add findings of sensory loss and
+
+204
+00:09:46,218 --> 00:09:48,737
+demyelinating features on nerve studies as the
+
+205
+00:09:48,757 --> 00:09:50,355
+primary abnormality.
+
+206
+00:09:51,378 --> 00:09:56,069
+Option D. Creatine kinase 3,500 U/L with
+
+207
+00:09:56,089 --> 00:09:59,414
+myopathic electromyography. Marked creatine
+
+208
+00:09:59,434 --> 00:10:02,835
+kinase elevation and myopathic EMG patterns
+
+209
+00:10:02,855 --> 00:10:05,940
+indicate primary muscle pathology, not impaired
+
+210
+00:10:05,960 --> 00:10:08,927
+neuromuscular junction transmission. For D to be
+
+211
+00:10:08,947 --> 00:10:11,466
+the answer, you would need this: Replace the
+
+212
+00:10:11,486 --> 00:10:14,664
+neurophysiology result with elevated CK and
+
+213
+00:10:14,684 --> 00:10:16,860
+myopathic EMG findings.
+
+214
+00:10:17,912 --> 00:10:20,800
+Option E. Autonomic instability with normal
+
+215
+00:10:20,820 --> 00:10:23,394
+extraocular muscle strength. Autonomic
+
+216
+00:10:23,414 --> 00:10:26,013
+instability and preserved extraocular strength
+
+217
+00:10:26,033 --> 00:10:28,500
+contradict the ocular bulbar fatigability
+
+218
+00:10:28,520 --> 00:10:30,736
+hallmark described and would not support
+
+219
+00:10:30,756 --> 00:10:33,788
+myasthenia gravis. For E to be the answer,
+
+220
+00:10:33,862 --> 00:10:36,092
+you would need this: Alter the vignette so
+
+221
+00:10:36,112 --> 00:10:39,460
+extraocular/bulbar symptoms are absent and
+
+222
+00:10:39,480 --> 00:10:41,183
+autonomic symptoms dominate.
+
+223
+00:10:42,245 --> 00:10:45,291
+Myasthenia gravis causes fatigable weakness with
+
+224
+00:10:45,311 --> 00:10:48,224
+a postsynaptic neuromuscular junction defect,
+
+225
+00:10:48,390 --> 00:10:50,396
+showing a decrement on repetitive nerve
+
+226
+00:10:50,416 --> 00:10:51,303
+stimulation.
+
+227
+00:10:51,972 --> 00:10:56,307
+Next: Aortic stenosis. Same format, same honesty
+
+228
+00:10:56,327 --> 00:10:57,662
+about the wrong answers.
+
+229
+00:10:57,893 --> 00:10:59,701
+Subscribe so you don't miss it.

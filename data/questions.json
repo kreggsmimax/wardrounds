@@ -11977,6 +11977,183 @@
         "date": "2026-12-14",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Vancomycin Monitoring",
+      "difficulty": 3,
+      "hook": "“His kidney labs look stable—so vancomycin monitoring isn’t necessary, right?”",
+      "key_finding": "Trough of 24 mg/L",
+      "vignette": "A 62-year-old man with hospital-acquired pneumonia is treated with vancomycin. He is afebrile, hemodynamically stable, and reports no hearing changes. On day 5, his creatinine is 1.1 mg/dL (baseline 1.0 mg/dL). Measured vancomycin trough is 24 mg/L. Urine output is 0.8 mL/kg/hr. Because of this level, the team needs to decide the next step to reduce nephrotoxicity risk while maintaining efficacy.",
+      "short_vignette": "Day 5 trough is 24 mg/L with stable creatinine; next step is to adjust to reduce toxicity risk.",
+      "stem": "Which change best addresses the excessive vancomycin exposure shown by his trough?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hold the next dose and restart at a lower dosing interval",
+          "correct": true,
+          "why": "A supratherapeutic trough indicates excessive exposure and increased nephrotoxicity risk. Temporizing with a hold and then reducing dosing achieves safer systemic concentrations.",
+          "would_make_right": "Set the vignette trough to 24 mg/L (as given) and ask for the immediate action; option A directly matches reducing exposure."
+        },
+        {
+          "letter": "B",
+          "text": "Continue the current regimen because stable creatinine means safe exposure",
+          "correct": false,
+          "why": "Normal creatinine does not guarantee nephrotoxicity will not occur; toxicity risk correlates with drug exposure. Monitoring is specifically used to prevent excessive exposure before creatinine rises.",
+          "would_make_right": "If the trough were clearly therapeutic (eg, ~10 mg/L) and the question asked about whether to change therapy, option B could become correct."
+        },
+        {
+          "letter": "C",
+          "text": "Add aminoglycoside therapy to improve kill kinetics",
+          "correct": false,
+          "why": "Combining vancomycin with an aminoglycoside increases nephrotoxicity risk without being the monitoring response to high vancomycin levels. The vignette already signals excessive vancomycin exposure.",
+          "would_make_right": "If the vignette trough were subtherapeutic and culture data showed organism susceptibility requiring synergy, then option C could be considered—unlike the high trough here."
+        },
+        {
+          "letter": "D",
+          "text": "Switch to linezolid immediately due to lack of adverse symptoms",
+          "correct": false,
+          "why": "The prompt asks for the next best step based on a high trough; linezolid substitution is not indicated solely because the patient lacks symptoms. The immediate issue is too much vancomycin exposure.",
+          "would_make_right": "If the vignette described contraindication to vancomycin or confirmed vancomycin-related severe toxicity (eg, ototoxicity), then switching could be appropriate."
+        },
+        {
+          "letter": "E",
+          "text": "Discontinue vancomycin because a single trough above target proves nephrotoxicity",
+          "correct": false,
+          "why": "A high trough indicates risk, not established nephrotoxicity. Creatinine is still stable, so the best action is to adjust dosing rather than stop permanently without further clinical context.",
+          "would_make_right": "If the vignette showed rising creatinine meeting nephrotoxicity criteria temporally linked to vancomycin, then discontinuation could become correct."
+        }
+      ],
+      "rule": "Vancomycin troughs are monitored to prevent excessive exposure that increases nephrotoxicity risk.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Antimicrobials (Vancomycin) and Monitoring",
+        "IDSA/ASHP therapeutic monitoring guidance for vancomycin (AUC-based strategy)"
+      ],
+      "id": "pharm-vancomycin-monitoring-his-kidney-labs-lo",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-14",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Lithium Toxicity and Nephrogenic DI",
+      "difficulty": 3,
+      "hook": "“He’s drinking a lot—so is this just dehydration from low intake?”",
+      "key_finding": "Polyuria with dilute urine",
+      "vignette": "A 44-year-old man with bipolar disorder takes lithium daily. He presents with confusion, tremor, and marked thirst for 2 days. Vitals: T 37.0°C, HR 98/min, BP 110/68 mmHg. Labs show Na 147 mEq/L, creatinine 1.8 mg/dL (baseline 1.0), and serum lithium 2.1 mEq/L. Urinalysis shows urine specific gravity 1.002 with urine output 4.5 L/day. He reports frequent urination despite adequate water access.",
+      "short_vignette": "Lithium toxicity: confusion, tremor, ↑Cr, high lithium; polyuria with very dilute urine.",
+      "stem": "Which mechanism best explains his polyuria with dilute urine?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Decreased collecting duct responsiveness to ADH due to downregulated aquaporin-2",
+          "correct": true,
+          "why": "Lithium enters principal cells and interferes with ADH signaling, causing nephrogenic diabetes insipidus. This produces large-volume dilute urine and worsening hypernatremia.",
+          "would_make_right": "Change the vignette to show persistent urine output despite normal intake and add “urine remains maximally dilute with low urine osmolality,” confirming nephrogenic DI."
+        },
+        {
+          "letter": "B",
+          "text": "Increased aldosterone leading to sodium retention and concentrated urine",
+          "correct": false,
+          "why": "Aldosterone excess increases sodium reabsorption and typically causes concentrated urine, not polyuria with very low specific gravity.",
+          "would_make_right": "Add hyperkalemia and metabolic alkalosis with hypertension to suggest mineralocorticoid excess; then polyuria with dilute urine would be unlikely."
+        },
+        {
+          "letter": "C",
+          "text": "Glomerular injury causing protein loss that pulls water into urine",
+          "correct": false,
+          "why": "Protein-losing nephropathy can cause edema and hypoalbuminemia, but it does not produce marked dilute urine polyuria as the primary pattern.",
+          "would_make_right": "Include nephrotic-range proteinuria and edema while removing the dilute-urine specific gravity finding; that would shift away from nephrogenic DI."
+        },
+        {
+          "letter": "D",
+          "text": "Overproduction of ADH causing water retention and hyponatremia",
+          "correct": false,
+          "why": "SIADH causes concentrated urine with decreased serum osmolality and usually hyponatremia, opposite of dilute urine and high sodium.",
+          "would_make_right": "Replace Na 147 with Na 122 and add low serum osmolality with inappropriately concentrated urine (high specific gravity)."
+        },
+        {
+          "letter": "E",
+          "text": "Osmotic diuresis from filtered glucose in uncontrolled diabetes",
+          "correct": false,
+          "why": "Osmotic diuresis often features hyperglycemia with glucosuria and can cause high urine output, but the vignette lacks diabetes findings and the serum lithium toxicity is central.",
+          "would_make_right": "Add marked hyperglycemia with glucosuria and a normal lithium level; then osmotic diuresis would become the best explanation."
+        }
+      ],
+      "rule": "Lithium toxicity can cause nephrogenic diabetes insipidus by blocking ADH action, leading to polyuria with dilute urine.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Lithium and Anticonvulsant/Antipsychotic Adverse Effects",
+        "Standard nephrogenic diabetes insipidus mechanism (aquaporin-2/ADH resistance)"
+      ],
+      "id": "pharm-lithium-toxicity-and-nephrogenic-di-he-s-drinking-a-lo",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-14",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Myasthenia Gravis",
+      "difficulty": 3,
+      "hook": "This patient’s symptoms worsen with use—don’t confuse it with a muscle injury pattern.",
+      "key_finding": "Decremental response on nerve stimulation",
+      "vignette": "A 34-year-old woman reports 3 months of intermittent double vision and drooping eyelids that are worse later in the day. Over the past week she also has difficulty chewing and getting through meals before becoming fatigued. She denies fever, weight loss, or new medications. Vitals are normal: T 36.8 C, HR 84/min, BP 118/72 mmHg, RR 16/min. Neuro exam shows fatigable ptosis after repeated upward gaze. Strength is reduced but normal at rest. Repetitive nerve stimulation shows a 35% drop in compound muscle action potential amplitude after 3 stimulations.",
+      "short_vignette": "34F: worsening ptosis/diplopia with use; normal at rest. Repetitive nerve stimulation shows 35% decrement.",
+      "stem": "Which diagnostic finding best supports the suspected diagnosis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Decremental amplitude on repetitive nerve stimulation",
+          "correct": true,
+          "why": "Myasthenia gravis is a postsynaptic neuromuscular junction disorder due to impaired acetylcholine receptor function, producing a decrement with repetitive stimulation.",
+          "would_make_right": "Make the vignette specify repetitive nerve stimulation with a >10% decrement (already present)."
+        },
+        {
+          "letter": "B",
+          "text": "Increased amplitude on repetitive nerve stimulation after 3 stimulations",
+          "correct": false,
+          "why": "An increased amplitude suggests facilitation patterns typical of different neuromuscular disorders and is not the classically expected response in myasthenia gravis.",
+          "would_make_right": "Change the results to show an increase rather than a decrement in amplitude."
+        },
+        {
+          "letter": "C",
+          "text": "Demyelinating sensory neuropathy with absent H-reflex",
+          "correct": false,
+          "why": "Absent H-reflex and demyelinating sensory findings point toward peripheral neuropathy mechanisms rather than a neuromuscular junction transmission failure.",
+          "would_make_right": "Add findings of sensory loss and demyelinating features on nerve studies as the primary abnormality."
+        },
+        {
+          "letter": "D",
+          "text": "Creatine kinase 3,500 U/L with myopathic electromyography",
+          "correct": false,
+          "why": "Marked creatine kinase elevation and myopathic EMG patterns indicate primary muscle pathology, not impaired neuromuscular junction transmission.",
+          "would_make_right": "Replace the neurophysiology result with elevated CK and myopathic EMG findings."
+        },
+        {
+          "letter": "E",
+          "text": "Autonomic instability with normal extraocular muscle strength",
+          "correct": false,
+          "why": "Autonomic instability and preserved extraocular strength contradict the ocular bulbar fatigability hallmark described and would not support myasthenia gravis.",
+          "would_make_right": "Alter the vignette so extraocular/bulbar symptoms are absent and autonomic symptoms dominate."
+        }
+      ],
+      "rule": "Myasthenia gravis causes fatigable weakness with a postsynaptic neuromuscular junction defect, showing a decrement on repetitive nerve stimulation.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neuromuscular Junction Disorders",
+        "American Academy of Neurology practice guideline (diagnosis of neuromuscular junction disorders)"
+      ],
+      "id": "neuro-myasthenia-gravis-this-patient-s-sym",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-14",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

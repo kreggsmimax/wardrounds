@@ -239,6 +239,21 @@
       "id": "endocrine-congenital-adrenal-hyperplasia-this-patient-s-low",
       "date": "2026-12-13",
       "topic": "Congenital Adrenal Hyperplasia"
+    },
+    {
+      "id": "cardiology-patent-ductus-arteriosus-a-clinician-thinks",
+      "date": "2026-12-14",
+      "topic": "Patent Ductus Arteriosus"
+    },
+    {
+      "id": "pharm-warfarin-anticoagulation-mechanism-he-says-warfarin-w",
+      "date": "2026-12-14",
+      "topic": "Warfarin Anticoagulation Mechanism"
+    },
+    {
+      "id": "neuro-myasthenia-gravis-this-patient-s-sym",
+      "date": "2026-12-14",
+      "topic": "Myasthenia Gravis"
     }
   ]
 }

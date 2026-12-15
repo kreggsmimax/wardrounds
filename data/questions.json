@@ -12154,6 +12154,301 @@
         "date": "2026-12-14",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Beta Blockers",
+      "difficulty": 2,
+      "hook": "He says his beta blocker will improve breathing, but his lungs are the target.",
+      "key_finding": "Wheezing with forced expiratory effort",
+      "vignette": "A 62-year-old man with hypertension and exertional palpitations presents with 1 day of progressive shortness of breath and diffuse wheezing. Vitals are T 37.0°C, HR 98/min, BP 142/86 mmHg, RR 22/min, SpO2 90% on room air. He recently started a nonselective beta blocker. After albuterol, his wheezing improves and peak expiratory flow increases. Labs show: Na 140 mEq/L, K 4.2 mEq/L, glucose 98 mg/dL. Chest X-ray is clear. What is the most likely reason his symptoms worsened after starting the medication?",
+      "short_vignette": "Nonselective beta blocker triggered bronchospasm: wheezing improved with albuterol.",
+      "stem": "What mechanism explains his worsening wheezing after starting a beta blocker?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Nonselective beta blockade prevents bronchodilation via beta-2 receptors",
+          "correct": true,
+          "why": "Beta-2 receptors mediate bronchodilation. Nonselective beta blockers block beta-2–dependent relaxation of bronchial smooth muscle, causing bronchospasm.",
+          "would_make_right": "Change the medication to a nonselective beta blocker explicitly (eg, propranolol) and keep wheezing that improves with albuterol."
+        },
+        {
+          "letter": "B",
+          "text": "Beta-1 blockade decreases renin release causing fluid retention and pulmonary edema",
+          "correct": false,
+          "why": "Pulmonary edema from fluid overload would not specifically present as diffuse wheezing. The clear chest X-ray and improvement with albuterol point to bronchospasm, not edema.",
+          "would_make_right": "Add cardiogenic signs: elevated JVP, crackles, pulmonary edema on chest X-ray, and no response to albuterol."
+        },
+        {
+          "letter": "C",
+          "text": "Beta-2 blockade increases mucus production leading to airway obstruction",
+          "correct": false,
+          "why": "The key mechanism tested is bronchospasm via loss of beta-2–mediated bronchodilation. Increased mucus production is not the standard beta blocker adverse mechanism.",
+          "would_make_right": "Replace wheezing with copious purulent sputum and imaging showing mucus plugging, with poor response to albuterol."
+        },
+        {
+          "letter": "D",
+          "text": "Beta blocker effects cause histamine release from mast cells",
+          "correct": false,
+          "why": "Mast cell histamine release would suggest an allergic reaction pattern. The vignette emphasizes wheezing that improves with a beta-2 agonist.",
+          "would_make_right": "Add urticaria, facial swelling, and hypotension shortly after dosing with minimal bronchodilator response."
+        },
+        {
+          "letter": "E",
+          "text": "Beta blockade reduces cAMP in bronchial smooth muscle, directly worsening asthma",
+          "correct": false,
+          "why": "While reduced cAMP can promote smooth muscle contraction, the decisive Step 1 framing is that nonselective beta blockade blocks beta-2 receptors, antagonizing bronchodilation.",
+          "would_make_right": "Make the question explicitly about beta receptor selectivity (beta-1 selective vs nonselective) while keeping wheezing improved by albuterol."
+        }
+      ],
+      "rule": "Nonselective beta blockers can worsen bronchospasm by blocking beta-2–mediated bronchodilation.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology (Beta Blockers)",
+        "Clinical Pharmacology/Respiratory adverse effects (beta-2 blockade)"
+      ],
+      "id": "pharm-beta-blockers-he-says-his-beta-b",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-15",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Opioid Receptor Agonism and Respiratory Depression",
+      "difficulty": 3,
+      "hook": "The viewer says, “Naloxone works, so the problem must be opioid receptor blockade,” what mechanism is responsible?",
+      "key_finding": "Respiratory depression from brainstem μ agonism",
+      "vignette": "A 34-year-old man is brought to the ED after being found unresponsive at home. He has pinpoint pupils and slow breathing. Vitals: T 36.8°C, HR 92/min, BP 128/78 mmHg, RR 6/min, SpO2 84% on room air. Labs show glucose 98 mg/dL. Naloxone is given and within minutes his respiratory rate improves. He becomes alert, but still has lingering sedation. Which mechanism best explains his initial respiratory depression?",
+      "short_vignette": "Unresponsive patient with pinpoint pupils and RR 6/min improves rapidly after naloxone; which mechanism caused respiratory depression?",
+      "stem": "His respiratory depression improves after naloxone; what mechanism explains this finding?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "μ-opioid receptor activation reduces brainstem respiratory drive",
+          "correct": true,
+          "why": "Opioids activate μ receptors in the brainstem, decreasing respiratory center responsiveness to CO2. Naloxone rapidly reverses opioid effects by competitive antagonism at μ receptors.",
+          "would_make_right": "Change the vignette to explicitly state naloxone reverses respiratory depression by blocking μ receptors, not by treating airway obstruction."
+        },
+        {
+          "letter": "B",
+          "text": "GABA-A potentiation in the medulla decreases respiratory drive",
+          "correct": false,
+          "why": "GABA-A potentiators (eg, benzodiazepines) can cause sedation, but they do not produce the classic pinpoint pupils and are not rapidly reversed by naloxone. The immediate response to naloxone targets opioid receptors.",
+          "would_make_right": "Add a history of benzodiazepine use and remove pinpoint pupils; then a naloxone response would no longer be expected."
+        },
+        {
+          "letter": "C",
+          "text": "NMDA receptor antagonism prevents cortical awareness of dyspnea",
+          "correct": false,
+          "why": "NMDA antagonists can cause dissociation and altered consciousness, but they do not directly reverse with naloxone and do not specifically suppress the brainstem respiratory response.",
+          "would_make_right": "Replace the naloxone administration with a non-naloxone intervention and describe exposure to an NMDA antagonist."
+        },
+        {
+          "letter": "D",
+          "text": "Adenosine receptor activation in the respiratory center causes bradyapnea",
+          "correct": false,
+          "why": "Adenosine-mediated effects are not reversed by naloxone, and the vignette’s pinpoint pupils strongly point toward opioid toxicity. The key physiology is opioid receptor-mediated brainstem depression.",
+          "would_make_right": "Introduce a drug exposure consistent with adenosine effects and remove naloxone responsiveness."
+        },
+        {
+          "letter": "E",
+          "text": "Cholinesterase inhibition causes respiratory failure via muscarinic excess",
+          "correct": false,
+          "why": "Cholinesterase inhibitors cause an excess of muscarinic symptoms (eg, salivation, lacrimation, bronchorrhea) rather than pinpoint pupils. Naloxone would not reverse muscarinic respiratory failure.",
+          "would_make_right": "Add copious secretions and muscle fasciculations consistent with cholinergic toxicity; then naloxone would not be the reversing agent."
+        }
+      ],
+      "rule": "Opioids suppress respiration by activating μ receptors in the brainstem; naloxone reverses this competitive antagonism.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Opioids",
+        "First Aid for the USMLE Step 1 - Pharmacology: Naloxone"
+      ],
+      "id": "pharm-opioid-receptor-agonism-and-respiratory--the-viewer-says-na",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-15",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Horner Syndrome",
+      "difficulty": 2,
+      "hook": "“He has miosis—so it must be a complete facial nerve problem, right?”",
+      "key_finding": "Anhidrosis and ptosis with miosis",
+      "vignette": "A 34-year-old man presents with 1 day of right-sided facial asymmetry after intense neck pain. He reports worsening drooping of the right eyelid and the pupil looks smaller. Exam shows temperature difference on the right face, and he cannot sweat there. Vitals: T 36.7 C. Right eye: ptosis, miosis, and mild enophthalmos; left eye normal. No limb weakness. Neurologic exam otherwise normal. Brain MRI with contrast is unremarkable. CT of the neck shows apical lung mass compressing the sympathetic chain.",
+      "short_vignette": "Ptosis + miosis + anhidrosis on one side after neck pain; CT shows apical lung mass compressing sympathetic fibers.",
+      "stem": "Which lesion best explains his unilateral Horner syndrome?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Compression of the cervical sympathetic chain causing decreased ipsilateral sympathetic outflow",
+          "correct": true,
+          "why": "Horner syndrome results from disruption of the sympathetic pathway to the eye, producing ipsilateral ptosis (Müller muscle), miosis, and anhidrosis. Cervical sympathetic chain compression fits the unilateral findings and the neck/apical lung mass.",
+          "would_make_right": "Make the vignette’s imaging explicitly show compression of the cervical sympathetic chain (e.g., near the carotid sheath) rather than another structure."
+        },
+        {
+          "letter": "B",
+          "text": "Injury to the oculomotor nerve causing ipsilateral mydriasis and impaired eye adduction",
+          "correct": false,
+          "why": "Oculomotor nerve dysfunction typically causes mydriasis and impaired extraocular movements, not miosis. Horner syndrome instead features sympathetic loss leading to small pupils.",
+          "would_make_right": "Change the pupil to dilated (mydriasis) and add defective eye adduction or “down and out” position."
+        },
+        {
+          "letter": "C",
+          "text": "Damage to the facial nerve producing loss of the corneal reflex and hyperacusis",
+          "correct": false,
+          "why": "Facial nerve lesions cause facial muscle weakness and altered taste/sensation, not the triad of ptosis, miosis, and anhidrosis. The vignette emphasizes autonomic and ocular sympathetic findings.",
+          "would_make_right": "Add facial weakness affecting eye closure with abnormal corneal reflex, while removing the anhidrosis/pupil findings."
+        },
+        {
+          "letter": "D",
+          "text": "Disruption of the parasympathetic pathway causing loss of accommodation and dilated pupils",
+          "correct": false,
+          "why": "Parasympathetic (oculomotor) disruption leads to impaired accommodation and typically mydriasis. Horner syndrome is due to decreased sympathetic activity, causing miosis.",
+          "would_make_right": "Change the complaint to blurred near vision with a dilated pupil and preserved anhidrosis."
+        },
+        {
+          "letter": "E",
+          "text": "Compression of the trigeminal nerve causing unilateral corneal anesthesia and facial pain",
+          "correct": false,
+          "why": "Trigeminal lesions affect facial sensation and corneal reflex, not pupil size and sympathetic sweating. Horner syndrome specifically tracks with loss of sympathetic outflow.",
+          "would_make_right": "Add decreased facial sensation and corneal reflex changes while keeping pupils symmetric and sweating intact."
+        }
+      ],
+      "rule": "Horner syndrome is ipsilateral loss of sympathetic outflow to the eye, causing ptosis, miosis, and anhidrosis.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neuroanatomy: Cranial Nerves and Autonomic Pathways / Horner syndrome",
+        "American Academy of Neurology practice parameters (general localization principles)"
+      ],
+      "id": "neuro-horner-syndrome-he-has-miosis-so-i",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-15",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Syringomyelia",
+      "difficulty": 2,
+      "hook": "This patient’s sensory loss is not peripheral nerve disease—identify the pattern of damage within the cord.",
+      "key_finding": "Dissociated loss: pain/temp spared touch",
+      "vignette": "A 28-year-old man reports 6 months of progressive arm numbness and worsening frequent burns from not feeling hot objects. He also notes headaches that are worse when coughing. Exam shows decreased pain and temperature over both shoulders and lateral upper arms, with preserved light touch and vibration. Pinprick testing reveals a clear midline splitting of pain sensation. Strength is normal, and reflexes are mildly increased bilaterally. MRI of the cervical spine shows a CSF-filled cavity expanding the central cord. Vitals: T 36.9°C, BP 118/74 mmHg, HR 78/min.",
+      "short_vignette": "Progressive bilateral shoulder burns; decreased pain/temp with preserved touch; MRI shows central cervical cord cavity.",
+      "stem": "Which examination finding best supports syringomyelia’s typical spinal cord pathway involvement?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Decreased pain and temperature with preserved light touch over shoulder dermatomes",
+          "correct": true,
+          "why": "Syringomyelia preferentially damages the anterior white commissure and decussating spinothalamic fibers, producing dissociated (pain/temp) sensory loss with relatively spared touch.",
+          "would_make_right": "Keep the same MRI result and bilateral shoulder distribution, but add explicit preserved light touch and vibration on exam."
+        },
+        {
+          "letter": "B",
+          "text": "Decreased vibration and proprioception with preserved pain and temperature in stocking distribution",
+          "correct": false,
+          "why": "This pattern localizes to dorsal column dysfunction (eg, tabes dorsalis, B12 deficiency), not central cord injury affecting crossing pain/temp fibers.",
+          "would_make_right": "Replace the shoulder dermatomes with stocking-like distal legs and describe impaired vibration/proprioception with intact pinprick."
+        },
+        {
+          "letter": "C",
+          "text": "Unilateral facial pain loss with ipsilateral arm weakness",
+          "correct": false,
+          "why": "A facial-arm crossed pattern suggests brainstem syndromes or lateral medullary processes, not a central cervical cord cavity.",
+          "would_make_right": "Move the lesion to the lateral medulla/brainstem in the vignette and replace shoulder sensory loss with facial plus limb findings."
+        },
+        {
+          "letter": "D",
+          "text": "Hyperreflexia and early loss of corticospinal function without sensory changes",
+          "correct": false,
+          "why": "Initial corticospinal tract-only signs suggest other causes of cervical myelopathy; syringomyelia classically causes early central sensory dissociation.",
+          "would_make_right": "Change the exam to have normal pinprick and temperature testing while presenting pure motor deficits."
+        },
+        {
+          "letter": "E",
+          "text": "Complete bilateral loss of all sensation below the T5 dermatome",
+          "correct": false,
+          "why": "A clear transverse sensory level indicates a cord transection/acute myelopathy; syringomyelia produces a characteristic central pattern in dermatomes like the “cape-like” region.",
+          "would_make_right": "Add a sensory level description with abrupt complete loss below a specific dermatome (eg, T5) and remove the cape-like distribution."
+        }
+      ],
+      "rule": "Central cord lesions causing syrinx expansion classically produce dissociated pain and temperature loss with relatively spared touch.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neuroanatomy / Spinal Cord Tracts",
+        "UpToDate review: Syringomyelia (clinical localization)"
+      ],
+      "id": "neuro-syringomyelia-this-patient-s-sen",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-15",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "COPD Pathophysiology",
+      "difficulty": 3,
+      "hook": "This patient’s chronic cough and dyspnea could be asthma—don’t be fooled by wheeze alone.",
+      "key_finding": "Enlarged airspaces: centrilobular emphysema",
+      "vignette": "A 62-year-old man with a 45-pack-year smoking history presents with progressive dyspnea and chronic productive cough for 10 years. He reports worsening shortness of breath during winter months. Vitals are: T 36.8 C, HR 98/min, BP 132/78 mmHg, RR 22/min, SpO2 90% on room air. Spirometry shows persistent airflow limitation: FEV1/FVC 0.58 with minimal reversibility after albuterol. Chest CT demonstrates upper-lobe predominant emphysematous destruction. Which underlying process best explains his disease severity?",
+      "short_vignette": "62M smoker with chronic productive cough; FEV1/FVC 0.58 minimal bronchodilator response; upper-lobe emphysema—what process drives severity?",
+      "stem": "Which underlying process best explains his COPD severity?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Destruction of alveolar walls from chronic smoke-related inflammation",
+          "correct": true,
+          "why": "COPD emphysema is characterized by destruction of alveolar septa leading to enlarged airspaces and reduced elastic recoil, causing airflow obstruction.",
+          "would_make_right": "Change CT description to upper-lobe centrilobular emphysema with enlarged airspaces from alveolar septal destruction."
+        },
+        {
+          "letter": "B",
+          "text": "Reversible bronchial hyperresponsiveness with episodic eosinophilic inflammation",
+          "correct": false,
+          "why": "Asthma involves variable airflow obstruction that typically shows significant reversibility with bronchodilators and is driven by eosinophilic inflammation.",
+          "would_make_right": "Replace spirometry with marked reversibility and add a history of atopy with variable symptoms."
+        },
+        {
+          "letter": "C",
+          "text": "Left ventricular failure causing pulmonary venous congestion and edema",
+          "correct": false,
+          "why": "Heart failure can cause dyspnea, but COPD is identified by persistent airflow limitation and emphysematous structural changes rather than pulmonary congestion.",
+          "would_make_right": "Include an echocardiogram showing reduced ejection fraction and remove emphysema findings on CT."
+        },
+        {
+          "letter": "D",
+          "text": "Alveolar-capillary membrane injury leading to diffuse interstitial fibrosis",
+          "correct": false,
+          "why": "This describes fibrotic interstitial lung diseases, which cause restrictive physiology, not persistent obstructive airflow limitation.",
+          "would_make_right": "Add spirometry showing FVC reduced with preserved or increased FEV1/FVC and CT showing diffuse reticulation."
+        },
+        {
+          "letter": "E",
+          "text": "Obstruction from mucous plugging in small airways without parenchymal destruction",
+          "correct": false,
+          "why": "Chronic bronchitis features mucus hypersecretion, but the vignette highlights emphysematous destruction in the upper lobes.",
+          "would_make_right": "Change CT to primarily show diffuse mucus plugging/airway wall thickening with no emphysematous destruction."
+        }
+      ],
+      "rule": "COPD emphysema causes persistent obstructive physiology from parenchymal destruction and loss of elastic recoil.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - <section>",
+        "GOLD (Global Initiative for Chronic Obstructive Lung Disease) Report"
+      ],
+      "id": "resp-copd-pathophysiology-this-patient-s-chr",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-15",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

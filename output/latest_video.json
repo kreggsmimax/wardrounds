@@ -1,13 +1,13 @@
 {
   "brand": "WARD ROUNDS",
   "handle": "@wardrounds",
-  "timestamp": "20261214_195402",
-  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261214_195402.mp4",
-  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261214_195402_short.mp4",
-  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261214_195402.jpg",
-  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261214_195402.srt",
-  "title": "USMLE Step 1: A clinician thinks low O2 saturation in a newborn always… — 3 Questions",
-  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Patent Ductus Arteriosus\n04:00  Q2 · Warfarin Anticoagulation Mechanism\n08:00  Q3 · Myasthenia Gravis\n\nSOURCES\n· First Aid for the USMLE Step 1 - Cardiology: Congenital Heart Disease\n· ACOG/AHA general pediatric cardiology auscultation principles\n· First Aid for the USMLE Step 1 - Anticoagulants and Thrombolytics\n· Warfarin mechanism: vitamin K epoxide reductase inhibition (vitamin K antagonists)\n· First Aid for the USMLE Step 1 - Neuromuscular Junction Disorders\n· American Academy of Neurology practice guideline (diagnosis of neuromuscular junction disorders)\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
+  "timestamp": "20261215_234054",
+  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261215_234054.mp4",
+  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261215_234054_short.mp4",
+  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261215_234054.jpg",
+  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261215_234054.srt",
+  "title": "USMLE Step 1: Don’t confuse CMV lung disease with bacterial… — 3 Questions",
+  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Cytomegalovirus\n04:00  Q2 · Microcytic Anemia: Thalassemia Versus Iron Deficiency\n08:00  Q3 · Insulinoma\n\nSOURCES\n· First Aid for the USMLE Step 1 - Immunology/Virology (Herpesviridae; CMV)\n· First Aid for the USMLE Step 1 - Pharmacology (Antivirals)\n· First Aid for the USMLE Step 1 - Hematology/Anemias\n· USPSTF/clinical diagnostic approach to microcytic anemia (general)\n· First Aid for the USMLE Step 1 - Endocrine/Diabetes Mellitus and Hypoglycemia sections\n· Endocrine Society clinical guidance on hypoglycemia evaluation (conceptual)\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
   "tags": [
     "usmle",
     "usmle step 1",
@@ -17,52 +17,52 @@
     "question bank",
     "medical student",
     "vignette",
-    "patent ductus arteriosus",
-    "cardiology",
-    "warfarin anticoagulation mechanism",
-    "pharmacology",
-    "myasthenia gravis",
-    "neurology"
+    "cytomegalovirus",
+    "infectious disease",
+    "microcytic anemia: thalassemia versus iron deficiency",
+    "hematology",
+    "insulinoma",
+    "endocrine"
   ],
-  "hashtags": "#usmle #step1 #medschool #medicaleducation #cardiology",
-  "duration_seconds": 660.33,
-  "minutes": 11.01,
-  "render_minutes": 17.99,
+  "hashtags": "#usmle #step1 #medschool #medicaleducation #id",
+  "duration_seconds": 700.15,
+  "minutes": 11.67,
+  "render_minutes": 11.03,
   "scenes": [
     {
       "index": 0,
       "kind": "titlecard",
-      "seconds": 11.17,
+      "seconds": 11.1,
       "beat": "USMLE STEP 1"
     },
     {
       "index": 1,
       "kind": "titlecard",
-      "seconds": 12.3,
+      "seconds": 11.63,
       "beat": "QUESTION 1 OF 3"
     },
     {
       "index": 2,
       "kind": "prose",
-      "seconds": 20.27,
+      "seconds": 33.43,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 3,
       "kind": "prose",
-      "seconds": 16.13,
+      "seconds": 18.97,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 4,
       "kind": "keyfind",
-      "seconds": 4.88,
+      "seconds": 5.11,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 5,
       "kind": "prose",
-      "seconds": 5.71,
+      "seconds": 4.39,
       "beat": "THE QUESTION"
     },
     {
@@ -80,49 +80,49 @@
     {
       "index": 8,
       "kind": "reveal",
-      "seconds": 5.9,
+      "seconds": 5.51,
       "beat": "THE ANSWER"
     },
     {
       "index": 9,
       "kind": "elim",
-      "seconds": 20.33,
+      "seconds": 22.03,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 10,
       "kind": "elim",
-      "seconds": 25.77,
+      "seconds": 31.27,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 11,
       "kind": "elim",
-      "seconds": 30.0,
+      "seconds": 33.17,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 12,
       "kind": "elim",
-      "seconds": 28.53,
+      "seconds": 29.6,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 13,
       "kind": "elim",
-      "seconds": 27.93,
+      "seconds": 33.1,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 14,
       "kind": "prose",
-      "seconds": 8.31,
+      "seconds": 12.47,
       "beat": "THE RULE"
     },
     {
       "index": 15,
       "kind": "titlecard",
-      "seconds": 10.97,
+      "seconds": 10.77,
       "beat": "QUESTION 2 OF 3"
     },
     {
@@ -134,19 +134,19 @@
     {
       "index": 17,
       "kind": "prose",
-      "seconds": 21.1,
+      "seconds": 29.97,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 18,
       "kind": "keyfind",
-      "seconds": 6.22,
+      "seconds": 5.62,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 19,
       "kind": "prose",
-      "seconds": 5.85,
+      "seconds": 6.5,
       "beat": "THE QUESTION"
     },
     {
@@ -164,73 +164,73 @@
     {
       "index": 22,
       "kind": "reveal",
-      "seconds": 9.38,
+      "seconds": 3.51,
       "beat": "THE ANSWER"
     },
     {
       "index": 23,
       "kind": "elim",
-      "seconds": 23.6,
-      "beat": "WHY A IS RIGHT"
+      "seconds": 13.3,
+      "beat": "WHY B IS RIGHT"
     },
     {
       "index": 24,
       "kind": "elim",
-      "seconds": 24.33,
-      "beat": "WHY B IS WRONG"
+      "seconds": 27.37,
+      "beat": "WHY A IS WRONG"
     },
     {
       "index": 25,
       "kind": "elim",
-      "seconds": 29.87,
+      "seconds": 28.03,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 26,
       "kind": "elim",
-      "seconds": 28.67,
+      "seconds": 29.83,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 27,
       "kind": "elim",
-      "seconds": 30.07,
+      "seconds": 24.9,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 28,
       "kind": "prose",
-      "seconds": 8.48,
+      "seconds": 10.7,
       "beat": "THE RULE"
     },
     {
       "index": 29,
       "kind": "titlecard",
-      "seconds": 8.83,
+      "seconds": 10.97,
       "beat": "QUESTION 3 OF 3"
     },
     {
       "index": 30,
       "kind": "prose",
-      "seconds": 17.07,
+      "seconds": 22.8,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 31,
       "kind": "prose",
-      "seconds": 26.93,
+      "seconds": 23.2,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 32,
       "kind": "keyfind",
-      "seconds": 5.25,
+      "seconds": 5.39,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 33,
       "kind": "prose",
-      "seconds": 4.76,
+      "seconds": 7.04,
       "beat": "THE QUESTION"
     },
     {
@@ -248,70 +248,70 @@
     {
       "index": 36,
       "kind": "reveal",
-      "seconds": 5.67,
+      "seconds": 5.18,
       "beat": "THE ANSWER"
     },
     {
       "index": 37,
       "kind": "elim",
-      "seconds": 15.7,
+      "seconds": 16.1,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 38,
       "kind": "elim",
-      "seconds": 23.83,
+      "seconds": 24.5,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 39,
       "kind": "elim",
-      "seconds": 23.9,
+      "seconds": 25.27,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 40,
       "kind": "elim",
-      "seconds": 26.53,
+      "seconds": 29.2,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 41,
       "kind": "elim",
-      "seconds": 24.33,
+      "seconds": 26.23,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 42,
       "kind": "prose",
-      "seconds": 9.78,
+      "seconds": 9.99,
       "beat": "THE RULE"
     },
     {
       "index": 43,
       "kind": "outro",
-      "seconds": 8.38,
+      "seconds": 8.43,
       "beat": "NEXT"
     }
   ],
-  "caption_cues": 229,
+  "caption_cues": 228,
   "questions": [
     {
-      "id": "cardiology-patent-ductus-arteriosus-a-clinician-thinks",
-      "system": "cardiology",
-      "topic": "Patent Ductus Arteriosus",
+      "id": "id-cytomegalovirus-don-t-confuse-cmv-",
+      "system": "id",
+      "topic": "Cytomegalovirus",
       "correct": "A"
     },
     {
-      "id": "pharm-warfarin-anticoagulation-mechanism-he-says-warfarin-w",
-      "system": "pharm",
-      "topic": "Warfarin Anticoagulation Mechanism",
-      "correct": "A"
+      "id": "heme-microcytic-anemia-thalassemia-versus-iro-don-t-assume-all-m",
+      "system": "heme",
+      "topic": "Microcytic Anemia: Thalassemia Versus Iron Deficiency",
+      "correct": "B"
     },
     {
-      "id": "neuro-myasthenia-gravis-this-patient-s-sym",
-      "system": "neuro",
-      "topic": "Myasthenia Gravis",
+      "id": "endocrine-insulinoma-beware-not-all-fas",
+      "system": "endocrine",
+      "topic": "Insulinoma",
       "correct": "A"
     }
   ],

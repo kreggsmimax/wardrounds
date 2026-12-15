@@ -12449,6 +12449,183 @@
         "date": "2026-12-15",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "heme",
+      "topic": "Transfusion Reactions: Febrile Nonhemolytic",
+      "difficulty": 2,
+      "hook": "She has fever after transfusion—don’t assume hemolysis; which reaction is most likely?",
+      "key_finding": "Fever and chills; no hemolysis labs",
+      "vignette": "A 34-year-old woman with iron deficiency anemia received 1 unit of packed RBCs. Ten minutes after the transfusion started, she developed fever and chills. She is now tachycardic with BP 118/74 mmHg and SpO2 99% on room air. Urine output is normal. Labs drawn immediately before and 1 hour after the reaction show hemoglobin 8.6 g/dL and 8.5 g/dL, plasma free hemoglobin not elevated, and no rise in bilirubin. Which transfusion reaction best explains her symptoms?",
+      "short_vignette": "Ten minutes into RBC transfusion: fever and chills, stable vitals, no hemolysis (no bilirubin or hemoglobin drop). Diagnosis?",
+      "stem": "Ten minutes into RBC transfusion she develops fever and chills with no hemolysis; which reaction?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Febrile nonhemolytic transfusion reaction",
+          "correct": true,
+          "why": "Febrile nonhemolytic reactions occur during or shortly after transfusion and present with fever/chills without objective hemolysis. Supporting labs show no hemoglobin drop, no free hemoglobin, and no bilirubin rise.",
+          "would_make_right": "Add a note that repeat plasma free hemoglobin and bilirubin remain normal and BP stays stable despite fever and chills."
+        },
+        {
+          "letter": "B",
+          "text": "Acute hemolytic transfusion reaction",
+          "correct": false,
+          "why": "Acute hemolytic reactions cause hypotension, hemoglobinuria, and evidence of intravascular hemolysis shortly after transfusion. This vignette shows stable BP and no free hemoglobin elevation or hemoglobin drop.",
+          "would_make_right": "Change vitals to include hypotension and add hemoglobinuria with rising bilirubin after the transfusion."
+        },
+        {
+          "letter": "C",
+          "text": "Anaphylactic transfusion reaction",
+          "correct": false,
+          "why": "Anaphylaxis presents immediately with bronchospasm, hypotension, and often urticaria. The patient has only fever/chills with stable blood pressure and normal oxygenation.",
+          "would_make_right": "Include wheezing/stridor and hypotension starting within minutes, with urticaria or angioedema."
+        },
+        {
+          "letter": "D",
+          "text": "Transfusion-associated circulatory overload (TACO)",
+          "correct": false,
+          "why": "TACO causes acute dyspnea, elevated JVP, hypertension, and pulmonary edema—driven by volume overload—not fever and chills without hemolysis. Oxygenation and BP are normal.",
+          "would_make_right": "Add acute dyspnea, crackles, elevated JVP, and a CXR showing pulmonary edema with hypertension."
+        },
+        {
+          "letter": "E",
+          "text": "Transfusion-related acute lung injury (TRALI)",
+          "correct": false,
+          "why": "TRALI presents with acute hypoxemic respiratory failure and noncardiogenic pulmonary edema, typically within 6 hours. This vignette shows no respiratory compromise and no evidence of lung injury.",
+          "would_make_right": "Add worsening hypoxemia (e.g., SpO2 85%) and bilateral pulmonary infiltrates with normal cardiac status."
+        }
+      ],
+      "rule": "If fever/chills occur shortly after transfusion without hemolysis or respiratory compromise, think febrile nonhemolytic reaction.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Transfusion Reactions",
+        "AABB or UpToDate review (transfusion reaction overview)"
+      ],
+      "id": "heme-transfusion-reactions-febrile-nonhemolyt-she-has-fever-afte",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-15",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Opioid Receptor Pharmacology",
+      "difficulty": 2,
+      "hook": "He says buprenorphine will reverse any opioid overdose—what receptor fact disproves him?",
+      "key_finding": "High affinity mu agonist, slow dissociation",
+      "vignette": "A 32-year-old woman is found somnolent with pinpoint pupils and respiratory rate 6/min. Naloxone is given and she wakes briefly, then becomes drowsy again. In the past, she received buprenorphine for opioid use disorder. Oxygen saturation improves with bag-mask ventilation. Vitals: T 36.8°C, HR 92/min, BP 128/74 mmHg, RR 6/min. Arterial blood gas: pH 7.28, PaCO2 62 mmHg, HCO3− 28 mEq/L. Which medication would best explain the recurrent sedation despite naloxone response?",
+      "short_vignette": "Buprenorphine use with overdose: naloxone gives brief wakefulness, then sedation returns. Best explained by high-affinity, slow mu dissociation.",
+      "stem": "Which property of the patient’s medication best explains recurrent sedation after naloxone?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Buprenorphine is a full mu agonist with low receptor affinity",
+          "correct": false,
+          "why": "Low affinity would allow naloxone to easily displace it, preventing recurrent symptoms. The vignette specifically shows brief response followed by return of sedation.",
+          "would_make_right": "Change the medication history so she used a low-affinity full mu agonist (eg, morphine) without buprenorphine; then naloxone response would be more sustained."
+        },
+        {
+          "letter": "B",
+          "text": "Buprenorphine is a high-affinity mu agonist with slow dissociation",
+          "correct": true,
+          "why": "High affinity with slow dissociation makes buprenorphine difficult for naloxone to displace fully, so respiratory depression and sedation recur after initial reversal.",
+          "would_make_right": "No change needed: keep buprenorphine history and recurrent sedation after brief naloxone wakefulness."
+        },
+        {
+          "letter": "C",
+          "text": "Buprenorphine is a kappa agonist that does not interact with mu receptors",
+          "correct": false,
+          "why": "If it did not interact with mu receptors, it would not directly cause the classic opioid toxidrome (pinpoint pupils, hypoventilation) seen here.",
+          "would_make_right": "Replace buprenorphine with a pure kappa agonist and specify no mu-opioid exposure; then recurrent sedation after naloxone would be less expected."
+        },
+        {
+          "letter": "D",
+          "text": "Naloxone irreversibly inactivates opioid receptors, preventing any recurrence",
+          "correct": false,
+          "why": "Naloxone is a competitive antagonist with shorter duration than some opioids; recurrence after a brief response reflects this, not irreversible receptor blockade.",
+          "would_make_right": "Add that naloxone was given with continuous infusion for longer than the offending opioid’s effect; recurrence would then be unlikely."
+        },
+        {
+          "letter": "E",
+          "text": "Buprenorphine is a benzodiazepine that enhances GABA-A receptor activity",
+          "correct": false,
+          "why": "The vignette describes opioid toxidrome and opioid reversal dynamics, not benzodiazepine-mediated CNS depression. GABAergic mechanism would not be explained by mu-receptor displacement.",
+          "would_make_right": "Change medication history to recent benzodiazepine exposure and present with hypotonia/tremor; then naloxone would not produce meaningful improvement."
+        }
+      ],
+      "rule": "High-affinity mu agonists can outlast naloxone because they are difficult to displace from receptors.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Opioids",
+        "USMLE-style pharmacology principles: competitive antagonism and buprenorphine receptor affinity"
+      ],
+      "id": "pharm-opioid-receptor-pharmacology-he-says-buprenorph",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-15",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Alzheimer Disease Mechanism",
+      "difficulty": 3,
+      "hook": "This patient’s memory loss isn’t helped by thinking it’s just normal aging—watch for β-amyloid plaques?",
+      "key_finding": "Amyloid plaques and neurofibrillary tangles",
+      "vignette": "A 72-year-old woman has 2 years of progressive short-term memory loss and difficulty finding words. Her family reports she misplaces objects more often and increasingly struggles with basic finances. Vitals: T 36.8°C (98.2°F), HR 78/min, BP 132/78 mmHg, RR 16/min, SpO2 99% on room air. Neurologic exam shows no focal deficits. MRI shows generalized cortical atrophy. Laboratory tests include normal TSH and B12. After diagnostic workup, a biopsy of brain tissue demonstrates extracellular deposits and intracellular tangles typical for dementia syndrome. What mechanism best explains the extracellular deposits?",
+      "short_vignette": "72F with progressive memory loss, cortical atrophy, and biopsy showing extracellular amyloid deposits—what mechanism forms these deposits?",
+      "stem": "Which mechanism best explains the extracellular deposits seen on biopsy?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "β-amyloid from abnormal APP cleavage with increased Aβ42 production",
+          "correct": true,
+          "why": "Alzheimer disease features extracellular β-amyloid plaques composed of Aβ peptides. These peptides accumulate due to altered amyloid precursor protein processing, especially toward Aβ42.",
+          "would_make_right": "Change the biopsy description to specify extracellular β-amyloid plaques composed of Aβ42 from APP processing."
+        },
+        {
+          "letter": "B",
+          "text": "Demyelination from autoimmune T-cell–mediated injury of CNS white matter",
+          "correct": false,
+          "why": "Demyelination and inflammatory lesions are characteristic of multiple sclerosis, typically with relapsing neurologic deficits and white matter plaques, not amyloid tangles/plaques.",
+          "would_make_right": "Add episodes of neurologic deficits with partial recovery and MRI showing periventricular enhancing demyelinating lesions."
+        },
+        {
+          "letter": "C",
+          "text": "Loss of dopaminergic neurons causing striatal dopamine deficiency",
+          "correct": false,
+          "why": "Parkinson disease results from degeneration of substantia nigra neurons with motor findings like resting tremor and rigidity, not cortical amyloid plaques.",
+          "would_make_right": "Include resting tremor, rigidity, and bradykinesia with MRI showing substantia nigra degeneration."
+        },
+        {
+          "letter": "D",
+          "text": "Hepatic failure leading to manganese deposition in basal ganglia",
+          "correct": false,
+          "why": "Hepatic encephalopathy and related movement disorders involve metabolic/toxic accumulation, not β-amyloid plaque formation or neurofibrillary tangles.",
+          "would_make_right": "Add jaundice and elevated ammonia with imaging showing basal ganglia manganese deposition."
+        },
+        {
+          "letter": "E",
+          "text": "Autoantibody binding to acetylcholine receptors causing muscle weakness",
+          "correct": false,
+          "why": "Myasthenia gravis is a neuromuscular junction disorder with fatigable weakness, not a neurodegenerative disease with amyloid plaques and tangles.",
+          "would_make_right": "Add fluctuating ocular ptosis and fatigable limb weakness with positive anti–acetylcholine receptor antibodies."
+        }
+      ],
+      "rule": "In Alzheimer disease, extracellular β-amyloid plaques and intracellular neurofibrillary tangles reflect abnormal protein processing and tau pathology.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurology: Dementias/Alzheimer Disease",
+        "Alzheimer disease pathology (β-amyloid plaques and neurofibrillary tangles)"
+      ],
+      "id": "neuro-alzheimer-disease-mechanism-this-patient-s-mem",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-15",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

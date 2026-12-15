@@ -1,0 +1,911 @@
+1
+00:00:00,100 --> 00:00:01,434
+This is Ward Rounds.
+
+2
+00:00:01,668 --> 00:00:03,713
+Step 1, question by question.
+
+3
+00:00:03,945 --> 00:00:05,845
+Today's set has 3 questions.
+
+4
+00:00:06,076 --> 00:00:08,201
+Pause whenever you need to, and commit to
+
+5
+00:00:08,221 --> 00:00:10,161
+an answer before the explanation.
+
+6
+00:00:11,200 --> 00:00:13,983
+Don’t confuse CMV lung disease with bacterial
+
+7
+00:00:14,003 --> 00:00:16,851
+pneumonia—look for immunologic context and
+
+8
+00:00:16,871 --> 00:00:19,538
+negative cultures. This one is infectious
+
+9
+00:00:19,558 --> 00:00:21,774
+disease. Question 1 of 3.
+
+10
+00:00:22,833 --> 00:00:27,234
+A 48-year-old man with newly diagnosed HIV (CD4
+
+11
+00:00:27,254 --> 00:00:30,879
+count 42/µL) is hospitalized for progressive
+
+12
+00:00:30,899 --> 00:00:33,392
+shortness of breath and fever for 10 days.
+
+13
+00:00:33,412 --> 00:00:33,712
+He reports a nonproductive cough and pleuritic
+
+14
+00:00:33,412 --> 00:00:33,712
+discomfort. Vitals show T 38.3°C, HR 112/min, BP
+
+15
+00:00:33,412 --> 00:00:33,712
+108/70 mmHg, RR 28/min, and SpO2 88% on
+
+16
+00:00:33,412 --> 00:00:33,712
+room air. Chest CT shows diffuse bilateral
+
+17
+00:00:33,412 --> 00:00:33,962
+interstitial infiltrates.
+
+18
+00:00:56,267 --> 00:00:59,207
+Sputum Gram stain and routine bacterial cultures
+
+19
+00:00:59,227 --> 00:01:02,157
+show no growth. Bronchoalveolar lavage is
+
+20
+00:01:02,177 --> 00:01:05,065
+performed; a tissue sample from lung biopsy
+
+21
+00:01:05,085 --> 00:01:07,683
+demonstrates cells with large, basophilic
+
+22
+00:01:07,703 --> 00:01:10,197
+intranuclear inclusions surrounded by a clear
+
+23
+00:01:10,217 --> 00:01:12,841
+halo. Which therapy is most appropriate to
+
+24
+00:01:12,861 --> 00:01:14,169
+target this pathogen?
+
+25
+00:01:15,233 --> 00:01:17,002
+Here is the finding that decides it.
+
+26
+00:01:17,236 --> 00:01:19,636
+CMV inclusion bodies in tissue
+
+27
+00:01:20,343 --> 00:01:22,560
+Which treatment best targets the identified
+
+28
+00:01:22,580 --> 00:01:24,033
+pathogen in this patient?
+
+29
+00:01:24,733 --> 00:01:27,190
+Pause here. Commit to an answer before the
+
+30
+00:01:27,210 --> 00:01:28,136
+explanation.
+
+31
+00:01:32,700 --> 00:01:33,982
+The answer is A.
+
+32
+00:01:34,187 --> 00:01:37,482
+Ganciclovir to inhibit viral DNA replication.
+
+33
+00:01:38,205 --> 00:01:41,633
+Option A. Ganciclovir to inhibit viral DNA
+
+34
+00:01:41,653 --> 00:01:45,162
+replication. CMV establishes latency and
+
+35
+00:01:45,182 --> 00:01:47,491
+actively replicates in immunocompromised
+
+36
+00:01:47,511 --> 00:01:51,083
+patients; ganciclovir is phosphorylated by viral
+
+37
+00:01:51,103 --> 00:01:54,740
+kinases and inhibits CMV DNA polymerase.
+
+38
+00:01:54,971 --> 00:01:57,925
+The biopsy inclusion pattern (owl-eye with halo)
+
+39
+00:01:57,945 --> 00:01:59,174
+supports CMV.
+
+40
+00:02:00,239 --> 00:02:03,258
+Option B. Oral amoxicillin to cover typical
+
+41
+00:02:03,278 --> 00:02:06,524
+bacterial pathogens. The vignette shows negative
+
+42
+00:02:06,544 --> 00:02:09,458
+bacterial cultures and viral inclusion bodies in
+
+43
+00:02:09,478 --> 00:02:12,761
+tissue, so empiric bacterial coverage is not
+
+44
+00:02:12,781 --> 00:02:15,932
+mechanistically targeted. Amoxicillin does not
+
+45
+00:02:15,952 --> 00:02:18,260
+inhibit viral DNA polymerase.
+
+46
+00:02:18,491 --> 00:02:20,156
+For B to be the answer, you would
+
+47
+00:02:20,176 --> 00:02:22,537
+need this: Change the biopsy to show
+
+48
+00:02:22,557 --> 00:02:24,879
+neutrophilic consolidation without viral
+
+49
+00:02:24,899 --> 00:02:27,379
+inclusions and provide positive bacterial
+
+50
+00:02:27,399 --> 00:02:30,510
+cultures (e.g., Streptococcus pneumoniae).
+
+51
+00:02:31,505 --> 00:02:35,130
+Option C. Acyclovir to inhibit herpesvirus DNA
+
+52
+00:02:35,150 --> 00:02:38,777
+polymerase. Acyclovir has much greater activity
+
+53
+00:02:38,797 --> 00:02:41,975
+for HSV than CMV; CMV requires
+
+54
+00:02:41,995 --> 00:02:45,027
+ganciclovir/valganciclovir for effective
+
+55
+00:02:45,047 --> 00:02:47,764
+treatment. Using acyclovir in this setting
+
+56
+00:02:47,784 --> 00:02:50,435
+reflects misunderstanding of CMV drug
+
+57
+00:02:50,455 --> 00:02:53,304
+susceptibility. For C to be the answer, you
+
+58
+00:02:53,324 --> 00:02:56,172
+would need this: Replace the diagnostic tissue
+
+59
+00:02:56,192 --> 00:02:59,370
+finding with HSV-1 inclusion bodies and add a
+
+60
+00:02:59,390 --> 00:03:02,646
+vesicular oral outbreak; keep bacterial cultures
+
+61
+00:03:02,666 --> 00:03:03,395
+negative.
+
+62
+00:03:04,672 --> 00:03:08,152
+Option D. Foscarnet that directly inhibits viral
+
+63
+00:03:08,172 --> 00:03:11,707
+DNA polymerase. Foscarnet is typically reserved
+
+64
+00:03:11,727 --> 00:03:15,023
+for ganciclovir-resistant CMV or when it cannot
+
+65
+00:03:15,043 --> 00:03:16,640
+be used due to toxicity.
+
+66
+00:03:16,872 --> 00:03:19,128
+The vignette does not suggest resistance or
+
+67
+00:03:19,148 --> 00:03:21,377
+inability to receive ganciclovir.
+
+68
+00:03:21,609 --> 00:03:23,418
+For D to be the answer, you would
+
+69
+00:03:23,438 --> 00:03:26,141
+need this: Add a statement that CMV is
+
+70
+00:03:26,161 --> 00:03:29,352
+resistant to ganciclovir on prior testing, or
+
+71
+00:03:29,372 --> 00:03:30,905
+that the patient developed severe
+
+72
+00:03:30,925 --> 00:03:33,259
+myelosuppression from ganciclovir.
+
+73
+00:03:34,272 --> 00:03:37,634
+Option E. Trimethoprim-sulfamethoxazole to treat
+
+74
+00:03:37,654 --> 00:03:40,570
+Pneumocystis pneumonia. Pneumocystis classically
+
+75
+00:03:40,590 --> 00:03:43,149
+causes diffuse ground-glass opacities and
+
+76
+00:03:43,169 --> 00:03:46,755
+diagnosis via Pneumocystis staining; CMV here is
+
+77
+00:03:46,775 --> 00:03:49,622
+confirmed by intranuclear inclusion bodies.
+
+78
+00:03:49,854 --> 00:03:52,320
+TMP-SMX targets folate synthesis in
+
+79
+00:03:52,340 --> 00:03:55,543
+Pneumocystis, not CMV DNA replication.
+
+80
+00:03:55,775 --> 00:03:57,360
+For E to be the answer, you would
+
+81
+00:03:57,380 --> 00:03:59,768
+need this: Change the biopsy finding to
+
+82
+00:03:59,788 --> 00:04:02,728
+Pneumocystis cysts on silver stain and describe
+
+83
+00:04:02,748 --> 00:04:06,188
+elevated LDH with negative CMV inclusions.
+
+84
+00:04:07,372 --> 00:04:11,010
+In severely immunocompromised patients, CMV DNA
+
+85
+00:04:11,030 --> 00:04:13,681
+replication is best treated with nucleoside
+
+86
+00:04:13,701 --> 00:04:16,615
+analogs like ganciclovir after tissue shows
+
+87
+00:04:16,635 --> 00:04:18,825
+classic intranuclear inclusions.
+
+88
+00:04:19,839 --> 00:04:22,358
+Don’t assume all microcytosis is iron
+
+89
+00:04:22,378 --> 00:04:25,976
+deficiency—look at the RDW and RBC count.
+
+90
+00:04:26,210 --> 00:04:27,807
+This one is hematology.
+
+91
+00:04:28,039 --> 00:04:29,333
+Question 2 of 3.
+
+92
+00:04:30,605 --> 00:04:33,625
+A 27-year-old man presents for evaluation of
+
+93
+00:04:33,645 --> 00:04:36,654
+long-standing fatigue. He denies melena and has
+
+94
+00:04:36,674 --> 00:04:40,955
+no pica. Vitals are normal: T 36.8 C,
+
+95
+00:04:41,174 --> 00:04:48,641
+HR 78/min, BP 118/72 mmHg, SpO2 99% on
+
+96
+00:04:48,661 --> 00:04:49,271
+room air.
+
+97
+00:04:50,272 --> 00:04:57,318
+CBC shows: Hb 10.8 g/dL, Hct 33%, MCV
+
+98
+00:04:57,338 --> 00:05:03,396
+62 fL, RDW 13%, RBC count 6.1 million/µL,
+
+99
+00:05:04,404 --> 00:05:09,715
+platelets 260,000/µL. Iron studies are normal
+
+100
+00:05:09,735 --> 00:05:12,728
+with ferritin 95 ng/mL and transferrin
+
+101
+00:05:12,748 --> 00:05:13,048
+saturation 32%. Which diagnosis best explains
+
+102
+00:05:12,748 --> 00:05:13,298
+the microcytosis?
+
+103
+00:05:20,239 --> 00:05:22,007
+Here is the finding that decides it.
+
+104
+00:05:22,241 --> 00:05:25,154
+Low MCV with normal/high RBC
+
+105
+00:05:25,860 --> 00:05:28,971
+Which diagnosis best explains his microcytosis
+
+106
+00:05:28,991 --> 00:05:31,668
+given normal iron studies and low MCV?
+
+107
+00:05:32,363 --> 00:05:34,819
+Pause here. Commit to an answer before the
+
+108
+00:05:34,839 --> 00:05:35,765
+explanation.
+
+109
+00:05:40,330 --> 00:05:41,624
+The answer is B.
+
+110
+00:05:41,895 --> 00:05:43,124
+Thalassemia trait.
+
+111
+00:05:43,838 --> 00:05:46,172
+Option B. Thalassemia trait.
+
+112
+00:05:46,406 --> 00:05:49,412
+Thalassemia trait causes microcytosis with a
+
+113
+00:05:49,432 --> 00:05:52,741
+relatively normal RDW and often a normal or
+
+114
+00:05:52,761 --> 00:05:56,148
+elevated RBC count, with normal iron studies.
+
+115
+00:05:57,138 --> 00:05:59,801
+Option A. Iron deficiency anemia.
+
+116
+00:06:00,035 --> 00:06:03,844
+Iron deficiency classically causes elevated RDW
+
+117
+00:06:03,864 --> 00:06:06,803
+and low ferritin/transferrin saturation.
+
+118
+00:06:07,035 --> 00:06:09,922
+Here, ferritin and saturation are normal,
+
+119
+00:06:10,140 --> 00:06:12,277
+arguing against iron deficiency.
+
+120
+00:06:12,509 --> 00:06:14,226
+For A to be the answer, you would
+
+121
+00:06:14,246 --> 00:06:17,791
+need this: Change ferritin to 10 ng/mL and
+
+122
+00:06:17,811 --> 00:06:18,111
+transferrin saturation to 10%, and increase RDW
+
+123
+00:06:17,811 --> 00:06:18,361
+to 18%.
+
+124
+00:06:24,504 --> 00:06:27,260
+Option C. Sideroblastic anemia.
+
+125
+00:06:27,494 --> 00:06:30,448
+Sideroblastic anemia is associated with impaired
+
+126
+00:06:30,468 --> 00:06:33,908
+heme synthesis and often elevated RDW with iron
+
+127
+00:06:33,928 --> 00:06:36,790
+overload; iron studies would not be normal in
+
+128
+00:06:36,810 --> 00:06:39,999
+a way that explains isolated microcytosis here.
+
+129
+00:06:40,231 --> 00:06:42,040
+For C to be the answer, you would
+
+130
+00:06:42,060 --> 00:06:45,262
+need this: Add iron overload pattern (e.g.,
+
+131
+00:06:45,441 --> 00:06:48,670
+elevated serum iron and transferrin saturation)
+
+132
+00:06:48,954 --> 00:06:51,473
+and note increased ring sideroblasts on marrow.
+
+133
+00:06:52,538 --> 00:06:55,596
+Option D. Anemia of chronic inflammation.
+
+134
+00:06:55,830 --> 00:06:58,573
+Anemia of chronic inflammation typically shows
+
+135
+00:06:58,593 --> 00:07:01,955
+low serum iron with normal or increased ferritin
+
+136
+00:07:01,975 --> 00:07:04,191
+and usually presents in the setting of chronic
+
+137
+00:07:04,211 --> 00:07:06,455
+disease rather than isolated normal iron
+
+138
+00:07:06,475 --> 00:07:09,086
+studies. For D to be the answer, you
+
+139
+00:07:09,106 --> 00:07:11,205
+would need this: Introduce a chronic
+
+140
+00:07:11,225 --> 00:07:13,718
+inflammatory condition and make transferrin
+
+141
+00:07:13,738 --> 00:07:17,494
+saturation low (e.g., 12%) with ferritin
+
+142
+00:07:17,514 --> 00:07:21,322
+elevated (e.g., 250 ng/mL).
+
+143
+00:07:22,371 --> 00:07:24,389
+Option E. Lead poisoning.
+
+144
+00:07:24,624 --> 00:07:27,748
+Lead poisoning can cause microcytosis, but the
+
+145
+00:07:27,768 --> 00:07:30,143
+vignette lacks exposure history and would be
+
+146
+00:07:30,163 --> 00:07:32,485
+expected to show additional findings such as
+
+147
+00:07:32,505 --> 00:07:35,471
+basophilic stippling and abnormal iron handling.
+
+148
+00:07:35,703 --> 00:07:37,367
+For E to be the answer, you would
+
+149
+00:07:37,387 --> 00:07:40,038
+need this: Add occupational exposure to
+
+150
+00:07:40,058 --> 00:07:42,617
+lead-based paint and include basophilic
+
+151
+00:07:42,637 --> 00:07:44,906
+stippling on peripheral smear with elevated
+
+152
+00:07:44,926 --> 00:07:45,997
+blood lead level.
+
+153
+00:07:47,271 --> 00:07:50,133
+In microcytic anemia, normal iron studies plus
+
+154
+00:07:50,153 --> 00:07:54,080
+low RDW and normal/high RBC count favors
+
+155
+00:07:54,100 --> 00:07:56,671
+thalassemia trait over iron deficiency.
+
+156
+00:07:57,971 --> 00:08:01,056
+Beware: not all fasting hypoglycemia is
+
+157
+00:08:01,076 --> 00:08:04,463
+diabetes—insulin levels matter in insulinoma.
+
+158
+00:08:04,697 --> 00:08:06,058
+This one is endocrine.
+
+159
+00:08:06,289 --> 00:08:07,650
+Question 3 of 3.
+
+160
+00:08:08,938 --> 00:08:11,523
+A 48-year-old woman presents with recurrent
+
+161
+00:08:11,543 --> 00:08:14,260
+episodes of confusion and diaphoresis during
+
+162
+00:08:14,280 --> 00:08:17,618
+prolonged fasting. During a typical episode, her
+
+163
+00:08:17,638 --> 00:08:22,039
+blood pressure is 118/72 mmHg, heart rate
+
+164
+00:08:22,059 --> 00:08:26,696
+96/min, and temperature 36.8°C.
+
+165
+00:08:26,927 --> 00:08:30,564
+Fingerstick glucose is 34 mg/dL.
+
+166
+00:08:31,738 --> 00:08:35,282
+Labs drawn simultaneously show insulin 22 μIU/mL
+
+167
+00:08:36,501 --> 00:08:41,099
+(reference 2–20), C-peptide 3.2 ng/mL (reference
+
+168
+00:08:41,119 --> 00:08:41,419
+0.8–3.5), and negative serum ketones.
+
+169
+00:08:41,119 --> 00:08:41,419
+She has no history of diabetes or insulin
+
+170
+00:08:41,119 --> 00:08:41,419
+use and denies taking secretagogues.
+
+171
+00:08:41,119 --> 00:08:41,669
+What is the most likely diagnosis?
+
+172
+00:08:54,938 --> 00:08:56,706
+Here is the finding that decides it.
+
+173
+00:08:56,940 --> 00:08:59,603
+Low glucose with inappropriately high insulin
+
+174
+00:09:00,326 --> 00:09:02,661
+Which diagnosis best explains fasting
+
+175
+00:09:02,681 --> 00:09:05,582
+hypoglycemia with inappropriately high insulin
+
+176
+00:09:05,602 --> 00:09:06,660
+and C-peptide?
+
+177
+00:09:07,363 --> 00:09:09,819
+Pause here. Commit to an answer before the
+
+178
+00:09:09,839 --> 00:09:10,765
+explanation.
+
+179
+00:09:15,330 --> 00:09:16,598
+The answer is A.
+
+180
+00:09:16,895 --> 00:09:19,152
+Insulin-secreting pancreatic neuroendocrine
+
+181
+00:09:19,172 --> 00:09:19,809
+tumor.
+
+182
+00:09:20,509 --> 00:09:23,278
+Option A. Insulin-secreting pancreatic
+
+183
+00:09:23,298 --> 00:09:26,083
+neuroendocrine tumor. Insulinoma causes
+
+184
+00:09:26,103 --> 00:09:28,872
+endogenous insulin secretion during fasting.
+
+185
+00:09:29,103 --> 00:09:31,176
+Inappropriately elevated insulin with a
+
+186
+00:09:31,196 --> 00:09:34,426
+normal/high C-peptide indicates endogenous
+
+187
+00:09:34,446 --> 00:09:35,556
+insulin production.
+
+188
+00:09:36,609 --> 00:09:39,548
+Option B. Factitious insulin administration.
+
+189
+00:09:39,782 --> 00:09:42,341
+Exogenous insulin would suppress C-peptide
+
+190
+00:09:42,361 --> 00:09:44,776
+because insulin is being injected rather than
+
+191
+00:09:44,796 --> 00:09:47,683
+produced endogenously. Here C-peptide is not
+
+192
+00:09:47,703 --> 00:09:50,012
+low. For B to be the answer, you
+
+193
+00:09:50,032 --> 00:09:53,131
+would need this: Change C-peptide to clearly low
+
+194
+00:09:53,151 --> 00:09:56,776
+(eg, <0.5 ng/mL) while insulin remains high
+
+195
+00:09:56,796 --> 00:09:57,346
+during hypoglycemia.
+
+196
+00:10:01,109 --> 00:10:04,798
+Option C. Sulfonylurea-induced hypoglycemia.
+
+197
+00:10:05,032 --> 00:10:07,933
+Sulfonylureas increase insulin release from beta
+
+198
+00:10:07,953 --> 00:10:10,276
+cells, producing high insulin with high
+
+199
+00:10:10,296 --> 00:10:13,433
+C-peptide. However, the vignette explicitly
+
+200
+00:10:13,453 --> 00:10:16,170
+denies secretagogue use. For C to be the
+
+201
+00:10:16,190 --> 00:10:18,802
+answer, you would need this: Add a history
+
+202
+00:10:18,822 --> 00:10:22,591
+of taking a sulfonylurea/medication for diabetes
+
+203
+00:10:22,611 --> 00:10:25,327
+and include detectable sulfonylurea effect.
+
+204
+00:10:26,375 --> 00:10:29,473
+Option D. Primary adrenal insufficiency.
+
+205
+00:10:29,707 --> 00:10:33,028
+Adrenal insufficiency can cause hypoglycemia,
+
+206
+00:10:33,168 --> 00:10:35,648
+but it would be associated with low cortisol
+
+207
+00:10:35,668 --> 00:10:39,332
+and typically elevated ACTH symptoms (eg, weight
+
+208
+00:10:39,352 --> 00:10:42,713
+loss, hyperpigmentation). The prompt focuses on
+
+209
+00:10:42,733 --> 00:10:45,081
+high insulin during hypoglycemia.
+
+210
+00:10:45,312 --> 00:10:47,042
+For D to be the answer, you would
+
+211
+00:10:47,062 --> 00:10:50,384
+need this: Include signs of cortisol deficiency
+
+212
+00:10:50,404 --> 00:10:53,516
+(eg, hyperpigmentation) and labs showing low
+
+213
+00:10:53,536 --> 00:10:54,594
+morning cortisol.
+
+214
+00:10:55,575 --> 00:10:58,319
+Option E. Severe hepatic failure causing
+
+215
+00:10:58,339 --> 00:11:01,703
+impaired gluconeogenesis. Liver failure causes
+
+216
+00:11:01,723 --> 00:11:05,096
+hypoglycemia due to decreased gluconeogenesis,
+
+217
+00:11:05,196 --> 00:11:07,426
+typically without inappropriately high insulin
+
+218
+00:11:07,446 --> 00:11:10,005
+secretion. For E to be the answer, you
+
+219
+00:11:10,025 --> 00:11:12,860
+would need this: Add evidence of liver failure
+
+220
+00:11:12,894 --> 00:11:17,373
+(eg, markedly elevated AST/ALT and bilirubin)
+
+221
+00:11:17,657 --> 00:11:19,953
+while insulin is low or appropriately
+
+222
+00:11:19,973 --> 00:11:20,807
+suppressed.
+
+223
+00:11:21,809 --> 00:11:25,262
+In insulinoma, fasting hypoglycemia occurs with
+
+224
+00:11:25,282 --> 00:11:27,907
+inappropriately elevated insulin and non-low
+
+225
+00:11:27,927 --> 00:11:31,077
+C-peptide, reflecting endogenous secretion.
+
+226
+00:11:31,795 --> 00:11:36,133
+Next: Aortic stenosis. Same format, same honesty
+
+227
+00:11:36,153 --> 00:11:37,487
+about the wrong answers.
+
+228
+00:11:37,718 --> 00:11:39,526
+Subscribe so you don't miss it.

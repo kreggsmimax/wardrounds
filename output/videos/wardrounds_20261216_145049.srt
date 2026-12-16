@@ -1,0 +1,1007 @@
+1
+00:00:00,100 --> 00:00:01,434
+This is Ward Rounds.
+
+2
+00:00:01,668 --> 00:00:03,713
+Step 1, question by question.
+
+3
+00:00:03,945 --> 00:00:05,845
+Today's set has 3 questions.
+
+4
+00:00:06,076 --> 00:00:08,201
+Pause whenever you need to, and commit to
+
+5
+00:00:08,221 --> 00:00:10,161
+an answer before the explanation.
+
+6
+00:00:11,200 --> 00:00:13,693
+A mass in the sella causes headaches; many
+
+7
+00:00:13,713 --> 00:00:16,864
+confuse it with primary hypothyroidism—what clue
+
+8
+00:00:16,884 --> 00:00:19,801
+confirms pituitary adenoma? This one is
+
+9
+00:00:19,821 --> 00:00:21,997
+endocrine. Question 1 of 3.
+
+10
+00:00:23,033 --> 00:00:25,671
+A 42-year-old woman reports 3 months of
+
+11
+00:00:25,691 --> 00:00:28,066
+progressive bitemporal headaches and gradual
+
+12
+00:00:28,086 --> 00:00:31,726
+vision loss. She also has cold intolerance, dry
+
+13
+00:00:31,746 --> 00:00:34,054
+skin, and fatigue for 2 months.
+
+14
+00:00:34,286 --> 00:00:37,503
+Vitals are normal. Exam shows reduced peripheral
+
+15
+00:00:37,523 --> 00:00:38,646
+visual fields.
+
+16
+00:00:39,900 --> 00:00:43,380
+MRI shows a 1.8-cm sellar mass compressing the
+
+17
+00:00:43,400 --> 00:00:47,593
+optic chiasm. Labs reveal free T4 of 0.6
+
+18
+00:00:47,613 --> 00:00:54,092
+ng/dL (ref 0.8–1.8) with TSH of 2.0 mIU/L
+
+19
+00:00:55,192 --> 00:01:00,383
+(ref 0.4–4.5). Cortisol is low at 3.0 µg/dL
+
+20
+00:01:00,403 --> 00:01:00,953
+(ref 5–25).
+
+21
+00:01:04,950 --> 00:01:06,718
+Here is the finding that decides it.
+
+22
+00:01:06,950 --> 00:01:09,995
+Low T4 with inappropriately normal TSH
+
+23
+00:01:10,640 --> 00:01:12,988
+Which lab pattern best supports that the sellar
+
+24
+00:01:13,008 --> 00:01:15,461
+mass causes central hypothyroidism?
+
+25
+00:01:16,171 --> 00:01:18,627
+Pause here. Commit to an answer before the
+
+26
+00:01:18,647 --> 00:01:19,574
+explanation.
+
+27
+00:01:24,138 --> 00:01:25,459
+The answer is A.
+
+28
+00:01:25,796 --> 00:01:29,077
+Low free T4 with inappropriately normal TSH.
+
+29
+00:01:29,782 --> 00:01:32,894
+Option A. Low free T4 with inappropriately
+
+30
+00:01:32,914 --> 00:01:36,949
+normal TSH. In pituitary adenoma causing central
+
+31
+00:01:36,969 --> 00:01:40,594
+hypothyroidism, TSH secretion is inadequate or
+
+32
+00:01:40,614 --> 00:01:43,658
+not appropriately elevated despite low T4.
+
+33
+00:01:43,890 --> 00:01:47,120
+This produces low free T4 with a non-elevated
+
+34
+00:01:47,140 --> 00:01:49,619
+or “inappropriately normal” TSH.
+
+35
+00:01:50,749 --> 00:01:54,268
+Option B. Low free T4 with markedly elevated
+
+36
+00:01:54,288 --> 00:01:58,389
+TSH. Primary hypothyroidism from thyroid failure
+
+37
+00:01:58,409 --> 00:02:01,139
+causes loss of negative feedback, leading to
+
+38
+00:02:01,159 --> 00:02:04,468
+high TSH. The vignette’s pituitary compression
+
+39
+00:02:04,488 --> 00:02:07,191
+points away from primary thyroid disease.
+
+40
+00:02:07,422 --> 00:02:09,126
+For B to be the answer, you would
+
+41
+00:02:09,146 --> 00:02:11,587
+need this: Change the vignette to an intact
+
+42
+00:02:11,607 --> 00:02:14,021
+hypothalamic-pituitary axis and add
+
+43
+00:02:14,041 --> 00:02:17,310
+thyroid-directed findings; e.g., replace the
+
+44
+00:02:17,330 --> 00:02:19,797
+sellar mass description with diffuse thyroid
+
+45
+00:02:19,817 --> 00:02:22,033
+atrophy (TSH then would be high).
+
+46
+00:02:23,115 --> 00:02:26,831
+Option C. Normal free T4 with low TSH.
+
+47
+00:02:27,065 --> 00:02:30,348
+Low TSH with normal free T4 suggests either
+
+48
+00:02:30,368 --> 00:02:33,322
+transient assay variation or another pituitary
+
+49
+00:02:33,342 --> 00:02:35,151
+axis issue that is not producing
+
+50
+00:02:35,171 --> 00:02:38,440
+hypothyroxinemia yet. It does not fit central
+
+51
+00:02:38,460 --> 00:02:41,663
+hypothyroidism with an already low free T4.
+
+52
+00:02:41,894 --> 00:02:43,664
+For C to be the answer, you would
+
+53
+00:02:43,684 --> 00:02:46,480
+need this: Change the vignette labs so free
+
+54
+00:02:46,500 --> 00:02:51,966
+T4 becomes normal (e.g., 1.2 ng/dL) while TSH
+
+55
+00:02:51,986 --> 00:02:56,387
+is low (e.g., 0.1 mIU/L), and remove the
+
+56
+00:02:56,407 --> 00:03:00,071
+stated hypothyroid symptoms tied to low free T4.
+
+57
+00:03:01,065 --> 00:03:04,650
+Option D. High free T4 with low TSH.
+
+58
+00:03:04,881 --> 00:03:07,519
+This pattern indicates primary or central
+
+59
+00:03:07,539 --> 00:03:10,334
+hyperthyroid states, not hypothyroidism.
+
+60
+00:03:10,565 --> 00:03:13,164
+A pituitary mass can cause varied hormone
+
+61
+00:03:13,184 --> 00:03:16,190
+effects, but the vignette explicitly shows low
+
+62
+00:03:16,210 --> 00:03:19,268
+free T4 and symptoms of hypothyroidism.
+
+63
+00:03:19,500 --> 00:03:21,230
+For D to be the answer, you would
+
+64
+00:03:21,250 --> 00:03:23,703
+need this: Flip the thyroid labs in the
+
+65
+00:03:23,723 --> 00:03:28,216
+vignette to free T4 2.5 ng/dL with TSH
+
+66
+00:03:28,236 --> 00:03:30,466
+suppressed, and adjust symptoms to match
+
+67
+00:03:30,486 --> 00:03:31,597
+hyperthyroidism.
+
+68
+00:03:32,715 --> 00:03:36,314
+Option E. Low free T4 with elevated TSH
+
+69
+00:03:36,334 --> 00:03:40,080
+after TRH stimulation. TRH-stimulated rise in
+
+70
+00:03:40,100 --> 00:03:42,935
+TSH indicates hypothalamic-pituitary
+
+71
+00:03:42,955 --> 00:03:46,236
+responsiveness typical of primary hypothyroidism
+
+72
+00:03:46,257 --> 00:03:48,302
+or TRH pathway differences.
+
+73
+00:03:48,534 --> 00:03:51,737
+Central hypothyroidism from a pituitary adenoma
+
+74
+00:03:51,757 --> 00:03:54,553
+classically shows inadequate TSH production
+
+75
+00:03:54,573 --> 00:03:56,210
+relative to low T4.
+
+76
+00:03:56,442 --> 00:03:58,224
+For E to be the answer, you would
+
+77
+00:03:58,244 --> 00:04:01,514
+need this: Add a hypothetical TRH stimulation
+
+78
+00:04:01,534 --> 00:04:04,566
+result showing a robust TSH response despite a
+
+79
+00:04:04,586 --> 00:04:08,040
+low free T4, and specify that the pituitary
+
+80
+00:04:08,060 --> 00:04:10,869
+is not compressed or is not impairing TSH
+
+81
+00:04:10,889 --> 00:04:11,618
+secretion.
+
+82
+00:04:12,715 --> 00:04:16,274
+Central hypothyroidism shows low free T4 with a
+
+83
+00:04:16,294 --> 00:04:18,957
+TSH that is not appropriately elevated.
+
+84
+00:04:19,659 --> 00:04:22,625
+This patient’s weakness improves after exercise,
+
+85
+00:04:22,765 --> 00:04:25,771
+but the key is presynaptic Ca2+ channel
+
+86
+00:04:25,791 --> 00:04:28,865
+autoantibodies. This one is pharmacology.
+
+87
+00:04:29,096 --> 00:04:30,391
+Question 2 of 3.
+
+88
+00:04:31,426 --> 00:04:34,893
+A 63-year-old man reports worsening proximal leg
+
+89
+00:04:34,913 --> 00:04:37,419
+weakness and difficulty rising from a chair for
+
+90
+00:04:37,439 --> 00:04:40,317
+3 months. He says his symptoms improve for
+
+91
+00:04:40,337 --> 00:04:42,500
+a short time after he starts moving.
+
+92
+00:04:42,731 --> 00:04:45,501
+Exam shows decreased deep tendon reflexes and
+
+93
+00:04:45,521 --> 00:04:48,368
+mild autonomic symptoms: dry mouth.
+
+94
+00:04:49,376 --> 00:04:54,672
+Vitals are T 37.0 C, HR 88/min, BP
+
+95
+00:04:54,692 --> 00:05:01,711
+128/74 mm Hg, RR 14/min, SpO2 98% on
+
+96
+00:05:01,731 --> 00:05:06,988
+room air. Serum sodium is 139 mEq/L and
+
+97
+00:05:07,008 --> 00:05:10,001
+glucose is 96 mg/dL.
+
+98
+00:05:10,021 --> 00:05:10,321
+Electromyography demonstrates low baseline
+
+99
+00:05:10,021 --> 00:05:10,321
+compound muscle action potential amplitude that
+
+100
+00:05:10,021 --> 00:05:10,571
+increases with repetitive nerve stimulation.
+
+101
+00:05:19,543 --> 00:05:21,311
+Here is the finding that decides it.
+
+102
+00:05:21,543 --> 00:05:23,917
+Incremental CMAP after high-frequency
+
+103
+00:05:23,937 --> 00:05:24,798
+stimulation
+
+104
+00:05:25,442 --> 00:05:28,237
+Which mechanism best explains the EMG finding in
+
+105
+00:05:28,257 --> 00:05:29,039
+this patient?
+
+106
+00:05:29,743 --> 00:05:32,199
+Pause here. Commit to an answer before the
+
+107
+00:05:32,219 --> 00:05:33,145
+explanation.
+
+108
+00:05:37,660 --> 00:05:39,007
+The answer is A.
+
+109
+00:05:39,357 --> 00:05:43,323
+Autoantibodies reduce presynaptic Ca2+ influx,
+
+110
+00:05:43,436 --> 00:05:45,520
+decreasing acetylcholine release.
+
+111
+00:05:46,183 --> 00:05:50,319
+Option A. Autoantibodies reduce presynaptic Ca2+
+
+112
+00:05:50,525 --> 00:05:53,464
+influx, decreasing acetylcholine release.
+
+113
+00:05:53,696 --> 00:05:55,952
+Lambert-Eaton syndrome is a presynaptic
+
+114
+00:05:55,972 --> 00:05:57,899
+neuromuscular junction disorder due to
+
+115
+00:05:57,919 --> 00:06:00,465
+antibodies against presynaptic voltage-gated
+
+116
+00:06:00,485 --> 00:06:04,821
+Ca2+ channels. Reduced Ca2+ entry lowers
+
+117
+00:06:04,841 --> 00:06:07,281
+acetylcholine release at baseline but can
+
+118
+00:06:07,301 --> 00:06:10,071
+improve with repetitive stimulation, producing
+
+119
+00:06:10,091 --> 00:06:11,662
+an incremental CMAP.
+
+120
+00:06:12,733 --> 00:06:15,857
+Option B. Autoantibodies block postsynaptic
+
+121
+00:06:15,877 --> 00:06:19,018
+nicotinic acetylcholine receptors. Blocking
+
+122
+00:06:19,038 --> 00:06:22,163
+postsynaptic nicotinic receptors is myasthenia
+
+123
+00:06:22,183 --> 00:06:24,425
+gravis, not Lambert-Eaton syndrome.
+
+124
+00:06:24,656 --> 00:06:27,899
+In myasthenia gravis, the deficit is primarily
+
+125
+00:06:27,919 --> 00:06:30,334
+at the postsynaptic receptor, leading to
+
+126
+00:06:30,354 --> 00:06:32,926
+different EMG patterns without the classic
+
+127
+00:06:32,946 --> 00:06:35,017
+incremental response described here.
+
+128
+00:06:35,248 --> 00:06:36,926
+For B to be the answer, you would
+
+129
+00:06:36,946 --> 00:06:40,031
+need this: Change the EMG to show decremental
+
+130
+00:06:40,051 --> 00:06:42,715
+responses at low-frequency stimulation rather
+
+131
+00:06:42,735 --> 00:06:44,939
+than incremental CMAP with repetitive
+
+132
+00:06:44,959 --> 00:06:45,806
+stimulation.
+
+133
+00:06:46,816 --> 00:06:49,783
+Option C. Destruction of motor neurons causes
+
+134
+00:06:49,803 --> 00:06:52,112
+lower motor neuron signs without synaptic
+
+135
+00:06:52,132 --> 00:06:54,796
+improvement. Motor neuron diseases produce
+
+136
+00:06:54,816 --> 00:06:57,335
+weakness from axonal loss and do not show
+
+137
+00:06:57,355 --> 00:07:00,125
+the characteristic presynaptic facilitation seen
+
+138
+00:07:00,145 --> 00:07:02,480
+in Lambert-Eaton syndrome after repetitive
+
+139
+00:07:02,500 --> 00:07:05,178
+stimulation. The vignette specifically ties
+
+140
+00:07:05,198 --> 00:07:07,730
+findings to neuromuscular junction synaptic
+
+141
+00:07:07,750 --> 00:07:10,414
+transmission. For C to be the answer, you
+
+142
+00:07:10,434 --> 00:07:13,309
+would need this: Replace the EMG description
+
+143
+00:07:13,329 --> 00:07:16,401
+with evidence of denervation (eg, fibrillation
+
+144
+00:07:16,421 --> 00:07:18,112
+potentials) and remove the
+
+145
+00:07:18,132 --> 00:07:19,848
+exercise-improves-history.
+
+146
+00:07:20,866 --> 00:07:23,767
+Option D. Defective acetylcholinesterase
+
+147
+00:07:23,787 --> 00:07:26,859
+increases acetylcholine at rest and worsens with
+
+148
+00:07:26,879 --> 00:07:29,822
+use. Increased acetylcholine at the synapse
+
+149
+00:07:29,842 --> 00:07:32,480
+would tend to enhance transmission, not produce
+
+150
+00:07:32,500 --> 00:07:35,663
+a baseline low CMAP with improvement after use.
+
+151
+00:07:35,895 --> 00:07:38,572
+The described incremental facilitation aligns
+
+152
+00:07:38,592 --> 00:07:41,572
+with impaired Ca2+-dependent release that
+
+153
+00:07:41,592 --> 00:07:43,637
+recovers with repetitive activity.
+
+154
+00:07:43,869 --> 00:07:45,730
+For D to be the answer, you would
+
+155
+00:07:45,750 --> 00:07:48,230
+need this: Add that symptoms worsen with
+
+156
+00:07:48,250 --> 00:07:50,717
+repeated activity and that testing shows
+
+157
+00:07:50,737 --> 00:07:53,585
+persistently high synaptic activity rather than
+
+158
+00:07:53,605 --> 00:07:55,229
+an incremental CMAP.
+
+159
+00:07:56,249 --> 00:07:59,164
+Option E. Impaired myelin formation slows
+
+160
+00:07:59,184 --> 00:08:01,940
+conduction, producing a uniform decrement on
+
+161
+00:08:01,960 --> 00:08:05,900
+EMG. Demyelination alters conduction velocity
+
+162
+00:08:05,920 --> 00:08:08,348
+and does not explain an incremental increase in
+
+163
+00:08:08,368 --> 00:08:11,162
+CMAP amplitude with repetitive stimulation.
+
+164
+00:08:11,394 --> 00:08:14,177
+The vignette’s EMG pattern points to synaptic
+
+165
+00:08:14,197 --> 00:08:16,570
+transmission at the presynaptic terminal.
+
+166
+00:08:16,802 --> 00:08:18,532
+For E to be the answer, you would
+
+167
+00:08:18,552 --> 00:08:21,519
+need this: Replace the key EMG finding with
+
+168
+00:08:21,539 --> 00:08:24,242
+markedly slowed nerve conduction velocities
+
+169
+00:08:24,262 --> 00:08:26,861
+without incremental CMAP after repetitive
+
+170
+00:08:26,881 --> 00:08:27,728
+stimulation.
+
+171
+00:08:28,799 --> 00:08:31,989
+In Lambert-Eaton syndrome, presynaptic Ca2+
+
+172
+00:08:32,194 --> 00:08:34,727
+channel autoantibodies cause low baseline
+
+173
+00:08:34,747 --> 00:08:36,490
+release that improves with repetitive
+
+174
+00:08:36,510 --> 00:08:39,410
+stimulation, yielding incremental CMAP.
+
+175
+00:08:40,599 --> 00:08:43,395
+A family history of kidney cysts often misleads
+
+176
+00:08:43,415 --> 00:08:46,014
+people into thinking UTIs cause all cystic
+
+177
+00:08:46,034 --> 00:08:48,091
+findings—what actually is it?
+
+178
+00:08:48,326 --> 00:08:49,805
+This one is nephrology.
+
+179
+00:08:50,036 --> 00:08:51,397
+Question 3 of 3.
+
+180
+00:08:52,399 --> 00:08:54,919
+A 42-year-old woman has recurrent flank
+
+181
+00:08:54,939 --> 00:08:57,839
+discomfort and increasing abdominal fullness.
+
+182
+00:08:58,073 --> 00:09:01,052
+Her brother developed kidney failure at 55.
+
+183
+00:09:01,284 --> 00:09:03,065
+She reports no dysuria.
+
+184
+00:09:03,297 --> 00:09:09,381
+Vitals: BP 158/94 mmHg, HR 78/min.
+
+185
+00:09:09,718 --> 00:09:13,579
+Labs: creatinine 1.6 mg/dL, urinalysis shows
+
+186
+00:09:13,599 --> 00:09:13,899
+trace blood and no leukocyte esterase, WBC
+
+187
+00:09:13,599 --> 00:09:14,149
+7,200/mm3.
+
+188
+00:09:22,383 --> 00:09:25,086
+Renal ultrasound demonstrates enlarged kidneys
+
+189
+00:09:25,106 --> 00:09:28,205
+with numerous bilateral fluid-filled cysts; no
+
+190
+00:09:28,225 --> 00:09:30,414
+single dominant obstruction is seen.
+
+191
+00:09:30,646 --> 00:09:33,047
+She asks about the inheritance pattern and
+
+192
+00:09:33,067 --> 00:09:35,296
+whether this explains her kidney findings.
+
+193
+00:09:36,316 --> 00:09:38,084
+Here is the finding that decides it.
+
+194
+00:09:38,316 --> 00:09:40,742
+Bilateral enlarged kidneys with cysts
+
+195
+00:09:41,403 --> 00:09:44,054
+Which genetic pattern most directly explains her
+
+196
+00:09:44,074 --> 00:09:46,527
+adult-onset bilateral kidney cysts?
+
+197
+00:09:47,236 --> 00:09:49,692
+Pause here. Commit to an answer before the
+
+198
+00:09:49,712 --> 00:09:50,639
+explanation.
+
+199
+00:09:55,153 --> 00:09:56,514
+The answer is A.
+
+200
+00:09:56,732 --> 00:09:59,265
+Autosomal dominant mutation of polycystin
+
+201
+00:09:59,285 --> 00:10:00,066
+proteins.
+
+202
+00:10:00,727 --> 00:10:03,668
+Option A. Autosomal dominant mutation of
+
+203
+00:10:03,688 --> 00:10:07,733
+polycystin proteins. ADPKD is classically caused
+
+204
+00:10:07,753 --> 00:10:10,681
+by mutations affecting polycystin-1 or
+
+205
+00:10:10,701 --> 00:10:14,154
+polycystin-2, leading to bilateral renal cyst
+
+206
+00:10:14,174 --> 00:10:17,088
+formation in adulthood and progressive CKD.
+
+207
+00:10:18,094 --> 00:10:21,205
+Option B. Autosomal recessive defect causing
+
+208
+00:10:21,225 --> 00:10:22,862
+ductal cysts in infancy.
+
+209
+00:10:23,094 --> 00:10:25,876
+Autosomal recessive polycystic kidney disease
+
+210
+00:10:25,896 --> 00:10:28,520
+typically presents in infancy or childhood,
+
+211
+00:10:28,857 --> 00:10:31,574
+often with severe congenital hepatic fibrosis
+
+212
+00:10:31,594 --> 00:10:33,809
+and less common adult presentations.
+
+213
+00:10:34,041 --> 00:10:35,732
+For B to be the answer, you would
+
+214
+00:10:35,752 --> 00:10:38,521
+need this: Change the onset to infancy with
+
+215
+00:10:38,541 --> 00:10:41,455
+a severely affected sibling and include early
+
+216
+00:10:41,475 --> 00:10:44,705
+growth failure; then ARPKD would become the best
+
+217
+00:10:44,725 --> 00:10:45,599
+explanation.
+
+218
+00:10:46,644 --> 00:10:49,782
+Option C. X-linked inheritance leading to renal
+
+219
+00:10:49,802 --> 00:10:51,254
+cysts only in males.
+
+220
+00:10:51,488 --> 00:10:54,100
+X-linked disorders are not the classic cause of
+
+221
+00:10:54,120 --> 00:10:57,850
+bilateral adult renal cysts; ADPKD affects both
+
+222
+00:10:57,870 --> 00:11:00,482
+sexes. For C to be the answer, you
+
+223
+00:11:00,502 --> 00:11:03,271
+would need this: Modify the history so that
+
+224
+00:11:03,291 --> 00:11:06,297
+only maternal-uncle–to–son transmission occurs
+
+225
+00:11:06,317 --> 00:11:08,705
+with no affected female relatives; that would
+
+226
+00:11:08,725 --> 00:11:10,362
+support an X-linked pattern.
+
+227
+00:11:11,527 --> 00:11:14,323
+Option D. Mitochondrial inheritance causing
+
+228
+00:11:14,343 --> 00:11:16,559
+cystic kidneys across generations.
+
+229
+00:11:16,790 --> 00:11:19,204
+Mitochondrial inheritance follows maternal
+
+230
+00:11:19,224 --> 00:11:22,007
+transmission and is not a typical mechanism for
+
+231
+00:11:22,027 --> 00:11:25,073
+ADPKD renal cysts. For D to be the
+
+232
+00:11:25,093 --> 00:11:27,810
+answer, you would need this: Alter the family
+
+233
+00:11:27,830 --> 00:11:30,520
+history to show disease transmission exclusively
+
+234
+00:11:30,540 --> 00:11:33,020
+from affected mothers to all children, with
+
+235
+00:11:33,040 --> 00:11:35,889
+variable severity; then mitochondrial patterns
+
+236
+00:11:35,909 --> 00:11:36,835
+would fit better.
+
+237
+00:11:37,827 --> 00:11:41,057
+Option E. Somatic mutations confined to renal
+
+238
+00:11:41,077 --> 00:11:43,148
+tubules with no family clustering.
+
+239
+00:11:43,380 --> 00:11:45,794
+While cysts can occur sporadically, the vignette
+
+240
+00:11:45,814 --> 00:11:48,438
+includes a sibling with later renal failure,
+
+241
+00:11:48,656 --> 00:11:51,320
+which strongly indicates a hereditary pattern
+
+242
+00:11:51,340 --> 00:11:54,135
+rather than purely sporadic somatic events.
+
+243
+00:11:54,366 --> 00:11:56,110
+For E to be the answer, you would
+
+244
+00:11:56,130 --> 00:11:59,162
+need this: Remove all family history and add
+
+245
+00:11:59,182 --> 00:12:01,596
+that cysts are limited to one kidney; then
+
+246
+00:12:01,616 --> 00:12:04,003
+sporadic mechanisms would be more plausible.
+
+247
+00:12:05,160 --> 00:12:07,903
+Bilateral enlarged kidneys with numerous cysts
+
+248
+00:12:07,923 --> 00:12:10,403
+in an adult plus family history points to
+
+249
+00:12:10,423 --> 00:12:13,284
+autosomal dominant polycystic kidney disease.
+
+250
+00:12:13,989 --> 00:12:18,327
+Next: Aortic stenosis. Same format, same honesty
+
+251
+00:12:18,347 --> 00:12:19,681
+about the wrong answers.
+
+252
+00:12:19,913 --> 00:12:21,721
+Subscribe so you don't miss it.

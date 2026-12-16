@@ -1,13 +1,13 @@
 {
   "brand": "WARD ROUNDS",
   "handle": "@wardrounds",
-  "timestamp": "20261215_234054",
-  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261215_234054.mp4",
-  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261215_234054_short.mp4",
-  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261215_234054.jpg",
-  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261215_234054.srt",
-  "title": "USMLE Step 1: Don’t confuse CMV lung disease with bacterial… — 3 Questions",
-  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Cytomegalovirus\n04:00  Q2 · Microcytic Anemia: Thalassemia Versus Iron Deficiency\n08:00  Q3 · Insulinoma\n\nSOURCES\n· First Aid for the USMLE Step 1 - Immunology/Virology (Herpesviridae; CMV)\n· First Aid for the USMLE Step 1 - Pharmacology (Antivirals)\n· First Aid for the USMLE Step 1 - Hematology/Anemias\n· USPSTF/clinical diagnostic approach to microcytic anemia (general)\n· First Aid for the USMLE Step 1 - Endocrine/Diabetes Mellitus and Hypoglycemia sections\n· Endocrine Society clinical guidance on hypoglycemia evaluation (conceptual)\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
+  "timestamp": "20261216_145049",
+  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261216_145049.mp4",
+  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261216_145049_short.mp4",
+  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261216_145049.jpg",
+  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261216_145049.srt",
+  "title": "USMLE Step 1: A mass in the sella causes headaches; many confuse it… — 3 Questions",
+  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Pituitary Adenoma\n04:00  Q2 · Lambert-Eaton Syndrome\n08:00  Q3 · Autosomal Dominant Polycystic Kidney Disease\n\nSOURCES\n· First Aid for the USMLE Step 1 - Endocrine (Pituitary Disorders)\n· Clinical keys: central (secondary) hypothyroidism—low free T4 with inappropriately normal/low TSH\n· First Aid for the USMLE Step 1 - Neuromuscular Junction Disorders (Lambert-Eaton syndrome)\n· NINDS or neurology review on neuromuscular transmission and repetitive nerve stimulation patterns\n· First Aid for the USMLE Step 1 - Renal Pathology / Polycystic Kidney Disease\n· KDIGO Clinical Practice Guideline for ADPKD (inheritance and clinical features)\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
   "tags": [
     "usmle",
     "usmle step 1",
@@ -17,17 +17,17 @@
     "question bank",
     "medical student",
     "vignette",
-    "cytomegalovirus",
-    "infectious disease",
-    "microcytic anemia: thalassemia versus iron deficiency",
-    "hematology",
-    "insulinoma",
-    "endocrine"
+    "pituitary adenoma",
+    "endocrine",
+    "lambert-eaton syndrome",
+    "pharmacology",
+    "autosomal dominant polycystic kidney disease",
+    "nephrology"
   ],
-  "hashtags": "#usmle #step1 #medschool #medicaleducation #id",
-  "duration_seconds": 700.15,
-  "minutes": 11.67,
-  "render_minutes": 11.03,
+  "hashtags": "#usmle #step1 #medschool #medicaleducation #endocrine",
+  "duration_seconds": 742.34,
+  "minutes": 12.37,
+  "render_minutes": 21.1,
   "scenes": [
     {
       "index": 0,
@@ -38,31 +38,31 @@
     {
       "index": 1,
       "kind": "titlecard",
-      "seconds": 11.63,
+      "seconds": 11.83,
       "beat": "QUESTION 1 OF 3"
     },
     {
       "index": 2,
       "kind": "prose",
-      "seconds": 33.43,
+      "seconds": 16.87,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 3,
       "kind": "prose",
-      "seconds": 18.97,
+      "seconds": 25.1,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 4,
       "kind": "keyfind",
-      "seconds": 5.11,
+      "seconds": 5.69,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 5,
       "kind": "prose",
-      "seconds": 4.39,
+      "seconds": 5.48,
       "beat": "THE QUESTION"
     },
     {
@@ -80,73 +80,73 @@
     {
       "index": 8,
       "kind": "reveal",
-      "seconds": 5.51,
+      "seconds": 5.64,
       "beat": "THE ANSWER"
     },
     {
       "index": 9,
       "kind": "elim",
-      "seconds": 22.03,
+      "seconds": 20.97,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 10,
       "kind": "elim",
-      "seconds": 31.27,
+      "seconds": 32.37,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 11,
       "kind": "elim",
-      "seconds": 33.17,
+      "seconds": 38.0,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 12,
       "kind": "elim",
-      "seconds": 29.6,
+      "seconds": 31.6,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 13,
       "kind": "elim",
-      "seconds": 33.1,
+      "seconds": 40.0,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 14,
       "kind": "prose",
-      "seconds": 12.47,
+      "seconds": 6.94,
       "beat": "THE RULE"
     },
     {
       "index": 15,
       "kind": "titlecard",
-      "seconds": 10.77,
+      "seconds": 11.77,
       "beat": "QUESTION 2 OF 3"
     },
     {
       "index": 16,
       "kind": "prose",
-      "seconds": 19.67,
+      "seconds": 18.0,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 17,
       "kind": "prose",
-      "seconds": 29.97,
+      "seconds": 30.17,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 18,
       "kind": "keyfind",
-      "seconds": 5.62,
+      "seconds": 5.9,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 19,
       "kind": "prose",
-      "seconds": 6.5,
+      "seconds": 4.25,
       "beat": "THE QUESTION"
     },
     {
@@ -164,73 +164,73 @@
     {
       "index": 22,
       "kind": "reveal",
-      "seconds": 3.51,
+      "seconds": 8.52,
       "beat": "THE ANSWER"
     },
     {
       "index": 23,
       "kind": "elim",
-      "seconds": 13.3,
-      "beat": "WHY B IS RIGHT"
+      "seconds": 26.5,
+      "beat": "WHY A IS RIGHT"
     },
     {
       "index": 24,
       "kind": "elim",
-      "seconds": 27.37,
-      "beat": "WHY A IS WRONG"
+      "seconds": 34.13,
+      "beat": "WHY B IS WRONG"
     },
     {
       "index": 25,
       "kind": "elim",
-      "seconds": 28.03,
+      "seconds": 34.0,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 26,
       "kind": "elim",
-      "seconds": 29.83,
+      "seconds": 35.43,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 27,
       "kind": "elim",
-      "seconds": 24.9,
+      "seconds": 32.5,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 28,
       "kind": "prose",
-      "seconds": 10.7,
+      "seconds": 11.8,
       "beat": "THE RULE"
     },
     {
       "index": 29,
       "kind": "titlecard",
-      "seconds": 10.97,
+      "seconds": 11.8,
       "beat": "QUESTION 3 OF 3"
     },
     {
       "index": 30,
       "kind": "prose",
-      "seconds": 22.8,
+      "seconds": 30.03,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 31,
       "kind": "prose",
-      "seconds": 23.2,
+      "seconds": 13.93,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 32,
       "kind": "keyfind",
-      "seconds": 5.39,
+      "seconds": 5.09,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 33,
       "kind": "prose",
-      "seconds": 7.04,
+      "seconds": 5.78,
       "beat": "THE QUESTION"
     },
     {
@@ -248,43 +248,43 @@
     {
       "index": 36,
       "kind": "reveal",
-      "seconds": 5.18,
+      "seconds": 5.57,
       "beat": "THE ANSWER"
     },
     {
       "index": 37,
       "kind": "elim",
-      "seconds": 16.1,
+      "seconds": 17.37,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 38,
       "kind": "elim",
-      "seconds": 24.5,
+      "seconds": 28.5,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 39,
       "kind": "elim",
-      "seconds": 25.27,
+      "seconds": 24.93,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 40,
       "kind": "elim",
-      "seconds": 29.2,
+      "seconds": 26.3,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 41,
       "kind": "elim",
-      "seconds": 26.23,
+      "seconds": 27.33,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 42,
       "kind": "prose",
-      "seconds": 9.99,
+      "seconds": 8.78,
       "beat": "THE RULE"
     },
     {
@@ -294,24 +294,24 @@
       "beat": "NEXT"
     }
   ],
-  "caption_cues": 228,
+  "caption_cues": 252,
   "questions": [
     {
-      "id": "id-cytomegalovirus-don-t-confuse-cmv-",
-      "system": "id",
-      "topic": "Cytomegalovirus",
+      "id": "endocrine-pituitary-adenoma-a-mass-in-the-sell",
+      "system": "endocrine",
+      "topic": "Pituitary Adenoma",
       "correct": "A"
     },
     {
-      "id": "heme-microcytic-anemia-thalassemia-versus-iro-don-t-assume-all-m",
-      "system": "heme",
-      "topic": "Microcytic Anemia: Thalassemia Versus Iron Deficiency",
-      "correct": "B"
+      "id": "pharm-lambert-eaton-syndrome-this-patient-s-wea",
+      "system": "pharm",
+      "topic": "Lambert-Eaton Syndrome",
+      "correct": "A"
     },
     {
-      "id": "endocrine-insulinoma-beware-not-all-fas",
-      "system": "endocrine",
-      "topic": "Insulinoma",
+      "id": "renal-autosomal-dominant-polycystic-kidney-dis-a-family-history-o",
+      "system": "renal",
+      "topic": "Autosomal Dominant Polycystic Kidney Disease",
       "correct": "A"
     }
   ],

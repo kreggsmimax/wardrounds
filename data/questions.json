@@ -12921,6 +12921,183 @@
         "date": "2026-12-16",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "id",
+      "topic": "Rabies",
+      "difficulty": 3,
+      "hook": "This patient’s hydrophobia is misread as throat obstruction or meningitis.",
+      "key_finding": "Mouth fear with pharyngeal spasms",
+      "vignette": "A 32-year-old man presents 6 weeks after a bat exposure while hiking. He now has progressive anxiety, fever to 38.3 C, and painful spasms when attempting to drink. Each time he tries to swallow water, he becomes agitated and has oropharyngeal muscle contractions. He also reports tingling at the bite site that began weeks earlier. Vitals: HR 118/min, BP 128/74 mmHg, RR 22/min, SpO2 99% on room air. Basic labs show WBC 11,200/mm3. MRI brain is nonfocal. Which diagnosis best explains his symptoms?",
+      "short_vignette": "6 weeks post-bat exposure: fever, tingling at bite site, and painful pharyngeal spasms with attempts to drink water.",
+      "stem": "Which diagnosis best explains this patient’s symptoms after a bat bite?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Rabies encephalitis causing hydrophobia",
+          "correct": true,
+          "why": "Rabies involves CNS infection after peripheral inoculation, often progressing from paresthesias to fatal encephalitis. Hydrophobia results from painful pharyngeal spasms triggered by swallowing attempts, classically associated with rabies.",
+          "would_make_right": "Replace the vignette’s trigger from 'attempting to drink water' to 'spasms with swallowing any liquid' while keeping the bat exposure timing and paresthesias."
+        },
+        {
+          "letter": "B",
+          "text": "Epiglottitis causing inability to swallow liquids",
+          "correct": false,
+          "why": "Epiglottitis presents with drooling, muffled voice, and stridor due to acute inflammation of the supraglottic structures. It does not follow a bat exposure with weeks-later progressive neurologic symptoms like tingling at the bite site.",
+          "would_make_right": "Change the history to an acute onset within hours after a respiratory infection and add drooling, stridor, and tripod positioning; remove the bat exposure and delayed progression."
+        },
+        {
+          "letter": "C",
+          "text": "Bacterial meningitis causing neck stiffness and photophobia",
+          "correct": false,
+          "why": "Meningitis typically causes headache, neck stiffness, and photophobia, with symptoms that are not specifically triggered by trying to drink water. The vignette’s hydrophobia and bat exposure with paresthesias at the bite site point away from meningitis.",
+          "would_make_right": "Add severe headache with nuchal rigidity and photophobia, and specify that swallowing attempts do not provoke spasms; replace bat bite timing with an acute febrile illness over 1 day."
+        },
+        {
+          "letter": "D",
+          "text": "Tetanus causing generalized muscle rigidity",
+          "correct": false,
+          "why": "Tetanus causes painful muscle rigidity and trismus (lockjaw), often with wound contamination by Clostridium tetani. It is not characterized by hydrophobia or pharyngeal spasms specifically provoked by swallowing.",
+          "would_make_right": "Replace bat exposure with a contaminated wound (eg, puncture from soil) and change the primary finding to trismus and generalized rigidity without dysphagia-triggered spasms."
+        },
+        {
+          "letter": "E",
+          "text": "Guillain-Barré syndrome causing ascending weakness",
+          "correct": false,
+          "why": "Guillain-Barré presents with progressive ascending flaccid paralysis and areflexia, not autonomic/behavioral hydrophobia. It also does not follow bat exposure with progressive neurologic decline and bite-site paresthesias leading to CNS encephalitis.",
+          "would_make_right": "Add progressive bilateral leg weakness over days with areflexia and lack of fever or bite-site tingling; remove the swallowing-triggered spasms."
+        }
+      ],
+      "rule": "Hydrophobia after a relevant animal exposure strongly suggests rabies with CNS involvement.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Nervous System: Rabies",
+        "CDC Rabies clinical description"
+      ],
+      "id": "id-rabies-this-patient-s-hyd",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-16",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Heparin Monitoring And Antidote",
+      "difficulty": 2,
+      "hook": "They confuse heparin’s onset and monitoring with warfarin’s INR strategy—what should be checked?",
+      "key_finding": "aPTT prolongation on heparin",
+      "vignette": "A 62-year-old man with a proximal deep vein thrombosis is started on an IV unfractionated heparin infusion. Vitals are stable: BP 128/74 mmHg, HR 92/min, RR 16/min, O2 sat 98% on room air. Baseline labs show platelets 240,000/µL and aPTT 30 seconds. After 30 minutes, aPTT is 68 seconds. The next hour he develops oozing from venipuncture sites and hemostasis becomes concerning. Which laboratory test should guide dose adjustment for unfractionated heparin?",
+      "short_vignette": "Unfractionated heparin started; baseline aPTT given; later aPTT elevated with bleeding—what test guides dosing?",
+      "stem": "Which test should be used to titrate IV unfractionated heparin?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Activated partial thromboplastin time (aPTT)",
+          "correct": true,
+          "why": "Unfractionated heparin potentiates antithrombin, inhibiting factor Xa and thrombin, which prolongs the intrinsic pathway and increases aPTT. Dose titration is guided by measured aPTT (or anti-Xa in select settings).",
+          "would_make_right": "Keep the same heparin scenario but specify titration targets based on aPTT range."
+        },
+        {
+          "letter": "B",
+          "text": "International normalized ratio (INR)",
+          "correct": false,
+          "why": "INR monitors warfarin therapy by assessing the extrinsic and common pathways (factors II, VII, IX, X). Heparin does not primarily require INR for adjustment.",
+          "would_make_right": "Change the anticoagulant to warfarin and describe rising INR with dose titration needs."
+        },
+        {
+          "letter": "C",
+          "text": "Platelet count alone",
+          "correct": false,
+          "why": "Platelets are monitored mainly to detect heparin-induced thrombocytopenia, not to determine adequacy of anticoagulation. Bleeding can occur even if platelets remain normal.",
+          "would_make_right": "Add a rapid fall in platelets after several days and ask about HIT evaluation rather than dose titration."
+        },
+        {
+          "letter": "D",
+          "text": "Thrombin time",
+          "correct": false,
+          "why": "Thrombin time can be prolonged by heparin but is not the primary test used for routine unfractionated heparin titration in typical exam settings. aPTT is the expected monitoring strategy.",
+          "would_make_right": "State that the lab targets thrombin time and provides thrombin time values requiring adjustment."
+        },
+        {
+          "letter": "E",
+          "text": "D-dimer level",
+          "correct": false,
+          "why": "D-dimer is used to evaluate suspected venous thromboembolism and its resolution, not to titrate ongoing unfractionated heparin anticoagulant effect.",
+          "would_make_right": "Replace the question’s focus by asking how to evaluate suspected recurrent clot during therapy using D-dimer."
+        }
+      ],
+      "rule": "Unfractionated heparin is monitored and titrated using aPTT (reflecting anticoagulation effect), not INR.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Anticoagulants",
+        "First Aid for the USMLE Step 1 - Hematology/Oncology: Heparin adverse effects and monitoring"
+      ],
+      "id": "pharm-heparin-monitoring-and-antidote-they-confuse-hepar",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-16",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Aminoglycoside Nephrotoxicity",
+      "difficulty": 2,
+      "hook": "This patient’s kidney injury is not from immune complexes—what aminoglycoside mechanism fits?",
+      "key_finding": "Granular casts after aminoglycosides",
+      "vignette": "A 66-year-old man is hospitalized for pneumonia and started on IV gentamicin. Two days later, he reports decreased urine output. Vitals show BP 120/70 mmHg, HR 92/min, RR 18/min, and he is afebrile. Serum creatinine rises from 0.9 to 2.0 mg/dL. Urinalysis shows granular (muddy brown) casts and mild proteinuria. He has no rash, no eosinophilia, and no new hypotension. Which mechanism best explains the renal injury?",
+      "short_vignette": "On gentamicin, creatinine rises rapidly; UA shows muddy brown granular casts and mild proteinuria—what mechanism causes this?",
+      "stem": "Which mechanism best explains this patient’s aminoglycoside-related kidney injury?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Accumulation in proximal tubule cells causing phospholipidosis and cell death",
+          "correct": true,
+          "why": "Aminoglycosides concentrate in proximal tubular cells via endocytosis, leading to lysosomal injury (phospholipidosis) and tubular necrosis. Granular (muddy brown) casts are consistent with tubular damage.",
+          "would_make_right": "Change the vignette to include higher aminoglycoside exposure (eg, longer therapy or additional risk factors like dehydration), while keeping granular casts and acute creatinine rise."
+        },
+        {
+          "letter": "B",
+          "text": "Immune complex deposition in glomeruli activating complement",
+          "correct": false,
+          "why": "Immune complex GN would more strongly suggest hematuria with dysmorphic RBCs and RBC casts, often with positive serologies/complement changes. The vignette emphasizes tubular findings (granular casts).",
+          "would_make_right": "Add nephritic urine findings (dysmorphic RBCs/RBC casts) and low complement to make immune complex GN the best answer."
+        },
+        {
+          "letter": "C",
+          "text": "Hemodynamically mediated reduction in renal perfusion causing ischemic ATN",
+          "correct": false,
+          "why": "Ischemic ATN typically follows hypotension or severe volume depletion and presents with muddy brown casts, but the vignette shows stable BP and no shock. The timing closely follows gentamicin exposure.",
+          "would_make_right": "Include episodes of hypotension/bleeding or shock with oliguria preceding the creatinine rise to support ischemic ATN."
+        },
+        {
+          "letter": "D",
+          "text": "Obstruction of urine flow causing back pressure and hydronephrosis",
+          "correct": false,
+          "why": "Postrenal obstruction would be suggested by urinary retention, flank pain, and imaging showing hydronephrosis. The vignette provides no obstructive symptoms or imaging.",
+          "would_make_right": "Add severe urinary retention and ultrasound findings of hydronephrosis to make postrenal obstruction correct."
+        },
+        {
+          "letter": "E",
+          "text": "Direct toxic injury to the distal nephron leading to impaired urine concentration",
+          "correct": false,
+          "why": "Aminoglycoside nephrotoxicity classically affects proximal tubular cells (tubular necrosis with granular casts), not primarily distal nephron concentration impairment.",
+          "would_make_right": "Replace the UA with findings consistent with distal nephron dysfunction (eg, prominent electrolyte wasting pattern without granular casts) and describe a cause more specific to distal injury."
+        }
+      ],
+      "rule": "Aminoglycosides can cause acute tubular necrosis with muddy brown granular casts due to uptake by proximal tubule cells.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology (Antibiotics: Aminoglycosides)",
+        "First Aid for the USMLE Step 1 - Renal Physiology/Urinalysis (ATN)"
+      ],
+      "id": "pharm-aminoglycoside-nephrotoxicity-this-patient-s-kid",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-16",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

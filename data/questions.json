@@ -12626,6 +12626,301 @@
         "date": "2026-12-15",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "heme",
+      "topic": "Transfusion Reactions: Acute Hemolytic",
+      "difficulty": 3,
+      "hook": "This patient’s transfusion reaction looks like hemolysis, but which direct antibody effect causes it?",
+      "key_finding": "Hemoglobinuria after incompatible RBCs",
+      "vignette": "A 68-year-old man receives an emergency PRBC transfusion for GI bleeding. Ten minutes later, he develops fever, chills, and sharp flank pain. His blood pressure falls from 132/78 to 92/54 mmHg, and his urine becomes dark. Labs show plasma free hemoglobin of 65 mg/dL and elevated indirect bilirubin; his creatinine rises from 0.9 to 1.4 mg/dL over 4 hours. The blood bank reports that the units were mistakenly typed as O-positive but the recipient is A-positive.",
+      "short_vignette": "Soon after PRBC transfusion: fever, hypotension, flank pain, dark urine; labs show free hemoglobin. What antibody mechanism explains this?",
+      "stem": "Which mechanism best explains his immediate hemolytic transfusion reaction?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Donor RBCs are destroyed by recipient preformed IgM anti-A antibodies",
+          "correct": true,
+          "why": "Acute hemolytic transfusion reactions occur minutes after an ABO mismatch due to preformed recipient antibodies (often IgM) binding donor RBCs. This activates complement, causing intravascular hemolysis with hemoglobinuria and hypotension.",
+          "would_make_right": "Change the recipient’s blood type in the vignette to A-positive and keep the transfused unit incorrectly typed as O-positive."
+        },
+        {
+          "letter": "B",
+          "text": "Donor RBCs are destroyed by recipient IgG antibodies causing delayed extravascular hemolysis",
+          "correct": false,
+          "why": "IgG-mediated reactions typically present after days with symptoms like anemia rather than sudden hypotension and hemoglobinuria. Delayed hemolysis is not classically immediate after transfusion.",
+          "would_make_right": "Modify the vignette so symptoms begin 3–7 days later with falling hemoglobin but no dark urine or rapid hypotension."
+        },
+        {
+          "letter": "C",
+          "text": "Complement activation occurs because leukocyte antibodies trigger a febrile nonhemolytic reaction",
+          "correct": false,
+          "why": "Febrile nonhemolytic reactions cause fever and chills without intravascular hemolysis, hemoglobinuria, or hypotension. The key pathophysiology is cytokine-mediated symptoms, not RBC destruction.",
+          "would_make_right": "Replace dark urine and free hemoglobin elevation with isolated fever/chills and normal bilirubin."
+        },
+        {
+          "letter": "D",
+          "text": "Platelets aggregate due to heparin-dependent antibodies leading to thrombocytopenia",
+          "correct": false,
+          "why": "Heparin-dependent immune thrombocytopenia is specific to heparin exposure and presents with thrombocytopenia, not acute hemolysis after an ABO mismatch. This vignette emphasizes intravascular hemolysis.",
+          "would_make_right": "Add a history of heparin administration and include a marked platelet drop without hemoglobinuria."
+        },
+        {
+          "letter": "E",
+          "text": "Vaccine-like immune complexes activate complement resulting in urticaria only",
+          "correct": false,
+          "why": "Serum sickness–like reactions produce delayed rash/urticaria and arthralgias, not immediate hemoglobinuria and hypotension. Immune complex mechanisms do not match the timing and hemolysis findings here.",
+          "would_make_right": "Alter the vignette so symptoms start 1–2 weeks later with urticaria and joint pain, not minutes later with dark urine."
+        }
+      ],
+      "rule": "In an acute ABO-incompatible transfusion, preformed recipient antibodies rapidly cause intravascular hemolysis with fever, hypotension, and hemoglobinuria.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Hematology/Transfusion Reactions",
+        "General transfusion reaction mechanisms (ABO incompatibility → complement-mediated intravascular hemolysis)"
+      ],
+      "id": "heme-transfusion-reactions-acute-hemolytic-this-patient-s-tra",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-16",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Warfarin Mechanism And Monitoring",
+      "difficulty": 3,
+      "hook": "He asks why his INR keeps rising after starting warfarin without eating differently.",
+      "key_finding": "INR increases with decreased vitamin K",
+      "vignette": "A 67-year-old man with atrial fibrillation started warfarin 5 days ago. He also took trimethoprim-sulfamethoxazole for a 7-day bronchitis course. He reports no bleeding. Vitals are: BP 128/76 mmHg, HR 84/min, RR 16/min, SpO2 98% on room air. Labs show baseline INR 1.0 before warfarin and today INR 4.2. Platelet count is 240,000/mm3 and hemoglobin is 13.2 g/dL. Which change best explains his increased INR?",
+      "short_vignette": "After warfarin, TMP-SMX course increases INR to 4.2; no bleeding, platelets and Hb normal—what mechanism explains it?",
+      "stem": "Warfarin’s INR rise is most directly explained by what effect on vitamin K?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Trimethoprim-sulfamethoxazole decreases gut bacterial vitamin K synthesis",
+          "correct": true,
+          "why": "Warfarin inhibits vitamin K epoxide reductase, reducing activation of clotting factors II, VII, IX, and X. Antibiotics can decrease intestinal vitamin K availability, amplifying warfarin’s effect and increasing INR.",
+          "would_make_right": "Add that the patient’s INR was therapeutic before starting TMP-SMX, and it rises during the antibiotic course."
+        },
+        {
+          "letter": "B",
+          "text": "Warfarin stimulates hepatic factor V synthesis, increasing procoagulant activity",
+          "correct": false,
+          "why": "Warfarin does not increase factor V and actually decreases vitamin K–dependent clotting factors. Factor V is not vitamin K–dependent.",
+          "would_make_right": "Include a statement that warfarin reduces factors II, VII, IX, and X; then this option would still remain wrong because factor V would not be increased."
+        },
+        {
+          "letter": "C",
+          "text": "Trimethoprim-sulfamethoxazole increases vitamin K–dependent clotting factor production directly",
+          "correct": false,
+          "why": "TMP-SMX does not increase vitamin K–dependent factor synthesis. The clinically important interaction is reduced vitamin K from gut flora changes.",
+          "would_make_right": "Change the vignette to show discontinuation of the antibiotic and stable INR afterward—this would contradict a “direct increase in factors” explanation."
+        },
+        {
+          "letter": "D",
+          "text": "Warfarin causes immediate thrombin generation by activating protease-activated receptors",
+          "correct": false,
+          "why": "Warfarin decreases clotting factor activity and has delayed onset; it does not acutely activate thrombin signaling. An acute thrombin increase would raise the risk of thrombosis rather than INR.",
+          "would_make_right": "Add that he developed an acute thrombotic event shortly after starting warfarin; even then INR elevation would not be explained by thrombin activation."
+        },
+        {
+          "letter": "E",
+          "text": "Trimethoprim-sulfamethoxazole increases platelet count, raising INR through thrombopoiesis",
+          "correct": false,
+          "why": "INR reflects extrinsic pathway coagulation factor activity, not platelet count. Platelet count is normal here, and TMP-SMX does not raise INR via thrombopoiesis.",
+          "would_make_right": "Change labs to show thrombocytopenia with normal INR; that would support a platelet disorder, not warfarin-related INR changes."
+        }
+      ],
+      "rule": "Warfarin raises INR when vitamin K availability decreases; gut flora suppression by antibiotics can amplify this effect.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Anticoagulants (Warfarin) and Drug Interactions",
+        "USPSTF"
+      ],
+      "id": "pharm-warfarin-mechanism-and-monitoring-he-asks-why-his-in",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-16",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Cyclosporine Nephrotoxicity",
+      "difficulty": 2,
+      "hook": "A patient taking cyclosporine has high creatinine—don’t confuse it with ATN from ischemic injury.",
+      "key_finding": "Rising creatinine with bland urine",
+      "vignette": "A 46-year-old man status post kidney transplant is taking cyclosporine. Over 1 week, he develops increasing fatigue. Vitals are stable: BP 128/76 mmHg, HR 84/min, T 37.0°C. Labs show creatinine 2.8 mg/dL (baseline 1.1 mg/dL). Urinalysis shows no casts or protein; microscopy shows 0–2 RBC/HPF. BUN is 18 mg/dL. Tacrolimus was also stopped 2 days ago, but he continues cyclosporine. Which medication-related mechanism best explains his kidney injury?",
+      "short_vignette": "Post-transplant on cyclosporine: creatinine rises, bland urinalysis, no casts/protein, BUN not disproportionately high—mechanism question.",
+      "stem": "What mechanism explains cyclosporine’s cause of this patient’s kidney injury?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increased afferent arteriolar tone from reduced nitric oxide",
+          "correct": true,
+          "why": "Cyclosporine causes renal vasoconstriction, preferentially increasing afferent arteriolar tone and decreasing GFR. Urine tends to be bland because injury is largely hemodynamic rather than tubulointerstitial cell necrosis.",
+          "would_make_right": "Add a statement that he has bland urine with no casts and that imaging shows no obstruction, and keep vitals stable."
+        },
+        {
+          "letter": "B",
+          "text": "Direct tubular epithelial necrosis causing muddy brown casts",
+          "correct": false,
+          "why": "Muddy brown casts and granular casts suggest ATN from direct tubular injury (eg, ischemia or nephrotoxins that cause tubular necrosis). The vignette’s bland microscopy argues against ATN.",
+          "would_make_right": "Change urinalysis to show granular/muddy brown casts and increase BUN out of proportion to creatinine."
+        },
+        {
+          "letter": "C",
+          "text": "Immune complex glomerular inflammation with active urine sediment",
+          "correct": false,
+          "why": "Immune-mediated glomerulonephritis typically presents with hematuria, proteinuria, and often dysmorphic RBCs/casts. Here, urine sediment is bland with minimal RBCs and no protein.",
+          "would_make_right": "Replace the urine findings with proteinuria and dysmorphic RBCs or RBC casts."
+        },
+        {
+          "letter": "D",
+          "text": "Obstruction from enlarged prostates causing postrenal azotemia",
+          "correct": false,
+          "why": "Postrenal azotemia would suggest urinary retention symptoms and often hydronephrosis on imaging. The stem provides no obstructive symptoms or supportive labs, and the urinalysis is bland.",
+          "would_make_right": "Add urinary retention symptoms and hydronephrosis on renal ultrasound."
+        },
+        {
+          "letter": "E",
+          "text": "Tubuloglomerular feedback dilation of afferent arterioles",
+          "correct": false,
+          "why": "Cyclosporine’s primary effect is vasoconstriction (reduced renal blood flow), which decreases GFR. Dilation of afferent arterioles would tend to improve GFR rather than raise creatinine.",
+          "would_make_right": "State that hemodynamics show increased renal perfusion with decreasing creatinine, contradicting the rise."
+        }
+      ],
+      "rule": "Cyclosporine raises creatinine mainly by causing renal vasoconstriction and hemodynamic GFR reduction, often with bland urinalysis.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Immunosuppressants",
+        "First Aid for the USMLE Step 1 - Drug-induced kidney injury (hemodynamic nephrotoxicity)"
+      ],
+      "id": "pharm-cyclosporine-nephrotoxicity-a-patient-taking-c",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-16",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Parkinson Disease Pathophysiology",
+      "difficulty": 2,
+      "hook": "He improves with levodopa, so what neurotransmitter deficit causes his symptoms?",
+      "key_finding": "Loss of substantia nigra dopaminergic neurons",
+      "vignette": "A 67-year-old man has a 2-year history of resting tremor and bradykinesia. He reports difficulty initiating walking and a shuffling gait. On exam, he has cogwheel rigidity in both arms and decreased arm swing while walking. Vitals are normal: BP 128/74 mmHg, HR 76/min. He starts carbidopa-levodopa and shows clear symptomatic improvement within weeks. No history of antipsychotic use, stroke, or recurrent falls with early dementia is reported. Which neurotransmitter loss best explains his motor symptoms?",
+      "short_vignette": "67M with resting tremor, bradykinesia, cogwheel rigidity; improvement after carbidopa-levodopa—what neurotransmitter is missing?",
+      "stem": "Which neurotransmitter loss best explains his motor symptoms?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Dopamine deficiency in the basal ganglia",
+          "correct": true,
+          "why": "Parkinson disease involves degeneration of dopaminergic neurons in the substantia nigra, reducing dopamine in the striatum. This impairs normal movement circuitry and improves with levodopa.",
+          "would_make_right": "Change the vignette to mention dopaminergic neuron loss (eg, MRI/neuropathology language) while keeping levodopa response."
+        },
+        {
+          "letter": "B",
+          "text": "Excess acetylcholine activity in the basal ganglia",
+          "correct": false,
+          "why": "Acetylcholine is increased functionally due to dopamine loss, but the primary disease mechanism tested is dopamine neuron degeneration. The question asks the neurotransmitter deficit causing the symptoms.",
+          "would_make_right": "Modify the vignette to describe an anticholinergic toxic state causing symptoms and explicitly ask about acetylcholine excess/imbalance as the primary defect."
+        },
+        {
+          "letter": "C",
+          "text": "Serotonin deficiency causing hyperreflexia",
+          "correct": false,
+          "why": "Serotonin deficits are not the core mechanism of Parkinson motor findings. Hyperreflexia suggests upper motor neuron syndromes rather than Parkinson disease.",
+          "would_make_right": "Add findings of spasticity and hyperreflexia from an upper motor neuron lesion and ask about serotonin in descending inhibition."
+        },
+        {
+          "letter": "D",
+          "text": "Gamma-aminobutyric acid (GABA) deficiency in the cerebellum",
+          "correct": false,
+          "why": "GABA deficiency in the cerebellum would suggest cerebellar dysfunction, which is not the hallmark of Parkinson. Parkinson is a basal ganglia dopamine disorder with resting tremor and bradykinesia.",
+          "would_make_right": "Replace the presentation with truncal ataxia and dysmetria, then ask about cerebellar GABA mechanisms."
+        },
+        {
+          "letter": "E",
+          "text": "Norepinephrine deficiency in the locus coeruleus",
+          "correct": false,
+          "why": "Norepinephrine deficits relate more to autonomic dysfunction and attention/arousal, not the classic Parkinson motor triad. The strongest mechanistic link here is nigrostriatal dopamine loss and levodopa responsiveness.",
+          "would_make_right": "Change the vignette to predominant orthostatic hypotension and severe autonomic failure with early cognitive/attention issues, and ask about locus coeruleus norepinephrine."
+        }
+      ],
+      "rule": "Parkinson disease is caused by loss of substantia nigra dopaminergic neurons, leading to reduced striatal dopamine.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurotransmitters & Drug Actions (Basal ganglia)",
+        "First Aid for the USMLE Step 1 - Parkinson Disease"
+      ],
+      "id": "neuro-parkinson-disease-pathophysiology-he-improves-with-l",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-16",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Alzheimer Disease",
+      "difficulty": 3,
+      "hook": "Someone claims this patient’s memory loss is due to normal aging, not Alzheimer pathology—what’s the key finding?",
+      "key_finding": "Neurofibrillary tangles and amyloid plaques",
+      "vignette": "A 78-year-old woman is brought in for progressive forgetfulness over 3 years. Family reports she misplaces items, then forgets entire conversations and mismanages bills. She has no fever, headache, or focal neurologic deficits. Vitals are T 36.8 C (98.2 F), HR 76/min, BP 132/78 mm Hg, RR 14/min. Mini-Cog score is 1/5. Labs show normal TSH and normal serum vitamin B12. MRI shows mild generalized cortical atrophy. Lumbar puncture shows elevated CSF tau and decreased CSF beta-amyloid 42.",
+      "short_vignette": "78F with gradual progressive memory decline; normal TSH/B12; mild cortical atrophy; CSF: ↑tau, ↓Aβ42.",
+      "stem": "Which pathologic feature best explains her cognitive decline?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Amyloid-beta plaques with neurofibrillary tangles",
+          "correct": true,
+          "why": "Alzheimer disease features extracellular amyloid-beta (Aβ) plaques and intracellular hyperphosphorylated tau neurofibrillary tangles. Together they disrupt synapses and neuronal function.",
+          "would_make_right": "No vignette change needed; the CSF pattern (↑tau, ↓Aβ42) supports this diagnosis."
+        },
+        {
+          "letter": "B",
+          "text": "Lewy bodies in the brainstem and cortex",
+          "correct": false,
+          "why": "Lewy body dementia (Parkinson disease dementia) more classically includes prominent visual hallucinations and fluctuating cognition with parkinsonism. This vignette lacks those clinical features.",
+          "would_make_right": "Add visual hallucinations with fluctuating attention and develop resting tremor or rigidity."
+        },
+        {
+          "letter": "C",
+          "text": "Pick bodies causing focal frontal and temporal degeneration",
+          "correct": false,
+          "why": "Pick disease (frontotemporal dementia) presents earlier and often with personality/behavior changes or language impairment rather than progressive amnestic decline predominant in Alzheimer disease.",
+          "would_make_right": "Change the history to prominent early personality change and disinhibition with language difficulties, with less prominent memory loss."
+        },
+        {
+          "letter": "D",
+          "text": "A ring-enhancing mass consistent with toxoplasmosis",
+          "correct": false,
+          "why": "A toxoplasmosis mass would suggest immunocompromise and cause focal neurologic deficits or headaches with imaging showing focal lesions. This patient has no systemic symptoms or focal deficits.",
+          "would_make_right": "Add HIV/AIDS with CD4 <100 and MRI showing multiple ring-enhancing lesions."
+        },
+        {
+          "letter": "E",
+          "text": "Demyelinating plaques causing conduction slowing",
+          "correct": false,
+          "why": "Multiple sclerosis would show relapsing neurologic deficits and MRI demyelinating lesions (typically periventricular) rather than an Alzheimer-type gradual progressive isolated memory syndrome with the described CSF biomarkers.",
+          "would_make_right": "Replace the course with stepwise neurologic relapses (e.g., optic neuritis, sensory deficits) and include MRI periventricular demyelinating lesions."
+        }
+      ],
+      "rule": "In Alzheimer disease, progressive memory decline is linked to amyloid-beta plaques and hyperphosphorylated tau neurofibrillary tangles.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurodegeneration/Dementia (Alzheimer disease)",
+        "National Institute on Aging–Alzheimer’s Association diagnostic criteria (biomarkers)"
+      ],
+      "id": "neuro-alzheimer-disease-someone-claims-thi",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-16",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

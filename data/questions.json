@@ -13393,6 +13393,183 @@
         "date": "2026-12-16",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "neuro",
+      "topic": "Wernicke Encephalopathy",
+      "difficulty": 3,
+      "hook": "Alcohol-related confusion is not always reversible dementia—this is a thiamine-deficiency emergency, right?",
+      "key_finding": "Ocular dysmetria and ataxia",
+      "vignette": "A 52-year-old man with a 20-year history of heavy alcohol use develops confusion and unsteady walking over 3 days. His wife reports he has poor oral intake and has vomited frequently. Vitals are T 36.9°C, HR 104/min, BP 122/78 mmHg, RR 16/min, SpO2 99% on room air. Exam shows disoriented conversation, impaired coordination with broad-based gait, and intermittent, conjugate gaze abnormalities. He has nystagmus on lateral gaze. Serum labs: Na 138 mEq/L, glucose 92 mg/dL. What clinical syndrome best explains his presentation?",
+      "short_vignette": "Alcoholic, malnourished man with confusion, ataxia, and nystagmus—what thiamine-related neuro syndrome fits best?",
+      "stem": "Which syndrome most directly explains confusion with ataxia and nystagmus in a malnourished alcoholic?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Wernicke encephalopathy due to thiamine deficiency",
+          "correct": true,
+          "why": "Classic triad features include confusion, ataxia, and ocular abnormalities (nystagmus/diplopia). Malnutrition from alcohol use leads to impaired thiamine availability, causing acute neurologic dysfunction.",
+          "would_make_right": "Add the word 'nystagmus' and 'broad-based gait' explicitly in the exam (as already present), reinforcing the triad for thiamine deficiency."
+        },
+        {
+          "letter": "B",
+          "text": "Korsakoff syndrome characterized by irreversible confabulation",
+          "correct": false,
+          "why": "Korsakoff syndrome presents primarily with chronic anterograde amnesia and confabulation, typically after Wernicke onset. The vignette emphasizes acute ocular findings and ataxia rather than isolated amnestic symptoms.",
+          "would_make_right": "Change the presentation to months-long memory loss with confabulation and remove nystagmus/ataxia from the exam."
+        },
+        {
+          "letter": "C",
+          "text": "Acute hepatic encephalopathy from hyperammonemia",
+          "correct": false,
+          "why": "Hepatic encephalopathy is associated with liver failure signs (jaundice/ascites) and can present with altered mental status, but the vignette’s hallmark ocular movement abnormalities with ataxia in a thiamine-deficient alcoholic points elsewhere.",
+          "would_make_right": "Add known cirrhosis with ascites and elevated ammonia, and remove nystagmus/ataxia to fit hyperammonemia-driven encephalopathy."
+        },
+        {
+          "letter": "D",
+          "text": "Subdural hematoma causing focal neurologic deficits",
+          "correct": false,
+          "why": "Subdural hematoma typically follows trauma and causes progressive headache, focal deficits, or decreased consciousness. The vignette instead shows ocular dysmotility and gait ataxia without any trauma history.",
+          "would_make_right": "Include recent head trauma and add headache or focal weakness, then require neuroimaging for diagnosis."
+        },
+        {
+          "letter": "E",
+          "text": "Normal-pressure hydrocephalus due to ventriculomegaly",
+          "correct": false,
+          "why": "Normal-pressure hydrocephalus causes a chronic triad of gait disturbance, urinary incontinence, and cognitive impairment, usually without acute nystagmus/ocular abnormalities. The onset here is days with ocular findings.",
+          "would_make_right": "Change onset to months, add urinary incontinence, and remove nystagmus to match the chronic gait-cognitive-continence pattern."
+        }
+      ],
+      "rule": "In a malnourished alcoholic with confusion plus ataxia and ocular findings, think thiamine deficiency causing Wernicke encephalopathy.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurobiology",
+        "Thiamine deficiency clinical triad (Wernicke encephalopathy)"
+      ],
+      "id": "neuro-wernicke-encephalopathy-alcohol-related-co",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-16",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Community-Acquired Pneumonia",
+      "difficulty": 3,
+      "hook": "He has a new infiltrate—so which finding best differentiates bacterial from viral pneumonia?",
+      "key_finding": "Focal consolidation with purulent sputum",
+      "vignette": "A 67-year-old man with no recent travel presents with 2 days of fever, productive cough with thick yellow sputum, pleuritic chest pain, and dyspnea. Vitals are T 39.1°C, HR 108/min, RR 26/min, BP 126/72 mmHg, SpO2 91% on room air. Exam shows right lower-lung crackles. Chest X-ray demonstrates right lower-lobe airspace consolidation. Labs show WBC 15,200/mm3 with neutrophil predominance. No urinary symptoms or recent hospitalization. He is not immunocompromised. A rapid viral PCR is negative.",
+      "short_vignette": "Fever, purulent sputum, neutrophilic leukocytosis, and focal airspace consolidation on CXR suggest bacterial CAP.",
+      "stem": "Which additional finding most strongly supports bacterial community-acquired pneumonia rather than viral infection?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Diffuse bilateral interstitial infiltrates without sputum production",
+          "correct": false,
+          "why": "Diffuse interstitial patterns and absence of sputum production are more consistent with viral pneumonia. The vignette emphasizes focal consolidation and purulence suggesting bacterial disease.",
+          "would_make_right": "Change the chest X-ray to diffuse bilateral interstitial infiltrates and replace productive yellow sputum with dry cough."
+        },
+        {
+          "letter": "B",
+          "text": "Normal WBC count with lymphocyte predominance",
+          "correct": false,
+          "why": "Viral infections commonly produce lymphocyte predominance and may have normal or lower WBC counts. The vignette already shows neutrophilic leukocytosis.",
+          "would_make_right": "Change labs to WBC within normal range and specify lymphocyte predominance."
+        },
+        {
+          "letter": "C",
+          "text": "Pleural effusion associated with lobar consolidation",
+          "correct": true,
+          "why": "Bacterial CAP often produces focal lobar consolidation and may be associated with a parapneumonic pleural effusion. This best fits the vignette’s focal airspace disease and purulent symptoms.",
+          "would_make_right": "Add that ultrasound or imaging shows a pleural effusion adjacent to the right lower-lobe consolidation."
+        },
+        {
+          "letter": "D",
+          "text": "Low-grade fever with gradual onset over several weeks",
+          "correct": false,
+          "why": "A gradual, prolonged course with low-grade fever is more typical of atypical pathogens (or other chronic processes), not acute bacterial CAP. The vignette describes acute 2-day onset with high fever.",
+          "would_make_right": "Change fever to mild and duration to several weeks with gradual symptom progression."
+        },
+        {
+          "letter": "E",
+          "text": "Marked improvement in 24 hours after supportive care only",
+          "correct": false,
+          "why": "Rapid improvement within a day after only supportive care is more suggestive of mild self-limited viral illness. Bacterial pneumonia typically does not dramatically resolve in 24 hours without antimicrobial therapy.",
+          "would_make_right": "Modify the course to show substantial symptom resolution within 24 hours without antibiotics."
+        }
+      ],
+      "rule": "Bacterial community-acquired pneumonia is suggested by acute onset, focal consolidation, and purulent sputum with neutrophilic inflammation.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory Infections",
+        "ATS/IDSA Community-Acquired Pneumonia guideline (clinical features)"
+      ],
+      "id": "resp-community-acquired-pneumonia-he-has-a-new-infil",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-16",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "ARDS Diagnostic Criteria and Pathophysiology",
+      "difficulty": 3,
+      "hook": "Don’t confuse ARDS with cardiogenic pulmonary edema—listen for the wedge pressure clue.",
+      "key_finding": "Normal wedge pressure with hypoxemia",
+      "vignette": "A 62-year-old man presents with 1 day of progressive shortness of breath after aspiration during vomiting. On exam, he is tachypneic with diffuse crackles. Vitals: T 37.8°C, HR 118/min, BP 132/76 mmHg, RR 34/min, SpO2 82% on room air. Chest imaging shows bilateral diffuse opacities. Arterial blood gas on 100% FiO2 shows PaO2 58 mmHg. After fluid resuscitation, a pulmonary artery catheter shows pulmonary capillary wedge pressure of 10 mmHg. Echocardiogram demonstrates no significant systolic dysfunction.",
+      "short_vignette": "Aspiration, bilateral opacities, PaO2 58 on 100% FiO2, and wedge pressure 10 indicate ARDS, not cardiogenic edema.",
+      "stem": "Which hemodynamic finding best supports ARDS rather than cardiogenic pulmonary edema?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pulmonary capillary wedge pressure 10 mmHg",
+          "correct": true,
+          "why": "ARDS is noncardiogenic: increased permeability causes hypoxemia and bilateral infiltrates without elevated left-sided filling pressures. Normal wedge pressure supports that pulmonary edema is not driven by hydrostatic heart failure.",
+          "would_make_right": "Keep all vignette findings; set wedge pressure to 10 mmHg."
+        },
+        {
+          "letter": "B",
+          "text": "Pulmonary capillary wedge pressure 26 mmHg",
+          "correct": false,
+          "why": "A high wedge pressure indicates elevated left atrial pressure from cardiogenic causes such as heart failure. That would point toward cardiogenic pulmonary edema instead of ARDS.",
+          "would_make_right": "Change wedge pressure to 26 mmHg and add evidence of systolic dysfunction on echocardiogram."
+        },
+        {
+          "letter": "C",
+          "text": "Left ventricular ejection fraction 20%",
+          "correct": false,
+          "why": "Marked systolic dysfunction suggests reduced forward flow and increased pulmonary venous pressures. In that setting, pulmonary edema is cardiogenic rather than ARDS.",
+          "would_make_right": "Insert echocardiographic systolic dysfunction with low ejection fraction and keep wedge pressure elevated."
+        },
+        {
+          "letter": "D",
+          "text": "PaO2 160 mmHg on 100% FiO2",
+          "correct": false,
+          "why": "ARDS requires significant hypoxemia despite high oxygen exposure. A PaO2 that high indicates a much milder oxygenation problem not consistent with ARDS severity.",
+          "would_make_right": "Lower PaO2 on 100% FiO2 to a value consistent with severe hypoxemia."
+        },
+        {
+          "letter": "E",
+          "text": "Unilateral infiltrates on chest imaging",
+          "correct": false,
+          "why": "ARDS is characterized by bilateral diffuse alveolar opacities. Unilateral disease suggests an alternative diagnosis like focal pneumonia.",
+          "would_make_right": "Change imaging to bilateral diffuse opacities."
+        }
+      ],
+      "rule": "In ARDS, oxygenation is impaired from alveolar-capillary membrane injury, so left-sided filling pressures are not elevated.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory Distress Syndrome/Acute Respiratory Distress Syndrome",
+        "Berlin Definition of ARDS (concept of noncardiogenic origin via normal wedge pressure)"
+      ],
+      "id": "resp-ards-diagnostic-criteria-and-pathophysio-don-t-confuse-ards",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-16",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

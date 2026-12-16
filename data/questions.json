@@ -13098,6 +13098,301 @@
         "date": "2026-12-16",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "id",
+      "topic": "Malaria Pathophysiology",
+      "difficulty": 3,
+      "hook": "Is the anemia from malarial sporozoites, or from ruptured infected RBCs?",
+      "key_finding": "Ring forms in RBCs",
+      "vignette": "A 28-year-old man returning from Nigeria presents with 3 days of fevers and chills. He has headaches and fatigue. Temperature 39.4 C, HR 112/min, BP 108/66 mmHg, RR 18/min, SpO2 99% on room air. Peripheral smear shows multiple intraerythrocytic ring forms. Hemoglobin is 8.9 g/dL, with elevated LDH 620 U/L. Total bilirubin is 2.1 mg/dL. Which malaria-related event best explains his anemia?",
+      "short_vignette": "Traveler with fever; smear shows intraerythrocytic ring forms; anemia and high LDH. What event causes anemia?",
+      "stem": "Which malaria event best explains this patient’s anemia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Rupture of infected RBCs due to hemoglobin catabolism",
+          "correct": true,
+          "why": "Plasmodium replicates inside RBCs; parasite growth leads to RBC rupture and hemolysis. Hemolysis raises LDH and bilirubin and contributes directly to anemia.",
+          "would_make_right": "Change the vignette to specify that the peripheral smear shows parasitized RBCs in multiple stages and add that LDH and indirect bilirubin are elevated from hemolysis."
+        },
+        {
+          "letter": "B",
+          "text": "Immune destruction of hepatocytes after sporozoite invasion",
+          "correct": false,
+          "why": "Sporozoites invade hepatocytes first, but RBC destruction is the key driver of anemia. Hepatocyte-targeted injury would cause prominent transaminase elevation rather than hemolysis markers.",
+          "would_make_right": "Add markedly elevated AST/ALT with jaundice while the smear lacks intraerythrocytic parasites."
+        },
+        {
+          "letter": "C",
+          "text": "Direct bone marrow failure from parasite toxin release",
+          "correct": false,
+          "why": "Malaria causes anemia primarily from hemolysis of infected RBCs and splenic clearance. Bone marrow failure is not the typical mechanism.",
+          "would_make_right": "Include findings consistent with pancytopenia with low reticulocyte count and no evidence of hemolysis on labs."
+        },
+        {
+          "letter": "D",
+          "text": "Reduced erythropoietin production due to chronic kidney injury",
+          "correct": false,
+          "why": "Chronic kidney disease causes decreased erythropoietin and anemia, but this vignette shows acute hemolysis (high LDH, bilirubin) with intraerythrocytic parasites.",
+          "would_make_right": "Add elevated creatinine for weeks/months and remove hemolysis markers, with no intraerythrocytic ring forms."
+        },
+        {
+          "letter": "E",
+          "text": "Nutritional folate deficiency from impaired gut absorption",
+          "correct": false,
+          "why": "Folate deficiency causes megaloblastic anemia, not the hemolysis pattern. The smear finding indicates a malaria intraerythrocytic lifecycle stage.",
+          "would_make_right": "Replace the smear finding with macroovalocytes/hypersegmented neutrophils and add dietary malnutrition history without evidence of hemolysis."
+        }
+      ],
+      "rule": "In malaria, parasite replication inside RBCs leads to hemolysis, raising LDH and bilirubin and causing anemia.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Malaria",
+        "CDC Yellow Book (Malaria basics and pathogenesis)"
+      ],
+      "id": "id-malaria-pathophysiology-is-the-anemia-from",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-16",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Vancomycin Pharmacodynamics",
+      "difficulty": 3,
+      "hook": "A student thinks vancomycin is killing bacteria by inhibiting protein synthesis—what actually happens?",
+      "key_finding": "Binds D-Ala-D-Ala, inhibits cell wall",
+      "vignette": "A 62-year-old man with fever and cellulitis has blood cultures growing methicillin-resistant Staphylococcus aureus. He is started on vancomycin and, after 48 hours, his renal function is worsening: serum creatinine rises from 0.9 mg/dL to 1.7 mg/dL. Meanwhile, the lesion continues to drain purulent material despite antibiotics. Vitals show T 38.7°C, HR 110/min, BP 118/72 mmHg. No other new organisms are identified. Assuming adequate drug levels, which mechanism best explains vancomycin’s bactericidal activity?",
+      "short_vignette": "MRSA cellulitis treated with vancomycin; despite some worsening kidney function, focus on the bactericidal mechanism.",
+      "stem": "What mechanism explains vancomycin’s bactericidal activity in MRSA?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Inhibits bacterial cell wall synthesis by binding D-Ala-D-Ala",
+          "correct": true,
+          "why": "Vancomycin binds the D-Ala-D-Ala termini of peptidoglycan precursors, blocking cross-linking and cell wall synthesis. This is bactericidal for susceptible Gram-positive organisms.",
+          "would_make_right": "Add a note that the organism is susceptible Gram-positive bacteria and that vancomycin trough levels are therapeutic."
+        },
+        {
+          "letter": "B",
+          "text": "Inhibits bacterial 50S ribosomal subunit to block protein synthesis",
+          "correct": false,
+          "why": "Macrolides, lincosamides, and chloramphenicol inhibit protein synthesis via ribosomes. Vancomycin acts on cell wall synthesis instead.",
+          "would_make_right": "Replace vancomycin in the vignette with clindamycin and ask about its mechanism."
+        },
+        {
+          "letter": "C",
+          "text": "Inhibits DNA gyrase, preventing DNA replication",
+          "correct": false,
+          "why": "Fluoroquinolones inhibit DNA gyrase/topoisomerase. Vancomycin does not target nucleic acid replication.",
+          "would_make_right": "Change the antibiotic mentioned to a fluoroquinolone and ask about DNA gyrase."
+        },
+        {
+          "letter": "D",
+          "text": "Disrupts cell membranes by forming pores",
+          "correct": false,
+          "why": "That mechanism is associated with agents like polymyxins. Vancomycin does not function by membrane pore formation.",
+          "would_make_right": "Replace the antibiotic with polymyxin B and ask about pore formation."
+        },
+        {
+          "letter": "E",
+          "text": "Inhibits folate synthesis by blocking dihydropteroate synthase",
+          "correct": false,
+          "why": "Trimethoprim/sulfamethoxazole inhibit folate pathway enzymes. Vancomycin’s target is peptidoglycan cross-linking.",
+          "would_make_right": "Replace vancomycin with sulfamethoxazole-trimethoprim and ask about folate synthesis inhibition."
+        }
+      ],
+      "rule": "Vancomycin is a glycopeptide that inhibits Gram-positive cell wall synthesis by binding D-Ala-D-Ala.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Antimicrobial Agents",
+        "IDSA MRSA guidance (mechanism-consistent background)"
+      ],
+      "id": "pharm-vancomycin-pharmacodynamics-a-student-thinks-v",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-16",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "SSRI Mechanism",
+      "difficulty": 2,
+      "hook": "You’d think SSRIs treat depression by increasing dopamine release.",
+      "key_finding": "Reduced synaptic serotonin reuptake",
+      "vignette": "A 28-year-old woman with major depressive disorder reports persistent low mood for 8 months. She has no history of mania. After starting therapy, she develops mild nausea and insomnia during the first week. Vitals are normal: T 37.0°C, HR 78/min, BP 116/72 mmHg. Labs show: Na 138 mEq/L, K 4.1 mEq/L, glucose 96 mg/dL. Her psychiatrist notes the drug increases serotonin signaling at synapses without directly stimulating adrenergic or dopamine receptors.",
+      "short_vignette": "Early nausea/insomnia after SSRI; mechanism is increased synaptic serotonin by blocking reuptake.",
+      "stem": "Which mechanism best explains the antidepressant effect of SSRIs in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Block presynaptic serotonin reuptake (SERT)",
+          "correct": true,
+          "why": "SSRIs inhibit the serotonin transporter, increasing serotonin availability in the synaptic cleft. This enhances serotonergic neurotransmission, which is essential for their antidepressant effect.",
+          "would_make_right": "Keep the vignette drug described as increasing serotonin signaling without adrenergic/dopamine receptor effects; the correct option remains SERT blockade."
+        },
+        {
+          "letter": "B",
+          "text": "Inhibit monoamine oxidase A to prevent serotonin breakdown",
+          "correct": false,
+          "why": "MAO-A inhibitors increase serotonin by slowing its degradation, not by blocking reuptake. This misunderstanding confuses degradation control with transporter blockade.",
+          "would_make_right": "Change the vignette to say the medication inhibits monoamine oxidase (eg, prevents serotonin breakdown) and the patient is cautioned about MAOI dietary interactions."
+        },
+        {
+          "letter": "C",
+          "text": "Antagonize muscarinic receptors to reduce depressive symptoms",
+          "correct": false,
+          "why": "Muscarinic antagonism is characteristic of tricyclic antidepressants and causes anticholinergic effects. The vignette specifically points to serotonin reuptake changes.",
+          "would_make_right": "Add clear anticholinergic signs (dry mouth, constipation, urinary retention) and describe the drug as a tricyclic with muscarinic blockade."
+        },
+        {
+          "letter": "D",
+          "text": "Enhance postsynaptic dopamine by inhibiting D2 reuptake",
+          "correct": false,
+          "why": "SSRIs do not primarily target dopamine transport or D2 receptors for their antidepressant effect. This distractor tests the common “SSRI = dopamine” misconception.",
+          "would_make_right": "Modify the vignette to explicitly describe a dopamine transporter or D2-receptor targeting medication driving antidepressant effects."
+        },
+        {
+          "letter": "E",
+          "text": "Reduce serotonin synthesis by inhibiting tryptophan hydroxylase",
+          "correct": false,
+          "why": "Inhibiting serotonin synthesis would decrease serotonin signaling, opposite to the mechanism and clinical intent of SSRIs.",
+          "would_make_right": "Alter the vignette so the drug decreases serotonin synthesis (eg, tryptophan hydroxylase inhibition), which would make this option correct."
+        }
+      ],
+      "rule": "SSRIs work by blocking presynaptic serotonin reuptake to increase serotonin signaling at synapses.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Psychiatry/Antidepressants",
+        "SSRI mechanism: SERT inhibition (standard pharmacology)"
+      ],
+      "id": "pharm-ssri-mechanism-you-d-think-ssris-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-16",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Guillain-Barre Syndrome",
+      "difficulty": 3,
+      "hook": "This patient’s weakness isn’t a stroke—think peripheral demyelination instead of central findings.",
+      "key_finding": "Albuminocytologic dissociation in CSF",
+      "vignette": "A 32-year-old man develops progressive, symmetric weakness starting in his feet and moving upward over 10 days. He reports tingling in both hands and difficulty walking. Vitals are T 37.0°C, HR 92/min, BP 118/72 mmHg, RR 16/min, and oxygen saturation 99% on room air. Exam shows diffuse areflexia and 4/5 proximal and distal weakness bilaterally; cranial nerves are intact. Sensation is mildly decreased distally. Lumbar puncture shows CSF protein 110 mg/dL and CSF WBC 2 cells/µL. Nerve conduction studies demonstrate slowed conduction velocities.",
+      "short_vignette": "Ascending symmetric weakness with areflexia; CSF protein high with few cells supports Guillain-Barre.",
+      "stem": "Which CSF pattern best supports Guillain-Barre syndrome in this presentation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "High protein with normal CSF WBC count",
+          "correct": true,
+          "why": "Guillain-Barre syndrome classically shows albuminocytologic dissociation: elevated CSF protein with low WBCs.",
+          "would_make_right": "Keep the vignette CSF WBC at 2 cells/µL and protein at ~110 mg/dL."
+        },
+        {
+          "letter": "B",
+          "text": "Low protein with high CSF WBC count",
+          "correct": false,
+          "why": "High CSF WBC with low protein suggests a pleocytosing inflammatory or infectious process rather than demyelinating GBS.",
+          "would_make_right": "Change CSF to WBC 200 cells/µL and protein to 20 mg/dL."
+        },
+        {
+          "letter": "C",
+          "text": "Bloody CSF with markedly elevated RBC count",
+          "correct": false,
+          "why": "RBC-rich CSF indicates hemorrhage and is not characteristic of GBS.",
+          "would_make_right": "Add CSF RBC 50,000/µL and describe a traumatic or hemorrhagic presentation."
+        },
+        {
+          "letter": "D",
+          "text": "Oligoclonal bands with normal CSF protein",
+          "correct": false,
+          "why": "Oligoclonal bands are associated with central demyelinating disorders like multiple sclerosis, not the peripheral pattern of GBS.",
+          "would_make_right": "Set CSF protein ~20 mg/dL and include oligoclonal bands while removing ascending areflexic peripheral findings."
+        },
+        {
+          "letter": "E",
+          "text": "CSF glucose profoundly decreased with very low protein",
+          "correct": false,
+          "why": "Low CSF glucose with low protein suggests bacterial meningitis physiology, not GBS.",
+          "would_make_right": "Add CSF glucose 20 mg/dL and protein 10 mg/dL with systemic febrile meningitic symptoms."
+        }
+      ],
+      "rule": "In Guillain-Barre syndrome, expect peripheral weakness with areflexia and albuminocytologic dissociation on CSF.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neuroanatomy/Neuromuscular Junction and Peripheral Neuropathy sections",
+        "Albuminocytologic dissociation (standard GBS diagnostic teaching)"
+      ],
+      "id": "neuro-guillain-barre-syndrome-this-patient-s-wea",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-16",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Bell Palsy",
+      "difficulty": 2,
+      "hook": "A patient says facial weakness is from a stroke—what inner-ear nerve deficit should you identify instead?",
+      "key_finding": "Unilateral LMN facial weakness",
+      "vignette": "A 32-year-old woman develops sudden right-sided inability to close her eye and drooping of the right mouth. She reports ear pain for 2 days followed by progressive facial weakness. Exam shows right forehead involvement with absent right blink and decreased tearing. She cannot raise her right eyebrow. Vitals are T 36.9°C, HR 86/min, BP 118/72 mmHg. No limb weakness, aphasia, or numbness. Weber lateralizes to the left and Rinne is air>bone bilaterally. Serum glucose is 98 mg/dL.",
+      "short_vignette": "Sudden unilateral facial droop with forehead involvement and ear pain; no neurologic deficits elsewhere.",
+      "stem": "Which bedside finding best supports Bell palsy rather than central facial weakness?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Forehead involvement with inability to raise the eyebrow",
+          "correct": true,
+          "why": "Bell palsy causes a lower motor neuron facial nerve palsy, including the forehead (ipsilateral upper facial muscles). Central lesions typically spare the forehead via bilateral cortical innervation.",
+          "would_make_right": "Keep the same vignette but add explicit observation that the patient cannot wrinkle her forehead on the right."
+        },
+        {
+          "letter": "B",
+          "text": "Normal ability to close the affected eye against resistance",
+          "correct": false,
+          "why": "Bell palsy impairs orbicularis oculi, leading to incomplete eye closure. Central facial weakness may still allow some eye closure because the forehead is relatively spared.",
+          "would_make_right": "Change the vignette to show intact eye closure and normal forehead movement, with weakness limited to the lower face."
+        },
+        {
+          "letter": "C",
+          "text": "Right arm weakness and aphasia with gaze preference",
+          "correct": false,
+          "why": "These findings suggest a central brain process (eg, stroke), not an isolated peripheral CN VII palsy. Bell palsy is isolated to facial muscles without limb or language deficits.",
+          "would_make_right": "Modify the vignette to include unilateral arm weakness and aphasia, pointing toward a central lesion."
+        },
+        {
+          "letter": "D",
+          "text": "Loss of taste on the posterior third of the tongue",
+          "correct": false,
+          "why": "Taste loss suggests involvement of CN VII (chorda tympani) and can occur in Bell palsy, but the question asks for the finding that best distinguishes peripheral from central facial weakness; that discriminator is forehead involvement.",
+          "would_make_right": "Add that posterior tongue taste is diminished but remove/alter the forehead finding so it is spared, making peripheral vs central distinction ambiguous."
+        },
+        {
+          "letter": "E",
+          "text": "Bilateral facial weakness with symmetric findings",
+          "correct": false,
+          "why": "Bell palsy is typically unilateral. Bilateral symmetric facial weakness suggests a different process (eg, polyneuropathy or central causes) and does not match the classic presentation.",
+          "would_make_right": "Change the vignette so both sides show facial weakness equally, making Bell palsy an unlikely fit."
+        }
+      ],
+      "rule": "Unilateral lower motor neuron facial weakness that includes the forehead indicates CN VII (Bell palsy), not a central stroke.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurologic Emergencies/Facial Nerve Disorders",
+        "USMLE-style neuro localization: UMN vs LMN facial weakness"
+      ],
+      "id": "neuro-bell-palsy-a-patient-says-fac",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-16",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

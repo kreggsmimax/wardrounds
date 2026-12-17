@@ -14042,6 +14042,301 @@
         "date": "2026-12-17",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "heme",
+      "topic": "Transfusion Reaction: TRALI vs TACO",
+      "difficulty": 3,
+      "hook": "Rapid breathing after transfusion is often TRALI—don’t confuse it with fluid overload.",
+      "key_finding": "Noncardiogenic pulmonary edema with hypoxemia",
+      "vignette": "A 67-year-old woman receives a transfusion of packed red blood cells for symptomatic anemia. Ten minutes after starting, she develops sudden dyspnea and dry cough. Vitals: T 37.0°C, HR 112/min, BP 132/78 mm Hg, RR 34/min, and SpO2 86% on room air. Chest X-ray shows new bilateral fluffy infiltrates. Arterial blood gas shows PaO2 55 mm Hg. No wheezing or fever. Serum BNP from baseline is not elevated. What is the most likely diagnosis?",
+      "short_vignette": "10 minutes into PRBC transfusion: acute hypoxemia, bilateral infiltrates, non-elevated BNP, no hypotension—TRALI likely.",
+      "stem": "Which diagnosis best explains her acute respiratory decompensation after transfusion?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Transfusion-Related Acute Lung Injury (TRALI)",
+          "correct": true,
+          "why": "TRALI causes acute, noncardiogenic pulmonary edema within 6 hours of transfusion, often with hypoxemia and bilateral infiltrates. BNP is typically not elevated because left-sided heart failure is not the primary driver.",
+          "would_make_right": "Add markedly elevated BNP or evidence of volume overload (e.g., JVD with hypertension) alongside the same infiltrates—then TACO would be correct instead."
+        },
+        {
+          "letter": "B",
+          "text": "Transfusion-Associated Circulatory Overload (TACO)",
+          "correct": false,
+          "why": "TACO reflects volume overload from transfusion, usually presenting with hypertension, elevated JVP, and signs of left-sided heart failure. In this vignette, BNP is not elevated and vitals do not show volume-overload pattern.",
+          "would_make_right": "Change the vignette to show new hypertension and JVD with elevated BNP while keeping timing similar—then TACO would be correct."
+        },
+        {
+          "letter": "C",
+          "text": "Acute Hemolytic Transfusion Reaction",
+          "correct": false,
+          "why": "Acute hemolytic reactions occur due to ABO incompatibility and characteristically present with fever, back pain, hypotension, and hemoglobinuria during or shortly after transfusion. The vignette emphasizes isolated respiratory failure.",
+          "would_make_right": "Include fever, hypotension, flank/back pain, and dark urine/hemoglobinuria—then acute hemolytic reaction would be correct."
+        },
+        {
+          "letter": "D",
+          "text": "Febrile Nonhemolytic Transfusion Reaction",
+          "correct": false,
+          "why": "Febrile nonhemolytic reactions cause fever and chills without severe hypoxemia or pulmonary edema. Bilateral fluffy infiltrates with acute respiratory distress points away from fever-only reactions.",
+          "would_make_right": "Replace hypoxemia and infiltrates with only fever and chills during transfusion—then febrile nonhemolytic reaction would be correct."
+        },
+        {
+          "letter": "E",
+          "text": "Anaphylactic Transfusion Reaction",
+          "correct": false,
+          "why": "Anaphylaxis typically presents with immediate hypotension, bronchospasm, urticaria, and airway symptoms. This patient has normotension and predominant lung findings without anaphylactic signs.",
+          "would_make_right": "Add urticaria, wheezing/bronchospasm, and hypotension shortly after transfusion—then anaphylaxis would be correct."
+        }
+      ],
+      "rule": "Acute post-transfusion respiratory failure with noncardiogenic bilateral infiltrates and hypoxemia suggests TRALI rather than fluid overload.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Transfusion Reactions",
+        "AABB Transfusion Reactions (TRALI/TACO recognition criteria)"
+      ],
+      "id": "heme-transfusion-reaction-trali-vs-taco-rapid-breathing-af",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-17",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Lithium Toxicity and Monitoring",
+      "difficulty": 3,
+      "hook": "Would increasing fluid intake be enough to fix lithium toxicity, or does it worsen renal clearance?",
+      "key_finding": "Reduced lithium clearance, dehydration",
+      "vignette": "A 52-year-old man with bipolar disorder has taken lithium daily for years. Over 2 days he developed vomiting and poor oral intake. On exam he is confused and tremulous. Vitals: BP 98/60 mmHg, HR 112/min, T 37.0°C. Labs: sodium 132 mEq/L, creatinine 2.0 mg/dL (baseline 1.0), BUN 28 mg/dL. Urinalysis shows low urine sodium. Serum lithium level is elevated at 2.1 mEq/L. After stopping lithium, what is the most appropriate immediate next step to prevent further toxicity?",
+      "short_vignette": "Vomiting causes dehydration, ↓renal clearance, ↑serum lithium (2.1). After stopping lithium, what immediate intervention is best?",
+      "stem": "After stopping lithium, which next step most effectively prevents further lithium accumulation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Administer isotonic IV fluids to correct volume depletion",
+          "correct": true,
+          "why": "Lithium is cleared by the kidneys and is reduced in dehydration. Restoring intravascular volume increases renal perfusion and promotes lithium excretion.",
+          "would_make_right": "Add that the patient is volume depleted with hypotension and elevated creatinine from poor intake; ask for immediate management after stopping lithium."
+        },
+        {
+          "letter": "B",
+          "text": "Give furosemide to increase urine output and lithium excretion",
+          "correct": false,
+          "why": "Loop diuretics increase sodium delivery variability and do not reliably improve lithium clearance. Increased sodium loss can worsen lithium reabsorption in the proximal tubule.",
+          "would_make_right": "Change the scenario to show severe volume overload rather than hypotension/dehydration, and still ask for management; the focus would shift away from diuresis."
+        },
+        {
+          "letter": "C",
+          "text": "Start acetazolamide to alkalinize urine and enhance lithium elimination",
+          "correct": false,
+          "why": "Urine alkalinization strategies are not the key immediate treatment for lithium toxicity on Step 1. Acetazolamide is not a standard rapid first-line approach, and alkalinization does not outweigh the need for renal perfusion.",
+          "would_make_right": "Specify that after aggressive fluids and supportive care, refractory life-threatening toxicity is present and ask about adjunctive methods; then the option could become more defensible."
+        },
+        {
+          "letter": "D",
+          "text": "Continue lithium and reduce the dose to reach a therapeutic range",
+          "correct": false,
+          "why": "The patient already has toxic levels with neurologic symptoms. Continuing lithium risks further accumulation and worsening toxicity.",
+          "would_make_right": "Lower the level to clearly subtherapeutic and remove neurologic symptoms; then a dose adjustment could be appropriate."
+        },
+        {
+          "letter": "E",
+          "text": "Administer activated charcoal because lithium is not absorbed systemically",
+          "correct": false,
+          "why": "Activated charcoal is useful for some ingestions but is not the primary immediate therapy for established lithium toxicity. Lithium is systemically absorbed and already causing symptoms; supportive/renal management is required.",
+          "would_make_right": "Change the vignette to a very recent single overdose within hours with airway-protection concerns; then activated charcoal could be considered."
+        }
+      ],
+      "rule": "Lithium is eliminated by the kidneys; dehydration decreases clearance, so restore volume before expecting it to clear.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Antipsychotics and Mood Stabilizers; Lithium",
+        "Optional guideline name: UpToDate (Lithium Toxicity Management) or standard toxicology references"
+      ],
+      "id": "pharm-lithium-toxicity-and-monitoring-would-increasing-f",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-17",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Asthma Bronchial Inflammation",
+      "difficulty": 2,
+      "hook": "This patient’s wheeze seems infection-related, but the key mechanism is eosinophilic inflammation and hyperresponsiveness, right?",
+      "key_finding": "Eosinophils in sputum",
+      "vignette": "A 22-year-old woman with seasonal allergies develops recurrent episodes of chest tightness and wheezing after exposure to dust. Over the past 2 days she has worsening shortness of breath and a nonproductive cough. Vitals: T 37.0°C (98.6°F), HR 98/min, RR 24/min, BP 118/70 mmHg, SpO2 94% on room air. Spirometry shows obstructive pattern with partial reversibility after bronchodilator. Sputum microscopy demonstrates many eosinophils. What diagnosis best explains the underlying inflammatory process in her airways?",
+      "short_vignette": "22-year-old with wheeze after dust; afebrile; obstructive spirometry reverses; sputum shows eosinophils.",
+      "stem": "Which inflammatory process best explains her recurrent asthma symptoms and sputum eosinophilia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Type 2 (Th2) inflammation with eosinophils and increased mucus",
+          "correct": true,
+          "why": "Asthma is driven by type 2 helper T-cell responses that recruit eosinophils and increase mucus production, promoting airway hyperresponsiveness and obstruction.",
+          "would_make_right": "Add a history of atopy and show elevated eosinophils/allergen-triggered symptoms, while keeping sputum eosinophilia."
+        },
+        {
+          "letter": "B",
+          "text": "Neutrophil-dominant inflammation from bacterial infection",
+          "correct": false,
+          "why": "Bacterial infection classically causes neutrophil predominance and systemic signs such as fever; she is afebrile and the question highlights eosinophils in sputum.",
+          "would_make_right": "Change sputum microscopy to predominantly neutrophils and add febrile vitals with purulent sputum."
+        },
+        {
+          "letter": "C",
+          "text": "Granulomatous inflammation causing caseating lesions",
+          "correct": false,
+          "why": "Granulomas with caseation suggest infections like tuberculosis or other granulomatous diseases, not asthma; sputum would not be described as eosinophil-rich for asthma.",
+          "would_make_right": "Replace eosinophil-rich sputum with granulomas/caseation on pathology."
+        },
+        {
+          "letter": "D",
+          "text": "Autoimmune vasculitis targeting pulmonary capillaries",
+          "correct": false,
+          "why": "Vasculitis would produce hemoptysis, hypoxemia, and evidence of bleeding or renal involvement rather than an allergen-triggered eosinophilic airway process.",
+          "would_make_right": "Add hemoptysis and diffuse alveolar hemorrhage on imaging/labs."
+        },
+        {
+          "letter": "E",
+          "text": "Direct smooth muscle destruction from toxic chemical exposure",
+          "correct": false,
+          "why": "Toxic inhalation can cause acute bronchospasm and injury, but it does not specifically produce eosinophil-dominant sputum typical of asthma type 2 inflammation.",
+          "would_make_right": "Add a clear chemical inhalation exposure and replace sputum eosinophils with signs of airway injury/necrosis."
+        }
+      ],
+      "rule": "Asthma is characterized by type 2 (Th2) airway inflammation with eosinophils, mucus hypersecretion, and reversible airflow obstruction.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory: Asthma",
+        "GINA (Global Initiative for Asthma) overview of type 2 inflammation"
+      ],
+      "id": "resp-asthma-bronchial-inflammation-this-patient-s-whe",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-17",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "cardiology",
+      "topic": "Pulmonary Embolism Pathophysiology",
+      "difficulty": 2,
+      "hook": "Listen for the trap: sudden pleuritic chest pain is not always from pneumonia.",
+      "key_finding": "Hemoptysis with unilateral leg swelling",
+      "vignette": "A 62-year-old man presents with sudden pleuritic chest pain and shortness of breath for 6 hours. He reports mild hemoptysis and has right calf pain and swelling for 4 days. Vitals: T 37.8 C, HR 112/min, BP 128/76 mmHg, RR 24/min, SpO2 88% on room air. D-dimer is elevated. CT pulmonary angiography shows a filling defect in a segmental pulmonary artery. Which mechanism most directly explains the resulting hypoxemia?",
+      "short_vignette": "PE confirmed on CT; hypoxemia due to V/Q mismatch from obstructed pulmonary arteries and shunting.",
+      "stem": "What mechanism most directly explains the resulting hypoxemia in pulmonary embolism?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increased V/Q mismatch from obstructed pulmonary perfusion",
+          "correct": true,
+          "why": "PE causes perfusion to be blocked in affected lung segments while ventilation continues, creating high V/Q regions and shunt physiology that reduces oxygenation.",
+          "would_make_right": "The vignette already includes PE on CT and low SpO2; no change needed."
+        },
+        {
+          "letter": "B",
+          "text": "Alveolar fluid filling causing decreased surface area for diffusion",
+          "correct": false,
+          "why": "Alveolar fluid and consolidation typify pneumonia or ARDS, where diffusion distance increases and ventilation is impaired in the involved regions.",
+          "would_make_right": "Replace CT pulmonary angiography with diffuse bilateral alveolar infiltrates and add crackles with fever and purulent sputum."
+        },
+        {
+          "letter": "C",
+          "text": "Hyperventilation leading to respiratory alkalosis and cerebral vasoconstriction",
+          "correct": false,
+          "why": "Hyperventilation can occur with PE, but it does not directly explain hypoxemia; hypoxemia reflects impaired oxygen transfer due to V/Q mismatch.",
+          "would_make_right": "Add an arterial blood gas showing primary respiratory alkalosis with normal or increased PaO2, making oxygenation less central."
+        },
+        {
+          "letter": "D",
+          "text": "Loss of pulmonary capillary bed from emphysematous destruction",
+          "correct": false,
+          "why": "Emphysema causes chronic diffusion impairment and decreased surface area, not an acute V/Q mismatch from a focal embolus seen on CT.",
+          "would_make_right": "Add a long smoking history with COPD findings and imaging showing emphysematous changes rather than a segmental arterial filling defect."
+        },
+        {
+          "letter": "E",
+          "text": "Mechanical obstruction of upper airways preventing ventilation",
+          "correct": false,
+          "why": "Upper airway obstruction would cause primarily decreased ventilation and stridor, not the characteristic CT finding and pleuritic symptoms of PE.",
+          "would_make_right": "Add inspiratory stridor and mention upper airway narrowing on imaging, replacing the CT pulmonary angiography result."
+        }
+      ],
+      "rule": "In PE, blocked pulmonary perfusion with ongoing ventilation causes V/Q mismatch and hypoxemia.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pulmonary Embolism",
+        "Pathophysiology of V/Q mismatch in pulmonary embolism"
+      ],
+      "id": "cardiology-pulmonary-embolism-pathophysiology-listen-for-the-tra",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-17",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Sarcoidosis",
+      "difficulty": 3,
+      "hook": "This patient’s chest x-ray could be tuberculosis, but what immunologic finding confirms sarcoidosis?",
+      "key_finding": "Noncaseating granulomas on biopsy",
+      "vignette": "A 42-year-old woman presents with 3 months of dry cough, worsening shortness of breath, and fatigue. She has painful red nodules on her shins and mild blurry vision. Vitals: T 37.6°C, HR 96/min, BP 118/72 mmHg, RR 18/min, SpO2 95% on room air. Chest CT shows bilateral hilar and mediastinal lymphadenopathy with upper-lobe interstitial infiltrates. Serum calcium is 11.1 mg/dL. Bronchoscopy with transbronchial lung biopsy is obtained. Histology shows granulomas with no central necrosis. A special stain is negative for acid-fast bacilli.",
+      "short_vignette": "42F with dry cough and bilateral hilar LAD; hypercalcemia; biopsy shows noncaseating granulomas; AFB stain negative. Which finding best confirms sarcoidosis?",
+      "stem": "Which biopsy finding most specifically supports sarcoidosis over mycobacterial infection?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Noncaseating granulomas with no central necrosis",
+          "correct": true,
+          "why": "Sarcoidosis classically forms noncaseating granulomas. The absence of central necrosis helps differentiate it from tuberculosis.",
+          "would_make_right": "Keep biopsy histology the same (granulomas without central necrosis) and keep AFB stain negative."
+        },
+        {
+          "letter": "B",
+          "text": "Granulomas with central caseous necrosis",
+          "correct": false,
+          "why": "Caseous necrosis is typical of tuberculosis. This distractor reflects the common confusion of any granuloma as sarcoidosis.",
+          "would_make_right": "Change biopsy description to include central caseous necrosis and add a positive AFB stain."
+        },
+        {
+          "letter": "C",
+          "text": "Diffuse alveolar hemorrhage with hemosiderin-laden macrophages",
+          "correct": false,
+          "why": "Alveolar hemorrhage suggests a vasculitic process such as pulmonary capillaritis, not granulomatous sarcoidosis.",
+          "would_make_right": "Change biopsy to show capillaritis with hemorrhage and hemosiderin-laden macrophages rather than granulomas."
+        },
+        {
+          "letter": "D",
+          "text": "Hyaline membrane formation lining alveoli",
+          "correct": false,
+          "why": "Hyaline membranes are characteristic of diffuse alveolar damage seen in ARDS, which does not explain bilateral hilar lymphadenopathy.",
+          "would_make_right": "Replace CT findings with acute diffuse bilateral infiltrates after a precipitating event and change biopsy to hyaline membranes."
+        },
+        {
+          "letter": "E",
+          "text": "Cholesterol clefts and foreign-body giant cells from aspiration",
+          "correct": false,
+          "why": "Cholesterol clefts with foreign-body giant cells suggest aspiration-related organizing or granulomatous reactions, not sarcoidosis.",
+          "would_make_right": "Add a history of recurrent aspiration and change biopsy to show cholesterol clefts and foreign-body giant cells."
+        }
+      ],
+      "rule": "Noncaseating granulomas with negative infectious stains on biopsy best confirm sarcoidosis.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory: Pulmonary Diseases",
+        "American Thoracic Society sarcoidosis clinical practice guideline"
+      ],
+      "id": "resp-sarcoidosis-this-patient-s-che",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-17",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

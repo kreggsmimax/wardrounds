@@ -13570,6 +13570,301 @@
         "date": "2026-12-16",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "SSRIs Adverse Effects",
+      "difficulty": 2,
+      "hook": "A patient on an SSRI becomes agitated and confused—think serotonin syndrome, not benzodiazepine toxicity.",
+      "key_finding": "Hyperreflexia with clonus and fever",
+      "vignette": "A 34-year-old woman presents with fever to 39.2°C, agitation, and confusion that began 6 hours after increasing her SSRI dose. Her heart rate is 126/min and blood pressure is 148/86 mm Hg. Exam shows dilated pupils, diaphoresis, and marked hyperreflexia in the lower extremities with ankle clonus. She has normal creatinine and no meningismus. Urine toxicology is negative for other substances. She reports no recent antipsychotic use and no withdrawal symptoms from any prior medication.",
+      "short_vignette": "After SSRI dose increase, fever, agitation, diaphoresis, and clonus/hyperreflexia appear within hours.",
+      "stem": "Which diagnosis best explains her symptoms after an SSRI dose increase?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Serotonin syndrome",
+          "correct": true,
+          "why": "SSRIs increase synaptic serotonin and can precipitate serotonin syndrome, characterized by autonomic instability plus neuromuscular hyperactivity (hyperreflexia, clonus) and altered mental status.",
+          "would_make_right": "Confirm her exam includes ankle clonus and worsening mental status within hours of SSRI dose escalation."
+        },
+        {
+          "letter": "B",
+          "text": "Neuroleptic malignant syndrome",
+          "correct": false,
+          "why": "NMS is linked to dopamine blockade and typically features “lead-pipe” rigidity and markedly elevated CK; clonus and prominent hyperreflexia are not typical.",
+          "would_make_right": "Change the vignette to include recent initiation of a dopamine-blocking antipsychotic and add severe rigidity with very high CK."
+        },
+        {
+          "letter": "C",
+          "text": "Acute anticholinergic toxicity",
+          "correct": false,
+          "why": "Anticholinergic toxicity causes dry skin, urinary retention, and delirium but lacks neuromuscular findings like clonus/hyperreflexia.",
+          "would_make_right": "Replace clonus/hyperreflexia with dry mucous membranes, decreased bowel sounds, and urinary retention while keeping vitals less neuromuscular."
+        },
+        {
+          "letter": "D",
+          "text": "Benzodiazepine withdrawal",
+          "correct": false,
+          "why": "Withdrawal usually causes anxiety, tremor, and seizures after abrupt cessation; it does not produce the specific serotonergic neuromuscular signs (clonus/hyperreflexia) with hyperthermia.",
+          "would_make_right": "Change the story to abrupt discontinuation of a chronic benzodiazepine with tremor progressing to seizures, not SSRI dose increase."
+        },
+        {
+          "letter": "E",
+          "text": "Malignant hyperthermia",
+          "correct": false,
+          "why": "This occurs in susceptible patients with exposure to triggering anesthetics, presenting with muscle rigidity and rapid temperature rise; it is not linked to SSRI dose changes.",
+          "would_make_right": "Add recent general anesthesia with succinylcholine/volatile agents and include rapidly developing muscle rigidity."
+        }
+      ],
+      "rule": "Serotonin syndrome after serotonergic drug changes presents with neuromuscular hyperactivity plus autonomic instability and mental status changes.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Behavioral Neurobiology / Toxicology / Serotonin syndrome (SSRIs adverse effects)",
+        "UpToDate or standard pharmacology reviews on serotonin syndrome clinical features"
+      ],
+      "id": "pharm-ssris-adverse-effects-a-patient-on-an-ss",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-17",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Antiepileptic Drug Mechanism: Sodium Channel Blockade",
+      "difficulty": 2,
+      "hook": "He asks if his seizures persist because his drug blocks GABA, not sodium channels?",
+      "key_finding": "Focal seizures with temporal spikes",
+      "vignette": "A 34-year-old man has recurrent focal seizures with impaired awareness. During episodes he stares, does not respond, and then feels confused afterward. He started taking an antiepileptic medication 2 weeks ago. Vitals are stable: T 37.0°C, HR 88/min, BP 128/76 mmHg, RR 14/min, SpO2 99% on room air. EEG shows left temporal sharp waves. He now reports continued seizures occurring without sedation. Basic metabolic panel is normal: Na 139 mEq/L, glucose 92 mg/dL. Which mechanism best explains the antiepileptic’s action?",
+      "short_vignette": "34M focal impaired-awareness seizures; EEG temporal sharp waves; continues seizures without sedation—focus on antiepileptic mechanism.",
+      "stem": "Which mechanism best explains the antiepileptic’s action in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Blocks voltage-gated sodium channels, reducing action potential firing",
+          "correct": true,
+          "why": "This directly decreases neuronal firing by limiting voltage-gated Na+–dependent action potentials, which suppresses seizures. The vignette emphasizes persistent seizures without CNS-depressant features that would suggest a primary GABA mechanism.",
+          "would_make_right": "Change the medication name in the vignette to a sodium-channel blocker (eg, carbamazepine or phenytoin) while keeping focal EEG sharp waves."
+        },
+        {
+          "letter": "B",
+          "text": "Increases GABA-A mediated chloride influx to enhance inhibitory neurotransmission",
+          "correct": false,
+          "why": "Enhancing GABA-A activity is a different mechanism (eg, benzodiazepines, barbiturates, vigabatrin, some others). The question is testing sodium-channel blockade, not generalized GABA potentiation.",
+          "would_make_right": "Modify the vignette to specify a drug that is a GABA-A enhancer (eg, diazepam) and describe prominent sedation/anxiolysis."
+        },
+        {
+          "letter": "C",
+          "text": "Blocks T-type calcium channels to prevent thalamocortical oscillations",
+          "correct": false,
+          "why": "T-type Ca2+ blockade is characteristic of mechanisms aimed at absence seizures and thalamic oscillations. The vignette is focal impaired-awareness seizures with temporal EEG abnormalities.",
+          "would_make_right": "Alter the vignette to absence seizures (staring spells) and EEG to generalized 3-Hz spike-and-wave."
+        },
+        {
+          "letter": "D",
+          "text": "Inhibits carbonic anhydrase to reduce seizure susceptibility via cerebral acidosis",
+          "correct": false,
+          "why": "Carbonic anhydrase inhibition is associated with acetazolamide, used for specific seizure types and not the tested focal-seizure mechanism here. The stem is mechanistic for sodium channel blockade.",
+          "would_make_right": "Specify a medication known for carbonic anhydrase inhibition (eg, acetazolamide) and add metabolic findings consistent with this effect (eg, non-anion gap metabolic acidosis)."
+        },
+        {
+          "letter": "E",
+          "text": "Antagonizes NMDA receptors, reducing excitatory glutamatergic signaling",
+          "correct": false,
+          "why": "NMDA antagonism (eg, ketamine or specific antiepileptic agents like felbamate) is a separate mechanism and not the standard mechanism tested for classic antiepileptic control of focal discharges.",
+          "would_make_right": "Replace the medication with a known NMDA antagonist used for seizures (eg, felbamate) and change the mechanistic focus accordingly."
+        }
+      ],
+      "rule": "For focal seizures, remember sodium channel blockers suppress firing by limiting voltage-gated Na+–dependent action potentials.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Antiepileptic Drugs",
+        "USMLE-style pharmacology review (antiepileptic drug mechanisms)"
+      ],
+      "id": "neuro-antiepileptic-drug-mechanism-sodium-chan-he-asks-if-his-sei",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-17",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Status Epilepticus",
+      "difficulty": 3,
+      "hook": "Don’t assume a single seizure ends without treatment—persistent convulsions suggest status epilepticus.",
+      "key_finding": "Seizure activity >5 minutes",
+      "vignette": "A 12-year-old boy is brought to the ED after nonstop tonic-clonic movements at home for 12 minutes. His mother reports he has known epilepsy but missed his last two doses. On arrival, he is actively convulsing. Vitals are HR 138/min, BP 104/62 mmHg, RR 26/min, T 37.0°C, and SpO2 93% on room air. Point-of-care glucose is 86 mg/dL. He has no signs of trauma. Initial labs show Na+ 139 mEq/L and Ca2+ 9.2 mg/dL. What is the most appropriate next step?",
+      "short_vignette": "12-year-old with ongoing tonic-clonic movements for 12 minutes. Glucose normal. Missing antiseizure doses. Most appropriate next step?",
+      "stem": "What is the most appropriate next step in management?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Administer immediate benzodiazepine and treat as status epilepticus",
+          "correct": true,
+          "why": "Convulsive seizure activity lasting more than 5 minutes meets criteria for status epilepticus. Immediate first-line therapy is a benzodiazepine to rapidly stop ongoing seizures.",
+          "would_make_right": "Change the seizure duration in the vignette to 6–10 minutes and keep ongoing convulsions on ED arrival."
+        },
+        {
+          "letter": "B",
+          "text": "Observe for 30 minutes because many seizures resolve spontaneously",
+          "correct": false,
+          "why": "Waiting risks progression of ongoing convulsions to refractory status and complications. The vignette explicitly describes continuous convulsions beyond 5 minutes.",
+          "would_make_right": "Specify the seizure stopped spontaneously at 2 minutes and the patient is back to baseline on arrival."
+        },
+        {
+          "letter": "C",
+          "text": "Give levetiracetam only after an EEG confirms ongoing electrical seizure activity",
+          "correct": false,
+          "why": "EEG confirmation should not delay acute treatment. In suspected status epilepticus, management is clinical based on seizure duration and persistence.",
+          "would_make_right": "Add that the patient is not actively seizing and has a brief resolved event, making EEG timing relevant."
+        },
+        {
+          "letter": "D",
+          "text": "Start a prednisone taper because inflammation is the likely cause",
+          "correct": false,
+          "why": "There is no evidence of inflammatory or autoimmune encephalitis in the stem. Status epilepticus is treated urgently with benzodiazepines regardless of presumed cause unless another emergency is identified.",
+          "would_make_right": "Include fever, CSF/meningeal symptoms, and new focal deficits with concern for autoimmune encephalitis."
+        },
+        {
+          "letter": "E",
+          "text": "Perform lumbar puncture immediately before any anticonvulsant medication",
+          "correct": false,
+          "why": "The priority is immediate seizure termination. Lumbar puncture should not precede first-line acute therapy when convulsions are ongoing.",
+          "would_make_right": "Remove ongoing convulsions (eg, seizure already stopped) and include signs such as meningismus to justify LP urgency."
+        }
+      ],
+      "rule": "If a convulsive seizure persists beyond 5 minutes, treat clinically as status epilepticus immediately—do not wait for EEG or observation.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurology: Seizures/Status Epilepticus",
+        "American Epilepsy Society guideline on convulsive status epilepticus"
+      ],
+      "id": "neuro-status-epilepticus-don-t-assume-a-sin",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-17",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "COPD Pathogenesis",
+      "difficulty": 3,
+      "hook": "He asks if COPD is an allergy problem, but what actually drives the airflow obstruction?",
+      "key_finding": "Cessation of smoking slows decline",
+      "vignette": "A 62-year-old man with a 45 pack-year smoking history presents with progressive dyspnea and a chronic productive cough. He reports that symptoms worsen over several years. Vitals are T 36.8°C, HR 96/min, BP 134/78 mmHg, RR 20/min, SpO2 90% on room air. Spirometry shows a persistently reduced FEV1 and an FEV1/FVC ratio of 0.55. CXR demonstrates hyperinflation. He is admitted for evaluation and counseled to stop smoking; he agrees and begins a structured cessation program. After 6 months, his baseline symptoms improve and further FEV1 decline slows. Which pathophysiologic change best explains this airflow obstruction?",
+      "short_vignette": "Smoking cessation improves symptoms and slows FEV1 decline in chronic obstructive disease—what tissue change causes persistent airflow obstruction?",
+      "stem": "Which pathophysiologic change best explains COPD airflow obstruction?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Loss of alveolar elastic tissue causing fixed airway obstruction",
+          "correct": true,
+          "why": "COPD airflow limitation is largely driven by emphysematous destruction of alveolar walls and loss of elastic recoil, leading to persistent narrowing that does not fully reverse. Smoking cessation can slow progression, consistent with ongoing tissue injury.",
+          "would_make_right": "Add emphysematous features: CXR shows increased lucency and flattened diaphragms, and histology described as alveolar wall destruction with enlarged airspaces."
+        },
+        {
+          "letter": "B",
+          "text": "IgE-mediated mast cell degranulation causing reversible bronchospasm",
+          "correct": false,
+          "why": "This describes asthma, where bronchoconstriction is typically reversible with therapy and is driven by allergic/IgE mechanisms rather than progressive loss of lung elastic tissue. The vignette emphasizes long-term progressive airflow limitation with persistent spirometry abnormalities.",
+          "would_make_right": "Change spirometry to show FEV1 improves significantly after a bronchodilator and add seasonal triggers with eosinophilia."
+        },
+        {
+          "letter": "C",
+          "text": "Granulomatous inflammation narrowing bronchioles with caseating lesions",
+          "correct": false,
+          "why": "Granulomatous airway disease is not the defining mechanism of COPD. The vignette does not suggest infectious or granulomatous pathology, and COPD is characterized by chronic inflammation with tissue destruction rather than caseation.",
+          "would_make_right": "Introduce systemic findings and imaging: hilar lymphadenopathy with calcifications and sputum positive for Mycobacterium."
+        },
+        {
+          "letter": "D",
+          "text": "Thickened alveolar septa from immune-complex deposition leading to restrictive physiology",
+          "correct": false,
+          "why": "Immune-complex interstitial disease causes restrictive lung physiology rather than obstructive impairment (decreased FEV1/FVC). COPD produces obstructive changes like hyperinflation and persistent airflow limitation.",
+          "would_make_right": "Alter spirometry to show preserved FEV1/FVC but reduced total lung capacity consistent with restriction, and add restrictive symptoms."
+        },
+        {
+          "letter": "E",
+          "text": "Air trapping primarily due to excessive surfactant production",
+          "correct": false,
+          "why": "Surfactant excess is not a mechanism for COPD. Air trapping in COPD is explained by decreased airway caliber and loss of elastic recoil, not surfactant regulation.",
+          "would_make_right": "Replace COPD context with a disease affecting surfactant metabolism (eg, genetic surfactant protein dysfunction) and change imaging to reflect diffuse alveolar filling."
+        }
+      ],
+      "rule": "In COPD, chronic smoke exposure causes lung tissue destruction and loss of elastic recoil, producing persistent obstructive airflow limitation.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pulmonology (COPD/Emphysema)",
+        "Global Initiative for Chronic Obstructive Lung Disease (GOLD) - COPD pathogenesis and smoking cessation"
+      ],
+      "id": "resp-copd-pathogenesis-he-asks-if-copd-is",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-17",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "ARDS Pathophysiology",
+      "difficulty": 3,
+      "hook": "Is this just cardiogenic pulmonary edema, or ARDS from diffuse alveolar damage?",
+      "key_finding": "Bilateral opacities with PaO2/FiO2 < 300",
+      "vignette": "A 62-year-old man is brought to the ED after aspiration during alcohol intoxication. Two hours later he develops severe dyspnea. Vitals: T 38.2 C, HR 118/min, BP 132/78 mmHg, RR 34/min, SpO2 86% on room air. Chest x-ray shows new bilateral diffuse airspace opacities. ABG on room air: pH 7.32, PaCO2 28 mmHg, PaO2 58 mmHg. He has no history of heart failure, and bedside echocardiography shows normal left ventricular systolic function.",
+      "short_vignette": "Aspiration → acute hypoxemia with new bilateral opacities. PaO2/FiO2 is low and echo shows preserved LV function—ARDS, not cardiogenic edema.",
+      "stem": "Which finding best supports a diagnosis of acute respiratory distress syndrome?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Elevated pulmonary capillary wedge pressure with reduced left ventricular ejection fraction",
+          "correct": false,
+          "why": "This pattern supports cardiogenic pulmonary edema from left-sided heart failure. ARDS is primarily noncardiogenic with normal cardiac function.",
+          "would_make_right": "Add a history of chronic systolic heart failure and change echo to reduced LV ejection fraction with an elevated wedge pressure measurement."
+        },
+        {
+          "letter": "B",
+          "text": "New bilateral airspace opacities with PaO2/FiO2 below 300",
+          "correct": true,
+          "why": "ARDS requires acute hypoxemia with bilateral opacities not fully explained by cardiogenic edema. A PaO2/FiO2 ratio below 300 indicates ARDS severity criteria.",
+          "would_make_right": "Confirm timing by documenting onset within 1 week of aspiration, and calculate PaO2/FiO2 < 300 using the provided ABG and FiO2."
+        },
+        {
+          "letter": "C",
+          "text": "Unilateral pleural effusion with normal oxygenation on room air",
+          "correct": false,
+          "why": "Unilateral effusion and preserved oxygenation do not meet ARDS hypoxemia and bilateral diffuse airspace criteria.",
+          "would_make_right": "Replace the x-ray with unilateral findings and adjust ABG to near-normal PaO2 so oxygenation is not impaired on room air."
+        },
+        {
+          "letter": "D",
+          "text": "Hypercapnia with low anion gap metabolic acidosis from opioid overdose",
+          "correct": false,
+          "why": "Hypercapnia and opioid-related metabolic findings suggest hypoventilation. ARDS is characterized by hypoxemic respiratory failure due to diffuse alveolar injury.",
+          "would_make_right": "Change the presentation to respiratory depression with pinpoint pupils and ABG showing hypercapnia as the primary abnormality, with no diffuse bilateral infiltrates."
+        },
+        {
+          "letter": "E",
+          "text": "Cough and wheezing with response to bronchodilator and no radiographic infiltrates",
+          "correct": false,
+          "why": "Wheezing responsive to bronchodilators and lack of infiltrates supports asthma/airway disease rather than ARDS.",
+          "would_make_right": "Replace the bilateral diffuse x-ray opacities with clear lungs and add a documented improvement in oxygenation after bronchodilator."
+        }
+      ],
+      "rule": "ARDS is acute hypoxemia with bilateral diffuse opacities that is not explained by heart failure, meeting PaO2/FiO2 criteria.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory Distress Syndrome/ARDS",
+        "Berlin definition for ARDS (PaO2/FiO2 and bilateral opacities criteria)"
+      ],
+      "id": "resp-ards-pathophysiology-is-this-just-cardi",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-17",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

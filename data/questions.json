@@ -14337,6 +14337,301 @@
         "date": "2026-12-17",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "id",
+      "topic": "Malaria Diagnosis and Smear Findings",
+      "difficulty": 2,
+      "hook": "They mistake ring forms in blood smears for normal RBC artifacts—so identify the true malaria pattern.",
+      "key_finding": "Ring trophozoites within RBCs",
+      "vignette": "A 28-year-old man returns from a 2-week trip to Ghana and presents with fevers and chills. Vitals: T 39.6°C, HR 112/min, BP 108/66 mmHg, RR 18/min, SpO2 99% on room air. He reports worsening fatigue and mild headaches. CBC shows Hb 10.8 g/dL and platelets 98,000/mm3. A thick and thin peripheral blood smear is obtained. Thick smear demonstrates intracellular ring-shaped forms in erythrocytes, with some forms appearing as delicate double chromatin dots.",
+      "short_vignette": "Traveler with high fever, anemia, thrombocytopenia. Blood smear shows intracellular ring forms in RBCs. What does this diagnose?",
+      "stem": "Which blood-smear finding best supports malaria as the cause of his illness?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Intracellular ring-shaped trophozoites within RBCs",
+          "correct": true,
+          "why": "Malaria trophozoites are seen inside erythrocytes as ring forms on thin/thick smears. Intracellular location distinguishes it from nonerythrocyte artifacts or bacteria.",
+          "would_make_right": "State explicitly that the smear shows ring trophozoites inside RBCs (intracellular) rather than free-floating material."
+        },
+        {
+          "letter": "B",
+          "text": "Bilateral pulmonary infiltrates with hemosiderin-laden macrophages",
+          "correct": false,
+          "why": "Hemosiderin-laden macrophages indicate chronic alveolar hemorrhage, not malaria. No stem feature suggests lung bleeding.",
+          "would_make_right": "Add cough with recurrent hemoptysis and iron studies consistent with repeated pulmonary blood loss."
+        },
+        {
+          "letter": "C",
+          "text": "Thick smear showing extracellular crescent forms on the slide surface",
+          "correct": false,
+          "why": "Malaria is characterized by parasites within RBCs (or liver forms not seen here), not extracellular crescent organisms. Extracellular forms suggest contamination or a different organism.",
+          "would_make_right": "Change the smear description to clearly show intracellular parasite rings in RBCs."
+        },
+        {
+          "letter": "D",
+          "text": "Wright-stained smear showing neutrophil hypersegmentation",
+          "correct": false,
+          "why": "Neutrophil hypersegmentation suggests megaloblastic anemia (folate/B12 deficiency), not malaria. The vignette points to infection with travel and thrombocytopenia.",
+          "would_make_right": "Add macrocytosis (high MCV) and neuropathy, and remove travel/exposure details."
+        },
+        {
+          "letter": "E",
+          "text": "Peripheral smear with schistocytes and helmet-shaped RBC fragments",
+          "correct": false,
+          "why": "Schistocytes indicate microangiopathic hemolytic anemia (eg, TTP/HUS), not malaria. Malaria can cause hemolysis, but the classic smear finding is intracellular ring forms.",
+          "would_make_right": "Replace the smear finding with intracellular ring forms and remove the emphasis on helmet-shaped RBC fragments."
+        }
+      ],
+      "rule": "For suspected malaria, confirm by identifying intracellular ring forms (trophozoites) on peripheral blood smear.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Malaria",
+        "CDC Malaria Diagnosis (peripheral blood smear)"
+      ],
+      "id": "id-malaria-diagnosis-and-smear-findings-they-mistake-ring-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-17",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Pharmacology of Antiseizure Drugs",
+      "difficulty": 3,
+      "hook": "This patient’s seizure history makes you think any antiseizure drug is fine, but it isn’t—why?",
+      "key_finding": "Absence seizures: 3-Hz  spike-and-wave",
+      "vignette": "A 12-year-old girl has daily staring spells lasting 10–15 seconds. Her teacher reports she suddenly stops speaking and has subtle eyelid flutter, then returns to baseline without confusion. Vitals are normal: T 36.8 C, HR 86/min, BP 104/66 mmHg, RR 16/min. Neurologic exam between episodes is normal. EEG shows 3-Hz generalized spike-and-wave discharges. Her mother asks which antiepileptic medication would best treat this seizure type.",
+      "short_vignette": "12-year-old with brief staring spells and 3-Hz generalized spike-wave asks best drug choice.",
+      "stem": "Which antiepileptic drug is most appropriate for absence seizures?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ethosuximide",
+          "correct": true,
+          "why": "Ethosuximide is a first-line agent for absence seizures. It reduces thalamic T-type calcium currents that generate the 3-Hz spike-and-wave pattern.",
+          "would_make_right": "Keep the vignette the same (3-Hz generalized spike-and-wave and brief staring spells) and ask for first-line therapy for absence."
+        },
+        {
+          "letter": "B",
+          "text": "Carbamazepine",
+          "correct": false,
+          "why": "Carbamazepine is used for focal seizures (eg, temporal lobe) and does not treat absence seizures effectively. It can worsen absence seizures by not targeting thalamic T-type calcium mechanisms.",
+          "would_make_right": "Change EEG to focal temporal spikes and adjust symptoms to stereotyped automatisms with postictal confusion."
+        },
+        {
+          "letter": "C",
+          "text": "Valproic acid",
+          "correct": false,
+          "why": "Valproate can be effective for generalized seizures, but the question is asking for the most appropriate single best answer for absence seizures. In absence specifically, ethosuximide is the preferred mechanism-focused choice.",
+          "would_make_right": "Modify the vignette to include multiple generalized seizure types (eg, tonic-clonic plus absence) and ask for broad-spectrum generalized treatment."
+        },
+        {
+          "letter": "D",
+          "text": "Phenytoin",
+          "correct": false,
+          "why": "Phenytoin is for focal tonic-clonic seizures and status epilepticus, not absence seizures. It does not suppress the thalamic oscillations responsible for 3-Hz spike-and-wave discharges.",
+          "would_make_right": "Replace the seizure description with focal onset tonic-clonic seizures and postictal confusion, keeping vitals and EEG consistent with focal onset."
+        },
+        {
+          "letter": "E",
+          "text": "Phenobarbital",
+          "correct": false,
+          "why": "Phenobarbital is a barbiturate that enhances GABA-A signaling but is not the best first-line choice for typical absence seizures. It does not specifically target T-type calcium currents that drive the EEG pattern.",
+          "would_make_right": "Change the vignette to refractory generalized tonic-clonic status epilepticus and ask for an appropriate acute treatment."
+        }
+      ],
+      "rule": "Absence seizures are best treated by blocking thalamic T-type calcium currents (eg, ethosuximide) to stop 3-Hz spike-and-wave.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neuropharmacology (Antiseizure Medications)",
+        "IOM / textbook overview of absence seizure treatment"
+      ],
+      "id": "neuro-pharmacology-of-antiseizure-drugs-this-patient-s-sei",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-17",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Asthma Inhaled Corticosteroids",
+      "difficulty": 2,
+      "hook": "They mistake a quick rescue effect for the need for controller therapy changes.",
+      "key_finding": "Eosinophils in sputum, peak flow variability",
+      "vignette": "A 19-year-old man with a 2-year history of seasonal asthma reports worsening wheezing for 2 weeks and awakening at night due to cough and shortness of breath. He uses his albuterol inhaler more often, with temporary relief that wears off within hours. Vitals: T 36.9°C, HR 102/min, RR 22/min, BP 122/74 mmHg, SpO2 94% on room air. Peak expiratory flow varies from 330 to 210 L/min. Sputum microscopy shows many eosinophils. No fever. He asks which medication best addresses the underlying airway inflammation.",
+      "short_vignette": "Teen with nocturnal wheeze, variable peak flows, eosinophils; needs controller addressing airway inflammation.",
+      "stem": "Which medication best treats the underlying airway inflammation in this patient’s asthma?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Short-acting beta2-agonist as needed only",
+          "correct": false,
+          "why": "It provides rapid bronchodilation but does not reduce chronic airway inflammation or decrease symptom frequency over time. His frequent rescue use suggests inadequate controller therapy.",
+          "would_make_right": "Change the vignette so symptoms are infrequent (eg, daytime symptoms ≤2 days/week) with minimal nocturnal awakenings and no eosinophilic airway inflammation."
+        },
+        {
+          "letter": "B",
+          "text": "Inhaled corticosteroid as daily controller therapy",
+          "correct": true,
+          "why": "Inhaled corticosteroids reduce airway eosinophilic inflammation and hyperresponsiveness, improving control and decreasing exacerbations. His variable airflow and eosinophils indicate persistent inflammatory asthma.",
+          "would_make_right": "Change the vignette to include ongoing nocturnal symptoms and high peak-flow variability despite rescue use; then inhaled corticosteroid would remain the best choice."
+        },
+        {
+          "letter": "C",
+          "text": "Oral leukotriene receptor antagonist as sole therapy",
+          "correct": false,
+          "why": "Leukotriene receptor antagonists can help some patients but are generally less effective than inhaled corticosteroids for persistent asthma with eosinophilic inflammation. The vignette emphasizes inflammation needing a controller.",
+          "would_make_right": "Change the vignette to mild intermittent asthma with contraindication to inhaled steroids and no eosinophilic airway findings, making leukotriene blockade a better fit."
+        },
+        {
+          "letter": "D",
+          "text": "Systemic corticosteroid burst for every mild symptom increase",
+          "correct": false,
+          "why": "Systemic steroids are reserved for acute severe exacerbations due to significant adverse effects. The patient needs long-term controller management rather than repeated bursts.",
+          "would_make_right": "Change the vignette to an acute severe exacerbation with hypoxia and inability to speak full sentences, supporting systemic steroids for that episode."
+        },
+        {
+          "letter": "E",
+          "text": "Theophylline to increase airway smooth muscle relaxation",
+          "correct": false,
+          "why": "Theophylline is not first-line controller therapy and has a narrow therapeutic window with more toxicity. It does not directly target the eosinophilic airway inflammation emphasized in the stem.",
+          "would_make_right": "Change the vignette to show intolerance to inhaled corticosteroids and inability to use other preferred controllers, with persistent symptoms despite optimized inhaler use."
+        }
+      ],
+      "rule": "Asthma control requires controller therapy that reduces airway inflammation; rescue bronchodilators alone do not.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory Disorders (Asthma, COPD) and Pharmacology (Inhaled corticosteroids)",
+        "GINA or NHLBI asthma guidelines (controller vs reliever therapy)"
+      ],
+      "id": "resp-asthma-inhaled-corticosteroids-they-mistake-a-qui",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-17",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Tension Pneumothorax",
+      "difficulty": 3,
+      "hook": "He says, “That lung looks collapsed—so just needle it and don’t think about pressure,” right?",
+      "key_finding": "Tracheal deviation to contralateral side",
+      "vignette": "A 34-year-old man involved in a motorcycle crash arrives anxious and diaphoretic. He has sudden, worsening shortness of breath and pleuritic chest pain. Vitals are BP 86/52 mmHg, HR 122/min, RR 30/min, and SpO2 78% on room air. On exam, the right hemithorax has markedly decreased breath sounds with hyperresonance. The trachea is deviated left. A portable chest radiograph shows a large right pneumothorax without clear lung markings. What is the most appropriate immediate management?",
+      "short_vignette": "Unstable trauma patient with large unilateral pneumothorax, hypotension, and tracheal deviation. Immediate decompression is required before imaging.",
+      "stem": "Which immediate intervention best treats the underlying pathophysiology here?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Immediate needle decompression followed by tube thoracostomy",
+          "correct": true,
+          "why": "Tension pneumothorax is a life-threatening one-way valve physiology causing progressive intrathoracic pressure, decreased venous return, and shock. Immediate decompression restores ventilation and hemodynamics.",
+          "would_make_right": "Change the vitals to persistent hypotension and tachycardia despite high-flow oxygen, and keep tracheal deviation and absent right breath sounds."
+        },
+        {
+          "letter": "B",
+          "text": "Perform observation with supplemental oxygen only",
+          "correct": false,
+          "why": "Observation is inappropriate because the patient is hemodynamically unstable with signs of tension, where delays increase death risk.",
+          "would_make_right": "Make the patient stable (eg, BP 120/78, SpO2 95%) without tracheal deviation or respiratory distress."
+        },
+        {
+          "letter": "C",
+          "text": "Needle aspiration only without chest tube placement",
+          "correct": false,
+          "why": "Needle aspiration may temporarily relieve pressure, but without tube thoracostomy the one-way valve can persist or recur, leading to rapid re-tension.",
+          "would_make_right": "Add that repeated decompressions are required and specify imaging continued re-accumulation; then a chest tube would be necessary."
+        },
+        {
+          "letter": "D",
+          "text": "Start broad-spectrum antibiotics for suspected pneumonia",
+          "correct": false,
+          "why": "Antibiotics do not address the mechanical intrathoracic pressure problem causing shock and tracheal deviation.",
+          "would_make_right": "Change the exam to diffuse crackles with fever and no unilateral hyperresonance or tracheal deviation."
+        },
+        {
+          "letter": "E",
+          "text": "Administer high-dose loop diuretics to reduce lung fluid",
+          "correct": false,
+          "why": "Diuretics treat cardiogenic pulmonary edema, not a compressive air accumulation in the pleural space.",
+          "would_make_right": "Replace unilateral absent breath sounds and tracheal deviation with bilateral rales and cardiomegaly on exam/imaging."
+        }
+      ],
+      "rule": "In an unstable patient with signs of tension pneumothorax, decompress immediately—do not wait for confirmatory testing.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory Distress and Pneumothorax concepts",
+        "ATLS (Advanced Trauma Life Support) pneumothorax management principles"
+      ],
+      "id": "resp-tension-pneumothorax-he-says-that-lung-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-17",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Idiopathic Pulmonary Fibrosis",
+      "difficulty": 4,
+      "hook": "The trap is confusing restrictive lung disease with obstructive COPD on spirometry.",
+      "key_finding": "Reduced FVC with normal FEV1/FVC",
+      "vignette": "A 67-year-old man with 20 pack-years of smoking reports progressive shortness of breath over 1 year and a new dry cough. He has fine end-inspiratory “Velcro” crackles at the lung bases. Vital signs are: T 36.8°C (98.2°F), HR 92/min, BP 128/76 mmHg, RR 20/min, SpO2 88% on room air. Chest CT shows peripheral, basilar-predominant reticulation with honeycombing. Pulmonary function testing reveals FEV1 2.1 L (65% predicted), FVC 2.6 L (60% predicted), and FEV1/FVC 0.81. Arterial blood gas shows normal pH with mild hypoxemia. Which spirometry pattern best supports idiopathic pulmonary fibrosis?",
+      "short_vignette": "Older man, basilar honeycombing, Velcro crackles; spirometry shows low FVC with preserved FEV1/FVC. Most consistent with restriction.",
+      "stem": "Which spirometry pattern best supports idiopathic pulmonary fibrosis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Decreased FVC with normal FEV1/FVC ratio",
+          "correct": true,
+          "why": "Idiopathic pulmonary fibrosis causes restrictive physiology: reduced lung volumes lower FVC, while FEV1/FVC remains normal. This matches the vignette’s preserved ratio with reduced FEV1 and FVC.",
+          "would_make_right": "Add spirometry showing FVC markedly reduced with FEV1/FVC ~0.7–0.9 despite symptoms and CT honeycombing."
+        },
+        {
+          "letter": "B",
+          "text": "Increased FVC with decreased FEV1/FVC ratio",
+          "correct": false,
+          "why": "This suggests obstructive disease where FEV1 falls more than FVC, producing a decreased FEV1/FVC ratio. Fibrosis instead primarily reduces both FEV1 and FVC proportionally.",
+          "would_make_right": "Change the vignette CT to show centrally dominant airway disease and spirometry with a low FEV1/FVC <0.70."
+        },
+        {
+          "letter": "C",
+          "text": "Normal FVC with decreased FEV1/FVC ratio",
+          "correct": false,
+          "why": "A normal FVC with a decreased FEV1/FVC ratio indicates obstruction without restriction. The vignette demonstrates restriction by the already reduced FVC.",
+          "would_make_right": "Replace CT honeycombing with emphysematous changes and give normal FVC with low FEV1/FVC."
+        },
+        {
+          "letter": "D",
+          "text": "Increased total lung capacity with decreased FEV1/FVC ratio",
+          "correct": false,
+          "why": "Increased total lung capacity can occur in obstructive conditions (air trapping), but IPF is restrictive with decreased lung volumes. A decreased ratio would point away from fibrosis.",
+          "would_make_right": "Add plethysmography showing increased TLC and imaging consistent with hyperinflation rather than honeycombing."
+        },
+        {
+          "letter": "E",
+          "text": "Normal FEV1 and decreased FVC with normal FEV1/FVC ratio",
+          "correct": false,
+          "why": "This is not the typical spirometric pattern described for restrictive disease in IPF as presented. In restriction, both FEV1 and FVC tend to decrease, keeping the ratio normal.",
+          "would_make_right": "Adjust spirometry to show both FEV1 and FVC reduced while the FEV1/FVC ratio stays normal."
+        }
+      ],
+      "rule": "Restrictive lung diseases decrease FVC more than FEV1, so FEV1/FVC is normal or increased.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pulmonary Function Tests",
+        "ATS/ERS spirometry interpretation principles"
+      ],
+      "id": "resp-idiopathic-pulmonary-fibrosis-the-trap-is-confus",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-17",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

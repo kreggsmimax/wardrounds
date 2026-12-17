@@ -1,0 +1,871 @@
+1
+00:00:00,100 --> 00:00:01,434
+This is Ward Rounds.
+
+2
+00:00:01,668 --> 00:00:03,713
+Step 1, question by question.
+
+3
+00:00:03,945 --> 00:00:05,845
+Today's set has 3 questions.
+
+4
+00:00:06,076 --> 00:00:08,201
+Pause whenever you need to, and commit to
+
+5
+00:00:08,221 --> 00:00:10,161
+an answer before the explanation.
+
+6
+00:00:11,200 --> 00:00:13,377
+This sounds like thyroiditis, but what
+
+7
+00:00:13,397 --> 00:00:15,983
+autoantibody receptor signal drives Graves
+
+8
+00:00:16,003 --> 00:00:18,366
+disease? This one is endocrine.
+
+9
+00:00:18,597 --> 00:00:19,826
+Question 1 of 3.
+
+10
+00:00:20,536 --> 00:00:23,332
+A 32-year-old woman presents with 3 months of
+
+11
+00:00:23,352 --> 00:00:26,726
+heat intolerance, palpitations, and weight loss.
+
+12
+00:00:26,960 --> 00:00:30,019
+Exam shows a diffuse, non-tender goiter and mild
+
+13
+00:00:30,039 --> 00:00:38,097
+proptosis. Vitals: HR 118/min, BP 128/72 mmHg.
+
+14
+00:00:39,203 --> 00:00:43,221
+Thyroid function tests show TSH 0.01 mIU/L
+
+15
+00:00:44,347 --> 00:00:52,853
+(0.4-4.0) and free T4 3.2 ng/dL (0.8-1.8).
+
+16
+00:00:53,087 --> 00:00:55,593
+Thyroid ultrasound demonstrates increased
+
+17
+00:00:55,613 --> 00:00:58,383
+vascularity. Serum thyroid-stimulating
+
+18
+00:00:58,403 --> 00:01:00,303
+immunoglobulins are positive.
+
+19
+00:01:01,336 --> 00:01:03,104
+Here is the finding that decides it.
+
+20
+00:01:03,339 --> 00:01:05,897
+TSH receptor-stimulating IgG
+
+21
+00:01:06,585 --> 00:01:08,197
+Which receptor does the patient’s
+
+22
+00:01:08,217 --> 00:01:10,815
+thyroid-stimulating immunoglobulin activate to
+
+23
+00:01:10,835 --> 00:01:12,340
+cause hyperthyroidism?
+
+24
+00:01:13,042 --> 00:01:15,498
+Pause here. Commit to an answer before the
+
+25
+00:01:15,518 --> 00:01:16,445
+explanation.
+
+26
+00:01:21,009 --> 00:01:22,291
+The answer is A.
+
+27
+00:01:22,548 --> 00:01:25,264
+TSH receptor to increase cAMP.
+
+28
+00:01:25,979 --> 00:01:29,787
+Option A. TSH receptor to increase cAMP.
+
+29
+00:01:30,021 --> 00:01:32,896
+Graves disease is caused by IgG that binds
+
+30
+00:01:32,916 --> 00:01:36,527
+and stimulates the TSH (TSHR) receptor on
+
+31
+00:01:36,547 --> 00:01:39,606
+thyroid follicular cells, increasing thyroid
+
+32
+00:01:39,626 --> 00:01:42,632
+hormone synthesis via the cAMP pathway.
+
+33
+00:01:43,679 --> 00:01:47,171
+Option B. TPO enzyme to increase iodination.
+
+34
+00:01:47,405 --> 00:01:50,688
+Thyroid peroxidase (TPO) antibodies are
+
+35
+00:01:50,708 --> 00:01:53,412
+associated with Hashimoto thyroiditis and
+
+36
+00:01:53,432 --> 00:01:56,030
+autoimmune thyroid disease, but they do not
+
+37
+00:01:56,050 --> 00:01:59,293
+directly mimic TSH to drive hormone synthesis in
+
+38
+00:01:59,313 --> 00:02:01,846
+Graves. For B to be the answer, you
+
+39
+00:02:01,866 --> 00:02:04,333
+would need this: Replace the lab result with
+
+40
+00:02:04,353 --> 00:02:07,648
+anti-TPO positivity without thyroid-stimulating
+
+41
+00:02:07,668 --> 00:02:10,793
+immunoglobulins and add elevated TSH with low
+
+42
+00:02:10,813 --> 00:02:11,950
+free T4.
+
+43
+00:02:13,012 --> 00:02:16,899
+Option C. TSH receptor to inhibit cAMP.
+
+44
+00:02:17,133 --> 00:02:19,956
+An inhibitory effect on TSHR would reduce
+
+45
+00:02:19,976 --> 00:02:22,245
+thyroid hormone production, causing
+
+46
+00:02:22,265 --> 00:02:25,679
+hypothyroidism rather than the patient’s low TSH
+
+47
+00:02:25,699 --> 00:02:27,152
+and high free T4.
+
+48
+00:02:27,383 --> 00:02:29,113
+For C to be the answer, you would
+
+49
+00:02:29,133 --> 00:02:31,798
+need this: Change free T4 to low with
+
+50
+00:02:31,818 --> 00:02:34,627
+elevated TSH and describe an antibody that
+
+51
+00:02:34,647 --> 00:02:36,389
+blocks TSHR signaling.
+
+52
+00:02:37,446 --> 00:02:41,636
+Option D. IGF-1 receptor to increase thyrocyte
+
+53
+00:02:41,656 --> 00:02:45,441
+proliferation. IGF-1 receptor signaling is
+
+54
+00:02:45,461 --> 00:02:48,047
+implicated in Graves orbitopathy, but the
+
+55
+00:02:48,067 --> 00:02:51,349
+defining mechanism of hyperthyroidism is TSHR
+
+56
+00:02:51,369 --> 00:02:53,481
+stimulation by thyroid-stimulating
+
+57
+00:02:53,501 --> 00:02:56,547
+immunoglobulins. For D to be the answer, you
+
+58
+00:02:56,567 --> 00:02:58,941
+would need this: Alter the vignette to focus
+
+59
+00:02:58,961 --> 00:03:01,928
+on orbital symptoms without hyperthyroidism and
+
+60
+00:03:01,948 --> 00:03:03,967
+present normal thyroid labs.
+
+61
+00:03:05,012 --> 00:03:08,624
+Option E. Adrenergic beta-2 receptor to directly
+
+62
+00:03:08,644 --> 00:03:10,741
+increase thyroid hormone release.
+
+63
+00:03:10,976 --> 00:03:13,824
+Beta-adrenergic agonism can cause symptoms like
+
+64
+00:03:13,844 --> 00:03:16,377
+tachycardia, but it does not replicate the
+
+65
+00:03:16,397 --> 00:03:19,008
+autoimmune receptor stimulation that increases
+
+66
+00:03:19,028 --> 00:03:21,942
+thyroid hormone synthesis. For E to be the
+
+67
+00:03:21,962 --> 00:03:24,666
+answer, you would need this: Include a history
+
+68
+00:03:24,686 --> 00:03:27,456
+of beta-agonist exposure with normal thyroid
+
+69
+00:03:27,476 --> 00:03:30,087
+autoantibodies and normal thyroid antibody
+
+70
+00:03:30,107 --> 00:03:30,704
+testing.
+
+71
+00:03:31,712 --> 00:03:34,679
+Graves disease results from IgG that stimulates
+
+72
+00:03:34,699 --> 00:03:37,758
+the TSH receptor on thyroid cells, driving
+
+73
+00:03:37,778 --> 00:03:39,507
+thyroid hormone production.
+
+74
+00:03:40,212 --> 00:03:43,192
+Don’t confuse latent TB with reactivation TB
+
+75
+00:03:43,212 --> 00:03:45,879
+causing upper-lobe cavitation. This one is
+
+76
+00:03:45,899 --> 00:03:48,786
+infectious disease. Question 2 of 3.
+
+77
+00:03:49,501 --> 00:03:52,376
+A 42-year-old man with no history of TB
+
+78
+00:03:52,396 --> 00:03:54,679
+treatment presents with 3 months of productive
+
+79
+00:03:54,699 --> 00:03:57,297
+cough, night sweats, and unintentional weight
+
+80
+00:03:57,317 --> 00:03:59,483
+loss. He is afebrile today.
+
+81
+00:03:59,715 --> 00:04:07,300
+Vitals: T 37.1°C, HR 96/min, RR 18/min, BP
+
+82
+00:04:07,320 --> 00:04:13,141
+118/74 mmHg, SpO2 98% on room air.
+
+83
+00:04:14,251 --> 00:04:17,113
+Chest X-ray shows patchy infiltrates in the
+
+84
+00:04:17,133 --> 00:04:19,086
+right upper lobe with cavitation.
+
+85
+00:04:19,317 --> 00:04:22,112
+Sputum smear reveals acid-fast bacilli.
+
+86
+00:04:22,343 --> 00:04:24,243
+HIV test is negative.
+
+87
+00:04:24,475 --> 00:04:26,968
+Which interpretation best explains his pattern
+
+88
+00:04:26,988 --> 00:04:27,875
+of disease?
+
+89
+00:04:29,135 --> 00:04:30,903
+Here is the finding that decides it.
+
+90
+00:04:31,137 --> 00:04:33,485
+Upper-lobe apical cavitary lesions
+
+91
+00:04:34,198 --> 00:04:36,651
+What mechanism best explains his likely TB
+
+92
+00:04:36,671 --> 00:04:37,716
+disease pattern?
+
+93
+00:04:38,425 --> 00:04:40,881
+Pause here. Commit to an answer before the
+
+94
+00:04:40,901 --> 00:04:41,827
+explanation.
+
+95
+00:04:46,392 --> 00:04:47,647
+The answer is A.
+
+96
+00:04:47,984 --> 00:04:50,648
+Reactivation of previously contained infection
+
+97
+00:04:50,668 --> 00:04:51,818
+in the upper lobes.
+
+98
+00:04:52,523 --> 00:04:55,832
+Option A. Reactivation of previously contained
+
+99
+00:04:55,852 --> 00:04:57,541
+infection in the upper lobes.
+
+100
+00:04:57,775 --> 00:05:00,716
+Upper-lobe cavitary disease with AFB-positive
+
+101
+00:05:00,736 --> 00:05:03,702
+sputum is classic for reactivation TB.
+
+102
+00:05:03,933 --> 00:05:06,361
+It reflects immunologic containment that later
+
+103
+00:05:06,381 --> 00:05:07,267
+breaks down.
+
+104
+00:05:08,323 --> 00:05:11,553
+Option B. Primary TB from recent inhalation that
+
+105
+00:05:11,573 --> 00:05:14,288
+always causes immediate bloodstream spread.
+
+106
+00:05:14,523 --> 00:05:17,068
+Primary TB more often involves hilar
+
+107
+00:05:17,088 --> 00:05:19,700
+lymphadenopathy and may be systemic, but
+
+108
+00:05:19,720 --> 00:05:22,582
+immediate universal hematogenous spread is not
+
+109
+00:05:22,602 --> 00:05:25,766
+the hallmark. The cavitary apical pattern points
+
+110
+00:05:25,786 --> 00:05:28,660
+to reactivation. For B to be the answer,
+
+111
+00:05:28,786 --> 00:05:31,226
+you would need this: Replace the cavitary
+
+112
+00:05:31,246 --> 00:05:33,424
+upper-lobe findings with prominent hilar
+
+113
+00:05:33,444 --> 00:05:36,121
+lymphadenopathy in a previously unexposed
+
+114
+00:05:36,141 --> 00:05:36,804
+patient.
+
+115
+00:05:37,856 --> 00:05:41,231
+Option C. Direct bacterial toxin effect causing
+
+116
+00:05:41,251 --> 00:05:43,809
+rapid necrotizing pneumonia within days.
+
+117
+00:05:44,043 --> 00:05:47,022
+TB progression is typically subacute to chronic,
+
+118
+00:05:47,174 --> 00:05:49,615
+not fulminant over days from toxin-mediated
+
+119
+00:05:49,635 --> 00:05:52,747
+necrosis. Cavitation occurs via chronic
+
+120
+00:05:52,767 --> 00:05:55,483
+granulomatous inflammation. For C to be the
+
+121
+00:05:55,503 --> 00:05:58,023
+answer, you would need this: Change symptom
+
+122
+00:05:58,043 --> 00:06:00,115
+duration from 3 months to 3 days with
+
+123
+00:06:00,135 --> 00:06:00,435
+sudden toxic appearance and neutrophilic
+
+124
+00:06:00,135 --> 00:06:00,685
+leukocytosis.
+
+125
+00:06:04,956 --> 00:06:07,725
+Option D. Fungal colonization leading to
+
+126
+00:06:07,745 --> 00:06:10,423
+cavitary lesions with negative acid-fast
+
+127
+00:06:10,443 --> 00:06:13,373
+staining. Acid-fast bacilli positivity
+
+128
+00:06:13,393 --> 00:06:16,477
+specifically supports mycobacterial infection,
+
+129
+00:06:16,722 --> 00:06:19,860
+not fungal colonization. TB and fungi have
+
+130
+00:06:19,880 --> 00:06:22,148
+different staining and clinical patterns.
+
+131
+00:06:22,380 --> 00:06:24,057
+For D to be the answer, you would
+
+132
+00:06:24,077 --> 00:06:26,939
+need this: Change sputum smear to stain negative
+
+133
+00:06:26,959 --> 00:06:30,347
+for acid-fast bacilli and specify fungal hyphae
+
+134
+00:06:30,367 --> 00:06:31,398
+on microscopy.
+
+135
+00:06:32,489 --> 00:06:35,298
+Option E. Cavitation due to immune complex
+
+136
+00:06:35,318 --> 00:06:37,653
+deposition from a postinfectious syndrome.
+
+137
+00:06:37,887 --> 00:06:40,446
+Immune complex syndromes cause vasculitic
+
+138
+00:06:40,466 --> 00:06:43,077
+manifestations and organ dysfunction, not
+
+139
+00:06:43,097 --> 00:06:45,669
+classic upper-lobe cavitary lung disease with
+
+140
+00:06:45,689 --> 00:06:48,918
+AFB-positive sputum. For E to be the answer,
+
+141
+00:06:49,084 --> 00:06:50,959
+you would need this: Add findings of
+
+142
+00:06:50,979 --> 00:06:53,998
+immune-complex disease (e.g., hematuria with
+
+143
+00:06:54,018 --> 00:06:58,077
+dysmorphic RBCs) and remove AFB positivity and
+
+144
+00:06:58,097 --> 00:06:59,642
+cavitary CXR.
+
+145
+00:07:00,656 --> 00:07:03,544
+Upper-lobe cavitary, sputum AFB-positive
+
+146
+00:07:03,564 --> 00:07:06,912
+pulmonary TB most strongly suggests reactivation
+
+147
+00:07:06,932 --> 00:07:08,938
+of previously contained infection.
+
+148
+00:07:09,644 --> 00:07:12,440
+They think it’s just SVT—ignore the pattern on
+
+149
+00:07:12,460 --> 00:07:15,126
+ECG. This one is cardiology.
+
+150
+00:07:15,357 --> 00:07:16,718
+Question 3 of 3.
+
+151
+00:07:17,424 --> 00:07:19,720
+A 19-year-old man presents with sudden
+
+152
+00:07:19,740 --> 00:07:22,207
+palpitations and lightheadedness lasting 20
+
+153
+00:07:22,227 --> 00:07:30,183
+minutes. Vitals: HR 168/min, BP 112/70 mmHg, RR
+
+154
+00:07:30,203 --> 00:07:35,195
+16/min, O2 sat 99% on room air, afebrile.
+
+155
+00:07:35,427 --> 00:07:37,708
+Physical exam shows no murmurs.
+
+156
+00:07:38,691 --> 00:07:41,539
+An ECG during symptoms shows a short PR
+
+157
+00:07:41,559 --> 00:07:43,842
+interval and an initial slurred upstroke of the
+
+158
+00:07:43,862 --> 00:07:47,226
+QRS complex. He later reports a history of
+
+159
+00:07:47,246 --> 00:07:50,765
+similar brief episodes. A subsequent ECG done
+
+160
+00:07:50,785 --> 00:07:53,186
+between episodes shows the same short PR
+
+161
+00:07:53,206 --> 00:07:53,778
+interval.
+
+162
+00:07:54,824 --> 00:07:56,592
+Here is the finding that decides it.
+
+163
+00:07:56,827 --> 00:07:58,674
+Short PR with delta wave
+
+164
+00:07:59,377 --> 00:08:01,449
+Which ECG finding best supports
+
+165
+00:08:01,469 --> 00:08:03,804
+Wolff-Parkinson-White syndrome as the cause of
+
+166
+00:08:03,824 --> 00:08:04,685
+his arrhythmia?
+
+167
+00:08:05,392 --> 00:08:07,848
+Pause here. Commit to an answer before the
+
+168
+00:08:07,868 --> 00:08:08,795
+explanation.
+
+169
+00:08:13,359 --> 00:08:14,706
+The answer is A.
+
+170
+00:08:14,899 --> 00:08:17,088
+Short PR interval with delta wave.
+
+171
+00:08:17,795 --> 00:08:20,945
+Option A. Short PR interval with delta wave.
+
+172
+00:08:21,179 --> 00:08:24,409
+WPW is caused by an accessory pathway that
+
+173
+00:08:24,429 --> 00:08:27,607
+allows early ventricular activation, producing a
+
+174
+00:08:27,627 --> 00:08:30,567
+short PR interval and a slurred initial QRS
+
+175
+00:08:30,587 --> 00:08:32,263
+complex (delta wave).
+
+176
+00:08:33,295 --> 00:08:36,196
+Option B. Prolonged PR interval with dropped
+
+177
+00:08:36,216 --> 00:08:39,475
+beats. This describes AV nodal conduction delay
+
+178
+00:08:39,495 --> 00:08:42,054
+with intermittent block, consistent with AV
+
+179
+00:08:42,074 --> 00:08:44,304
+block rather than pre-excitation from an
+
+180
+00:08:44,324 --> 00:08:47,250
+accessory pathway. For B to be the answer,
+
+181
+00:08:47,377 --> 00:08:49,686
+you would need this: Change the ECG to
+
+182
+00:08:49,706 --> 00:08:52,422
+show progressively prolonged PR followed by
+
+183
+00:08:52,442 --> 00:08:56,265
+nonconducted P waves (dropped QRS), making AV
+
+184
+00:08:56,285 --> 00:08:57,711
+block the correct answer.
+
+185
+00:08:58,762 --> 00:09:01,952
+Option C. Fusiform ventricular ectopy with
+
+186
+00:09:01,972 --> 00:09:04,929
+irregularly irregular rhythm. An irregularly
+
+187
+00:09:04,949 --> 00:09:07,508
+irregular rhythm with no consistent P waves
+
+188
+00:09:07,528 --> 00:09:10,993
+points to atrial fibrillation, not WPW.
+
+189
+00:09:11,225 --> 00:09:13,021
+For C to be the answer, you would
+
+190
+00:09:13,041 --> 00:09:15,810
+need this: Modify the ECG to show no
+
+191
+00:09:15,830 --> 00:09:18,692
+discrete P waves and an irregularly irregular
+
+192
+00:09:18,712 --> 00:09:21,797
+ventricular response, making atrial fibrillation
+
+193
+00:09:21,817 --> 00:09:22,467
+correct.
+
+194
+00:09:23,728 --> 00:09:27,143
+Option D. ST-segment elevations in contiguous
+
+195
+00:09:27,163 --> 00:09:28,984
+leads with reciprocal depression.
+
+196
+00:09:29,218 --> 00:09:31,829
+ST elevations with reciprocal depression
+
+197
+00:09:31,849 --> 00:09:35,001
+indicate acute MI, which can cause palpitations
+
+198
+00:09:35,021 --> 00:09:37,869
+but is not the ECG pattern of WPW
+
+199
+00:09:37,889 --> 00:09:40,935
+pre-excitation. For D to be the answer, you
+
+200
+00:09:40,955 --> 00:09:43,974
+would need this: Replace the ECG findings with
+
+201
+00:09:43,994 --> 00:09:47,014
+ST-segment elevation in a coronary distribution
+
+202
+00:09:47,034 --> 00:09:49,882
+plus reciprocal changes, making acute MI
+
+203
+00:09:49,902 --> 00:09:50,539
+correct.
+
+204
+00:09:51,562 --> 00:09:54,844
+Option E. Widened QRS complexes with complete
+
+205
+00:09:54,864 --> 00:09:56,330
+absence of P waves.
+
+206
+00:09:56,564 --> 00:09:59,122
+This describes ventricular tachycardia/escape
+
+207
+00:09:59,880 --> 00:10:02,215
+rhythm depending on context, not the
+
+208
+00:10:02,235 --> 00:10:05,767
+characteristic pre-excitation pattern of WPW.
+
+209
+00:10:05,999 --> 00:10:07,702
+For E to be the answer, you would
+
+210
+00:10:07,722 --> 00:10:10,873
+need this: Change the ECG to show wide-complex
+
+211
+00:10:10,893 --> 00:10:13,636
+tachycardia without visible P waves and a
+
+212
+00:10:13,656 --> 00:10:15,742
+mechanism consistent with ventricular
+
+213
+00:10:15,762 --> 00:10:16,714
+tachycardia.
+
+214
+00:10:17,762 --> 00:10:21,900
+In WPW, look for pre-excitation: short PR plus
+
+215
+00:10:21,920 --> 00:10:25,280
+a delta wave (slurred, widened QRS onset).
+
+216
+00:10:26,007 --> 00:10:30,345
+Next: Aortic stenosis. Same format, same honesty
+
+217
+00:10:30,365 --> 00:10:31,699
+about the wrong answers.
+
+218
+00:10:31,930 --> 00:10:33,738
+Subscribe so you don't miss it.

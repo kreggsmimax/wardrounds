@@ -13865,6 +13865,183 @@
         "date": "2026-12-17",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Chemotherapy-Induced Myelosuppression",
+      "difficulty": 2,
+      "hook": "The oncologist says the patient’s fever is due to tumor progression, not treatment effects—what’s the mechanism?",
+      "key_finding": "Neutropenia with febrile illness",
+      "vignette": "A 58-year-old man with diffuse large B-cell lymphoma received his first cycle of doxorubicin and cyclophosphamide 10 days ago. He now has fever and chills. Vitals: T 39.2°C, HR 112/min, BP 118/72 mmHg, RR 18/min, SpO2 99% on room air. Labs show WBC 1,200/mm3 with ANC 120/mm3, hemoglobin 10.2 g/dL, and platelets 180,000/mm3. Chest X-ray is clear, urinalysis is negative, and blood cultures are pending. No new neurologic deficits or rash are present.",
+      "short_vignette": "Ten days after first chemo, fever with ANC 120/mm3 and otherwise negative workup suggests neutropenic fever.",
+      "stem": "Which mechanism best explains his fever 10 days after chemotherapy?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Endothelial injury causing thrombi that consume neutrophils",
+          "correct": false,
+          "why": "This describes consumptive microangiopathy (eg, TTP), but the vignette has isolated neutropenia with normal platelets and no hemolysis clues.",
+          "would_make_right": "Include thrombocytopenia plus schistocytes on smear and evidence of hemolysis."
+        },
+        {
+          "letter": "B",
+          "text": "Direct bone marrow suppression leading to neutropenia and infection risk",
+          "correct": true,
+          "why": "Many cytotoxic agents suppress rapidly dividing hematopoietic precursors. Neutrophils drop about 7-14 days after a cycle, making febrile infection likely.",
+          "would_make_right": "Keep the same timing but also add a neutropenia-predominant CBC trend over several days after chemo."
+        },
+        {
+          "letter": "C",
+          "text": "Tumor lysis releasing uric acid that precipitates renal failure and fever",
+          "correct": false,
+          "why": "Tumor lysis typically presents with acute kidney injury and electrolyte abnormalities (eg, hyperuricemia, hyperkalemia). The vignette focuses on isolated neutropenia.",
+          "would_make_right": "Add rising creatinine plus hyperkalemia and hyperuricemia shortly after starting therapy."
+        },
+        {
+          "letter": "D",
+          "text": "Cytokine-driven capillary leak producing hypotension and respiratory failure",
+          "correct": false,
+          "why": "That mechanism describes severe systemic inflammatory syndromes or sepsis-induced capillary leak patterns, but the key abnormality is marked neutropenia without hypotension.",
+          "would_make_right": "Add severe hypotension and worsening oxygenation with diffuse pulmonary edema findings."
+        },
+        {
+          "letter": "E",
+          "text": "Allergic hypersensitivity causing rash and eosinophilia",
+          "correct": false,
+          "why": "Hypersensitivity reactions cause systemic symptoms such as rash, wheezing, or eosinophilia rather than the profound neutropenia seen here.",
+          "would_make_right": "Add pruritic rash and eosinophilia occurring soon after infusion."
+        }
+      ],
+      "rule": "Cytotoxic chemotherapy often causes delayed neutropenia (about 1-2 weeks) due to bone marrow suppression, making fever concerning for infection.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Antineoplastic Agents",
+        "NCCN Guidelines (management principles for febrile neutropenia)"
+      ],
+      "id": "pharm-chemotherapy-induced-myelosuppression-the-oncologist-say",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-17",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Phenytoin Mechanism And Cardiac Effects",
+      "difficulty": 3,
+      "hook": "You hear: “He’s dizzy—could his seizure med be causing a slow, irregular pulse?”",
+      "key_finding": "Bradycardia with widened QRS",
+      "vignette": "A 64-year-old man with a seizure disorder takes phenytoin. He presents with dizziness and near-syncope for 1 day. Vitals: BP 128/72 mmHg, HR 38/min, RR 16/min, O2 sat 99% on room air, afebrile. ECG shows a widened QRS and PR interval prolongation without evidence of acute ischemia. Labs: Na 139 mmol/L, K 4.1 mmol/L, creatinine 1.0 mg/dL. His phenytoin serum trough level is 28 mcg/mL. What is the most likely mechanism of his conduction abnormalities?",
+      "short_vignette": "64M on phenytoin with HR 38 and ECG PR prolongation + widened QRS; trough 28. What mechanism causes conduction delay?",
+      "stem": "Which mechanism best explains his ECG conduction abnormalities from phenytoin toxicity?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Block voltage-gated Na+ channels in cardiac myocytes",
+          "correct": true,
+          "why": "Phenytoin stabilizes the inactivated state of voltage-gated sodium channels. This decreases sodium-dependent conduction in cardiac tissue, causing PR/QRS prolongation and bradyarrhythmia.",
+          "would_make_right": "Change ECG description to clear PR prolongation and widened QRS with bradycardia while keeping phenytoin level elevated."
+        },
+        {
+          "letter": "B",
+          "text": "Increase GABA-A mediated chloride influx",
+          "correct": false,
+          "why": "GABA-A potentiation (eg, benzodiazepines) does not primarily target myocardial sodium channel conduction. The stem’s ECG pattern is consistent with sodium channel effects.",
+          "would_make_right": "Replace phenytoin with a benzodiazepine and report sedation-related symptoms; ECG conduction delays would be less expected as the primary mechanism."
+        },
+        {
+          "letter": "C",
+          "text": "Block T-type Ca2+ channels in thalamic neurons",
+          "correct": false,
+          "why": "T-type calcium channel blockade is characteristic of ethosuximide and is used for absence seizures. It does not explain sodium-channel-driven cardiac conduction abnormalities.",
+          "would_make_right": "Change the medication to ethosuximide and describe absence seizures rather than ECG bradyarrhythmia."
+        },
+        {
+          "letter": "D",
+          "text": "Inhibit synaptic vesicle release of glutamate by modulating Ca2+ channels",
+          "correct": false,
+          "why": "Drugs like gabapentin/pregabalin modulate calcium channels to reduce neurotransmitter release. They are not classically responsible for widened QRS and PR prolongation from sodium channel blockade.",
+          "would_make_right": "Replace phenytoin with gabapentin and remove the elevated phenytoin level; focus on neuropathic symptoms instead of ECG conduction changes."
+        },
+        {
+          "letter": "E",
+          "text": "Potentiate glycine receptors in the spinal cord",
+          "correct": false,
+          "why": "Glycine receptor potentiation is not the mechanism of phenytoin and would not be expected to directly produce PR/QRS conduction slowing.",
+          "would_make_right": "Replace phenytoin with a drug whose primary mechanism involves glycine receptors and adjust the vignette accordingly."
+        }
+      ],
+      "rule": "Phenytoin can cause sodium-channel–type conduction slowing in both brain and heart, so toxicity may present as PR/QRS prolongation and bradyarrhythmia.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Antiseizure Drugs",
+        "First Aid for the USMLE Step 1 - Adverse Effects of Phenytoin"
+      ],
+      "id": "neuro-phenytoin-mechanism-and-cardiac-effects-you-hear-he-s-dizz",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-17",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Migraine Pathophysiology",
+      "difficulty": 2,
+      "hook": "Could this be TIA triggered by headache?—No, it's migraine-related cortical spreading depression.",
+      "key_finding": "Gradual onset aura with scintillating scotoma",
+      "vignette": "A 28-year-old woman has recurrent headaches for 3 years. She reports a 20-minute visual aura before each attack: shimmering zigzag lines in both eyes followed by a throbbing unilateral headache. During attacks, she has photophobia and nausea. Vitals are normal: BP 112/70 mmHg, HR 78/min, afebrile. Neurologic exam is normal between attacks. Today, her aura began gradually, peaked, then resolved before the headache started. No weakness or speech difficulty occurs at any time. Labs: normal CBC and electrolytes.",
+      "short_vignette": "28F recurrent unilateral throbbing headache with gradual 20-min bilateral scintillating aura and photophobia, normal neuro exam between attacks.",
+      "stem": "Which mechanism best explains her migraine aura and timing relative to the headache?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cortical spreading depression causing transient neuronal depolarization waves",
+          "correct": true,
+          "why": "Migraine aura classically results from cortical spreading depression, which precedes headache onset by tens of minutes. The gradual, reversible, positive visual symptoms (e.g., scintillations) fit this mechanism.",
+          "would_make_right": "Keep the same aura description but specify the aura evolves gradually over 5-60 minutes, resolving before headache begins."
+        },
+        {
+          "letter": "B",
+          "text": "Sudden cerebral artery occlusion causing abrupt focal neurologic deficits",
+          "correct": false,
+          "why": "TIA symptoms typically start suddenly and are negative or focal, not gradual positive visual phenomena. The vignette explicitly shows gradual onset and complete resolution before headache.",
+          "would_make_right": "Change the aura to abrupt-onset monocular vision loss or sudden unilateral weakness lasting <1 hour, without photophobia or nausea."
+        },
+        {
+          "letter": "C",
+          "text": "Demyelination causing conduction block and progressive neurologic deficits",
+          "correct": false,
+          "why": "Demyelinating disease causes neurologic deficits that correspond to tract dysfunction and do not produce the stereotyped, transient, positive visual aura preceding migraine pain. Also, the patient has normal exam between attacks.",
+          "would_make_right": "Replace the recurrent stereotyped aura with persistent focal deficits lasting days with abnormal neurologic findings on exam between episodes."
+        },
+        {
+          "letter": "D",
+          "text": "Meningeal inflammation producing pain from CSF irritation",
+          "correct": false,
+          "why": "Meningitis typically presents with fever, nuchal rigidity, and continuous symptoms rather than a stereotyped visual aura preceding migraine. The patient is afebrile with normal vitals.",
+          "would_make_right": "Add fever, neck stiffness, and CSF findings (e.g., elevated WBC) to make headache secondary to meningeal inflammation."
+        },
+        {
+          "letter": "E",
+          "text": "Microvascular retinal ischemia causing persistent retinal whitening",
+          "correct": false,
+          "why": "Retinal ischemia causes sudden, persistent monocular vision loss (often negative) and is not followed by photophobia and nausea typical of migraine. The aura here is bilateral and resolves completely.",
+          "would_make_right": "Change the visual symptoms to sudden monocular, persistent loss of vision occurring during headache rather than a bilateral shimmering aura that resolves."
+        }
+      ],
+      "rule": "Migraine aura is due to cortical spreading depression and typically evolves gradually over minutes, resolves, then headache follows.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurologic Disorders: Headache",
+        "American Migraine Foundation / ICHD-3 (Migraine with aura timing and features)"
+      ],
+      "id": "neuro-migraine-pathophysiology-could-this-be-tia-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-17",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

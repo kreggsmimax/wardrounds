@@ -1,13 +1,13 @@
 {
   "brand": "WARD ROUNDS",
   "handle": "@wardrounds",
-  "timestamp": "20261216_145049",
-  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261216_145049.mp4",
-  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261216_145049_short.mp4",
-  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261216_145049.jpg",
-  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261216_145049.srt",
-  "title": "USMLE Step 1: A mass in the sella causes headaches; many confuse it… — 3 Questions",
-  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Pituitary Adenoma\n04:00  Q2 · Lambert-Eaton Syndrome\n08:00  Q3 · Autosomal Dominant Polycystic Kidney Disease\n\nSOURCES\n· First Aid for the USMLE Step 1 - Endocrine (Pituitary Disorders)\n· Clinical keys: central (secondary) hypothyroidism—low free T4 with inappropriately normal/low TSH\n· First Aid for the USMLE Step 1 - Neuromuscular Junction Disorders (Lambert-Eaton syndrome)\n· NINDS or neurology review on neuromuscular transmission and repetitive nerve stimulation patterns\n· First Aid for the USMLE Step 1 - Renal Pathology / Polycystic Kidney Disease\n· KDIGO Clinical Practice Guideline for ADPKD (inheritance and clinical features)\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
+  "timestamp": "20261217_101946",
+  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261217_101946.mp4",
+  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261217_101946_short.mp4",
+  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261217_101946.jpg",
+  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261217_101946.srt",
+  "title": "USMLE Step 1: This sounds like thyroiditis, but what autoantibody… — 3 Questions",
+  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Graves Disease Mechanism\n04:00  Q2 · Tuberculosis\n08:00  Q3 · Wolff-Parkinson-White Syndrome\n\nSOURCES\n· First Aid for the USMLE Step 1 - Endocrinology: Hyperthyroidism and Thyroid Autoimmunity\n· ATA (American Thyroid Association) guidelines on Graves disease\n· First Aid for the USMLE Step 1 - Microbial Pathogenesis/Tuberculosis\n· CDC TB clinical guidance (reactivation vs primary patterns)\n· First Aid for the USMLE Step 1 - Cardiology: Cardiac Arrhythmias\n· American Heart Association ACLS (arrhythmia ECG patterns)\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
   "tags": [
     "usmle",
     "usmle step 1",
@@ -17,17 +17,17 @@
     "question bank",
     "medical student",
     "vignette",
-    "pituitary adenoma",
+    "graves disease mechanism",
     "endocrine",
-    "lambert-eaton syndrome",
-    "pharmacology",
-    "autosomal dominant polycystic kidney disease",
-    "nephrology"
+    "tuberculosis",
+    "infectious disease",
+    "wolff-parkinson-white syndrome",
+    "cardiology"
   ],
   "hashtags": "#usmle #step1 #medschool #medicaleducation #endocrine",
-  "duration_seconds": 742.34,
-  "minutes": 12.37,
-  "render_minutes": 21.1,
+  "duration_seconds": 634.36,
+  "minutes": 10.57,
+  "render_minutes": 15.16,
   "scenes": [
     {
       "index": 0,
@@ -38,31 +38,31 @@
     {
       "index": 1,
       "kind": "titlecard",
-      "seconds": 11.83,
+      "seconds": 9.34,
       "beat": "QUESTION 1 OF 3"
     },
     {
       "index": 2,
       "kind": "prose",
-      "seconds": 16.87,
+      "seconds": 18.67,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 3,
       "kind": "prose",
-      "seconds": 25.1,
+      "seconds": 22.13,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 4,
       "kind": "keyfind",
-      "seconds": 5.69,
+      "seconds": 5.25,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 5,
       "kind": "prose",
-      "seconds": 5.48,
+      "seconds": 6.46,
       "beat": "THE QUESTION"
     },
     {
@@ -80,73 +80,73 @@
     {
       "index": 8,
       "kind": "reveal",
-      "seconds": 5.64,
+      "seconds": 4.97,
       "beat": "THE ANSWER"
     },
     {
       "index": 9,
       "kind": "elim",
-      "seconds": 20.97,
+      "seconds": 17.7,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 10,
       "kind": "elim",
-      "seconds": 32.37,
+      "seconds": 29.33,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 11,
       "kind": "elim",
-      "seconds": 38.0,
+      "seconds": 24.43,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 12,
       "kind": "elim",
-      "seconds": 31.6,
+      "seconds": 27.57,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 13,
       "kind": "elim",
-      "seconds": 40.0,
+      "seconds": 26.7,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 14,
       "kind": "prose",
-      "seconds": 6.94,
+      "seconds": 8.5,
       "beat": "THE RULE"
     },
     {
       "index": 15,
       "kind": "titlecard",
-      "seconds": 11.77,
+      "seconds": 9.29,
       "beat": "QUESTION 2 OF 3"
     },
     {
       "index": 16,
       "kind": "prose",
-      "seconds": 18.0,
+      "seconds": 24.8,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 17,
       "kind": "prose",
-      "seconds": 30.17,
+      "seconds": 14.83,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 18,
       "kind": "keyfind",
-      "seconds": 5.9,
+      "seconds": 5.06,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 19,
       "kind": "prose",
-      "seconds": 4.25,
+      "seconds": 4.23,
       "beat": "THE QUESTION"
     },
     {
@@ -164,73 +164,73 @@
     {
       "index": 22,
       "kind": "reveal",
-      "seconds": 8.52,
+      "seconds": 6.13,
       "beat": "THE ANSWER"
     },
     {
       "index": 23,
       "kind": "elim",
-      "seconds": 26.5,
+      "seconds": 15.8,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 24,
       "kind": "elim",
-      "seconds": 34.13,
+      "seconds": 29.53,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 25,
       "kind": "elim",
-      "seconds": 34.0,
+      "seconds": 27.1,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 26,
       "kind": "elim",
-      "seconds": 35.43,
+      "seconds": 27.53,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 27,
       "kind": "elim",
-      "seconds": 32.5,
+      "seconds": 28.17,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 28,
       "kind": "prose",
-      "seconds": 11.8,
+      "seconds": 8.99,
       "beat": "THE RULE"
     },
     {
       "index": 29,
       "kind": "titlecard",
-      "seconds": 11.8,
+      "seconds": 7.78,
       "beat": "QUESTION 3 OF 3"
     },
     {
       "index": 30,
       "kind": "prose",
-      "seconds": 30.03,
+      "seconds": 21.27,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 31,
       "kind": "prose",
-      "seconds": 13.93,
+      "seconds": 16.13,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 32,
       "kind": "keyfind",
-      "seconds": 5.09,
+      "seconds": 4.55,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 33,
       "kind": "prose",
-      "seconds": 5.78,
+      "seconds": 6.02,
       "beat": "THE QUESTION"
     },
     {
@@ -248,43 +248,43 @@
     {
       "index": 36,
       "kind": "reveal",
-      "seconds": 5.57,
+      "seconds": 4.44,
       "beat": "THE ANSWER"
     },
     {
       "index": 37,
       "kind": "elim",
-      "seconds": 17.37,
+      "seconds": 15.5,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 38,
       "kind": "elim",
-      "seconds": 28.5,
+      "seconds": 25.47,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 39,
       "kind": "elim",
-      "seconds": 24.93,
+      "seconds": 24.97,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 40,
       "kind": "elim",
-      "seconds": 26.3,
+      "seconds": 27.83,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 41,
       "kind": "elim",
-      "seconds": 27.33,
+      "seconds": 26.2,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 42,
       "kind": "prose",
-      "seconds": 8.78,
+      "seconds": 8.25,
       "beat": "THE RULE"
     },
     {
@@ -294,24 +294,24 @@
       "beat": "NEXT"
     }
   ],
-  "caption_cues": 252,
+  "caption_cues": 218,
   "questions": [
     {
-      "id": "endocrine-pituitary-adenoma-a-mass-in-the-sell",
+      "id": "endocrine-graves-disease-mechanism-this-sounds-like-t",
       "system": "endocrine",
-      "topic": "Pituitary Adenoma",
+      "topic": "Graves Disease Mechanism",
       "correct": "A"
     },
     {
-      "id": "pharm-lambert-eaton-syndrome-this-patient-s-wea",
-      "system": "pharm",
-      "topic": "Lambert-Eaton Syndrome",
+      "id": "id-tuberculosis-don-t-confuse-late",
+      "system": "id",
+      "topic": "Tuberculosis",
       "correct": "A"
     },
     {
-      "id": "renal-autosomal-dominant-polycystic-kidney-dis-a-family-history-o",
-      "system": "renal",
-      "topic": "Autosomal Dominant Polycystic Kidney Disease",
+      "id": "cardiology-wolff-parkinson-white-syndrome-they-think-it-s-ju",
+      "system": "cardiology",
+      "topic": "Wolff-Parkinson-White Syndrome",
       "correct": "A"
     }
   ],

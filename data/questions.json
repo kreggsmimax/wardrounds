@@ -15399,6 +15399,301 @@
         "date": "2026-12-18",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Chemotherapy Nephrotoxicity Mechanisms",
+      "difficulty": 2,
+      "hook": "He says his chemo side effects are from immune-mediated kidney injury—what mechanism actually fits?",
+      "key_finding": "Uric acid crystals in urine",
+      "vignette": "A 32-year-old man with newly diagnosed Burkitt lymphoma started chemotherapy 24 hours ago. He now reports flank pain and nausea. Vitals are T 37.2 C, HR 118/min, BP 142/86 mmHg, RR 18/min, SpO2 99% on room air. Labs show creatinine 2.1 mg/dL (baseline 0.9), K+ 6.2 mEq/L, phosphate 6.8 mg/dL, calcium 7.2 mg/dL, and uric acid 11.5 mg/dL. Urinalysis demonstrates uric acid crystals. What specific toxicity mechanism best explains these findings?",
+      "short_vignette": "After starting chemo, within 24 hours: AKI, hyperK, hyperphos, hypocalcemia, hyperuricemia, uric acid crystals.",
+      "stem": "Which mechanism best explains this patient’s chemotherapy-related kidney injury?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Uric acid precipitation after rapid tumor lysis",
+          "correct": true,
+          "why": "The timing after chemotherapy plus hyperuricemia with uric acid crystals indicates tumor cell breakdown causing crystal nephropathy and secondary electrolyte shifts. Hyperkalemia and hyperphosphatemia with hypocalcemia are classic downstream effects of nucleic acid catabolism.",
+          "would_make_right": "Change the vignette to show a rapid rise in LDH and visible uric acid crystals on microscopy 24–72 hours after chemotherapy."
+        },
+        {
+          "letter": "B",
+          "text": "Immune-mediated interstitial nephritis from drug haptens",
+          "correct": false,
+          "why": "Interstitial nephritis typically presents with pyuria/eosinophils and does not produce the specific pattern of hyperuricemia with uric acid crystals and predictable electrolyte changes from nucleic acid breakdown.",
+          "would_make_right": "Replace the electrolyte abnormalities with normal uric acid and add eosinophils and WBC casts on urinalysis."
+        },
+        {
+          "letter": "C",
+          "text": "Bile-duct obstruction causing secondary renal failure",
+          "correct": false,
+          "why": "Cholestasis would not cause hyperuricemia, hyperphosphatemia, and uric acid crystals. Renal failure from obstruction would not match this electrolyte profile.",
+          "would_make_right": "Add jaundice and markedly elevated direct bilirubin/ALP with no change in uric acid or phosphate."
+        },
+        {
+          "letter": "D",
+          "text": "Hemoglobin precipitation from intravascular hemolysis",
+          "correct": false,
+          "why": "Hemoglobinuria can cause AKI, but it would lead to anemia and hemoglobin in urine rather than uric acid crystals and the specific electrolyte pattern of tumor lysis.",
+          "would_make_right": "Include falling hemoglobin with hemoglobinuria and normal uric acid and phosphate levels."
+        },
+        {
+          "letter": "E",
+          "text": "Glomerular immune complex deposition causing nephritic syndrome",
+          "correct": false,
+          "why": "Immune complex glomerulonephritis would suggest hematuria with RBC casts and low complement or serologic evidence, not hyperuricemia with uric acid crystals after chemotherapy.",
+          "would_make_right": "Add dysmorphic RBCs and RBC casts on urinalysis plus low complement, while keeping uric acid and phosphate normal."
+        }
+      ],
+      "rule": "Chemotherapy-induced tumor lysis causes hyperuricemia and crystal nephropathy with hyperkalemia and hyperphosphatemia.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neoplasms (Tumor Lysis Syndrome)",
+        "NCCN/UpToDate (Tumor Lysis Syndrome prevention and presentation)"
+      ],
+      "id": "pharm-chemotherapy-nephrotoxicity-mechanisms-he-says-his-chemo-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-18",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Lithium Toxicity Mechanism",
+      "difficulty": 3,
+      "hook": "He looks dehydrated—students think it’s from excess acid secretion, but lithium causes nephrogenic diabetes insipidus.",
+      "key_finding": "Hypernatremia with low urine osmolality",
+      "vignette": "A 45-year-old man presents with confusion and severe thirst. He reports vomiting and poor fluid intake for 2 days after a gastroenteritis. Vitals show T 37.0 C, HR 108/min, BP 98/60 mmHg. Labs: Na 156 mEq/L, K 3.8 mEq/L, creatinine 1.8 mg/dL, and serum osmolality 310 mOsm/kg. Urinalysis shows high urine output with urine osmolality 90 mOsm/kg. He has bipolar disorder and has taken lithium daily for years, with no recent dose change.",
+      "short_vignette": "Dehydrated lithium user: hypernatremia plus dilute urine suggests nephrogenic DI driving toxicity.",
+      "stem": "Which mechanism best explains his lithium-related electrolyte and volume abnormalities?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Reduced collecting-duct response to ADH via decreased aquaporin-2 insertion",
+          "correct": true,
+          "why": "Lithium enters principal cells and blunts ADH signaling, causing nephrogenic diabetes insipidus with dilute urine. Resulting water loss worsens dehydration and concentrates serum sodium, predisposing to lithium toxicity.",
+          "would_make_right": "Add a statement that urine is markedly dilute with persistently high urine output and serum Na remains elevated after fluids, supporting nephrogenic DI physiology."
+        },
+        {
+          "letter": "B",
+          "text": "Increased gastric proton pump activity leading to hypokalemic metabolic alkalosis",
+          "correct": false,
+          "why": "This would produce symptoms and labs consistent with acid-driven volume loss, typically causing hypokalemia and metabolic alkalosis rather than dilute, low-osmolality urine.",
+          "would_make_right": "Replace the urine osmolality finding with low urine output and add metabolic alkalosis with hypokalemia; then a gastric acid mechanism would better fit."
+        },
+        {
+          "letter": "C",
+          "text": "Direct inhibition of Na-K-ATPase in proximal tubule causing Fanconi syndrome",
+          "correct": false,
+          "why": "Fanconi features include proximal tubule wasting (glycosuria, aminoaciduria, phosphaturia) and metabolic acidosis. The vignette instead shows dilute urine with hypernatremia from water wasting.",
+          "would_make_right": "Include glycosuria with non-diabetic glucose, phosphaturia, and metabolic acidosis; then proximal tubule injury would align with the choice."
+        },
+        {
+          "letter": "D",
+          "text": "Glomerular damage causing nephritic syndrome with hematuria and RBC casts",
+          "correct": false,
+          "why": "Nephritic syndrome causes hematuria, proteinuria, and impaired filtration, not dilute urine with predominant water loss. The main electrolyte abnormality is hypernatremia from free-water deficit.",
+          "would_make_right": "Add urinalysis showing dysmorphic RBCs and RBC casts plus elevated blood urea nitrogen; nephritic pathology would make this option plausible."
+        },
+        {
+          "letter": "E",
+          "text": "Enhanced aldosterone secretion leading to hypernatremia and hypokalemia from sodium retention",
+          "correct": false,
+          "why": "Aldosterone excess causes sodium retention with hypokalemia and usually concentrated urine due to reabsorption of sodium/water, not low urine osmolality from ADH resistance.",
+          "would_make_right": "Change potassium to markedly low and add signs of mineralocorticoid excess; include inappropriately concentrated urine to match aldosterone-driven retention."
+        }
+      ],
+      "rule": "Lithium toxicity is worsened by dehydration because lithium is handled like sodium by the kidney.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Mood Disorders (Lithium)",
+        "Nephrogenic Diabetes Insipidus pathophysiology (collecting duct ADH resistance)"
+      ],
+      "id": "pharm-lithium-toxicity-mechanism-he-looks-dehydrate",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-18",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Asthma Acute Management",
+      "difficulty": 3,
+      "hook": "They think giving a beta blocker would help bronchospasm.",
+      "key_finding": "Wheezing with prolonged expiratory phase",
+      "vignette": "A 19-year-old man with a history of seasonal allergies presents with sudden shortness of breath after exposure to cold air. He speaks in phrases due to dyspnea. Vitals: T 37.0°C, HR 112/min, BP 128/70 mmHg, RR 26/min, SpO2 90% on room air. Lung exam shows diffuse expiratory wheezing. He has no fever. Given his current symptoms, which treatment would best improve airflow by reversing bronchoconstriction?",
+      "short_vignette": "19M with diffuse expiratory wheeze and hypoxemia after cold exposure asks best treatment to reverse bronchoconstriction.",
+      "stem": "Which medication would best reverse his acute bronchoconstriction?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Inhaled albuterol, a β2-adrenergic agonist",
+          "correct": true,
+          "why": "β2 stimulation in bronchial smooth muscle increases cAMP, causing smooth muscle relaxation and bronchodilation. This directly improves airflow in acute asthma.",
+          "would_make_right": "Add: “He is currently taking no rescue medication; symptoms began minutes ago.”"
+        },
+        {
+          "letter": "B",
+          "text": "Oral propranolol, a nonselective β-blocker",
+          "correct": false,
+          "why": "Nonselective β-blockers block β2 receptors, removing the bronchodilatory pathway and worsening bronchospasm. This directly conflicts with the needed mechanism.",
+          "would_make_right": "Replace propranolol with an inhaled β2-agonist in the question while keeping the same clinical scenario."
+        },
+        {
+          "letter": "C",
+          "text": "Intramuscular morphine for symptomatic relief",
+          "correct": false,
+          "why": "Opioids do not reverse bronchial smooth muscle contraction and can depress respiratory drive. Symptom relief is not mechanism-matched to acute bronchoconstriction.",
+          "would_make_right": "Change the target question to “Which drug improves ventilation by bronchodilation?”"
+        },
+        {
+          "letter": "D",
+          "text": "Oral diphenhydramine as first-line therapy",
+          "correct": false,
+          "why": "Histamine H1 blockade can help allergic symptoms but does not provide rapid bronchodilation for acute airflow obstruction. Asthma relies on airway smooth muscle relaxation and inflammation control.",
+          "would_make_right": "Replace the vignette with urticaria/itching without wheezing or hypoxemia."
+        },
+        {
+          "letter": "E",
+          "text": "Intravenous furosemide to treat pulmonary edema",
+          "correct": false,
+          "why": "Diuretics treat fluid overload and do not address bronchoconstriction. The presentation is wheezing with prolonged expiration, not cardiogenic pulmonary edema.",
+          "would_make_right": "Add: “He has JVD, bilateral basal crackles, and a history of heart failure,” making edema plausible."
+        }
+      ],
+      "rule": "In acute asthma, choose therapy that rapidly relaxes bronchial smooth muscle to improve airflow.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory",
+        "GINA (Global Initiative for Asthma) guidelines: acute exacerbation management"
+      ],
+      "id": "resp-asthma-acute-management-they-think-giving-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-18",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Lung Cancer Subtype",
+      "difficulty": 3,
+      "hook": "Don’t assume any lung cancer causes SIADH—only small cell does.",
+      "key_finding": "Hyponatremia with inappropriately high urine osmolality",
+      "vignette": "A 63-year-old man with a 45-pack-year smoking history presents with chronic cough and weight loss. He also reports headache and confusion. Vitals: T 36.8°C, HR 96/min, BP 132/78 mmHg, RR 18/min, SpO2 96% on room air. Labs show Na+ 122 mEq/L, serum osmolality 260 mOsm/kg, and urine osmolality 420 mOsm/kg with urine sodium 55 mEq/L. Chest CT reveals a central lung mass with bulky mediastinal lymphadenopathy. Biopsy is pending.",
+      "short_vignette": "Older smoker with central lung mass, confusion, Na+ 122, low serum osmolality, high urine osmolality suggests SIADH—small cell.",
+      "stem": "Which lung cancer subtype best explains this patient’s electrolyte findings?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Small cell lung carcinoma (SIADH-producing)",
+          "correct": true,
+          "why": "Small cell lung carcinoma commonly secretes ectopic ADH, causing SIADH: euvolemic hyponatremia with low serum osmolality and inappropriately concentrated urine.",
+          "would_make_right": "Specify that tumor biopsy shows small blue cells with neuroendocrine features (eg, chromogranin/synaptophysin positivity)."
+        },
+        {
+          "letter": "B",
+          "text": "Adenocarcinoma (mucin-producing)",
+          "correct": false,
+          "why": "Adenocarcinoma can metastasize widely, but SIADH due to ectopic ADH is not its classic paraneoplastic syndrome.",
+          "would_make_right": "Change the electrolyte pattern to hypercalcemia from PTHrP (Ca2+ 11.8 mg/dL) and document ectopic PTHrP instead of SIADH labs."
+        },
+        {
+          "letter": "C",
+          "text": "Squamous cell carcinoma (paraneoplastic hypercalcemia)",
+          "correct": false,
+          "why": "Squamous cell carcinoma classically causes ectopic PTHrP leading to hypercalcemia, not SIADH-related hyponatremia with concentrated urine.",
+          "would_make_right": "Replace Na+ 122 with serum Ca2+ 12 mg/dL and add low PTH with elevated PTHrP."
+        },
+        {
+          "letter": "D",
+          "text": "Large cell carcinoma (ectopic calcitonin secretion)",
+          "correct": false,
+          "why": "Large cell carcinoma is less associated with a specific classic ectopic hormone pattern; ectopic calcitonin would cause hypocalcemia rather than this hyponatremic SIADH profile.",
+          "would_make_right": "Change labs to low Ca2+ with elevated calcitonin and remove the hyponatremia/inappropriately high urine osmolality."
+        },
+        {
+          "letter": "E",
+          "text": "Typical carcinoid tumor (serotonin-mediated diarrhea)",
+          "correct": false,
+          "why": "Carcinoid tumors cause carcinoid syndrome (flushing, diarrhea, bronchospasm) from serotonin, not ADH-driven SIADH electrolyte findings.",
+          "would_make_right": "Add flushing and chronic watery diarrhea with elevated 5-HIAA rather than hyponatremia with concentrated urine."
+        }
+      ],
+      "rule": "In a euvolemic hyponatremia pattern (low serum osmolality, high urine osmolality), small cell lung cancer should be high on the differential.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pulmonary/Lung Cancer and Paraneoplastic Syndromes",
+        "NCCN Clinical Practice Guidelines (lung cancer overview)"
+      ],
+      "id": "resp-lung-cancer-subtype-don-t-assume-any-l",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-18",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "peds",
+      "topic": "Cystic Fibrosis",
+      "difficulty": 3,
+      "hook": "This patient’s sweat test is positive—don’t confuse CFTR failure with lung infection findings.",
+      "key_finding": "Elevated sweat chloride",
+      "vignette": "A 6-month-old boy is brought for poor weight gain since birth. He has frequent bulky, foul-smelling stools and recurrent cough with wheezing after colds. He was born at term and has no congenital heart disease. Vitals: T 37.8°C, HR 122/min, RR 32/min, SpO2 95% on room air. Exam shows diminished breath sounds with scattered expiratory wheezes and a distended abdomen. Stool is positive for fat. Sweat testing shows chloride 92 mEq/L. Which underlying abnormality best explains his disease?",
+      "short_vignette": "Infant with FTT, steatorrhea, recurrent wheeze; sweat chloride 92 mEq/L—what CF mechanism?",
+      "stem": "Which underlying abnormality best explains this child’s cystic fibrosis presentation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Defective CFTR chloride channel causing dehydrated airway secretions",
+          "correct": true,
+          "why": "Cystic fibrosis is caused by CFTR dysfunction leading to reduced chloride transport. This increases reabsorption of sodium and water, producing thick secretions that cause obstructive lung disease and pancreatic insufficiency.",
+          "would_make_right": "Change sweat chloride to be clearly elevated (e.g., keep 92 mEq/L) and add that airway secretions are thick and difficult to clear."
+        },
+        {
+          "letter": "B",
+          "text": "Autoantibodies against acetylcholine receptors at the neuromuscular junction",
+          "correct": false,
+          "why": "This mechanism causes fluctuating skeletal muscle weakness and fatigability, not elevated sweat chloride, steatorrhea, or chronic obstructive lung secretions.",
+          "would_make_right": "Replace the vignette with fatigable limb/ocular weakness and remove steatorrhea and elevated sweat chloride."
+        },
+        {
+          "letter": "C",
+          "text": "Increased surfactant production leading to chronic alveolar collapse",
+          "correct": false,
+          "why": "Excess surfactant would be expected to reduce surface tension, not obstruct airways with thick mucus. It also would not explain pancreatic fat malabsorption or elevated sweat chloride.",
+          "would_make_right": "Change the diagnosis to primary surfactant pathway disorder and include findings like diffuse neonatal respiratory distress without steatorrhea."
+        },
+        {
+          "letter": "D",
+          "text": "Defective pancreatic duct bicarbonate secretion causing alkaline duodenal failure",
+          "correct": false,
+          "why": "CF pancreatic insufficiency is related to thick secretions obstructing ducts, but the fundamental disease mechanism is CFTR dysfunction affecting chloride transport in epithelia. A duct bicarbonate-only defect does not unify the sweat chloride abnormality.",
+          "would_make_right": "Keep CF-like GI symptoms but change sweat testing to normal and specify a primary bicarbonate secretion defect limited to pancreatic ducts."
+        },
+        {
+          "letter": "E",
+          "text": "Failure of neutrophil chemotaxis due to absent CXCR4 signaling",
+          "correct": false,
+          "why": "CXCR4-related disorders (e.g., WHIM) produce recurrent bacterial infections and neutrophil trafficking issues, not CF-specific elevated sweat chloride and characteristic GI malabsorption pattern.",
+          "would_make_right": "Replace the vignette with recurrent sinopulmonary infections plus neutropenia/low neutrophil function tests and make sweat chloride normal."
+        }
+      ],
+      "rule": "In cystic fibrosis, CFTR dysfunction causes high sweat chloride from impaired chloride transport and dehydrated secretions.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Genetics; Pulmonology",
+        "Cystic Fibrosis Foundation (CFTR and sweat chloride overview)"
+      ],
+      "id": "peds-cystic-fibrosis-this-patient-s-swe",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-18",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

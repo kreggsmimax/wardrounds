@@ -14632,6 +14632,301 @@
         "date": "2026-12-17",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Cyclosporine Pharmacodynamics",
+      "difficulty": 3,
+      "hook": "“Why doesn’t this drug act like tacrolimus—what enzyme pathway is it blocking?”",
+      "key_finding": "Binds cyclophilin; inhibits calcineurin",
+      "vignette": "A 48-year-old woman with severe rheumatoid arthritis started an immunosuppressant after prior treatment failed. After 3 months, she develops mild hand tremor and worsening kidney function. Vitals are stable. Labs show creatinine 2.0 mg/dL (baseline 1.0), potassium 5.6 mEq/L, and blood pressure 148/92 mmHg. She reports taking a medication prescribed specifically to prevent T-cell activation. Which mechanism best explains the drug’s immunosuppressive effect?",
+      "short_vignette": "Immunosuppressant with nephrotoxicity and hyperkalemia in RA—mechanism of T-cell suppression?",
+      "stem": "Which mechanism best explains this patient’s drug effect on T cells?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Inhibits calcineurin, preventing NFAT activation and IL-2 transcription",
+          "correct": true,
+          "why": "Cyclosporine binds cyclophilin to inhibit calcineurin, which prevents dephosphorylation of NFAT. Without NFAT activation, transcription of IL-2 and other cytokines decreases.",
+          "would_make_right": "Change the prescribed immunosuppressant to cyclosporine and keep the T-cell activation context."
+        },
+        {
+          "letter": "B",
+          "text": "Blocks mTOR, preventing clonal expansion after IL-2 receptor signaling",
+          "correct": false,
+          "why": "mTOR inhibitors (eg, sirolimus) act downstream after IL-2 receptor signaling. The vignette asks what happens to T-cell activation at the transcription step.",
+          "would_make_right": "Replace the medication with sirolimus/everolimus and add findings of impaired wound healing with mouth ulcers."
+        },
+        {
+          "letter": "C",
+          "text": "Depletes circulating B cells by targeting CD20",
+          "correct": false,
+          "why": "CD20 targeting affects B-cell–mediated humoral immunity, not direct T-cell activation via calcineurin/NFAT. The question centers on T-cell cytokine transcription.",
+          "would_make_right": "Change the diagnosis to refractory antibody-mediated autoimmune disease and the drug to rituximab."
+        },
+        {
+          "letter": "D",
+          "text": "Inhibits thymidylate synthase, stopping DNA synthesis in activated lymphocytes",
+          "correct": false,
+          "why": "Thymidylate synthase inhibition is associated with antimetabolites such as methotrexate. This is not the calcineurin-NFAT mechanism used by cyclosporine.",
+          "would_make_right": "Change the medication to methotrexate and include hepatotoxicity pattern (eg, elevated transaminases)."
+        },
+        {
+          "letter": "E",
+          "text": "Blocks purine synthesis, preventing proliferation of all lymphocyte subsets",
+          "correct": false,
+          "why": "Purine synthesis inhibitors (eg, mycophenolate) reduce guanine nucleotide synthesis and proliferation but do not involve calcineurin/NFAT blockade. The vignette targets IL-2 transcription via T-cell activation.",
+          "would_make_right": "Change the drug to mycophenolate and include prominent GI adverse effects with leukopenia."
+        }
+      ],
+      "rule": "Cyclosporine suppresses T-cell activation by inhibiting calcineurin via cyclophilin, reducing IL-2 transcription.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Immunosuppressants",
+        "FA: Calcineurin inhibitors (cyclosporine/tacrolimus) mechanism"
+      ],
+      "id": "pharm-cyclosporine-pharmacodynamics-why-doesn-t-this-d",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-18",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Migraine Triggers and Pathway",
+      "difficulty": 3,
+      "hook": "Could this be an ischemic stroke, since symptoms started suddenly after a trigger?",
+      "key_finding": "Unilateral throbbing pain with photophobia",
+      "vignette": "A 28-year-old woman with a 6-year history of migraines reports a recurrent headache that begins with visual scintillations. The symptoms start gradually over 15 minutes, then she develops unilateral throbbing pain. She describes photophobia and nausea. Vitals are T 37.0°C, BP 118/72 mmHg, HR 86/min, RR 14/min, SpO2 99% on room air. Neurologic exam between episodes is normal. CBC and basic metabolic panel are unremarkable. During this attack, her vision disturbance resolves after 30 minutes, followed by the headache.",
+      "short_vignette": "28F recurrent migraines: gradual visual aura then unilateral throbbing headache, photophobia, nausea; normal neuro exam between attacks.",
+      "stem": "Which mechanism best explains her migraine after a gradual aura onset?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cortical spreading depression leading to trigeminal activation",
+          "correct": true,
+          "why": "Migraine with aura is caused by cortical spreading depression, which activates trigeminal pathways and produces the headache phase.",
+          "would_make_right": "Add that her aura develops gradually and symptoms spread across the visual field before the headache begins."
+        },
+        {
+          "letter": "B",
+          "text": "Embolic arterial occlusion causing focal ischemia",
+          "correct": false,
+          "why": "Ischemic stroke typically causes sudden-onset deficits that do not evolve gradually over minutes and often leave persistent neurologic deficits.",
+          "would_make_right": "Change the aura to sudden loss of motor/sensory function lasting hours with abnormal neurologic findings after the headache."
+        },
+        {
+          "letter": "C",
+          "text": "Bacterial meningitis with meningeal inflammation",
+          "correct": false,
+          "why": "Meningitis presents with fever, nuchal rigidity, and systemic toxicity; aura-like visual symptoms are not the typical mechanism.",
+          "would_make_right": "Include fever, neck stiffness, and cerebrospinal fluid pleocytosis consistent with infection."
+        },
+        {
+          "letter": "D",
+          "text": "Subarachnoid hemorrhage from berry aneurysm rupture",
+          "correct": false,
+          "why": "Subarachnoid hemorrhage causes abrupt, severe “thunderclap” headache with rapid onset rather than gradual aura progression.",
+          "would_make_right": "Replace the gradual aura with a sudden maximal headache onset within seconds and add meningismus."
+        },
+        {
+          "letter": "E",
+          "text": "Cluster headache driven by hypothalamic dysfunction",
+          "correct": false,
+          "why": "Cluster headaches are characterized by short, severe unilateral attacks with autonomic symptoms and circadian periodicity, not migraine aura followed by throbbing pain with photophobia.",
+          "would_make_right": "Add strictly unilateral periorbital attacks lasting 15–180 minutes with ipsilateral lacrimation and nasal congestion."
+        }
+      ],
+      "rule": "Migraine aura progresses gradually and is followed by headache via cortical spreading depression and trigeminal activation.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Headache Syndromes",
+        "AAN/AHS migraine guideline (mechanism overview)"
+      ],
+      "id": "neuro-migraine-triggers-and-pathway-could-this-be-an-i",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-18",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "COPD Pathophysiology and Chronic Bronchitis",
+      "difficulty": 2,
+      "hook": "This cough is chronic—don’t confuse it with asthma’s reversible bronchospasm, right?",
+      "key_finding": "Mucus plugging with productive cough",
+      "vignette": "A 62-year-old man with 40 pack-years of smoking presents with a 3-year history of daily cough producing 2 tablespoons of sputum each morning. He reports progressively worsening dyspnea when walking uphill. Vitals: T 37.1°C (98.8°F), HR 96/min, BP 132/78 mmHg, RR 20/min, SpO2 90% on room air. Chest exam shows bilateral expiratory wheezes and coarse rhonchi. Spirometry after bronchodilator shows minimal improvement in FEV1. ABG on room air: pH 7.36, PaCO2 49 mmHg, PaO2 62 mmHg.",
+      "short_vignette": "62-year-old smoker with daily productive cough for years; minimal post-bronchodilator FEV1 improvement.",
+      "stem": "Which pathologic feature best explains his chronic productive cough?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Goblet cell hyperplasia and mucus gland enlargement",
+          "correct": true,
+          "why": "Chronic bronchitis is defined by productive cough for at least 3 months in 2 consecutive years and results from mucus hypersecretion due to goblet cell hyperplasia and enlarged mucus glands. Minimal bronchodilator response supports COPD rather than asthma.",
+          "would_make_right": "Change vignette to include 3 months/year of productive cough for 2 consecutive years with mucus plugging on exam and minimal bronchodilator reversibility."
+        },
+        {
+          "letter": "B",
+          "text": "Eosinophil-predominant airway inflammation with reversible bronchoconstriction",
+          "correct": false,
+          "why": "Asthma is characterized by reversible bronchoconstriction and typically responds substantially to bronchodilators, often with eosinophilic inflammation. The vignette shows minimal post-bronchodilator improvement.",
+          "would_make_right": "Make spirometry show marked FEV1 improvement after bronchodilator and add episodic symptoms with normal baseline between attacks."
+        },
+        {
+          "letter": "C",
+          "text": "Destruction of alveolar walls leading to increased alveolar spaces",
+          "correct": false,
+          "why": "Emphysema involves alveolar septal destruction and loss of elastic recoil, leading to air trapping and dyspnea. It does not directly explain a long-standing daily productive cough dominated by mucus secretion.",
+          "would_make_right": "Add CT or exam findings emphasizing hyperinflation/air trapping with minimal sputum production and focus on decreased DLCO."
+        },
+        {
+          "letter": "D",
+          "text": "Intimal thickening of pulmonary arteries from chronic hypoxia",
+          "correct": false,
+          "why": "Chronic hypoxia in COPD can cause pulmonary hypertension, but intimal thickening does not explain the primary symptom of chronic productive cough caused by excess mucus. It is a complication, not the core mechanism for chronic bronchitis symptoms.",
+          "would_make_right": "Include signs of pulmonary hypertension (e.g., loud P2, right-heart strain) with a chief complaint focused on exertional syncope rather than daily sputum."
+        },
+        {
+          "letter": "E",
+          "text": "Formation of immune complexes in small airways causing granulomas",
+          "correct": false,
+          "why": "Immune complex granulomatous disease (e.g., certain vasculitides) would present differently and would not produce the classic chronic bronchitis pattern with daily morning sputum over multiple years and minimal bronchodilator response.",
+          "would_make_right": "Add systemic features like hematuria, skin lesions, or confirmatory serologies/imaging of granulomatous vasculitis."
+        }
+      ],
+      "rule": "In COPD, chronic productive cough suggests chronic bronchitis from mucus gland hyperplasia, not reversible asthma.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory (COPD/Chronic Bronchitis vs Emphysema)",
+        "GOLD (Global Initiative for Chronic Obstructive Lung Disease) guidelines"
+      ],
+      "id": "resp-copd-pathophysiology-and-chronic-bronchi-this-cough-is-chro",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-18",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Pleural Effusion",
+      "difficulty": 2,
+      "hook": "Bilateral ankle swelling makes you think heart failure fluid, but pleural effusion has a specific exam clue—what is it?",
+      "key_finding": "Decreased breath sounds with stony dullness",
+      "vignette": "A 62-year-old man presents with progressive shortness of breath and left-sided pleuritic chest pain for 1 week. He has no fever. Vitals: T 37.0°C, HR 96/min, BP 128/76 mmHg, RR 22/min, SpO2 93% on room air. Exam shows reduced chest wall movement on the left. Percussion over the left lower lung fields is markedly dull compared with the right. Auscultation reveals decreased breath sounds at the left base. Chest radiograph shows a left pleural effusion.",
+      "short_vignette": "62M pleuritic pain, left-sided dull percussion and decreased breath sounds; imaging confirms pleural effusion.",
+      "stem": "Which physical exam finding most strongly supports a pleural effusion rather than lung parenchymal disease?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Stony dullness to percussion over the affected side",
+          "correct": true,
+          "why": "Pleural fluid increases density in the pleural space, producing markedly dull percussion (often described as stony dullness). Lung consolidation can also dull, but the vignette localizes to pleural effusion on imaging and shows classic effusion-associated findings.",
+          "would_make_right": "Keep left pleural effusion on CXR; ensure percussion is markedly dull over the left base with symmetric comparison to the right."
+        },
+        {
+          "letter": "B",
+          "text": "Hyperresonance to percussion with wheezing",
+          "correct": false,
+          "why": "Hyperresonance and wheezing suggest air-trapping (eg, obstructive lung disease), not fluid accumulation. Fluid in the pleural space would not cause hyperresonance.",
+          "would_make_right": "Change CXR to show diffuse hyperinflation without effusion and add expiratory wheezes with hyperresonant percussion."
+        },
+        {
+          "letter": "C",
+          "text": "Crackles that worsen with deep inspiration",
+          "correct": false,
+          "why": "Inspiratory crackles are typical of alveolar processes like pneumonia, pulmonary edema, or atelectasis involving lung parenchyma. Pleural effusion classically causes reduced breath sounds rather than prominent crackles.",
+          "would_make_right": "Replace CXR finding with left lower lobe infiltrate and add focal inspiratory crackles on auscultation."
+        },
+        {
+          "letter": "D",
+          "text": "Increased tactile fremitus over the left base",
+          "correct": false,
+          "why": "Pleural effusion dampens transmission of vibration, so tactile fremitus is decreased (not increased). Increased tactile fremitus points toward consolidation of lung parenchyma.",
+          "would_make_right": "Change the vignette so that tactile fremitus is increased and imaging shows lobar consolidation without an effusion."
+        },
+        {
+          "letter": "E",
+          "text": "Resonant percussion throughout the left lung fields",
+          "correct": false,
+          "why": "An effusion creates a dense fluid layer that should produce dullness to percussion. Resonant percussion throughout argues against a clinically significant pleural effusion.",
+          "would_make_right": "Modify the vignette to show only a very small effusion (or none) with resonant percussion and no CXR evidence of fluid."
+        }
+      ],
+      "rule": "Pleural effusion classically causes decreased breath sounds with dull (stony dullness) percussion over the dependent area.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory System (Pleural effusion/pleural space findings)",
+        "UpToDate/clinical examination: physical findings of pleural effusion (dullness, decreased breath sounds)"
+      ],
+      "id": "resp-pleural-effusion-bilateral-ankle-sw",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-18",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Obstructive Sleep Apnea",
+      "difficulty": 3,
+      "hook": "This patient’s daytime sleepiness is from sleep apnea—not from asthma or heart disease, correct?",
+      "key_finding": "Recurrent upper airway collapse during sleep",
+      "vignette": "A 52-year-old man with obesity (BMI 34 kg/m²) reports loud snoring and witnessed apneas for 6 months. He falls asleep while reading and has morning headaches. Vitals: BP 142/86 mmHg, HR 78/min, SpO₂ 96% while awake. Overnight polysomnography shows repeated episodes of decreased airflow despite ongoing inspiratory effort. During events, arterial oxygen saturation drops from 96% to 78% for 30–60 seconds, then returns to baseline with arousal. He has normal cardiopulmonary exam findings.",
+      "short_vignette": "Obese man snores and has witnessed apneas. Polysomnography shows airflow stops with ongoing inspiratory effort and oxygen desaturation.",
+      "stem": "Which finding best supports obstructive sleep apnea over another cause of sleep-related hypoxemia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Decreased airflow occurs with ongoing inspiratory effort during apneas",
+          "correct": true,
+          "why": "Obstructive sleep apnea is defined by upper airway obstruction causing airflow limitation despite continued respiratory drive and inspiratory muscle effort. The vignette explicitly demonstrates this pattern during polysomnography.",
+          "would_make_right": "Change polysomnography description to: airflow decreases while inspiratory effort persists during the apneic episodes."
+        },
+        {
+          "letter": "B",
+          "text": "Low airflow occurs with absent inspiratory effort during apneas",
+          "correct": false,
+          "why": "Absent inspiratory effort suggests central sleep apnea, where there is reduced ventilatory drive rather than upper airway obstruction. The vignette emphasizes ongoing inspiratory effort.",
+          "would_make_right": "Replace the polysomnography finding to show absent inspiratory effort during apneas."
+        },
+        {
+          "letter": "C",
+          "text": "Continuous wheezing throughout sleep with normal oxygen saturation",
+          "correct": false,
+          "why": "Wheezing and preserved oxygenation would point toward bronchospasm without significant apnea-related desaturation. The vignette shows recurrent apneas with marked oxygen drops.",
+          "would_make_right": "Add frequent expiratory wheeze and ensure oxygen saturation stays near baseline during the night."
+        },
+        {
+          "letter": "D",
+          "text": "Falling oxygen saturation while awake without desaturation during sleep",
+          "correct": false,
+          "why": "Persistent daytime hypoxemia without sleep-related desaturation suggests a chronic lung or cardiac cause rather than obstructive sleep apnea. The vignette specifically documents desaturation during apneic events with arousals.",
+          "would_make_right": "Modify vitals to show oxygen saturation 85% while awake and keep sleep oxygenation stable during the study."
+        },
+        {
+          "letter": "E",
+          "text": "Oxygen saturation drops immediately at sleep onset and never recovers",
+          "correct": false,
+          "why": "A gradual or nonrecovering decline would suggest a progressive hypoventilation or continuous impairment rather than apnea episodes that correct with arousal. Obstructive sleep apnea typically shows cyclical desaturations with recovery.",
+          "would_make_right": "Alter the study to show sustained desaturation without intermittent recovery or arousal-associated normalization."
+        }
+      ],
+      "rule": "In obstructive sleep apnea, airflow stops due to upper airway obstruction despite continued inspiratory effort.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pulmonary Disorders",
+        "AASM (American Academy of Sleep Medicine) diagnostic criteria for sleep-disordered breathing"
+      ],
+      "id": "resp-obstructive-sleep-apnea-this-patient-s-day",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-18",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

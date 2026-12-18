@@ -15104,6 +15104,301 @@
         "date": "2026-12-18",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "cardiology",
+      "topic": "HFrEF Pharmacologic Therapy: RAAS Inhibition",
+      "difficulty": 3,
+      "hook": "It’s not just about fluid; which drug improves survival in HFrEF by reducing afterload and maladaptive remodeling?",
+      "key_finding": "Reduced EF with elevated BNP",
+      "vignette": "A 64-year-old man with chronic dyspnea and orthopnea presents with worsening exercise intolerance for 2 weeks. Vitals: BP 102/64 mmHg, HR 98/min, RR 20/min, SpO2 95% on room air. Labs show BNP 980 pg/mL. Transthoracic echocardiography shows left ventricular ejection fraction 25% with global hypokinesis. He is not in cardiogenic shock. Which medication class would most directly improve long-term outcomes by counteracting RAAS-mediated vasoconstriction and remodeling?",
+      "short_vignette": "64M dyspnea/orthopnea; BNP 980 pg/mL; echo EF 25%. Stable HFrEF. Which class improves survival via RAAS?",
+      "stem": "Which medication class would most improve survival by reducing RAAS-mediated remodeling in HFrEF?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "ACE inhibitor",
+          "correct": true,
+          "why": "ACE inhibitors decrease angiotensin II production, lowering afterload and blunting maladaptive LV remodeling in HFrEF, improving survival.",
+          "would_make_right": "Keep EF 25% and BNP 980, and add that he has no contraindications to ACE inhibitors (eg, no history of angioedema or bilateral renal artery stenosis)."
+        },
+        {
+          "letter": "B",
+          "text": "Beta-2 agonist inhaler",
+          "correct": false,
+          "why": "Beta-2 agonists primarily treat bronchospasm by relaxing airway smooth muscle and do not target RAAS-driven remodeling.",
+          "would_make_right": "If the vignette instead showed acute asthma exacerbation with wheezing and normal cardiac function, beta-2 agonist would become appropriate."
+        },
+        {
+          "letter": "C",
+          "text": "Oral pure vasodilator without RAAS effect (hydralazine only)",
+          "correct": false,
+          "why": "Hydralazine provides afterload reduction but does not directly inhibit RAAS, so it is not the single best survival-improving class tested here.",
+          "would_make_right": "Specify that he cannot take ACE inhibitors and is being started on hydralazine plus an agent that replaces missing RAAS blockade (to make it a RAAS-alternative strategy rather than hydralazine alone)."
+        },
+        {
+          "letter": "D",
+          "text": "Thiazide diuretic as sole therapy",
+          "correct": false,
+          "why": "Diuretics relieve congestion but do not improve long-term survival as foundational therapy in HFrEF; they are not a remodeling-targeting RAAS intervention.",
+          "would_make_right": "Add that he has isolated volume overload with clear congestion symptoms, and ask about short-term symptom relief rather than survival/remodeling."
+        },
+        {
+          "letter": "E",
+          "text": "Digoxin",
+          "correct": false,
+          "why": "Digoxin can reduce hospitalizations in some patients with symptomatic HFrEF, but it does not improve survival through RAAS inhibition and remodeling.",
+          "would_make_right": "Add atrial fibrillation and ask to improve rate control and reduce hospitalizations; then digoxin would be the more fitting single answer."
+        }
+      ],
+      "rule": "In HFrEF, drugs that block maladaptive RAAS signaling improve survival, not just symptoms from volume overload.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiovascular Pharmacology (Heart Failure)",
+        "ACC/AHA Heart Failure Guideline (RAAS inhibitors in HFrEF)"
+      ],
+      "id": "cardiology-hfref-pharmacologic-therapy-raas-inhibit-it-s-not-just-abou",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-18",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "heme",
+      "topic": "Transfusion Reactions",
+      "difficulty": 3,
+      "hook": "“Her reaction looks like hemolysis—does giving more blood help?”",
+      "key_finding": "Back pain, hemoglobinuria, hypotension",
+      "vignette": "A 62-year-old woman with anemia is receiving packed red blood cells. 15 minutes after the transfusion begins, she develops fever, chills, severe back pain, and dark urine. Her blood pressure drops from 132/78 to 92/54 mmHg and pulse increases to 118/min. Labs show plasma free hemoglobin of 120 mg/dL and urinalysis with positive heme without intact red cells. A repeat type and screen confirms the unit was ABO-incompatible. What is the most appropriate immediate next step?",
+      "short_vignette": "15 minutes into PRBC transfusion: fever, back pain, hypotension, hemoglobinuria, ABO mismatch. What immediate action?",
+      "stem": "Which immediate management step is most appropriate for this patient’s transfusion reaction?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Stop the transfusion and maintain IV access with isotonic fluids.",
+          "correct": true,
+          "why": "This is a classic acute hemolytic transfusion reaction from ABO incompatibility, causing intravascular hemolysis and shock. Stopping the transfusion limits ongoing hemolysis while supportive care with fluids maintains perfusion.",
+          "would_make_right": "Keep the vignette as written and ask next step; option A would be correct because the timing (15 minutes), symptoms (back pain), hypotension, and hemoglobinuria indicate acute hemolysis."
+        },
+        {
+          "letter": "B",
+          "text": "Continue the transfusion at a slower rate to maintain oxygen delivery.",
+          "correct": false,
+          "why": "Continuing transfusion would worsen ongoing antibody-mediated hemolysis, increasing hemoglobin release, hematuria, and risk of acute kidney injury and shock.",
+          "would_make_right": "If the reaction instead began hours to days later with isolated delayed fever and mild anemia without hypotension or hemoglobinuria, then slowing/pausing might be considered; but as written it would be unsafe."
+        },
+        {
+          "letter": "C",
+          "text": "Give IV calcium to prevent hyperkalemia from red cell breakdown.",
+          "correct": false,
+          "why": "Hyperkalemia may occur with hemolysis, but the immediate lifesaving step is to stop the transfusion and support circulation. Calcium is not the primary first action in acute hemolytic reactions.",
+          "would_make_right": "If the vignette showed ECG changes and critical hyperkalemia driving instability, and explicitly stated the transfusion has already been stopped, then calcium could become the first targeted therapy."
+        },
+        {
+          "letter": "D",
+          "text": "Administer IV furosemide to force diuresis and clear hemoglobin.",
+          "correct": false,
+          "why": "Diuresis can be considered later for hemoglobinuric injury, but first priority is stopping the transfusion and stabilizing hemodynamics. It is not the initial best step.",
+          "would_make_right": "If she were already stabilized after transfusion was stopped and showed rising creatinine/oliguria with confirmed hemoglobinuria, then diuresis could be prioritized."
+        },
+        {
+          "letter": "E",
+          "text": "Treat with intramuscular epinephrine for anaphylaxis due to IgE-mediated mast cell activation.",
+          "correct": false,
+          "why": "Anaphylaxis typically presents with wheezing, angioedema, urticaria, and respiratory compromise soon after exposure. The vignette emphasizes intravascular hemolysis signs (back pain, hemoglobinuria, hypotension) consistent with ABO incompatibility.",
+          "would_make_right": "If the vignette included hives, bronchospasm, and laryngeal edema with normal urine findings for intact RBCs, then epinephrine would be the best immediate step."
+        }
+      ],
+      "rule": "In suspected acute hemolytic transfusion reactions, stop the transfusion immediately and give supportive care to maintain perfusion.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Hematology/Transfusion Reactions",
+        "AABB transfusion reaction management principles"
+      ],
+      "id": "heme-transfusion-reactions-her-reaction-looks",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-18",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Antiepileptic Drug Mechanisms",
+      "difficulty": 3,
+      "hook": "A student confuses seizure control with treating absent seizures using the wrong sodium-channel–targeting drug?",
+      "key_finding": "EEG: 3-Hz spike-and-wave",
+      "vignette": "A 9-year-old girl has daily brief staring spells lasting 10 seconds with immediate return to baseline. Her teacher reports subtle eyelid flutter during episodes. Exam is normal between events. Vitals are: T 37.0 C, HR 88/min, BP 102/64 mmHg, RR 18/min. Parents note no postictal confusion. EEG shows 3-Hz generalized spike-and-wave. Which antiepileptic would be most appropriate given this mechanism-specific epilepsy pattern?",
+      "short_vignette": "9-year-old with 10-sec staring spells, no postictal state; EEG: 3-Hz spike-and-wave—most appropriate mechanism?",
+      "stem": "Which antiepileptic is most appropriate for this EEG pattern?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ethosuximide",
+          "correct": true,
+          "why": "Ethosuximide is a first-line drug for absence seizures by reducing T-type calcium currents in thalamic neurons. The 3-Hz spike-and-wave pattern is characteristic of absence epilepsy.",
+          "would_make_right": "Keep the same vignette but specify that episodes are triggered by hyperventilation and absence seizures are confirmed—ethosuximide remains correct."
+        },
+        {
+          "letter": "B",
+          "text": "Carbamazepine",
+          "correct": false,
+          "why": "Carbamazepine primarily targets voltage-gated sodium channels and is used for focal (partial) seizures. Sodium-channel drugs can worsen absence seizures.",
+          "would_make_right": "Change EEG to focal spikes (eg, left temporal) and describe focal motor seizures with postictal confusion—carbamazepine would become correct."
+        },
+        {
+          "letter": "C",
+          "text": "Phenobarbital",
+          "correct": false,
+          "why": "Phenobarbital enhances GABA-A activity and is used for tonic-clonic and other seizure types, but it is not the preferred first-line choice for absence seizures. The question tests ethosuximide’s thalamic T-type calcium mechanism.",
+          "would_make_right": "Change the vignette to generalized tonic-clonic seizures with an EEG showing non–3-Hz spike-and-wave—phenobarbital would become the best answer."
+        },
+        {
+          "letter": "D",
+          "text": "Valproate",
+          "correct": false,
+          "why": "Valproate can be effective in multiple generalized epilepsies, but the most mechanism-specific first-line therapy for classic absence with 3-Hz spike-and-wave is ethosuximide. This distractor tests overgeneralizing “broad-spectrum” without choosing the key mechanism.",
+          "would_make_right": "State the child also has generalized tonic-clonic seizures in addition to absence; then valproate would become more defensible as the best single agent."
+        },
+        {
+          "letter": "E",
+          "text": "Gabapentin",
+          "correct": false,
+          "why": "Gabapentin binds the alpha-2-delta subunit of voltage-gated calcium channels and is used for neuropathic pain and as an adjunct for partial seizures. It does not specifically target thalamic T-type calcium currents for absence seizure control.",
+          "would_make_right": "Change the vignette to focal seizures with neuropathic symptoms or EEG focal temporal discharges—gabapentin would become appropriate."
+        }
+      ],
+      "rule": "Classic absence seizures (3-Hz generalized spike-and-wave) respond best to ethosuximide via blockade of T-type thalamic calcium channels.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurology/Seizures and Antiepileptic Drugs",
+        "First Aid for the USMLE Step 1 - Pharmacology: Ethosuximide"
+      ],
+      "id": "pharm-antiepileptic-drug-mechanisms-a-student-confuses",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-18",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Parkinson Disease",
+      "difficulty": 3,
+      "hook": "This patient’s tremor is mistaken for essential tremor—choose the correct bedside hallmark of Parkinson disease.",
+      "key_finding": "Resting pill-rolling tremor, bradykinesia",
+      "vignette": "A 68-year-old man presents with a 2-year history of worsening slowness of movement and a tremor that is most noticeable when his hands are resting on his lap. He reports difficulty initiating walking and small, cramped handwriting. On exam, he has bradykinesia with reduced arm swing during gait and a 4-Hz tremor that decreases during voluntary movement. Vitals are T 36.8°C, HR 78/min, BP 132/76 mmHg. No weakness, sensory loss, or cerebellar signs are present.",
+      "short_vignette": "68M with bradykinesia and resting tremor that lessens with action; reduced arm swing and small handwriting.",
+      "stem": "Which bedside feature best supports Parkinson disease over essential tremor?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Resting tremor that decreases with voluntary movement",
+          "correct": true,
+          "why": "Parkinson disease classically features a resting tremor that is reduced during purposeful action. Essential tremor is primarily an action tremor that improves at rest.",
+          "would_make_right": "Keep the vignette’s tremor description as most noticeable at rest and decreasing during voluntary movement."
+        },
+        {
+          "letter": "B",
+          "text": "Tremor that is strongest during holding a posture",
+          "correct": false,
+          "why": "A posture-holding tremor pattern is more consistent with essential tremor. Parkinson tremor is typically most prominent at rest and improves with movement.",
+          "would_make_right": "Change the vignette so the tremor is worst when he holds his hands out or maintains a posture."
+        },
+        {
+          "letter": "C",
+          "text": "Marked sensory loss with inability to detect vibration",
+          "correct": false,
+          "why": "Parkinson disease does not cause primary sensory deficits like vibration loss. This would suggest a peripheral neuropathy or posterior column process.",
+          "would_make_right": "Add exam findings of decreased vibration sense and proprioception in the feet and hands."
+        },
+        {
+          "letter": "D",
+          "text": "Intention tremor that worsens as the target is approached",
+          "correct": false,
+          "why": "Intention tremor indicates cerebellar dysfunction. Parkinson tremor is usually resting and decreases with action, not target approach.",
+          "would_make_right": "Change the tremor description to worsen during finger-to-nose near the target with dysmetria."
+        },
+        {
+          "letter": "E",
+          "text": "Normal gait with full arm swing and large, legible handwriting",
+          "correct": false,
+          "why": "Parkinson disease causes hypokinetic gait with reduced arm swing and micrographia (small, cramped handwriting). Normal gait and handwriting argue against Parkinson disease.",
+          "would_make_right": "Modify the vignette so gait is normal with full arm swing and handwriting remains large and legible."
+        }
+      ],
+      "rule": "Parkinson disease typically presents with bradykinesia and a resting tremor that improves with voluntary movement.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurologic Disorders: Parkinson Disease",
+        "USPSTF/clinical diagnostic teaching (Parkinson vs essential tremor bedside features)"
+      ],
+      "id": "neuro-parkinson-disease-this-patient-s-tre",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-18",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Asthma Inhaled Corticosteroids vs Short-Acting Beta Agonists",
+      "difficulty": 3,
+      "hook": "He asks if the rescue inhaler should be used alone because it stops wheezing immediately.",
+      "key_finding": "Persistent symptoms despite frequent SABA use",
+      "vignette": "A 19-year-old man with asthma reports worsening nighttime cough and wheezing for 3 weeks. He has used his albuterol inhaler 4-6 times daily during this period. He has no fever or sputum. Vitals: T 37.0°C, HR 104/min, RR 22/min, BP 120/70 mmHg, SpO2 94% on room air. Peak expiratory flow (best of three) is 62% of predicted. He wakes up at least twice nightly due to symptoms. Which medication strategy most directly reduces airway inflammation over time?",
+      "short_vignette": "3 weeks of nocturnal symptoms; peak flow 62% predicted; frequent albuterol use. What strategy reduces airway inflammation?",
+      "stem": "Which medication strategy best addresses his underlying airway inflammation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Use inhaled corticosteroids daily plus as-needed albuterol",
+          "correct": true,
+          "why": "Asthma symptoms reflect chronic airway inflammation; inhaled corticosteroids reduce inflammatory mediators and prevent exacerbations. Short-acting beta agonists provide rapid bronchodilation but do not treat underlying inflammation.",
+          "would_make_right": "Add that symptoms occur despite frequent rescue use and show peak flow <80% predicted, as in the vignette."
+        },
+        {
+          "letter": "B",
+          "text": "Use only a short-acting beta agonist whenever wheezing occurs",
+          "correct": false,
+          "why": "A rescue SABA treats bronchoconstriction acutely but does not control the persistent inflammatory process driving nocturnal symptoms and reduced peak flow.",
+          "would_make_right": "Change the vignette to rare, mild symptoms with near-normal peak flow and no nighttime awakenings, making SABA-only reasonable."
+        },
+        {
+          "letter": "C",
+          "text": "Use oral antibiotics for suspected bacterial bronchitis",
+          "correct": false,
+          "why": "There is no evidence of bacterial infection (no fever, no purulent sputum) and the pattern is chronic with nocturnal symptoms typical of uncontrolled asthma.",
+          "would_make_right": "Introduce fever, purulent sputum, leukocytosis, and a new acute infectious trigger consistent with bacterial infection."
+        },
+        {
+          "letter": "D",
+          "text": "Avoid controller therapy because asthma is purely bronchospasm",
+          "correct": false,
+          "why": "Asthma pathophysiology includes persistent airway inflammation and airway hyperresponsiveness; bronchodilation alone cannot prevent ongoing inflammatory narrowing.",
+          "would_make_right": "Change the vignette to complete resolution of inflammation markers and normal peak flow between episodes, contradicting persistent airway inflammation."
+        },
+        {
+          "letter": "E",
+          "text": "Switch to a mast cell stabilizer as the only long-term therapy",
+          "correct": false,
+          "why": "Mast cell stabilizers may help some patients, but they are not as effective as inhaled corticosteroids for controlling the inflammatory component driving frequent symptoms and reduced peak flow.",
+          "would_make_right": "Change vignette to symptoms largely triggered by a specific allergen with milder baseline impairment where mast cell stabilization is an intended primary strategy."
+        }
+      ],
+      "rule": "Asthma treatment requires controlling chronic airway inflammation with inhaled corticosteroids; rescue bronchodilators alone don’t prevent exacerbations.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory Pharmacology (Asthma)",
+        "GINA (Global Initiative for Asthma) guideline"
+      ],
+      "id": "resp-asthma-inhaled-corticosteroids-vs-short--he-asks-if-the-res",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-18",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

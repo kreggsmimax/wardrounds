@@ -1,0 +1,815 @@
+1
+00:00:00,100 --> 00:00:01,434
+This is Ward Rounds.
+
+2
+00:00:01,668 --> 00:00:03,713
+Step 1, question by question.
+
+3
+00:00:03,945 --> 00:00:05,845
+Today's set has 3 questions.
+
+4
+00:00:06,076 --> 00:00:08,201
+Pause whenever you need to, and commit to
+
+5
+00:00:08,221 --> 00:00:10,161
+an answer before the explanation.
+
+6
+00:00:11,200 --> 00:00:14,667
+Low MCV always means thalassemia, not iron
+
+7
+00:00:14,687 --> 00:00:18,011
+deficiency, right? This one is hematology.
+
+8
+00:00:18,242 --> 00:00:19,471
+Question 1 of 3.
+
+9
+00:00:20,188 --> 00:00:22,826
+A 34-year-old woman presents with months of
+
+10
+00:00:22,846 --> 00:00:25,881
+fatigue and pica. She reports heavy menstrual
+
+11
+00:00:25,901 --> 00:00:27,906
+bleeding and dietary restriction.
+
+12
+00:00:28,138 --> 00:00:33,671
+Vitals are T 37.0°C (98.6°F), HR 98/min, BP
+
+13
+00:00:33,691 --> 00:00:34,241
+112/70 mmHg, and SpO2 99% on room air.
+
+14
+00:00:42,955 --> 00:00:49,184
+CBC shows hemoglobin 9.2 g/dL, MCV 68 fL,
+
+15
+00:00:49,376 --> 00:00:53,200
+and RDW 18%. Peripheral smear demonstrates
+
+16
+00:00:53,220 --> 00:00:56,622
+microcytosis and hypochromia. Iron studies
+
+17
+00:00:56,642 --> 00:00:59,635
+reveal serum ferritin 6 ng/mL, serum iron 28
+
+18
+00:00:59,655 --> 00:00:59,955
+mcg/dL, and total iron-binding capacity 420
+
+19
+00:00:59,655 --> 00:01:00,205
+mcg/dL. What is the most likely diagnosis?
+
+20
+00:01:11,288 --> 00:01:13,056
+Here is the finding that decides it.
+
+21
+00:01:13,291 --> 00:01:15,980
+Low ferritin with elevated TIBC
+
+22
+00:01:16,700 --> 00:01:19,259
+Which diagnosis best explains her microcytic
+
+23
+00:01:19,279 --> 00:01:20,350
+anemia pattern?
+
+24
+00:01:21,044 --> 00:01:23,500
+Pause here. Commit to an answer before the
+
+25
+00:01:23,520 --> 00:01:24,447
+explanation.
+
+26
+00:01:29,011 --> 00:01:30,174
+The answer is A.
+
+27
+00:01:30,393 --> 00:01:32,029
+Iron deficiency anemia.
+
+28
+00:01:32,728 --> 00:01:35,391
+Option A. Iron deficiency anemia.
+
+29
+00:01:35,625 --> 00:01:38,446
+Low ferritin indicates depleted iron stores.
+
+30
+00:01:38,678 --> 00:01:42,263
+Elevated TIBC with low serum iron supports iron
+
+31
+00:01:42,283 --> 00:01:44,540
+deficiency rather than impaired globin
+
+32
+00:01:44,560 --> 00:01:45,446
+synthesis.
+
+33
+00:01:46,495 --> 00:01:48,829
+Option B. Thalassemia trait.
+
+34
+00:01:49,063 --> 00:01:51,675
+Thalassemia trait typically has normal or
+
+35
+00:01:51,695 --> 00:01:54,267
+elevated iron stores and often a relatively
+
+36
+00:01:54,287 --> 00:01:57,596
+normal RDW. Her iron studies show depleted
+
+37
+00:01:57,616 --> 00:02:00,109
+stores. For B to be the answer, you
+
+38
+00:02:00,129 --> 00:02:02,806
+would need this: Change ferritin to normal or
+
+39
+00:02:02,826 --> 00:02:06,069
+high (e.g., 100 ng/mL) and make TIBC low/normal
+
+40
+00:02:06,089 --> 00:02:06,639
+while keeping microcytosis.
+
+41
+00:02:11,728 --> 00:02:14,852
+Option C. Anemia of chronic inflammation.
+
+42
+00:02:15,086 --> 00:02:18,066
+Anemia of chronic inflammation usually shows low
+
+43
+00:02:18,086 --> 00:02:21,882
+serum iron with low/normal TIBC due to increased
+
+44
+00:02:21,902 --> 00:02:24,749
+hepcidin. Her TIBC is elevated.
+
+45
+00:02:24,981 --> 00:02:26,658
+For C to be the answer, you would
+
+46
+00:02:26,678 --> 00:02:29,724
+need this: Add a chronic inflammatory condition
+
+47
+00:02:29,744 --> 00:02:33,316
+and change TIBC to low/normal with ferritin
+
+48
+00:02:33,336 --> 00:02:36,249
+elevated (not 6 ng/mL).
+
+49
+00:02:37,295 --> 00:02:40,010
+Option D. Sideroblastic anemia.
+
+50
+00:02:40,245 --> 00:02:42,922
+Sideroblastic anemia is characterized by
+
+51
+00:02:42,942 --> 00:02:45,751
+impaired heme synthesis and often increased iron
+
+52
+00:02:45,771 --> 00:02:48,500
+stores. Her ferritin is markedly low.
+
+53
+00:02:48,732 --> 00:02:50,501
+For D to be the answer, you would
+
+54
+00:02:50,521 --> 00:02:53,633
+need this: Add ring sideroblasts on smear and
+
+55
+00:02:53,653 --> 00:02:56,659
+change ferritin to elevated with higher iron and
+
+56
+00:02:56,679 --> 00:02:58,105
+low TIBC.
+
+57
+00:02:59,128 --> 00:03:01,146
+Option E. Lead poisoning.
+
+58
+00:03:01,381 --> 00:03:04,413
+Lead poisoning causes microcytosis and can show
+
+59
+00:03:04,433 --> 00:03:07,176
+basophilic stippling, but iron stores are not
+
+60
+00:03:07,196 --> 00:03:09,215
+depleted like in iron deficiency.
+
+61
+00:03:09,446 --> 00:03:11,795
+The vignette lacks exposure and shows low
+
+62
+00:03:11,815 --> 00:03:14,321
+ferritin. For E to be the answer, you
+
+63
+00:03:14,341 --> 00:03:17,531
+would need this: Add relevant exposure (e.g.,
+
+64
+00:03:17,591 --> 00:03:20,413
+old paint renovation) and include basophilic
+
+65
+00:03:20,433 --> 00:03:22,978
+stippling, while changing ferritin to normal.
+
+66
+00:03:24,161 --> 00:03:26,852
+Microcytic anemia with low ferritin and high
+
+67
+00:03:26,872 --> 00:03:30,970
+TIBC indicates iron deficiency, not thalassemia
+
+68
+00:03:30,990 --> 00:03:31,956
+or inflammation.
+
+69
+00:03:32,661 --> 00:03:35,628
+A student thinks vancomycin is killing bacteria
+
+70
+00:03:35,648 --> 00:03:38,497
+by inhibiting protein synthesis—what actually
+
+71
+00:03:38,517 --> 00:03:41,143
+happens? This one is pharmacology.
+
+72
+00:03:41,375 --> 00:03:42,669
+Question 2 of 3.
+
+73
+00:03:43,728 --> 00:03:47,063
+A 62-year-old man with fever and cellulitis has
+
+74
+00:03:47,083 --> 00:03:49,340
+blood cultures growing methicillin-resistant
+
+75
+00:03:49,360 --> 00:03:52,066
+Staphylococcus aureus. He is started on
+
+76
+00:03:52,086 --> 00:03:55,079
+vancomycin and, after 48 hours, his renal
+
+77
+00:03:55,099 --> 00:03:55,399
+function is worsening: serum creatinine rises
+
+78
+00:03:55,099 --> 00:03:55,649
+from 0.9 mg/dL to 1.7 mg/dL.
+
+79
+00:04:05,495 --> 00:04:07,948
+Meanwhile, the lesion continues to drain
+
+80
+00:04:07,968 --> 00:04:10,737
+purulent material despite antibiotics.
+
+81
+00:04:10,971 --> 00:04:18,305
+Vitals show T 38.7°C, HR 110/min, BP 118/72
+
+82
+00:04:19,353 --> 00:04:22,963
+mmHg. No other new organisms are identified.
+
+83
+00:04:23,195 --> 00:04:25,872
+Assuming adequate drug levels, which mechanism
+
+84
+00:04:25,892 --> 00:04:28,517
+best explains vancomycin’s bactericidal
+
+85
+00:04:28,537 --> 00:04:29,266
+activity?
+
+86
+00:04:30,461 --> 00:04:32,230
+Here is the finding that decides it.
+
+87
+00:04:32,464 --> 00:04:34,996
+Binds D-Ala-D-Ala, inhibits cell wall
+
+88
+00:04:35,687 --> 00:04:38,023
+What mechanism explains vancomycin’s
+
+89
+00:04:38,043 --> 00:04:40,640
+bactericidal activity in MRSA?
+
+90
+00:04:41,354 --> 00:04:43,811
+Pause here. Commit to an answer before the
+
+91
+00:04:43,831 --> 00:04:44,757
+explanation.
+
+92
+00:04:49,321 --> 00:04:50,577
+The answer is A.
+
+93
+00:04:50,795 --> 00:04:53,288
+Inhibits bacterial cell wall synthesis by
+
+94
+00:04:53,308 --> 00:04:54,827
+binding D-Ala-D-Ala.
+
+95
+00:04:55,545 --> 00:04:59,065
+Option A. Inhibits bacterial cell wall synthesis
+
+96
+00:04:59,085 --> 00:05:02,196
+by binding D-Ala-D-Ala. Vancomycin binds the
+
+97
+00:05:02,216 --> 00:05:05,564
+D-Ala-D-Ala termini of peptidoglycan precursors,
+
+98
+00:05:05,677 --> 00:05:08,511
+blocking cross-linking and cell wall synthesis.
+
+99
+00:05:08,745 --> 00:05:11,015
+This is bactericidal for susceptible
+
+100
+00:05:11,035 --> 00:05:12,843
+Gram-positive organisms.
+
+101
+00:05:13,879 --> 00:05:17,464
+Option B. Inhibits bacterial 50S ribosomal
+
+102
+00:05:17,484 --> 00:05:19,937
+subunit to block protein synthesis.
+
+103
+00:05:20,171 --> 00:05:23,493
+Macrolides, lincosamides, and chloramphenicol
+
+104
+00:05:23,513 --> 00:05:26,439
+inhibit protein synthesis via ribosomes.
+
+105
+00:05:26,671 --> 00:05:29,860
+Vancomycin acts on cell wall synthesis instead.
+
+106
+00:05:30,092 --> 00:05:31,796
+For B to be the answer, you would
+
+107
+00:05:31,816 --> 00:05:34,611
+need this: Replace vancomycin in the vignette
+
+108
+00:05:34,631 --> 00:05:37,294
+with clindamycin and ask about its mechanism.
+
+109
+00:05:38,312 --> 00:05:42,108
+Option C. Inhibits DNA gyrase, preventing DNA
+
+110
+00:05:42,128 --> 00:05:45,163
+replication. Fluoroquinolones inhibit DNA
+
+111
+00:05:45,183 --> 00:05:49,716
+gyrase/topoisomerase. Vancomycin does not target
+
+112
+00:05:49,736 --> 00:05:52,637
+nucleic acid replication. For C to be the
+
+113
+00:05:52,657 --> 00:05:54,926
+answer, you would need this: Change the
+
+114
+00:05:54,946 --> 00:05:57,663
+antibiotic mentioned to a fluoroquinolone and
+
+115
+00:05:57,683 --> 00:05:59,583
+ask about DNA gyrase.
+
+116
+00:06:00,645 --> 00:06:03,573
+Option D. Disrupts cell membranes by forming
+
+117
+00:06:03,593 --> 00:06:06,865
+pores. That mechanism is associated with agents
+
+118
+00:06:06,885 --> 00:06:10,286
+like polymyxins. Vancomycin does not function by
+
+119
+00:06:10,306 --> 00:06:12,825
+membrane pore formation. For D to be the
+
+120
+00:06:12,845 --> 00:06:15,273
+answer, you would need this: Replace the
+
+121
+00:06:15,293 --> 00:06:18,325
+antibiotic with polymyxin B and ask about pore
+
+122
+00:06:18,345 --> 00:06:19,101
+formation.
+
+123
+00:06:20,145 --> 00:06:23,415
+Option E. Inhibits folate synthesis by blocking
+
+124
+00:06:23,435 --> 00:06:25,361
+dihydropteroate synthase.
+
+125
+00:06:25,595 --> 00:06:28,983
+Trimethoprim/sulfamethoxazole inhibit folate
+
+126
+00:06:29,003 --> 00:06:32,089
+pathway enzymes. Vancomycin’s target is
+
+127
+00:06:32,109 --> 00:06:34,865
+peptidoglycan cross-linking. For E to be the
+
+128
+00:06:34,885 --> 00:06:38,062
+answer, you would need this: Replace vancomycin
+
+129
+00:06:38,082 --> 00:06:41,023
+with sulfamethoxazole-trimethoprim and ask about
+
+130
+00:06:41,043 --> 00:06:42,943
+folate synthesis inhibition.
+
+131
+00:06:43,945 --> 00:06:46,846
+Vancomycin is a glycopeptide that inhibits
+
+132
+00:06:46,866 --> 00:06:49,544
+Gram-positive cell wall synthesis by binding
+
+133
+00:06:49,564 --> 00:06:50,595
+D-Ala-D-Ala.
+
+134
+00:06:51,307 --> 00:06:54,182
+Don’t miss that HIV CD4 count predicts
+
+135
+00:06:54,202 --> 00:06:57,343
+opportunistic infections. This one is infectious
+
+136
+00:06:57,363 --> 00:06:59,710
+disease. Question 3 of 3.
+
+137
+00:07:00,411 --> 00:07:03,799
+A 34-year-old man with untreated HIV presents
+
+138
+00:07:03,819 --> 00:07:06,128
+with 2 weeks of progressive dyspnea and
+
+139
+00:07:06,148 --> 00:07:09,328
+nonproductive cough. He has low-grade fevers and
+
+140
+00:07:09,348 --> 00:07:13,868
+has lost weight. Vitals: T 38.2 C, HR
+
+141
+00:07:13,888 --> 00:07:19,827
+112/min, RR 28/min, SpO2 88% on room air.
+
+142
+00:07:20,811 --> 00:07:23,777
+Labs show CD4 count of 48 cells/mm3.
+
+143
+00:07:25,156 --> 00:07:27,346
+Chest radiograph is nonfocal.
+
+144
+00:07:27,577 --> 00:07:30,228
+CT scan demonstrates diffuse bilateral
+
+145
+00:07:30,248 --> 00:07:33,399
+ground-glass opacities. Which pathogen is most
+
+146
+00:07:33,419 --> 00:07:35,490
+likely responsible for his condition?
+
+147
+00:07:36,545 --> 00:07:38,313
+Here is the finding that decides it.
+
+148
+00:07:38,547 --> 00:07:41,355
+Diffuse bilateral ground-glass opacities
+
+149
+00:07:42,073 --> 00:07:44,290
+Which organism most likely causes his
+
+150
+00:07:44,310 --> 00:07:47,382
+opportunistic pneumonia given his CD4 count and
+
+151
+00:07:47,402 --> 00:07:48,683
+CT findings?
+
+152
+00:07:49,389 --> 00:07:51,845
+Pause here. Commit to an answer before the
+
+153
+00:07:51,865 --> 00:07:52,791
+explanation.
+
+154
+00:07:57,356 --> 00:07:58,585
+The answer is A.
+
+155
+00:07:58,645 --> 00:08:00,229
+Pneumocystis jirovecii.
+
+156
+00:08:00,933 --> 00:08:03,333
+Option A. Pneumocystis jirovecii.
+
+157
+00:08:03,567 --> 00:08:07,336
+P. jirovecii causes subacute cough and dyspnea
+
+158
+00:08:07,356 --> 00:08:10,059
+in advanced HIV (low CD4).
+
+159
+00:08:10,291 --> 00:08:13,034
+CT classically shows diffuse bilateral
+
+160
+00:08:13,054 --> 00:08:14,691
+ground-glass opacities.
+
+161
+00:08:15,733 --> 00:08:19,041
+Option B. Mycobacterium tuberculosis.
+
+162
+00:08:19,275 --> 00:08:22,070
+TB more often presents with chronic symptoms,
+
+163
+00:08:22,130 --> 00:08:24,636
+possible cavitary lesions, and may show
+
+164
+00:08:24,656 --> 00:08:27,663
+upper-lobe predominance. The vignette emphasizes
+
+165
+00:08:27,683 --> 00:08:30,834
+nonfocal radiograph and ground-glass opacities
+
+166
+00:08:30,854 --> 00:08:32,872
+in severe CD4 depletion.
+
+167
+00:08:33,104 --> 00:08:34,715
+For B to be the answer, you would
+
+168
+00:08:34,735 --> 00:08:38,097
+need this: Change CT to show apical cavitation
+
+169
+00:08:38,117 --> 00:08:40,584
+with tree-in-bud nodules and add night sweats
+
+170
+00:08:40,604 --> 00:08:41,675
+and hemoptysis.
+
+171
+00:08:42,699 --> 00:08:45,402
+Option C. Histoplasma capsulatum.
+
+172
+00:08:45,636 --> 00:08:49,076
+Disseminated histoplasmosis can occur in HIV,
+
+173
+00:08:49,255 --> 00:08:51,800
+but the typical presentation includes systemic
+
+174
+00:08:51,820 --> 00:08:54,221
+findings such as hepatosplenomegaly and
+
+175
+00:08:54,241 --> 00:08:57,590
+cytopenias; CT patterns are not the classic
+
+176
+00:08:57,610 --> 00:08:59,668
+ground-glass pattern described here.
+
+177
+00:08:59,899 --> 00:09:01,537
+For C to be the answer, you would
+
+178
+00:09:01,557 --> 00:09:04,314
+need this: Add hepatosplenomegaly and urine
+
+179
+00:09:04,334 --> 00:09:06,971
+antigen positivity consistent with disseminated
+
+180
+00:09:06,991 --> 00:09:08,405
+histoplasmosis.
+
+181
+00:09:09,599 --> 00:09:13,885
+Option D. Cytomegalovirus. CMV pneumonia is more
+
+182
+00:09:13,905 --> 00:09:16,385
+characteristic of severe immunosuppression and
+
+183
+00:09:16,405 --> 00:09:18,831
+often presents with different imaging findings;
+
+184
+00:09:19,010 --> 00:09:21,727
+the classic HIV opportunistic pneumonia with
+
+185
+00:09:21,747 --> 00:09:24,331
+diffuse ground-glass opacities is P.
+
+186
+00:09:24,615 --> 00:09:27,332
+jirovecii. For D to be the answer, you
+
+187
+00:09:27,352 --> 00:09:29,950
+would need this: Change the vignette to include
+
+188
+00:09:29,970 --> 00:09:33,240
+end-organ CMV disease with biopsy-proven CMV
+
+189
+00:09:33,260 --> 00:09:34,923
+inclusions from lung tissue.
+
+190
+00:09:35,933 --> 00:09:38,570
+Option E. Streptococcus pneumoniae.
+
+191
+00:09:38,804 --> 00:09:42,205
+S. pneumoniae causes typical community-acquired
+
+192
+00:09:42,225 --> 00:09:44,771
+bacterial pneumonia, usually with focal
+
+193
+00:09:44,791 --> 00:09:47,455
+consolidation and productive cough, not the
+
+194
+00:09:47,475 --> 00:09:50,375
+diffuse ground-glass opacities typical of P.
+
+195
+00:09:50,712 --> 00:09:53,350
+jirovecii. For E to be the answer, you
+
+196
+00:09:53,370 --> 00:09:56,310
+would need this: Replace the CT description with
+
+197
+00:09:56,330 --> 00:09:59,021
+focal lobar consolidation and add a productive
+
+198
+00:09:59,041 --> 00:10:01,585
+cough with neutrophilic leukocytosis.
+
+199
+00:10:02,799 --> 00:10:05,950
+In advanced HIV with low CD4, match
+
+200
+00:10:05,970 --> 00:10:08,240
+opportunistic infections to their classic
+
+201
+00:10:08,260 --> 00:10:09,963
+imaging and symptom tempo.
+
+202
+00:10:10,672 --> 00:10:15,010
+Next: Aortic stenosis. Same format, same honesty
+
+203
+00:10:15,030 --> 00:10:16,364
+about the wrong answers.
+
+204
+00:10:16,596 --> 00:10:18,404
+Subscribe so you don't miss it.

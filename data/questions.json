@@ -14927,6 +14927,183 @@
         "date": "2026-12-18",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "id",
+      "topic": "Malaria Antigen Detection",
+      "difficulty": 3,
+      "hook": "You hear, “The smear is negative—so malaria is ruled out?”",
+      "key_finding": "Thin/Plasma smear shows ring forms",
+      "vignette": "A 29-year-old man presents 10 days after returning from rural Ghana with intermittent fevers and chills. Vitals: T 39.7 C (103.5 F), HR 112/min, BP 108/70 mmHg, RR 18/min, SpO2 99% on room air. He reports headache and myalgias. Initial thick smear for malaria is negative; a rapid antigen test is performed and is positive for Plasmodium. CBC shows Hb 12.2 g/dL, platelets 145,000/µL, and creatinine 0.9 mg/dL. What is the single best next diagnostic step to confirm the species and quantify parasitemia?",
+      "short_vignette": "Febrile traveler; initial thick smear negative; antigen test positive. Best next step: confirm with thin smear for species/parasitism.",
+      "stem": "Which test should be performed next to confirm malaria species and parasitemia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Obtain a thin blood smear for species identification and estimate parasitemia",
+          "correct": true,
+          "why": "A positive malaria antigen test indicates Plasmodium antigen presence, but species and parasite burden are determined by microscopy. A thin smear allows morphological identification (e.g., ring forms) and parasitemia estimation.",
+          "would_make_right": "Add that the lab has only performed a thick smear; then specify that a thin smear has not yet been reviewed, prompting thin-smear species confirmation."
+        },
+        {
+          "letter": "B",
+          "text": "Repeat only the rapid antigen test on a fresh sample",
+          "correct": false,
+          "why": "Antigen tests detect malaria but do not reliably provide species or quantify parasitemia for management decisions. Confirmation and quantification require microscopy.",
+          "would_make_right": "If the vignette asked only whether malaria is present (not species/parasitemia), then repeating antigen could be reasonable; otherwise keep the current question about confirmation/species."
+        },
+        {
+          "letter": "C",
+          "text": "Order a cerebrospinal fluid analysis for malaria parasites",
+          "correct": false,
+          "why": "CSF evaluation is reserved for suspected meningitis or cerebral malaria complications, and malaria parasites are not routinely sought in CSF. The vignette has no signs of meningismus.",
+          "would_make_right": "Add severe altered mental status with neck stiffness or focal neurologic deficits consistent with meningitis/cerebral malaria to make CSF evaluation plausible."
+        },
+        {
+          "letter": "D",
+          "text": "Perform a peripheral blood smear once more and stop if still negative",
+          "correct": false,
+          "why": "Malaria diagnosis relies on adequate microscopy, and if initial microscopy is negative but suspicion remains, further evaluation is needed. Stopping after another negative smear without using a thin smear for species/parasitism is incorrect.",
+          "would_make_right": "Change the question to ask about malaria screening frequency despite no antigen positivity and remove the need to confirm species; then repeated microscopy could be emphasized."
+        },
+        {
+          "letter": "E",
+          "text": "Assume the fever is viral and provide symptomatic care without malaria evaluation",
+          "correct": false,
+          "why": "A positive antigen test after a malaria-endemic exposure makes malaria highly likely. Dismissing the diagnosis contradicts the objective test result and risks delayed treatment.",
+          "would_make_right": "Remove the antigen positivity and provide a negative antigen plus a low-pretest travel risk; then symptomatic care could be defensible."
+        }
+      ],
+      "rule": "In suspected malaria, microscopy with a thin smear confirms species and quantifies parasitemia—even when rapid tests are positive.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Malaria",
+        "CDC Yellow Book (Malaria Diagnosis: microscopy thick/thin smears and species identification)"
+      ],
+      "id": "id-malaria-antigen-detection-you-hear-the-smear",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-18",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Opioid Mechanism of Action",
+      "difficulty": 2,
+      "hook": "This pain relief came from blocking dopamine in the brain—but what do opioids actually do?",
+      "key_finding": "Opioids activate μ receptors Gi",
+      "vignette": "A 34-year-old man is brought to the ED for severe crushing abdominal pain. He has pinpoint pupils and a respiratory rate of 8/min. Naloxone is administered and his breathing improves within minutes. He previously reported taking an opioid for pain. His friend asks why it worked so quickly, since it seemed to stop all his pain sensations. Vitals after improvement: BP 128/74 mmHg, HR 96/min, RR 14/min. What brain receptor change is most directly responsible for opioid analgesia?",
+      "short_vignette": "Opioid overdose treated with naloxone improves RR quickly; which receptor mechanism causes analgesia?",
+      "stem": "Which receptor mechanism most directly mediates opioid-induced analgesia in the CNS?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Agonism at μ-opioid receptors coupled to Gi decreases cAMP",
+          "correct": true,
+          "why": "μ-opioid receptor activation is Gi-coupled, decreasing cAMP and reducing neuronal excitability, producing analgesia.",
+          "would_make_right": "Add that the patient’s symptoms improve with naloxone and note opioid effects are mediated by μ receptors in the CNS."
+        },
+        {
+          "letter": "B",
+          "text": "Antagonism at NMDA receptors reduces excitatory glutamate signaling",
+          "correct": false,
+          "why": "NMDA antagonism is characteristic of drugs like ketamine, not opioids. The vignette centers on opioid reversal with naloxone.",
+          "would_make_right": "Replace naloxone reversal with improvement after an NMDA antagonist exposure and specify NMDA blockade."
+        },
+        {
+          "letter": "C",
+          "text": "Agonism at GABA-A receptors increases chloride influx",
+          "correct": false,
+          "why": "GABA-A agonists (eg, benzodiazepines) increase inhibitory neurotransmission via chloride influx, causing sedation and anxiolysis, not classic opioid analgesia.",
+          "would_make_right": "Change the medication to a benzodiazepine and describe GABA-A–mediated sedation rather than pin-point pupils reversed by naloxone."
+        },
+        {
+          "letter": "D",
+          "text": "Blockade of dopamine D2 receptors decreases movement and pain signaling",
+          "correct": false,
+          "why": "Dopamine D2 blockade is not the mechanism of opioid analgesia. The patient’s rapid response to naloxone indicates μ-opioid receptor involvement.",
+          "would_make_right": "Specify that the drug is a D2 antagonist and remove naloxone reversal from the vignette."
+        },
+        {
+          "letter": "E",
+          "text": "Inhibition of acetylcholinesterase increases acetylcholine at nicotinic receptors",
+          "correct": false,
+          "why": "Acetylcholinesterase inhibitors increase acetylcholine and cause cholinergic toxicity, not opioid-specific analgesia reversed by naloxone.",
+          "would_make_right": "Introduce cholinergic findings (eg, salivation, lacrimation) and remove naloxone improvement from the vignette."
+        }
+      ],
+      "rule": "Opioids produce analgesia by activating μ receptors, which are Gi-coupled and reduce neuronal excitability.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Opioid Analgesics",
+        "Goodman & Gilman: Opioid Receptors (μ, Gi-coupled)"
+      ],
+      "id": "pharm-opioid-mechanism-of-action-this-pain-relief-c",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-18",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Asthma Pathophysiology",
+      "difficulty": 3,
+      "hook": "The patient improves with a beta blocker—are you sure this isn’t asthma?",
+      "key_finding": "Wheezing with prolonged expiration",
+      "vignette": "A 24-year-old woman with a history of seasonal allergies presents with 2 days of progressive shortness of breath and cough. She reports nighttime symptoms and worse breathing after exposure to dust. Vitals: HR 108/min, BP 122/74 mmHg, RR 24/min, SpO2 91% on room air. Exam shows diffuse expiratory wheezes and prolonged expiratory phase. Chest X-ray shows no focal consolidation. Given her symptoms, an airway-directed bronchodilator is administered and her wheezing improves within minutes. She asks why her symptoms respond to medication that relaxes smooth muscle—what is the direct effect of that mechanism?",
+      "short_vignette": "24F with seasonal allergies, diffuse expiratory wheeze, prolonged expiration, SpO2 91%. Bronchodilator rapidly improves symptoms.",
+      "stem": "Which direct effect best explains rapid bronchodilation in asthma?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increased intracellular cAMP in airway smooth muscle",
+          "correct": true,
+          "why": "Beta-2 receptor activation increases cAMP, which relaxes bronchial smooth muscle and quickly improves airflow.",
+          "would_make_right": "Change the bronchodilator to a beta-2 agonist (eg, albuterol) and specify improvement occurs within minutes."
+        },
+        {
+          "letter": "B",
+          "text": "Increased intracellular calcium in airway smooth muscle",
+          "correct": false,
+          "why": "Raising intracellular calcium promotes bronchoconstriction via smooth muscle contraction, worsening airflow.",
+          "would_make_right": "Add that the medication directly increases smooth muscle calcium and the patient’s wheeze worsens soon after."
+        },
+        {
+          "letter": "C",
+          "text": "Reduced degradation of bradykinin in the lung",
+          "correct": false,
+          "why": "Bradykinin breakdown is not a primary mechanism of acute bronchodilation in asthma.",
+          "would_make_right": "Specify she is taking an agent that inhibits bradykinin degradation and that it causes bronchodilation."
+        },
+        {
+          "letter": "D",
+          "text": "Neutrophil recruitment to airway epithelium",
+          "correct": false,
+          "why": "Neutrophilic recruitment is not the mechanism of rapid symptom relief in typical asthma; it would not explain minutes-long improvement.",
+          "would_make_right": "Add that the treatment specifically increases neutrophil influx and that wheezing improves rapidly."
+        },
+        {
+          "letter": "E",
+          "text": "Activation of mast cell degranulation from IgE cross-linking",
+          "correct": false,
+          "why": "IgE cross-linking triggers mast cell degranulation and bronchoconstriction, not immediate bronchodilation.",
+          "would_make_right": "Replace the bronchodilator with an exposure that triggers IgE-mediated degranulation and symptoms worsen."
+        }
+      ],
+      "rule": "In acute asthma, bronchodilators act quickly by relaxing airway smooth muscle through cAMP-mediated signaling.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory (Asthma) / Pharmacology (β2 agonists)",
+        "GINA Guidelines (Asthma management overview)"
+      ],
+      "id": "resp-asthma-pathophysiology-the-patient-improv",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-18",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

@@ -16048,6 +16048,301 @@
         "date": "2026-12-19",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "renal",
+      "topic": "Hyperkalemia: Cellular Shift vs True Potassium Excess",
+      "difficulty": 2,
+      "hook": "A patient with hyperkalemia asks whether insulin is needed for all causes—spot the cellular shift clue.",
+      "key_finding": "Rhabdomyolysis with acidemia",
+      "vignette": "A 28-year-old man is brought to the emergency department after several hours of being immobilized on the floor. He is confused and complains of muscle pain. Vitals: HR 96/min, BP 142/86 mmHg, RR 22/min, T 37.1 C. Labs show potassium 6.4 mEq/L, creatinine 1.0 mg/dL, glucose 96 mg/dL. Venous blood gas reveals pH 7.18. Serum creatine kinase is markedly elevated. ECG shows tall, narrow-based T waves. Which immediate mechanism best explains the high potassium level here?",
+      "short_vignette": "Immobilization with rhabdomyolysis, pH 7.18, K+ 6.4, normal creatinine: asks about mechanism of hyperkalemia.",
+      "stem": "What mechanism best explains this patient’s hyperkalemia before kidney function fails?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Acidemia drives potassium from cells via H+ exchange",
+          "correct": true,
+          "why": "Low pH causes hydrogen ions to enter cells, displacing potassium into the extracellular fluid. This produces hyperkalemia even when creatinine is still normal.",
+          "would_make_right": "Keep the same K+ and normal creatinine but change pH to 7.40; this would make cellular shift hyperkalemia less likely and shift the explanation away from acidemia."
+        },
+        {
+          "letter": "B",
+          "text": "Increased aldosterone causes renal potassium reabsorption failure",
+          "correct": false,
+          "why": "Aldosterone normally promotes potassium excretion by increasing collecting duct potassium secretion. Hyperkalemia from aldosterone excess would not fit the mechanism.",
+          "would_make_right": "Replace the vignette with findings of hypoaldosteronism (eg, hypotension plus high renin/low aldosterone) and abnormal creatinine or urine indices to make aldosterone deficiency relevant."
+        },
+        {
+          "letter": "C",
+          "text": "Insufficient insulin prevents cellular potassium uptake",
+          "correct": false,
+          "why": "Insulin deficiency can raise extracellular potassium, but the vignette includes normal glucose and a primary acidemia/trauma trigger with rhabdomyolysis. The question targets acid-driven cellular shift.",
+          "would_make_right": "Change glucose to 420 mg/dL with anion gap metabolic acidosis typical of diabetic ketoacidosis; insulin deficiency would then become the best mechanism."
+        },
+        {
+          "letter": "D",
+          "text": "Hypocalcemia directly increases potassium secretion into plasma",
+          "correct": false,
+          "why": "Calcium abnormalities affect cardiac excitability but do not directly account for potassium elevation mechanism described here.",
+          "would_make_right": "Add severe hypocalcemia with symptoms of tetany and remove the rhabdomyolysis/acidemia emphasis; then calcium effects could be discussed as a separate issue."
+        },
+        {
+          "letter": "E",
+          "text": "Hyperkalemia occurs because sodium reabsorption increases in the collecting duct",
+          "correct": false,
+          "why": "Increased sodium reabsorption promotes potassium secretion, which lowers potassium. This misunderstanding confuses sodium handling with potassium retention direction.",
+          "would_make_right": "Include evidence of increased potassium excretion failing (eg, markedly high urine potassium with mineralocorticoid deficiency removed) would be needed to support a collecting-duct sodium/potassium handling explanation."
+        }
+      ],
+      "rule": "Acidemia and tissue injury can raise serum potassium by shifting K+ out of cells, independent of kidney failure.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Renal Physiology / Electrolytes",
+        "Kidney Physiology (cellular shift with acidemia), standard USMLE mechanisms"
+      ],
+      "id": "renal-hyperkalemia-cellular-shift-vs-true-pota-a-patient-with-hyp",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-19",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "COPD Pathophysiology: Emphysema And Gas Exchange",
+      "difficulty": 3,
+      "hook": "He thinks wheezing means asthma, but his problem is emphysema with impaired diffusion and V/Q mismatch, right?",
+      "key_finding": "Low DLCO with emphysema",
+      "vignette": "A 68-year-old man with a 50 pack-year smoking history has progressive dyspnea for years, worse with exertion. He reports a chronic morning cough with scant sputum and no clear seasonal triggers. On exam, he is barrel-chested with prolonged expiration. Vitals are T 37.0°C, HR 92/min, BP 132/78 mmHg, RR 22/min, SpO2 90% on room air. Spirometry shows FEV1/FVC 0.58 with persistent obstruction. Lung volumes show hyperinflation. Diffusing capacity is decreased to 42% predicted. Which pathophysiologic finding best explains his reduced DLCO?",
+      "short_vignette": "Smoker with COPD, hyperinflation, and DLCO 42% predicted asks for mechanism behind emphysema gas-exchange loss.",
+      "stem": "Which pathophysiologic finding best explains his reduced DLCO?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Destruction of alveolar septa reducing surface area for diffusion",
+          "correct": true,
+          "why": "Emphysema is characterized by alveolar septal destruction, which decreases the surface area available for gas diffusion, lowering DLCO.",
+          "would_make_right": "Replace the vignette’s DLCO 42% predicted with a statement that the patient has emphysema from centriacinar damage causing loss of alveolar surface area."
+        },
+        {
+          "letter": "B",
+          "text": "Airway smooth muscle constriction causing episodic reversible airflow obstruction",
+          "correct": false,
+          "why": "This describes asthma physiology; asthma can cause wheeze and reversibility but does not primarily lower DLCO from loss of alveolar surface area.",
+          "would_make_right": "Change the vignette to include markedly reversible spirometry after bronchodilator and omitting DLCO reduction."
+        },
+        {
+          "letter": "C",
+          "text": "Thickening of pulmonary capillary endothelium limiting oxygen transfer",
+          "correct": false,
+          "why": "Capillary endothelium thickening is more typical of interstitial lung diseases, which are not the central mechanism of COPD-associated low DLCO in emphysema.",
+          "would_make_right": "Add CT findings of interstitial fibrosis and replace hyperinflation with restrictive pattern spirometry."
+        },
+        {
+          "letter": "D",
+          "text": "Mucus plugging of small airways with normal alveolar surface area",
+          "correct": false,
+          "why": "Mucus plugging can contribute to airflow obstruction in chronic bronchitis, but it does not directly account for a markedly reduced DLCO due to alveolar septal destruction.",
+          "would_make_right": "Modify the vignette to emphasize chronic productive cough without emphysematous signs and add a normal DLCO despite obstruction."
+        },
+        {
+          "letter": "E",
+          "text": "Increased pulmonary vascular resistance causing right-to-left shunting",
+          "correct": false,
+          "why": "Right-to-left shunting is not the primary explanation for reduced DLCO in emphysema; COPD primarily causes V/Q mismatch and diffusion impairment without requiring shunt physiology.",
+          "would_make_right": "Include clinical and imaging evidence of hepatopulmonary syndrome or intracardiac shunt and provide ABG findings consistent with true shunting."
+        }
+      ],
+      "rule": "In emphysema, alveolar septal destruction lowers DLCO by reducing diffusion surface area.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pulmonary Function Tests and COPD/Emphysema",
+        "Global Initiative for Chronic Obstructive Lung Disease (GOLD) - COPD physiology overview"
+      ],
+      "id": "resp-copd-pathophysiology-emphysema-and-gas-e-he-thinks-wheezing",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-19",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Acute Respiratory Distress Syndrome",
+      "difficulty": 3,
+      "hook": "This patient has ARDS—what injury pattern explains the diffuse alveolar damage?",
+      "key_finding": "Diffuse alveolar damage: hyaline membranes",
+      "vignette": "A 62-year-old man develops progressive shortness of breath 2 days after a large aspiration event. On arrival he is tachypneic and hypoxic. Vitals: T 38.2 C, HR 112/min, BP 128/76 mmHg, RR 34/min, SpO2 82% on room air. Arterial blood gas shows PaO2 58 mmHg with an FiO2 of 0.60. Portable chest x-ray demonstrates bilateral diffuse opacities. CT angiography excludes pulmonary embolism. Bronchoalveolar lavage later shows protein-rich edema fluid. Mechanical ventilation is started. In the lung histology, what finding best explains the pathogenesis of his respiratory failure?",
+      "short_vignette": "Post-aspiration, bilateral opacities, PaO2/FiO2 low; question asks for ARDS-specific histology explaining protein-rich edema.",
+      "stem": "Which histologic change best accounts for his diffuse alveolar damage?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hyaline membranes lining alveoli from protein leakage",
+          "correct": true,
+          "why": "ARDS causes diffuse alveolar epithelial and capillary injury, leading to protein-rich exudate that forms hyaline membranes.",
+          "would_make_right": "Specify lung biopsy shows hyaline membranes along alveolar walls."
+        },
+        {
+          "letter": "B",
+          "text": "Increased mucous plugging with eosinophilic infiltration in bronchioles",
+          "correct": false,
+          "why": "This describes allergic asthma–type airway inflammation and obstruction, not diffuse alveolar-capillary injury.",
+          "would_make_right": "Add a wheezing-dominant presentation with eosinophils and reversible obstruction rather than bilateral opacities."
+        },
+        {
+          "letter": "C",
+          "text": "Griffiths spaces obliteration by proliferating fibroblasts",
+          "correct": false,
+          "why": "Fibroproliferation suggests later-stage post-injury remodeling, not the initial hallmark change causing acute hypoxemia.",
+          "would_make_right": "Change the timeframe to months with established fibrosis and traction bronchiectasis."
+        },
+        {
+          "letter": "D",
+          "text": "Alveolar hemorrhage from capillary rupture with hemosiderin-laden macrophages",
+          "correct": false,
+          "why": "That pattern suggests pulmonary capillaritis/Goodpasture disease rather than ARDS diffuse alveolar damage.",
+          "would_make_right": "Add hemoptysis and positive anti-GBM antibodies, with hemorrhage predominating on imaging."
+        },
+        {
+          "letter": "E",
+          "text": "Atelectasis due to surfactant deficiency from impaired type II pneumocyte function",
+          "correct": false,
+          "why": "Surfactant deficiency classically causes neonatal respiratory distress syndrome physiology, not ARDS hyaline membranes.",
+          "would_make_right": "Make the patient a neonate with prematurity and low surfactant-related findings, not aspiration-triggered ARDS."
+        }
+      ],
+      "rule": "ARDS is diffuse alveolar-capillary injury leading to protein-rich edema and hyaline membranes, causing refractory hypoxemia.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pulmonary Pathology",
+        "Berlin definition of ARDS (conceptual diagnostic criteria)"
+      ],
+      "id": "resp-acute-respiratory-distress-syndrome-this-patient-has-a",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-19",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "gi",
+      "topic": "Peptic Ulcer Disease Mechanism",
+      "difficulty": 3,
+      "hook": "They think pain is just acid, but it’s the inflammatory gastric mucosal barrier that breaks down.",
+      "key_finding": "Nonsteroidal use; normal H. pylori testing",
+      "vignette": "A 45-year-old man comes to the emergency department for burning epigastric pain that worsens when his stomach is empty. He takes ibuprofen most days for chronic back pain. He has no vomiting blood. Vitals are T 37.0°C, HR 86/min, BP 124/78 mmHg. Labs show hemoglobin 13.8 g/dL and normal platelets. Upper endoscopy shows a small, clean-based ulcer in the gastric antrum. Biopsies for Helicobacter pylori are negative, and no other cause of gastritis is found. What underlying process best explains his ulcer formation?",
+      "short_vignette": "45M with NSAID use, epigastric pain, clean-based antral ulcer; H. pylori negative—what process caused the ulcer?",
+      "stem": "Which mechanism most directly explains this patient’s peptic ulcer disease?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Reduced prostaglandin-mediated mucus and bicarbonate protection",
+          "correct": true,
+          "why": "NSAIDs inhibit cyclooxygenase, lowering prostaglandins that normally maintain the gastric mucosal barrier (mucus, bicarbonate, and mucosal blood flow). Loss of this protection allows acid/pepsin-mediated injury.",
+          "would_make_right": "Change the vignette to include chronic NSAID use and confirm H. pylori remains negative, with an endoscopic ulcer consistent with mucosal barrier injury."
+        },
+        {
+          "letter": "B",
+          "text": "Increased gastric acid secretion due to loss of somatostatin signaling",
+          "correct": false,
+          "why": "Somatostatin loss would be expected to increase acid output, but the vignette specifically points to NSAID exposure with H. pylori negative findings. The ulcer location and cause are better explained by barrier disruption, not primary hypersecretion.",
+          "would_make_right": "Replace NSAID exposure with a history of pancreatic neuroendocrine tumor causing high gastrin/suspected somatostatin dysfunction, and describe elevated acid/acid-related findings."
+        },
+        {
+          "letter": "C",
+          "text": "Autoimmune destruction of parietal cells causing intrinsic factor deficiency",
+          "correct": false,
+          "why": "Autoimmune gastritis leads to low stomach acid and typically causes B12 deficiency and pernicious anemia. The patient’s presentation and antral ulcer with NSAID history do not fit that mechanism.",
+          "would_make_right": "Add a macrocytic anemia with low B12 and intrinsic factor antibody positivity, and shift ulcer location toward a body/fundus pattern typical of autoimmune gastritis."
+        },
+        {
+          "letter": "D",
+          "text": "Excess cytokine-mediated neutrophil recruitment in the lamina propria",
+          "correct": false,
+          "why": "That describes inflammatory pathology such as Crohn disease activity or certain infectious colitides, not peptic ulcer disease mechanism. The key driver here is chemical injury from impaired mucosal defense.",
+          "would_make_right": "Change the vignette to include chronic diarrhea, perianal disease, and imaging/endoscopy findings of transmural ileal inflammation rather than a gastric antral ulcer."
+        },
+        {
+          "letter": "E",
+          "text": "Genetic mismatch repair failure leading to uncontrolled mucosal proliferation",
+          "correct": false,
+          "why": "Mismatch repair failure causes hereditary predisposition to malignancy (e.g., colorectal), not peptic ulcer disease due to acid/pepsin imbalance. The vignette shows a benign ulcer mechanism tied to NSAID use.",
+          "would_make_right": "Replace the ulcer with biopsy-proven adenocarcinoma and add family history and abnormal microsatellite instability testing consistent with mismatch repair deficiency."
+        }
+      ],
+      "rule": "Peptic ulcers form when aggressive acid/pepsin forces overcome the mucosal barrier (often from NSAIDs lowering prostaglandins).",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Gastrointestinal Pharmacology/Peptic Ulcer Disease",
+        "Guyton and Hall or Robbins review of NSAID effects on gastric mucosa (prostaglandin-mediated cytoprotection)"
+      ],
+      "id": "gi-peptic-ulcer-disease-mechanism-they-think-pain-is",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-19",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "gi",
+      "topic": "Celiac Disease",
+      "difficulty": 3,
+      "hook": "These symptoms are not from low stomach acid—it's immune-mediated injury to the small intestine, right?",
+      "key_finding": "tTG-IgA positive; villous atrophy",
+      "vignette": "A 28-year-old woman has 3 months of chronic diarrhea, abdominal bloating, and unintentional weight loss. She also reports recurrent oral ulcers. Vitals are T 37.0°C, HR 92/min, BP 110/70 mmHg, and RR 16/min. Labs show hemoglobin 10.8 g/dL, MCV 86 fL, albumin 3.1 g/dL, and iron 48 mcg/dL. Serology reveals tissue transglutaminase IgA positive. Colonoscopy is normal. Duodenal biopsy shows villous atrophy with increased intraepithelial lymphocytes. She is advised dietary gluten avoidance.",
+      "short_vignette": "28F with chronic diarrhea, weight loss, tTG-IgA positive, duodenal villous atrophy; asks mechanism behind findings after gluten exposure.",
+      "stem": "Which immune mechanism best explains her small-intestinal villous atrophy?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "IgA autoantibodies to tissue transglutaminase drive T-cell–mediated enterocyte injury",
+          "correct": true,
+          "why": "Celiac disease involves an immune response to gluten with tissue transglutaminase as a key autoantigen, leading to T-cell–mediated mucosal damage and villous atrophy.",
+          "would_make_right": "Add biopsy language stating increased intraepithelial lymphocytes and include positive tTG-IgA to reinforce immune-mediated mucosal injury."
+        },
+        {
+          "letter": "B",
+          "text": "Autoantibodies target parietal cells causing reduced gastric acid and secondary fat malabsorption",
+          "correct": false,
+          "why": "Low gastric acid can contribute to malabsorption, but celiac disease is driven by gluten-triggered immune injury of the small bowel mucosa, not parietal cell destruction.",
+          "would_make_right": "Change serology to anti–parietal cell antibodies and add markedly elevated gastrin with low B12—not villous atrophy with increased intraepithelial lymphocytes."
+        },
+        {
+          "letter": "C",
+          "text": "Immune complexes deposit in glomeruli causing nephritic syndrome and protein loss",
+          "correct": false,
+          "why": "That mechanism would present with renal findings (hematuria, RBC casts, proteinuria) rather than isolated malabsorptive symptoms with duodenal villous atrophy.",
+          "would_make_right": "Add urinalysis showing hematuria with RBC casts and flank pain, and remove duodenal biopsy findings."
+        },
+        {
+          "letter": "D",
+          "text": "Th1 cytokine–mediated inflammation destroys pancreatic acinar cells leading to low lipase",
+          "correct": false,
+          "why": "Pancreatic insufficiency causes steatorrhea with low pancreatic enzymes, but celiac disease specifically causes small-bowel mucosal villous atrophy and is associated with tTG-IgA positivity.",
+          "would_make_right": "Include low fecal elastase or imaging evidence of chronic pancreatitis and omit tTG-IgA/duodenal biopsy findings."
+        },
+        {
+          "letter": "E",
+          "text": "Cholinergic blockade reduces intestinal motility and causes maldigestion",
+          "correct": false,
+          "why": "A motility problem would alter stool patterns without the characteristic immune-mediated villous atrophy and intraepithelial lymphocytosis.",
+          "would_make_right": "Add history of anticholinergic drug exposure and change biopsy to normal villous architecture."
+        }
+      ],
+      "rule": "In celiac disease, gluten triggers an immune response against tissue transglutaminase that injures the small-intestinal mucosa.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Gastrointestinal Infections/Autoimmune Disorders (Celiac Disease)",
+        "American College of Gastroenterology guideline (Celiac Disease diagnosis)"
+      ],
+      "id": "gi-celiac-disease-these-symptoms-are",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-19",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

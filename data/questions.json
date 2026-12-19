@@ -16638,6 +16638,183 @@
         "date": "2026-12-19",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "gi",
+      "topic": "Ulcerative Colitis—Primary Site",
+      "difficulty": 2,
+      "hook": "They mistake continuous rectal-to-colonic disease for skip lesions anywhere in the GI tract?",
+      "key_finding": "Continuous mucosal disease starting at rectum",
+      "vignette": "A 34-year-old woman has 3 months of frequent, bloody diarrhea and crampy abdominal pain. She notes urgency and tenesmus. Vitals show T 38.1 C (100.6 F), HR 96/min, BP 118/72 mmHg, and RR 16/min. Labs: hemoglobin 11.2 g/dL, WBC 12,500/mm3, CRP 6.8 mg/dL. Colonoscopy shows erythematous, ulcerated mucosa beginning in the rectum and extending continuously through the sigmoid and descending colon. The terminal ileum appears normal and there are no discrete skip areas on endoscopy.",
+      "short_vignette": "34F with bloody diarrhea and tenesmus. Colonoscopy: continuous ulcerated mucosa from rectum through colon; terminal ileum normal; no skip lesions.",
+      "stem": "Which colonoscopy pattern best supports ulcerative colitis over Crohn disease?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Continuous inflammation starting at the rectum and extending proximally",
+          "correct": true,
+          "why": "Ulcerative colitis classically involves continuous mucosal inflammation beginning in the rectum and extending proximally. This pattern reflects contiguous spread limited to the colon.",
+          "would_make_right": "Change the colonoscopy description to explicitly note continuous rectum-to-proximal colonic involvement with no skip segments."
+        },
+        {
+          "letter": "B",
+          "text": "Discontinuous skip lesions separated by normal-appearing mucosa",
+          "correct": false,
+          "why": "Discontinuous “skip” lesions are more suggestive of Crohn disease. The vignette explicitly says there are no discrete skip areas.",
+          "would_make_right": "Modify the vignette so colonoscopy shows separate ulcerated segments with intervening normal mucosa."
+        },
+        {
+          "letter": "C",
+          "text": "Transmural inflammation with cobblestoning of the terminal ileum",
+          "correct": false,
+          "why": "Terminal ileum involvement with transmural disease and cobblestoning points toward Crohn disease. The vignette states the terminal ileum is normal.",
+          "would_make_right": "Alter the vignette so colonoscopy finds terminal ileum cobblestoning and ileal ulcerations."
+        },
+        {
+          "letter": "D",
+          "text": "Granulomas on biopsy regardless of distribution pattern",
+          "correct": false,
+          "why": "Noncaseating granulomas are characteristic of Crohn disease, not ulcerative colitis. Ulcerative colitis typically shows crypt abscesses rather than granulomas.",
+          "would_make_right": "Replace the described findings by adding noncaseating granulomas on biopsy to shift toward Crohn."
+        },
+        {
+          "letter": "E",
+          "text": "Predominant upper GI involvement with esophageal and gastric ulcers",
+          "correct": false,
+          "why": "Upper GI tract involvement is not the classic presentation for ulcerative colitis and would strongly suggest another diagnosis. The vignette focuses on colonic mucosal disease from the rectum.",
+          "would_make_right": "Change the vignette to include endoscopic evidence of esophageal and gastric ulceration as the primary abnormality."
+        }
+      ],
+      "rule": "Ulcerative colitis shows continuous rectal-to-proximal colonic mucosal inflammation, unlike Crohn disease’s skip lesions.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Gastrointestinal Inflammation",
+        "ACG guideline: Ulcerative Colitis/IBD diagnostic patterns"
+      ],
+      "id": "gi-ulcerative-colitis-primary-site-they-mistake-conti",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-19",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "gi",
+      "topic": "Irritable Bowel Syndrome Pathophysiology",
+      "difficulty": 2,
+      "hook": "The trap is that IBS is caused by inflammatory colon disease despite normal tests and chronic symptoms.",
+      "key_finding": "Recurrent abdominal pain with altered stool",
+      "vignette": "A 32-year-old woman has 8 months of crampy lower abdominal pain that improves after defecation. She reports alternating constipation and diarrhea, with symptoms occurring on average 3 days per week. During a clinic visit, she is afebrile; vitals are HR 78/min, BP 116/72 mmHg, RR 14/min. Physical exam shows a non-tender abdomen without guarding. Labs show WBC 6,200/mm3 and normal CRP. Stool studies are negative for infection. She has no weight loss, anemia, or nocturnal symptoms. Which diagnosis best explains her symptoms?",
+      "short_vignette": "32F with 8 months of pain relieved by defecation, alternating diarrhea/constipation, normal CRP, negative stool studies.",
+      "stem": "Which condition best explains her chronic abdominal pain relieved by defecation with alternating bowel habits?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Irritable bowel syndrome",
+          "correct": true,
+          "why": "IBS is characterized by recurrent abdominal pain related to defecation and associated with changes in stool frequency/form without inflammatory markers or evidence of infection.",
+          "would_make_right": "Add documentation that symptoms meet Rome criteria frequency (eg, recurrent pain at least 1 day/week) and explicitly state no alarm features like weight loss."
+        },
+        {
+          "letter": "B",
+          "text": "Ulcerative colitis",
+          "correct": false,
+          "why": "Ulcerative colitis typically causes inflammatory diarrhea with blood/mucus and elevated inflammatory markers; symptoms are not defined by pain relief after defecation.",
+          "would_make_right": "Change the vignette to include bloody diarrhea and elevated CRP, plus colonoscopy consistent with ulcerative colitis."
+        },
+        {
+          "letter": "C",
+          "text": "Crohn disease",
+          "correct": false,
+          "why": "Crohn disease often presents with weight loss, systemic features, and elevated inflammatory markers; pain is not classically relieved by defecation with alternating stool patterns alone.",
+          "would_make_right": "Add weight loss, perianal disease or fistula, and elevated CRP with imaging suggesting transmural inflammation."
+        },
+        {
+          "letter": "D",
+          "text": "Bacterial enteritis",
+          "correct": false,
+          "why": "Infectious diarrhea usually has an acute onset, may cause fever, and stool studies would be positive; chronic 8-month symptoms are inconsistent.",
+          "would_make_right": "Make onset sudden within days, include fever, and set stool cultures positive for a pathogen."
+        },
+        {
+          "letter": "E",
+          "text": "Colorectal cancer",
+          "correct": false,
+          "why": "Colorectal cancer may cause weight loss, anemia, and persistent change in bowel habits; it does not typically follow the specific pattern of pain relieved by defecation with normal inflammatory labs.",
+          "would_make_right": "Add alarm features such as iron-deficiency anemia, unintentional weight loss, and a documented persistent rectal bleeding history."
+        }
+      ],
+      "rule": "Recurrent abdominal pain related to defecation with normal inflammatory markers and no alarm features suggests irritable bowel syndrome.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Gastrointestinal (IBS/Rome criteria)",
+        "Rome IV criteria"
+      ],
+      "id": "gi-irritable-bowel-syndrome-pathophysiology-the-trap-is-that-i",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-19",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "gi",
+      "topic": "Diverticulitis",
+      "difficulty": 2,
+      "hook": "Everyone thinks constipation is the cause, but diverticulitis needs localized peritoneal signs—where?",
+      "key_finding": "Left lower quadrant focal tenderness",
+      "vignette": "A 62-year-old man presents with 2 days of worsening lower abdominal pain. He reports nausea and low-grade fever. He has had constipation and describes the pain as constant and more severe with movement. Vitals: T 38.1 C (100.6 F), HR 98/min, BP 128/78 mmHg, RR 16/min, SpO2 99% on room air. Exam shows marked tenderness in the left lower quadrant with guarding. Labs: WBC 14,800/µL, neutrophils 86%. Urinalysis shows no leukocyte esterase or nitrites. CT abdomen shows colonic wall thickening with inflamed diverticula in the sigmoid colon.",
+      "short_vignette": "62M with 2 days LLQ pain, fever, guarding; WBC elevated; CT shows inflamed sigmoid diverticula.",
+      "stem": "Which finding best supports diverticulitis as the cause of his symptoms?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Diffuse abdominal tenderness without focal guarding",
+          "correct": false,
+          "why": "Diverticulitis classically causes localized tenderness, often with guarding, due to localized inflammation of a colonic segment.",
+          "would_make_right": "Change the exam to diffuse tenderness with no guarding and no focal area of maximal pain."
+        },
+        {
+          "letter": "B",
+          "text": "Periumbilical pain that later localizes to the right lower quadrant",
+          "correct": false,
+          "why": "This sequential migration pattern strongly suggests appendicitis rather than diverticulitis.",
+          "would_make_right": "Change the CT to show an inflamed appendix and describe early periumbilical pain evolving to RLQ pain."
+        },
+        {
+          "letter": "C",
+          "text": "Left lower quadrant focal tenderness with guarding",
+          "correct": true,
+          "why": "Diverticulitis most commonly involves the sigmoid colon, producing localized LLQ pain with possible peritoneal irritation (guarding).",
+          "would_make_right": "This option is already supported by the vignette’s LLQ tenderness and guarding."
+        },
+        {
+          "letter": "D",
+          "text": "Painless hematochezia with anemia and no abdominal tenderness",
+          "correct": false,
+          "why": "This pattern suggests a bleeding source (eg, angiodysplasia or malignancy) rather than inflammatory diverticulitis.",
+          "would_make_right": "Replace the fever, guarding, and WBC elevation with painless bleeding and normalize abdominal exam."
+        },
+        {
+          "letter": "E",
+          "text": "Severe epigastric pain radiating to the back with elevated lipase",
+          "correct": false,
+          "why": "That presentation is characteristic of acute pancreatitis, not diverticulitis.",
+          "would_make_right": "Change the pain location to epigastrium with back radiation and add elevated serum lipase."
+        }
+      ],
+      "rule": "Sigmoid diverticulitis presents with localized left lower quadrant pain, fever, and peritoneal irritation signs.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Gastrointestinal Disorders",
+        "ACG clinical guideline for diverticulitis (principles of presentation)"
+      ],
+      "id": "gi-diverticulitis-everyone-thinks-co",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-19",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

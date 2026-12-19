@@ -1,0 +1,939 @@
+1
+00:00:00,100 --> 00:00:01,434
+This is Ward Rounds.
+
+2
+00:00:01,668 --> 00:00:03,713
+Step 1, question by question.
+
+3
+00:00:03,945 --> 00:00:05,845
+Today's set has 3 questions.
+
+4
+00:00:06,076 --> 00:00:08,201
+Pause whenever you need to, and commit to
+
+5
+00:00:08,221 --> 00:00:10,161
+an answer before the explanation.
+
+6
+00:00:11,233 --> 00:00:13,989
+He asks if COPD is an allergy problem,
+
+7
+00:00:14,181 --> 00:00:15,950
+but what actually drives the airflow
+
+8
+00:00:15,970 --> 00:00:18,478
+obstruction? This one is respiratory.
+
+9
+00:00:18,710 --> 00:00:19,939
+Question 1 of 3.
+
+10
+00:00:20,639 --> 00:00:24,211
+A 62-year-old man with a 45 pack-year smoking
+
+11
+00:00:24,231 --> 00:00:26,817
+history presents with progressive dyspnea and a
+
+12
+00:00:26,837 --> 00:00:29,411
+chronic productive cough. He reports that
+
+13
+00:00:29,431 --> 00:00:31,726
+symptoms worsen over several years.
+
+14
+00:00:31,958 --> 00:00:38,529
+Vitals are T 36.8°C, HR 96/min, BP 134/78
+
+15
+00:00:39,589 --> 00:00:44,384
+mmHg, RR 20/min, SpO2 90% on room air.
+
+16
+00:00:44,616 --> 00:00:48,372
+Spirometry shows a persistently reduced FEV1 and
+
+17
+00:00:48,392 --> 00:00:53,121
+an FEV1/FVC ratio of 0.55.
+
+18
+00:00:54,173 --> 00:00:57,511
+CXR demonstrates hyperinflation. He is admitted
+
+19
+00:00:57,531 --> 00:01:00,826
+for evaluation and counseled to stop smoking; he
+
+20
+00:01:00,846 --> 00:01:03,116
+agrees and begins a structured cessation
+
+21
+00:01:03,136 --> 00:01:06,668
+program. After 6 months, his baseline symptoms
+
+22
+00:01:06,688 --> 00:01:09,957
+improve and further FEV1 decline slows.
+
+23
+00:01:10,188 --> 00:01:12,971
+Which pathophysiologic change best explains this
+
+24
+00:01:12,991 --> 00:01:14,141
+airflow obstruction?
+
+25
+00:01:15,173 --> 00:01:16,941
+Here is the finding that decides it.
+
+26
+00:01:17,175 --> 00:01:19,523
+Cessation of smoking slows decline
+
+27
+00:01:20,236 --> 00:01:23,650
+Which pathophysiologic change best explains COPD
+
+28
+00:01:23,670 --> 00:01:24,873
+airflow obstruction?
+
+29
+00:01:25,578 --> 00:01:28,034
+Pause here. Commit to an answer before the
+
+30
+00:01:28,054 --> 00:01:28,980
+explanation.
+
+31
+00:01:33,545 --> 00:01:34,800
+The answer is A.
+
+32
+00:01:35,018 --> 00:01:37,696
+Loss of alveolar elastic tissue causing fixed
+
+33
+00:01:37,716 --> 00:01:38,853
+airway obstruction.
+
+34
+00:01:39,560 --> 00:01:42,487
+Option A. Loss of alveolar elastic tissue
+
+35
+00:01:42,507 --> 00:01:44,473
+causing fixed airway obstruction.
+
+36
+00:01:44,707 --> 00:01:48,108
+COPD airflow limitation is largely driven by
+
+37
+00:01:48,128 --> 00:01:50,740
+emphysematous destruction of alveolar walls and
+
+38
+00:01:50,760 --> 00:01:53,608
+loss of elastic recoil, leading to persistent
+
+39
+00:01:53,628 --> 00:01:55,752
+narrowing that does not fully reverse.
+
+40
+00:01:55,983 --> 00:01:58,462
+Smoking cessation can slow progression,
+
+41
+00:01:58,654 --> 00:02:00,870
+consistent with ongoing tissue injury.
+
+42
+00:02:01,926 --> 00:02:05,670
+Option B. IgE-mediated mast cell degranulation
+
+43
+00:02:05,690 --> 00:02:09,014
+causing reversible bronchospasm. This describes
+
+44
+00:02:09,034 --> 00:02:11,764
+asthma, where bronchoconstriction is typically
+
+45
+00:02:11,784 --> 00:02:14,133
+reversible with therapy and is driven by
+
+46
+00:02:14,153 --> 00:02:17,448
+allergic/IgE mechanisms rather than progressive
+
+47
+00:02:17,468 --> 00:02:19,434
+loss of lung elastic tissue.
+
+48
+00:02:19,666 --> 00:02:22,396
+The vignette emphasizes long-term progressive
+
+49
+00:02:22,416 --> 00:02:25,146
+airflow limitation with persistent spirometry
+
+50
+00:02:25,166 --> 00:02:28,172
+abnormalities. For B to be the answer, you
+
+51
+00:02:28,192 --> 00:02:31,646
+would need this: Change spirometry to show FEV1
+
+52
+00:02:31,666 --> 00:02:34,554
+improves significantly after a bronchodilator
+
+53
+00:02:34,574 --> 00:02:37,105
+and add seasonal triggers with eosinophilia.
+
+54
+00:02:38,093 --> 00:02:41,126
+Option C. Granulomatous inflammation narrowing
+
+55
+00:02:41,146 --> 00:02:43,427
+bronchioles with caseating lesions.
+
+56
+00:02:43,661 --> 00:02:46,510
+Granulomatous airway disease is not the defining
+
+57
+00:02:46,530 --> 00:02:49,957
+mechanism of COPD. The vignette does not suggest
+
+58
+00:02:49,977 --> 00:02:53,878
+infectious or granulomatous pathology, and COPD
+
+59
+00:02:53,898 --> 00:02:56,365
+is characterized by chronic inflammation with
+
+60
+00:02:56,385 --> 00:02:58,825
+tissue destruction rather than caseation.
+
+61
+00:02:59,056 --> 00:03:00,747
+For C to be the answer, you would
+
+62
+00:03:00,767 --> 00:03:03,312
+need this: Introduce systemic findings and
+
+63
+00:03:03,332 --> 00:03:05,655
+imaging: hilar lymphadenopathy with
+
+64
+00:03:05,675 --> 00:03:07,918
+calcifications and sputum positive for
+
+65
+00:03:07,938 --> 00:03:09,061
+Mycobacterium.
+
+66
+00:03:10,093 --> 00:03:12,770
+Option D. Thickened alveolar septa from
+
+67
+00:03:12,790 --> 00:03:15,297
+immune-complex deposition leading to restrictive
+
+68
+00:03:15,317 --> 00:03:18,418
+physiology. Immune-complex interstitial disease
+
+69
+00:03:18,438 --> 00:03:21,181
+causes restrictive lung physiology rather than
+
+70
+00:03:21,201 --> 00:03:24,232
+obstructive impairment (decreased FEV1/FVC).
+
+71
+00:03:25,727 --> 00:03:28,391
+COPD produces obstructive changes like
+
+72
+00:03:28,411 --> 00:03:30,681
+hyperinflation and persistent airflow
+
+73
+00:03:30,701 --> 00:03:33,405
+limitation. For D to be the answer, you
+
+74
+00:03:33,425 --> 00:03:36,076
+would need this: Alter spirometry to show
+
+75
+00:03:36,096 --> 00:03:40,010
+preserved FEV1/FVC but reduced total lung
+
+76
+00:03:40,030 --> 00:03:42,799
+capacity consistent with restriction, and add
+
+77
+00:03:42,819 --> 00:03:44,154
+restrictive symptoms.
+
+78
+00:03:45,193 --> 00:03:47,831
+Option E. Air trapping primarily due to
+
+79
+00:03:47,851 --> 00:03:50,715
+excessive surfactant production. Surfactant
+
+80
+00:03:50,735 --> 00:03:53,425
+excess is not a mechanism for COPD.
+
+81
+00:03:53,656 --> 00:03:56,755
+Air trapping in COPD is explained by decreased
+
+82
+00:03:56,775 --> 00:03:59,886
+airway caliber and loss of elastic recoil, not
+
+83
+00:03:59,906 --> 00:04:02,951
+surfactant regulation. For E to be the answer,
+
+84
+00:04:03,130 --> 00:04:06,373
+you would need this: Replace COPD context with
+
+85
+00:04:06,393 --> 00:04:09,490
+a disease affecting surfactant metabolism (eg,
+
+86
+00:04:09,643 --> 00:04:12,373
+genetic surfactant protein dysfunction) and
+
+87
+00:04:12,393 --> 00:04:14,715
+change imaging to reflect diffuse alveolar
+
+88
+00:04:14,735 --> 00:04:15,293
+filling.
+
+89
+00:04:16,360 --> 00:04:19,734
+In COPD, chronic smoke exposure causes lung
+
+90
+00:04:19,754 --> 00:04:22,760
+tissue destruction and loss of elastic recoil,
+
+91
+00:04:22,886 --> 00:04:25,077
+producing persistent obstructive airflow
+
+92
+00:04:25,097 --> 00:04:25,957
+limitation.
+
+93
+00:04:27,360 --> 00:04:29,392
+He says his chemo side effects are from
+
+94
+00:04:29,412 --> 00:04:32,208
+immune-mediated kidney injury—what mechanism
+
+95
+00:04:32,228 --> 00:04:35,289
+actually fits? This one is pharmacology.
+
+96
+00:04:35,520 --> 00:04:36,815
+Question 2 of 3.
+
+97
+00:04:37,509 --> 00:04:40,726
+A 32-year-old man with newly diagnosed Burkitt
+
+98
+00:04:40,746 --> 00:04:43,489
+lymphoma started chemotherapy 24 hours ago.
+
+99
+00:04:43,509 --> 00:04:43,809
+He now reports flank pain and nausea.
+
+100
+00:04:43,509 --> 00:04:43,809
+Vitals are T 37.2 C, HR 118/min, BP
+
+101
+00:04:43,509 --> 00:04:43,809
+142/86 mmHg, RR 18/min, SpO2 99% on room
+
+102
+00:04:43,509 --> 00:04:44,059
+air.
+
+103
+00:05:01,109 --> 00:05:04,628
+Labs show creatinine 2.1 mg/dL (baseline 0.9),
+
+104
+00:05:04,648 --> 00:05:04,948
+K+ 6.2 mEq/L, phosphate 6.8 mg/dL, calcium 7.2
+
+105
+00:05:04,648 --> 00:05:04,948
+mg/dL, and uric acid 11.5 mg/dL.
+
+106
+00:05:04,648 --> 00:05:04,948
+Urinalysis demonstrates uric acid crystals.
+
+107
+00:05:04,648 --> 00:05:04,948
+What specific toxicity mechanism best explains
+
+108
+00:05:04,648 --> 00:05:05,198
+these findings?
+
+109
+00:05:29,009 --> 00:05:30,777
+Here is the finding that decides it.
+
+110
+00:05:31,011 --> 00:05:32,872
+Uric acid crystals in urine
+
+111
+00:05:33,562 --> 00:05:35,818
+Which mechanism best explains this patient’s
+
+112
+00:05:35,838 --> 00:05:37,922
+chemotherapy-related kidney injury?
+
+113
+00:05:38,625 --> 00:05:41,081
+Pause here. Commit to an answer before the
+
+114
+00:05:41,101 --> 00:05:42,027
+explanation.
+
+115
+00:05:46,592 --> 00:05:47,913
+The answer is A.
+
+116
+00:05:48,197 --> 00:05:51,597
+Uric acid precipitation after rapid tumor lysis.
+
+117
+00:05:52,306 --> 00:05:55,759
+Option A. Uric acid precipitation after rapid
+
+118
+00:05:55,779 --> 00:05:59,170
+tumor lysis. The timing after chemotherapy plus
+
+119
+00:05:59,190 --> 00:06:02,315
+hyperuricemia with uric acid crystals indicates
+
+120
+00:06:02,335 --> 00:06:05,486
+tumor cell breakdown causing crystal nephropathy
+
+121
+00:06:05,506 --> 00:06:07,590
+and secondary electrolyte shifts.
+
+122
+00:06:07,821 --> 00:06:10,341
+Hyperkalemia and hyperphosphatemia with
+
+123
+00:06:10,361 --> 00:06:13,170
+hypocalcemia are classic downstream effects of
+
+124
+00:06:13,190 --> 00:06:15,050
+nucleic acid catabolism.
+
+125
+00:06:16,106 --> 00:06:19,230
+Option B. Immune-mediated interstitial nephritis
+
+126
+00:06:19,250 --> 00:06:21,930
+from drug haptens. Interstitial nephritis
+
+127
+00:06:21,950 --> 00:06:25,325
+typically presents with pyuria/eosinophils and
+
+128
+00:06:25,345 --> 00:06:27,496
+does not produce the specific pattern of
+
+129
+00:06:27,516 --> 00:06:30,365
+hyperuricemia with uric acid crystals and
+
+130
+00:06:30,385 --> 00:06:32,944
+predictable electrolyte changes from nucleic
+
+131
+00:06:32,964 --> 00:06:35,653
+acid breakdown. For B to be the answer,
+
+132
+00:06:35,793 --> 00:06:38,220
+you would need this: Replace the electrolyte
+
+133
+00:06:38,240 --> 00:06:41,075
+abnormalities with normal uric acid and add
+
+134
+00:06:41,095 --> 00:06:44,640
+eosinophils and WBC casts on urinalysis.
+
+135
+00:06:45,672 --> 00:06:48,231
+Option C. Bile-duct obstruction causing
+
+136
+00:06:48,251 --> 00:06:51,431
+secondary renal failure. Cholestasis would not
+
+137
+00:06:51,451 --> 00:06:55,181
+cause hyperuricemia, hyperphosphatemia, and uric
+
+138
+00:06:55,201 --> 00:06:58,194
+acid crystals. Renal failure from obstruction
+
+139
+00:06:58,214 --> 00:07:00,641
+would not match this electrolyte profile.
+
+140
+00:07:00,872 --> 00:07:02,550
+For C to be the answer, you would
+
+141
+00:07:02,570 --> 00:07:05,484
+need this: Add jaundice and markedly elevated
+
+142
+00:07:05,504 --> 00:07:09,497
+direct bilirubin/ALP with no change in uric acid
+
+143
+00:07:09,517 --> 00:07:10,470
+or phosphate.
+
+144
+00:07:11,539 --> 00:07:14,572
+Option D. Hemoglobin precipitation from
+
+145
+00:07:14,592 --> 00:07:17,903
+intravascular hemolysis. Hemoglobinuria can
+
+146
+00:07:17,923 --> 00:07:20,311
+cause AKI, but it would lead to anemia
+
+147
+00:07:20,331 --> 00:07:22,943
+and hemoglobin in urine rather than uric acid
+
+148
+00:07:22,963 --> 00:07:25,693
+crystals and the specific electrolyte pattern of
+
+149
+00:07:25,713 --> 00:07:28,455
+tumor lysis. For D to be the answer,
+
+150
+00:07:28,568 --> 00:07:31,180
+you would need this: Include falling hemoglobin
+
+151
+00:07:31,200 --> 00:07:34,008
+with hemoglobinuria and normal uric acid and
+
+152
+00:07:34,028 --> 00:07:35,284
+phosphate levels.
+
+153
+00:07:36,372 --> 00:07:39,260
+Option E. Glomerular immune complex deposition
+
+154
+00:07:39,280 --> 00:07:41,908
+causing nephritic syndrome. Immune complex
+
+155
+00:07:41,928 --> 00:07:44,552
+glomerulonephritis would suggest hematuria with
+
+156
+00:07:44,572 --> 00:07:47,710
+RBC casts and low complement or serologic
+
+157
+00:07:47,730 --> 00:07:50,802
+evidence, not hyperuricemia with uric acid
+
+158
+00:07:50,822 --> 00:07:53,710
+crystals after chemotherapy. For E to be the
+
+159
+00:07:53,730 --> 00:07:57,158
+answer, you would need this: Add dysmorphic RBCs
+
+160
+00:07:57,178 --> 00:08:00,643
+and RBC casts on urinalysis plus low complement,
+
+161
+00:08:00,980 --> 00:08:03,525
+while keeping uric acid and phosphate normal.
+
+162
+00:08:04,539 --> 00:08:07,072
+Chemotherapy-induced tumor lysis causes
+
+163
+00:08:07,092 --> 00:08:09,756
+hyperuricemia and crystal nephropathy with
+
+164
+00:08:09,776 --> 00:08:12,242
+hyperkalemia and hyperphosphatemia.
+
+165
+00:08:12,946 --> 00:08:15,360
+These labs look like anemia, but the key
+
+166
+00:08:15,380 --> 00:08:16,649
+is a marrow finding.
+
+167
+00:08:16,883 --> 00:08:18,480
+This one is hematology.
+
+168
+00:08:18,712 --> 00:08:20,072
+Question 3 of 3.
+
+169
+00:08:20,773 --> 00:08:22,964
+An 8-year-old boy presents with 2 weeks of
+
+170
+00:08:22,984 --> 00:08:25,621
+fatigue, easy bruising, and intermittent bone
+
+171
+00:08:25,641 --> 00:08:29,229
+pain. Exam shows pallor and petechiae; there is
+
+172
+00:08:29,249 --> 00:08:37,006
+no hepatosplenomegaly. Vitals: T 37.6°C
+
+173
+00:08:37,026 --> 00:08:37,576
+(99.7°F), HR 112/min, RR 18/min, BP 98/60 mmHg.
+
+174
+00:08:45,673 --> 00:08:53,942
+Labs: Hb 8.2 g/dL, platelets 28,000/µL, WBC
+
+175
+00:08:53,962 --> 00:08:59,889
+48,000/µL with 62% blasts on peripheral smear.
+
+176
+00:09:00,123 --> 00:09:03,985
+Coagulation studies show PT 13.2 seconds and INR
+
+177
+00:09:04,005 --> 00:09:04,305
+1.0. Bone marrow aspiration demonstrates sheets
+
+178
+00:09:04,005 --> 00:09:04,305
+of immature lymphoid cells with high
+
+179
+00:09:04,005 --> 00:09:04,305
+nuclear-to-cytoplasmic ratio. Flow cytometry is
+
+180
+00:09:04,005 --> 00:09:04,555
+consistent with B-lymphoblastic leukemia.
+
+181
+00:09:17,206 --> 00:09:18,975
+Here is the finding that decides it.
+
+182
+00:09:19,209 --> 00:09:20,938
+Lymphoblasts in bone marrow
+
+183
+00:09:21,642 --> 00:09:24,070
+Which finding most directly confirms acute
+
+184
+00:09:24,090 --> 00:09:25,621
+lymphoblastic leukemia?
+
+185
+00:09:26,334 --> 00:09:28,791
+Pause here. Commit to an answer before the
+
+186
+00:09:28,811 --> 00:09:29,737
+explanation.
+
+187
+00:09:34,301 --> 00:09:35,636
+The answer is A.
+
+188
+00:09:35,959 --> 00:09:38,070
+Bone marrow sheets of lymphoblasts.
+
+189
+00:09:38,761 --> 00:09:42,003
+Option A. Bone marrow sheets of lymphoblasts.
+
+190
+00:09:42,238 --> 00:09:44,823
+ALL is confirmed by the presence of lymphoblasts
+
+191
+00:09:44,843 --> 00:09:47,797
+replacing bone marrow. Peripheral blood blasts
+
+192
+00:09:47,817 --> 00:09:50,139
+support but do not by themselves establish
+
+193
+00:09:50,159 --> 00:09:51,230
+diagnosis.
+
+194
+00:09:52,228 --> 00:09:54,971
+Option B. Presence of schistocytes on peripheral
+
+195
+00:09:54,991 --> 00:09:58,224
+smear. Schistocytes suggest microangiopathic
+
+196
+00:09:58,244 --> 00:10:01,040
+hemolytic anemia. That would point to processes
+
+197
+00:10:01,060 --> 00:10:04,553
+like DIC or TTP, which have different clinical
+
+198
+00:10:04,573 --> 00:10:07,290
+and coagulation patterns. For B to be the
+
+199
+00:10:07,310 --> 00:10:09,382
+answer, you would need this: Add
+
+200
+00:10:09,402 --> 00:10:13,066
+thrombocytopenia with markedly elevated LDH, low
+
+201
+00:10:13,086 --> 00:10:17,263
+haptoglobin, prolonged PT/aPTT, and
+
+202
+00:10:17,283 --> 00:10:19,855
+schistocytes, while removing the lymphoblast
+
+203
+00:10:19,875 --> 00:10:20,867
+marrow finding.
+
+204
+00:10:21,928 --> 00:10:24,447
+Option C. Hypercellular marrow with
+
+205
+00:10:24,467 --> 00:10:26,920
+myeloperoxidase-positive blasts.
+
+206
+00:10:27,154 --> 00:10:30,305
+Myeloperoxidase-positive blasts indicate acute
+
+207
+00:10:30,325 --> 00:10:33,463
+myeloid leukemia. The vignette specifies flow
+
+208
+00:10:33,483 --> 00:10:35,976
+consistent with B-lymphoblastic leukemia and
+
+209
+00:10:35,996 --> 00:10:38,529
+marrow lymphoid cells. For C to be the
+
+210
+00:10:38,549 --> 00:10:40,963
+answer, you would need this: Change flow
+
+211
+00:10:40,983 --> 00:10:44,897
+cytometry to myeloid lineage (MPO-positive) and
+
+212
+00:10:44,917 --> 00:10:47,699
+describe myeloblasts rather than lymphoblasts.
+
+213
+00:10:48,728 --> 00:10:51,813
+Option D. Granuloma formation in bone marrow
+
+214
+00:10:51,833 --> 00:10:54,934
+cultures. Granulomas indicate infections or
+
+215
+00:10:54,954 --> 00:10:57,605
+inflammatory disorders rather than a malignant
+
+216
+00:10:57,625 --> 00:11:00,540
+lymphoid proliferation. The vignette’s labs show
+
+217
+00:11:00,560 --> 00:11:03,237
+blast cells and marrow replacement by immature
+
+218
+00:11:03,257 --> 00:11:06,078
+lymphoid cells. For D to be the answer,
+
+219
+00:11:06,204 --> 00:11:08,895
+you would need this: Replace the marrow aspirate
+
+220
+00:11:08,915 --> 00:11:11,263
+result with granulomatous inflammation and
+
+221
+00:11:11,283 --> 00:11:13,039
+remove peripheral blasts.
+
+222
+00:11:14,095 --> 00:11:17,430
+Option E. Low platelets with prolonged PT and
+
+223
+00:11:17,450 --> 00:11:21,183
+aPTT. Coagulation factor consumption suggests
+
+224
+00:11:21,203 --> 00:11:22,682
+DIC rather than ALL.
+
+225
+00:11:22,913 --> 00:11:27,564
+ALL can cause thrombocytopenia, but PT/aPTT are
+
+226
+00:11:27,584 --> 00:11:30,405
+not typically prolonged by the leukemia itself.
+
+227
+00:11:30,637 --> 00:11:32,222
+For E to be the answer, you would
+
+228
+00:11:32,242 --> 00:11:35,485
+need this: Change PT and aPTT to be
+
+229
+00:11:35,505 --> 00:11:38,340
+significantly prolonged and include coagulation
+
+230
+00:11:38,360 --> 00:11:40,866
+factor depletion with non-blast findings.
+
+231
+00:11:41,861 --> 00:11:44,526
+In acute leukemia, confirm the subtype by the
+
+232
+00:11:44,546 --> 00:11:46,590
+lineage of blasts in bone marrow.
+
+233
+00:11:47,296 --> 00:11:51,634
+Next: Aortic stenosis. Same format, same honesty
+
+234
+00:11:51,654 --> 00:11:52,988
+about the wrong answers.
+
+235
+00:11:53,220 --> 00:11:55,028
+Subscribe so you don't miss it.

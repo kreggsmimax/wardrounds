@@ -1,0 +1,87 @@
+1
+00:00:00,100 --> 00:00:02,264
+He asks if COPD
+is an allergy
+
+2
+00:00:02,284 --> 00:00:04,343
+problem, but what
+actually drives the
+
+3
+00:00:04,363 --> 00:00:05,618
+airflow obstruction?
+
+4
+00:00:06,324 --> 00:00:08,646
+Smoking cessation
+improves symptoms and
+
+5
+00:00:08,666 --> 00:00:11,607
+slows FEV1 decline in
+chronic obstructive
+
+6
+00:00:11,627 --> 00:00:13,909
+disease—what tissue
+change causes
+
+7
+00:00:13,929 --> 00:00:15,816
+persistent airflow
+obstruction?
+
+8
+00:00:17,224 --> 00:00:19,153
+Pause. Pick
+your answer.
+
+9
+00:00:22,729 --> 00:00:23,984
+The answer is A.
+
+10
+00:00:24,203 --> 00:00:26,485
+Loss of alveolar
+elastic tissue causing
+
+11
+00:00:26,505 --> 00:00:28,037
+fixed airway
+obstruction.
+
+12
+00:00:28,744 --> 00:00:31,829
+In COPD, chronic
+smoke exposure causes
+
+13
+00:00:31,849 --> 00:00:33,882
+lung tissue destruction
+and loss of
+
+14
+00:00:33,902 --> 00:00:36,395
+elastic recoil,
+producing persistent
+
+15
+00:00:36,415 --> 00:00:38,341
+obstructive airflow
+limitation.
+
+16
+00:00:39,577 --> 00:00:41,873
+The full breakdown,
+with all four wrong
+
+17
+00:00:41,893 --> 00:00:43,465
+answers and what
+would have made each
+
+18
+00:00:43,485 --> 00:00:45,372
+one correct, is
+on the channel.

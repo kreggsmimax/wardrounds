@@ -1,13 +1,13 @@
 {
   "brand": "WARD ROUNDS",
   "handle": "@wardrounds",
-  "timestamp": "20261218_100040",
-  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261218_100040.mp4",
-  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261218_100040_short.mp4",
-  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261218_100040.jpg",
-  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261218_100040.srt",
-  "title": "USMLE Step 1: Low MCV always means thalassemia, not iron deficiency… — 3 Questions",
-  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Iron Deficiency Anemia Microcytosis\n03:00  Q2 · Vancomycin Pharmacodynamics\n06:00  Q3 · HIV and Pneumocystis Pneumonia\n\nSOURCES\n· First Aid for the USMLE Step 1 - Hematology (Anemia; Microcytic Anemias)\n· N/A\n· First Aid for the USMLE Step 1 - Antimicrobial Agents\n· IDSA MRSA guidance (mechanism-consistent background)\n· First Aid for the USMLE Step 1 - Immunology/Infectious Diseases\n· CDC HIV opportunistic infections guidance\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
+  "timestamp": "20261219_093709",
+  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261219_093709.mp4",
+  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261219_093709_short.mp4",
+  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261219_093709.jpg",
+  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261219_093709.srt",
+  "title": "USMLE Step 1: He asks if COPD is an allergy problem, but what actually… — 3 Questions",
+  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · COPD Pathogenesis\n04:00  Q2 · Chemotherapy Nephrotoxicity Mechanisms\n08:00  Q3 · Acute Lymphoblastic Leukemia\n\nSOURCES\n· First Aid for the USMLE Step 1 - Pulmonology (COPD/Emphysema)\n· Global Initiative for Chronic Obstructive Lung Disease (GOLD) - COPD pathogenesis and smoking cessation\n· First Aid for the USMLE Step 1 - Neoplasms (Tumor Lysis Syndrome)\n· NCCN/UpToDate (Tumor Lysis Syndrome prevention and presentation)\n· First Aid for the USMLE Step 1 - Hematologic Disorders\n· NCCN Guidelines for Acute Lymphoblastic Leukemia (diagnostic evaluation)\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
   "tags": [
     "usmle",
     "usmle step 1",
@@ -17,52 +17,52 @@
     "question bank",
     "medical student",
     "vignette",
-    "iron deficiency anemia microcytosis",
-    "hematology",
-    "vancomycin pharmacodynamics",
+    "copd pathogenesis",
+    "respiratory",
+    "chemotherapy nephrotoxicity mechanisms",
     "pharmacology",
-    "hiv and pneumocystis pneumonia",
-    "infectious disease"
+    "acute lymphoblastic leukemia",
+    "hematology"
   ],
-  "hashtags": "#usmle #step1 #medschool #medicaleducation #heme",
-  "duration_seconds": 619.03,
-  "minutes": 10.32,
-  "render_minutes": 10.92,
+  "hashtags": "#usmle #step1 #medschool #medicaleducation #resp",
+  "duration_seconds": 715.65,
+  "minutes": 11.93,
+  "render_minutes": 11.94,
   "scenes": [
     {
       "index": 0,
       "kind": "titlecard",
-      "seconds": 11.1,
+      "seconds": 11.13,
       "beat": "USMLE STEP 1"
     },
     {
       "index": 1,
       "kind": "titlecard",
-      "seconds": 8.99,
+      "seconds": 9.41,
       "beat": "QUESTION 1 OF 3"
     },
     {
       "index": 2,
       "kind": "prose",
-      "seconds": 22.77,
+      "seconds": 33.53,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 3,
       "kind": "prose",
-      "seconds": 28.33,
+      "seconds": 21.0,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 4,
       "kind": "keyfind",
-      "seconds": 5.41,
+      "seconds": 5.06,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 5,
       "kind": "prose",
-      "seconds": 4.34,
+      "seconds": 5.34,
       "beat": "THE QUESTION"
     },
     {
@@ -80,73 +80,73 @@
     {
       "index": 8,
       "kind": "reveal",
-      "seconds": 3.72,
+      "seconds": 6.02,
       "beat": "THE ANSWER"
     },
     {
       "index": 9,
       "kind": "elim",
-      "seconds": 13.77,
+      "seconds": 22.37,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 10,
       "kind": "elim",
-      "seconds": 25.23,
+      "seconds": 36.17,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 11,
       "kind": "elim",
-      "seconds": 25.57,
+      "seconds": 32.0,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 12,
       "kind": "elim",
-      "seconds": 21.83,
+      "seconds": 35.1,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 13,
       "kind": "elim",
-      "seconds": 25.03,
+      "seconds": 31.17,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 14,
       "kind": "prose",
-      "seconds": 8.5,
+      "seconds": 11.0,
       "beat": "THE RULE"
     },
     {
       "index": 15,
       "kind": "titlecard",
-      "seconds": 11.07,
+      "seconds": 10.15,
       "beat": "QUESTION 2 OF 3"
     },
     {
       "index": 16,
       "kind": "prose",
-      "seconds": 21.77,
+      "seconds": 23.6,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 17,
       "kind": "prose",
-      "seconds": 24.97,
+      "seconds": 27.9,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 18,
       "kind": "keyfind",
-      "seconds": 5.23,
+      "seconds": 4.55,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 19,
       "kind": "prose",
-      "seconds": 5.67,
+      "seconds": 5.06,
       "beat": "THE QUESTION"
     },
     {
@@ -164,73 +164,73 @@
     {
       "index": 22,
       "kind": "reveal",
-      "seconds": 6.22,
+      "seconds": 5.71,
       "beat": "THE ANSWER"
     },
     {
       "index": 23,
       "kind": "elim",
-      "seconds": 18.33,
+      "seconds": 23.8,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 24,
       "kind": "elim",
-      "seconds": 24.43,
+      "seconds": 29.57,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 25,
       "kind": "elim",
-      "seconds": 22.33,
+      "seconds": 25.87,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 26,
       "kind": "elim",
-      "seconds": 19.5,
+      "seconds": 24.83,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 27,
       "kind": "elim",
-      "seconds": 23.8,
+      "seconds": 28.17,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 28,
       "kind": "prose",
-      "seconds": 7.36,
+      "seconds": 8.41,
       "beat": "THE RULE"
     },
     {
       "index": 29,
       "kind": "titlecard",
-      "seconds": 9.1,
+      "seconds": 7.83,
       "beat": "QUESTION 3 OF 3"
     },
     {
       "index": 30,
       "kind": "prose",
-      "seconds": 20.4,
+      "seconds": 24.9,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 31,
       "kind": "prose",
-      "seconds": 15.73,
+      "seconds": 31.53,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 32,
       "kind": "keyfind",
-      "seconds": 5.53,
+      "seconds": 4.44,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 33,
       "kind": "prose",
-      "seconds": 7.32,
+      "seconds": 4.69,
       "beat": "THE QUESTION"
     },
     {
@@ -248,43 +248,43 @@
     {
       "index": 36,
       "kind": "reveal",
-      "seconds": 3.58,
+      "seconds": 4.46,
       "beat": "THE ANSWER"
     },
     {
       "index": 37,
       "kind": "elim",
-      "seconds": 14.8,
+      "seconds": 13.47,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 38,
       "kind": "elim",
-      "seconds": 26.97,
+      "seconds": 29.7,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 39,
       "kind": "elim",
-      "seconds": 26.9,
+      "seconds": 26.8,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 40,
       "kind": "elim",
-      "seconds": 26.33,
+      "seconds": 25.37,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 41,
       "kind": "elim",
-      "seconds": 26.87,
+      "seconds": 27.77,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 42,
       "kind": "prose",
-      "seconds": 7.87,
+      "seconds": 5.44,
       "beat": "THE RULE"
     },
     {
@@ -294,24 +294,24 @@
       "beat": "NEXT"
     }
   ],
-  "caption_cues": 204,
+  "caption_cues": 235,
   "questions": [
     {
-      "id": "heme-iron-deficiency-anemia-microcytosis-low-mcv-always-mea",
-      "system": "heme",
-      "topic": "Iron Deficiency Anemia Microcytosis",
+      "id": "resp-copd-pathogenesis-he-asks-if-copd-is",
+      "system": "resp",
+      "topic": "COPD Pathogenesis",
       "correct": "A"
     },
     {
-      "id": "pharm-vancomycin-pharmacodynamics-a-student-thinks-v",
+      "id": "pharm-chemotherapy-nephrotoxicity-mechanisms-he-says-his-chemo-",
       "system": "pharm",
-      "topic": "Vancomycin Pharmacodynamics",
+      "topic": "Chemotherapy Nephrotoxicity Mechanisms",
       "correct": "A"
     },
     {
-      "id": "id-hiv-and-pneumocystis-pneumonia-don-t-miss-that-hi",
-      "system": "id",
-      "topic": "HIV and Pneumocystis Pneumonia",
+      "id": "heme-acute-lymphoblastic-leukemia-these-labs-look-li",
+      "system": "heme",
+      "topic": "Acute Lymphoblastic Leukemia",
       "correct": "A"
     }
   ],

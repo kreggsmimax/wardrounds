@@ -15871,6 +15871,183 @@
         "date": "2026-12-19",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Statin Mechanism and LDL Reduction",
+      "difficulty": 2,
+      "hook": "You hear, “He needs ezetimibe because his liver cholesterol synthesis must be blocked,”—what’s wrong?",
+      "key_finding": "Elevated LDL despite statin-naive care",
+      "vignette": "A 52-year-old man with hyperlipidemia is started on therapy. His baseline lipid panel shows total cholesterol 280 mg/dL, LDL 190 mg/dL, HDL 40 mg/dL, and triglycerides 140 mg/dL. He reports no prior lipid-lowering medications. Liver enzymes are normal. After 6 weeks, repeat testing shows LDL decreased to 120 mg/dL and HDL increased to 44 mg/dL. Which mechanism best explains this improvement?",
+      "short_vignette": "52M with LDL 190 → 120 after 6 weeks of lipid therapy; normal LFTs. What mechanism explains the LDL drop?",
+      "stem": "Which statin mechanism best explains his LDL reduction?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Inhibiting HMG-CoA reductase to decrease hepatic cholesterol synthesis",
+          "correct": true,
+          "why": "Statins reduce cholesterol synthesis via HMG-CoA reductase inhibition, upregulating hepatic LDL receptors and increasing LDL clearance. The rapid LDL decrease over weeks matches this mechanism.",
+          "would_make_right": "Change the vignette wording to specify he was started on a statin (eg, atorvastatin) at baseline."
+        },
+        {
+          "letter": "B",
+          "text": "Blocking intestinal cholesterol absorption via NPC1L1 inhibition",
+          "correct": false,
+          "why": "NPC1L1 inhibition primarily reduces intestinal cholesterol uptake and is not the mechanism of statins. In this vignette, the question asks specifically for statin mechanism.",
+          "would_make_right": "Replace the statin implied therapy with “started on ezetimibe” in the vignette while keeping the same lipid values."
+        },
+        {
+          "letter": "C",
+          "text": "Increasing bile acid excretion by binding bile acids in the gut",
+          "correct": false,
+          "why": "Bile-acid sequestrants bind bile acids and force hepatic conversion of cholesterol to bile acids. That mechanism differs from statin HMG-CoA reductase inhibition.",
+          "would_make_right": "Add that he started cholestyramine (or similar bile-acid sequestrant) instead of statin, keeping LDL 190 → 120."
+        },
+        {
+          "letter": "D",
+          "text": "Activating lipoprotein lipase to enhance triglyceride clearance",
+          "correct": false,
+          "why": "Activating lipoprotein lipase (eg, via fibrate-like mechanisms) primarily targets triglycerides, not LDL reduction as the main effect. His triglycerides are relatively normal.",
+          "would_make_right": "Lower baseline triglycerides less relevant to the effect and explicitly state the medication is a fibrate (eg, fenofibrate)."
+        },
+        {
+          "letter": "E",
+          "text": "Reducing VLDL production by decreasing hepatic apoB synthesis",
+          "correct": false,
+          "why": "This describes different lipid-lowering approaches (classically other agents) rather than the core statin mechanism. The key statin action is HMG-CoA reductase inhibition.",
+          "would_make_right": "Change the vignette to specify therapy with an apoB-synthesis inhibitor while keeping LDL values consistent with a primarily LDL-focused response."
+        }
+      ],
+      "rule": "Statins lower LDL by inhibiting HMG-CoA reductase, which increases hepatic LDL receptor expression and LDL clearance.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology (Lipid-lowering Drugs: Statins)",
+        "ACC/AHA guideline overview (statin mechanism and LDL lowering)"
+      ],
+      "id": "pharm-statin-mechanism-and-ldl-reduction-you-hear-he-needs-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-19",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Aspiration Pneumonia",
+      "difficulty": 2,
+      "hook": "This sounds like pneumonia, but think aspiration timing and dependent lung involvement.",
+      "key_finding": "Right lower lobe infiltrate after emesis",
+      "vignette": "A 67-year-old man with long-standing dysphagia is brought to the ED after repeated vomiting during sleep. He is febrile and coughs with foul-smelling sputum. Vitals: T 38.6 C, HR 112/min, BP 128/74 mmHg, RR 26/min, SpO2 91% on room air. Chest X-ray shows a new patchy consolidation in the right lower lung. Labs show WBC 15,500/mm3 and neutrophils 86%. He does not have wheezing or a history of asthma.",
+      "short_vignette": "Elderly dysphagia patient vomits during sleep; fever, cough; CXR shows right lower lobe consolidation.",
+      "stem": "Which finding best supports aspiration pneumonia rather than community-acquired bacterial pneumonia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Right lower lobe consolidation after nocturnal vomiting",
+          "correct": true,
+          "why": "Aspiration pneumonia classically involves dependent lung segments following impaired airway protection and vomiting/aspiration during sleep. A right lower lobe infiltrate after emesis strongly supports aspiration.",
+          "would_make_right": "Keep dysphagia, nocturnal vomiting, and add “dependent right lower lobe” wording to the CXR description."
+        },
+        {
+          "letter": "B",
+          "text": "Apical consolidation with pleuritic chest pain",
+          "correct": false,
+          "why": "Apical, pleuritic presentations are more typical of typical community-acquired pneumonia patterns (e.g., lobar involvement) rather than gravity-dependent aspiration locations. The vignette lacks aspiration timing.",
+          "would_make_right": "Change CXR to show “left apical” consolidation after an episode of exertional cough with no vomiting."
+        },
+        {
+          "letter": "C",
+          "text": "Diffuse bilateral interstitial infiltrates",
+          "correct": false,
+          "why": "Diffuse interstitial infiltrates suggest atypical pneumonia or other interstitial lung processes rather than aspiration-related dependent consolidation.",
+          "would_make_right": "Change CXR to “diffuse bilateral interstitial” findings and remove the vomiting/aspiration event."
+        },
+        {
+          "letter": "D",
+          "text": "Wheezing with prolonged expiratory phase",
+          "correct": false,
+          "why": "Wheezing and prolonged expiration point toward bronchospasm (e.g., asthma/COPD/reactive airway), not aspiration pneumonia. The vignette explicitly lacks wheezing.",
+          "would_make_right": "Add audible wheezing and specify “prolonged expiratory wheeze” on exam, with no aspiration history."
+        },
+        {
+          "letter": "E",
+          "text": "Small-volume hemoptysis with normal chest X-ray",
+          "correct": false,
+          "why": "Hemoptysis with a normal chest X-ray does not support pneumonia (which requires radiographic infiltrates). Aspiration pneumonia would show consolidation in dependent areas.",
+          "would_make_right": "Set CXR to “normal” and describe hemoptysis without fever or sputum changes."
+        }
+      ],
+      "rule": "Aspiration pneumonia follows impaired airway protection and shows consolidation in dependent lung segments.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory Infections",
+        "ATS/IDSA guideline (community-acquired/aspiration pneumonia principles)"
+      ],
+      "id": "resp-aspiration-pneumonia-this-sounds-like-p",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-19",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "gi",
+      "topic": "Acute Gastritis",
+      "difficulty": 2,
+      "hook": "Don’t assume epigastric pain always means a perforated ulcer or pancreatitis—this is acute gastritis.",
+      "key_finding": "Epigastric tenderness without peritoneal signs",
+      "vignette": "A 24-year-old woman arrives with sudden onset burning epigastric pain and nausea that began after taking several ibuprofen tablets for a headache. She denies vomiting blood and denies black stools. Vitals are T 37.1°C, HR 96/min, BP 118/72 mmHg, RR 16/min, SpO2 99% on room air. Exam shows epigastric tenderness only. Abdomen is soft, with no guarding or rebound. Labs: WBC 9,200/mm3, AST/ALT 22/24 U/L, lipase 60 U/L (normal), hemoglobin 13.2 g/dL.",
+      "short_vignette": "24F after NSAIDs: burning epigastric pain, nausea, epigastric tenderness only, no guarding/rebound; normal lipase and hemoglobin.",
+      "stem": "Which additional finding would be most consistent with acute gastritis rather than a complication?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Peritoneal signs with rigid abdomen",
+          "correct": false,
+          "why": "Rigid abdomen and peritoneal signs suggest peritonitis, such as perforation, not uncomplicated acute gastritis.",
+          "would_make_right": "Change the exam to include guarding and rebound tenderness after the same NSAID exposure."
+        },
+        {
+          "letter": "B",
+          "text": "Elevated lipase with epigastric pain radiating to the back",
+          "correct": false,
+          "why": "Elevated lipase and radiation to the back point to pancreatitis, not gastritis.",
+          "would_make_right": "Change lipase to be clearly elevated and describe pain radiating to the back."
+        },
+        {
+          "letter": "C",
+          "text": "Melena with iron studies indicating chronic blood loss",
+          "correct": false,
+          "why": "Melena and chronic iron-deficiency patterns indicate ongoing bleeding over time, which is not the vignette’s acute, non-bleeding presentation.",
+          "would_make_right": "Add ongoing black, tarry stools and iron-deficiency indices on labs."
+        },
+        {
+          "letter": "D",
+          "text": "Normal lipase with no vomiting blood",
+          "correct": true,
+          "why": "Acute gastritis commonly presents with epigastric burning/nausea after irritants like NSAIDs, without pancreatitis markers or GI bleeding.",
+          "would_make_right": "Keep vitals and abdominal exam as given, and ensure lipase remains normal with no reported hematemesis."
+        },
+        {
+          "letter": "E",
+          "text": "Borborygmi and diffuse abdominal distention",
+          "correct": false,
+          "why": "Borborygmi and distention suggest an intestinal obstruction or ileus rather than localized acute gastritis.",
+          "would_make_right": "Change the abdominal exam to show distention and high-pitched bowel sounds with obstructive symptoms."
+        }
+      ],
+      "rule": "In acute gastritis, localized epigastric burning after irritants occurs without peritoneal signs or pancreatitis/bleeding laboratory patterns.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Gastrointestinal Disorders (Gastritis/Peptic Ulcer Disease)",
+        "UpToDate: Evaluation of dyspepsia and acute gastritis (conceptual)"
+      ],
+      "id": "gi-acute-gastritis-don-t-assume-epiga",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-19",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

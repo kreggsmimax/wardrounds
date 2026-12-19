@@ -15694,6 +15694,183 @@
         "date": "2026-12-18",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Opioid Toxicity and Naloxone Reversal",
+      "difficulty": 2,
+      "hook": "He says, 'Naloxone should help me because opioids increase dopamine,' what’s wrong with that?",
+      "key_finding": "Pinpoint pupils and respiratory depression",
+      "vignette": "A 42-year-old man is brought to the ED after being found unresponsive at home. His partner reports he \"used pain pills\" earlier. On exam, he is bradypneic with shallow respirations. Vitals: T 36.7°C, HR 58/min, BP 128/76 mmHg, RR 6/min, SpO2 86% on room air. Pupils are 1 mm bilaterally. He withdraws to pain but cannot speak. Serum glucose is 98 mg/dL. Arterial blood gas shows pH 7.26 and PaCO2 62 mmHg.",
+      "short_vignette": "Unresponsive opioid exposure: RR 6/min, SpO2 86%, pinpoint pupils, hypercapnic respiratory acidosis—best next action?",
+      "stem": "Which immediate intervention is most appropriate to reverse suspected opioid-induced respiratory depression?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Administer naloxone",
+          "correct": true,
+          "why": "Naloxone is a competitive opioid receptor antagonist at mu receptors, reversing opioid effects on respiration. Pinpoint pupils with hypercapnic respiratory depression is classic for opioid toxicity.",
+          "would_make_right": "Add that the patient’s symptoms began shortly after taking an opioid and note no improvement after supportive ventilation alone; keep pinpoint pupils and RR 6/min."
+        },
+        {
+          "letter": "B",
+          "text": "Give flumazenil to reverse benzodiazepine sedation",
+          "correct": false,
+          "why": "Flumazenil reverses benzodiazepines by antagonizing GABA-A receptors, not opioid-induced respiratory depression. The vignette’s pinpoint pupils and hypoventilation point to opioids.",
+          "would_make_right": "Change the exposure history to benzodiazepines (eg, he took extra alprazolam) and include normal pupil size rather than pinpoint pupils."
+        },
+        {
+          "letter": "C",
+          "text": "Administer activated charcoal after inducing emesis",
+          "correct": false,
+          "why": "Activated charcoal may be useful for some poisonings if given soon, but inducing emesis is inappropriate and it does not provide immediate reversal of opioid respiratory depression. The patient is critically hypoventilating and needs urgent antagonism.",
+          "would_make_right": "Make him alert with only mild symptoms and specify time since ingestion is very recent; include he can protect his airway to justify charcoal rather than urgent antagonism."
+        },
+        {
+          "letter": "D",
+          "text": "Start IV levetiracetam for seizure control",
+          "correct": false,
+          "why": "Levetiracetam treats seizures, not opioid toxidrome. The key problem is respiratory depression with pinpoint pupils, not convulsions.",
+          "would_make_right": "Include witnessed tonic-clonic seizure activity and postictal confusion with no respiratory depression; remove pinpoint pupils and hypercapnia."
+        },
+        {
+          "letter": "E",
+          "text": "Give atropine for suspected cholinergic excess",
+          "correct": false,
+          "why": "Atropine treats muscarinic manifestations of organophosphate/carbamate poisoning (eg, SLUDGE symptoms). Opioid toxicity causes CNS depression and pinpoint pupils, not a cholinergic toxidrome.",
+          "would_make_right": "Add salivation, lacrimation, urination, diarrhea, and bronchorrhea with normal-sized pupils; then atropine could become correct."
+        }
+      ],
+      "rule": "Opioid overdose causes respiratory depression and pinpoint pupils; treat immediately with naloxone, a mu-receptor antagonist.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Central Nervous System: Opioids and Antagonists (Naloxone)",
+        "NIDA/ATSDR guidance on opioid overdose clinical features and naloxone"
+      ],
+      "id": "pharm-opioid-toxicity-and-naloxone-reversal-he-says-naloxone-s",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-19",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Bronchiectasis",
+      "difficulty": 2,
+      "hook": "You think this is just recurrent pneumonia, but she has irreversible airway dilation from impaired clearance.",
+      "key_finding": "Copious purulent sputum with crackles",
+      "vignette": "A 62-year-old woman with a 10-year history of chronic cough reports daily, large-volume purulent sputum and intermittent fevers. She is a former smoker. Vitals: T 38.3 C (100.9 F), HR 102/min, RR 20/min, BP 128/74 mmHg, SpO2 94% on room air. Lung exam shows coarse inspiratory crackles and scattered rhonchi bilaterally. CBC shows WBC 13,200/mm3. Chest CT (noncontrast) demonstrates permanent bronchial dilation with thickened bronchial walls and mucus plugging. What physiologic problem best explains her findings?",
+      "short_vignette": "62F with daily purulent sputum and CT-confirmed bronchial dilation: chronic impaired mucociliary clearance causes mucus retention and infection.",
+      "stem": "Which physiologic defect best explains this patient’s bronchiectasis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Failure of mucociliary clearance leading to mucus retention",
+          "correct": true,
+          "why": "Bronchiectasis results from chronic airway inflammation and destruction due to impaired clearance, allowing persistent infection and mucus plugging. CT shows permanent dilation consistent with long-standing damage.",
+          "would_make_right": "Add a history of chronic sinusitis or recurrent airway infections suggesting impaired mucociliary function, while keeping the CT findings of dilation and mucus plugging."
+        },
+        {
+          "letter": "B",
+          "text": "IgE-mediated mast cell degranulation causing reversible bronchoconstriction",
+          "correct": false,
+          "why": "This describes asthma, where obstruction is reversible and driven by airway hyperreactivity, not permanent bronchial dilation on CT. The vignette emphasizes mucus plugging and thickened walls.",
+          "would_make_right": "Replace the CT report with transient airway narrowing and add wheezing that improves quickly with bronchodilators, without bronchial dilation."
+        },
+        {
+          "letter": "C",
+          "text": "Alveolar macrophage dysfunction leading to isolated interstitial infiltrates",
+          "correct": false,
+          "why": "Alveolar macrophage problems are more typical of interstitial lung diseases (eg, hypersensitivity pneumonitis, some pneumoconioses), which do not cause permanent bronchial dilation and heavy purulent sputum.",
+          "would_make_right": "Change CT to show diffuse interstitial infiltrates without bronchial dilation and describe minimal sputum production."
+        },
+        {
+          "letter": "D",
+          "text": "A reduction in surfactant production causing progressive restrictive physiology",
+          "correct": false,
+          "why": "Surfactant deficiency causes atelectasis and restrictive lung disease, not bronchiectasis. It would not produce chronic mucus plugging and bronchial dilation.",
+          "would_make_right": "Replace CT with diffuse basilar atelectasis and add low lung volumes with restrictive PFTs, rather than bronchial dilation."
+        },
+        {
+          "letter": "E",
+          "text": "Destruction of alveolar septa causing emphysematous hyperinflation",
+          "correct": false,
+          "why": "Emphysema involves loss of alveolar structure and decreased elastic recoil, not airway dilation. The key CT feature in the vignette is bronchial dilation with mucus plugging.",
+          "would_make_right": "Replace CT findings with centrilobular emphysema and hyperinflation, and remove the history of daily purulent sputum."
+        }
+      ],
+      "rule": "Bronchiectasis is chronic airway damage from impaired clearance, causing mucus plugging and recurrent infection.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory Disorders (Bronchiectasis)",
+        "ATS/ERS guideline summaries on bronchiectasis evaluation (etiology and pathophysiology)"
+      ],
+      "id": "resp-bronchiectasis-you-think-this-is-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-19",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "gi",
+      "topic": "GERD Pathophysiology",
+      "difficulty": 2,
+      "hook": "They confuse reflux symptoms with biliary colic—ask about nocturnal burning and acid exposure instead.",
+      "key_finding": "Heartburn worse when supine",
+      "vignette": "A 45-year-old man has burning pain behind the sternum after meals and at night. He reports that lying flat reliably brings it on, and he occasionally tastes sour fluid in his mouth. Vitals are stable: T 36.8 C, BP 122/78 mmHg, HR 86/min, RR 16/min, SpO2 99% on room air. No rash or dysphagia is present. Labs show normal CBC and normal liver enzymes: AST 22 U/L, ALT 26 U/L, total bilirubin 0.8 mg/dL. He tried antacids with partial, temporary relief.",
+      "short_vignette": "45M with postprandial and nocturnal burning worse when supine; sour taste; normal liver tests; temporary relief with antacids.",
+      "stem": "Which change to the vignette would most directly support GERD as the cause?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Add nocturnal acid regurgitation that worsens with head-of-bed elevation",
+          "correct": true,
+          "why": "GERD is driven by reflux of acidic gastric contents into the esophagus, which is worse when supine and improved by positional changes. Nocturnal regurgitation and sour taste reinforce acid exposure.",
+          "would_make_right": "Include a statement that symptoms significantly improve when he sleeps with the head of the bed elevated."
+        },
+        {
+          "letter": "B",
+          "text": "Add episodic right upper quadrant pain after fatty meals with fever",
+          "correct": false,
+          "why": "Right upper quadrant pain with fever suggests gallbladder inflammation or obstruction, not reflux. The vignette’s nocturnal heartburn pattern would be less explanatory.",
+          "would_make_right": "Add RUQ tenderness and ultrasound-confirmed gallstones rather than reflux timing relative to lying down."
+        },
+        {
+          "letter": "C",
+          "text": "Add progressive solid-food dysphagia over months with weight loss",
+          "correct": false,
+          "why": "Progressive dysphagia and weight loss suggests an obstructing esophageal process (eg, malignancy or stricture), not uncomplicated GERD. Students may confuse reflux with mechanical dysphagia.",
+          "would_make_right": "Replace the burning-with-supine component with steadily worsening dysphagia starting for solids, progressing to liquids."
+        },
+        {
+          "letter": "D",
+          "text": "Add severe epigastric pain radiating to the back with elevated lipase",
+          "correct": false,
+          "why": "Pain radiating to the back with elevated lipase indicates acute pancreatitis physiology, not esophageal acid reflux. The symptom distribution and required labs would contradict GERD.",
+          "would_make_right": "Include a lipase of several hundred U/L and pain pattern typical of pancreatitis rather than heartburn and regurgitation."
+        },
+        {
+          "letter": "E",
+          "text": "Add painless jaundice with AST/ALT elevations greater than 500 U/L",
+          "correct": false,
+          "why": "Marked transaminitis with jaundice points toward hepatobiliary disease rather than GERD. GERD does not typically cause jaundice or large LFT abnormalities.",
+          "would_make_right": "Change labs to show elevated bilirubin with transaminases >500 U/L and remove the supine heartburn history."
+        }
+      ],
+      "rule": "GERD is most suggested by postprandial and nocturnal heartburn/regurgitation that worsens supine and improves with antacids or elevation.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Gastroesophageal Reflux Disease",
+        "ACG Clinical Guideline for GERD (diagnosis and management)"
+      ],
+      "id": "gi-gerd-pathophysiology-they-confuse-reflu",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-19",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

@@ -16343,6 +16343,301 @@
         "date": "2026-12-19",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Opioid Mechanism and Effects",
+      "difficulty": 3,
+      "hook": "The patient says, “My opioids helped pain, so my pupils should be dilated, right?”",
+      "key_finding": "Miosis from μ-receptor activation",
+      "vignette": "A 42-year-old man is found somnolent after taking an unknown pain medication. He is difficult to arouse, with a respiratory rate of 6/min. Vital signs show BP 112/70 mmHg and HR 92/min. Pupils are pinpoint bilaterally. Oxygen saturation is 91% on room air. Serum glucose is 98 mg/dL and ethanol level is negative. ECG shows normal sinus rhythm. A urine drug screen is positive for opiates. Which receptor-mediated effect explains his pupillary constriction?",
+      "short_vignette": "Somnolent patient with RR 6/min and pinpoint pupils; urine positive for opiates—what receptor effect causes miosis?",
+      "stem": "Which receptor-mediated effect best explains this patient’s pinpoint pupils?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Activation of μ receptors causing miosis",
+          "correct": true,
+          "why": "μ-opioid receptor activation in the parasympathetic pathways of the eye produces miosis (pinpoint pupils). This is a classic opioid toxicity finding.",
+          "would_make_right": "Change the prompt to specify opioid exposure and include pinpoint pupils, as already present."
+        },
+        {
+          "letter": "B",
+          "text": "Activation of κ receptors causing mydriasis",
+          "correct": false,
+          "why": "κ receptor effects are not characterized by opioid-toxicity miosis leading to pinpoint pupils. Mydriasis is more associated with different autonomic/drug mechanisms.",
+          "would_make_right": "Add a finding of markedly dilated pupils with no opioid toxicity features, and remove the opiate-positive status."
+        },
+        {
+          "letter": "C",
+          "text": "Blockade of nicotinic receptors causing pupillary dilation",
+          "correct": false,
+          "why": "Nicotinic receptor blockade would be expected to cause weakness and autonomic disturbances, but not the typical pinpoint pupils of opioid toxicity.",
+          "would_make_right": "Replace the opiate-positive screen with a cholinergic/nicotinic blocker exposure and add profound neuromuscular weakness."
+        },
+        {
+          "letter": "D",
+          "text": "Inhibition of serotonin reuptake causing miosis",
+          "correct": false,
+          "why": "Serotonergic mechanisms from SSRIs can affect various neurologic effects, but they do not explain opioid-specific pinpoint pupils and respiratory depression.",
+          "would_make_right": "Change the drug screen to show SSRI toxicity and remove the respiratory depression/opiate-positive findings."
+        },
+        {
+          "letter": "E",
+          "text": "Antagonism of dopamine receptors causing pupillary constriction",
+          "correct": false,
+          "why": "Dopamine receptor antagonism is not a mechanism for opioid-like pinpoint pupils. The vignette strongly indicates μ-mediated opioid toxicity.",
+          "would_make_right": "Replace the opiates-positive screen with a dopamine antagonist overdose and provide corresponding movement/anticholinergic findings."
+        }
+      ],
+      "rule": "Opioids cause respiratory depression and pinpoint pupils via μ-receptor activation.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Opioid Analgesics",
+        "USMLE/FA Behavioral Pharmacology section on adverse effects of opioids"
+      ],
+      "id": "pharm-opioid-mechanism-and-effects-the-patient-says-m",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-19",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Antiepileptic Drugs: Sodium Channel Blockers",
+      "difficulty": 3,
+      "hook": "A student thinks blocking calcium channels is key for seizure control—what do you choose instead?",
+      "key_finding": "Voltage-gated Na+ channel blockade",
+      "vignette": "A 24-year-old man with focal seizures reports that after starting therapy he has fewer episodes. He is now having mild dizziness and unsteady gait. Vitals are 118/72 mmHg, HR 86/min, RR 14/min, T 37.0°C. Labs show Na+ 140 mmol/L and glucose 92 mg/dL. An EEG performed previously showed focal epileptiform discharges. Based on his improving seizures and current side effects, which antiepileptic’s primary mechanism best explains his treatment?",
+      "short_vignette": "24M with focal seizures improved; mild dizziness and ataxia. Which antiepileptic primarily blocks neuronal voltage-gated Na+ channels?",
+      "stem": "Which antiepileptic’s primary mechanism best explains his improved focal seizures and side effects?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Carbamazepine",
+          "correct": true,
+          "why": "Carbamazepine stabilizes the inactive state of voltage-gated sodium channels, limiting repetitive neuronal firing. Common adverse effects include dizziness and ataxia.",
+          "would_make_right": "Replace “mild dizziness and unsteady gait” with “worsening ataxia and diplopia after dose increases,” still paired with improved focal seizures."
+        },
+        {
+          "letter": "B",
+          "text": "Valproic acid",
+          "correct": false,
+          "why": "Valproic acid primarily increases brain GABA availability. Its signature adverse effect profile differs (eg, weight gain, tremor, and risk of hepatotoxicity), not sodium-channel–type toxicity as the central mechanism.",
+          "would_make_right": "Change the vignette to include “unexplained nausea, hepatomegaly, elevated AST/ALT,” while keeping seizures controlled, to support valproate mechanism."
+        },
+        {
+          "letter": "C",
+          "text": "Ethosuximide",
+          "correct": false,
+          "why": "Ethosuximide reduces T-type calcium currents and is used for absence seizures. The vignette focuses on focal epileptiform discharges, not absence seizure physiology.",
+          "would_make_right": "Change EEG finding to “3-Hz spike-and-wave during brief staring spells,” and add “no postictal confusion,” to make ethosuximide correct."
+        },
+        {
+          "letter": "D",
+          "text": "Levetiracetam",
+          "correct": false,
+          "why": "Levetiracetam binds synaptic vesicle protein SV2A, modulating neurotransmitter release. The question targets sodium-channel stabilization, not SV2A modulation.",
+          "would_make_right": "Add “irritability and mood changes” as prominent symptoms, keeping focal seizures improved, to align with levetiracetam."
+        },
+        {
+          "letter": "E",
+          "text": "Gabapentin",
+          "correct": false,
+          "why": "Gabapentin binds the α2δ subunit of voltage-gated calcium channels, decreasing excitatory neurotransmitter release. The vignette’s mechanism focus is sodium channels, and focal seizure context does not specifically indicate gabapentin’s α2δ action.",
+          "would_make_right": "Add “somnolence with peripheral edema,” while specifying that his seizures improved after targeting α2δ effects, to support gabapentin."
+        }
+      ],
+      "rule": "Sodium-channel blockers (eg, carbamazepine) stabilize inactive Na+ channels to reduce repetitive firing—while calcium-channel blockers mainly act on T-type or α2δ currents for other seizure types.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology (Antiseizure Medications)",
+        "USMLE Review Recommendations: Antiepileptic Mechanisms"
+      ],
+      "id": "neuro-antiepileptic-drugs-sodium-channel-block-a-student-thinks-b",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-19",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Migraine With Aura",
+      "difficulty": 2,
+      "hook": "They confuse aura timing with a vascular occlusion causing ischemia.",
+      "key_finding": "Gradual visual zigzag spreads",
+      "vignette": "A 27-year-old woman has recurrent headaches preceded by visual symptoms. She describes a shimmering zigzag in the right visual field that expands over 10 minutes, followed by a throbbing unilateral headache with nausea. During the episode, her temperature is 36.8°C, BP 118/72 mmHg, HR 82/min, and oxygen saturation 99% on room air. Neurologic exam is normal between episodes. A CT performed during a headache is unremarkable. She notes this pattern occurs in similar episodes for the past year.",
+      "short_vignette": "27F: shimmering zigzag visual aura spreads over 10 minutes, then unilateral throbbing headache with nausea; neuro exam normal.",
+      "stem": "Which mechanism best explains her symptoms given the gradual aura progression?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cortical spreading depression triggering trigeminal activation",
+          "correct": true,
+          "why": "Migraine aura classically results from cortical spreading depression, producing gradual neurologic symptoms that can progress over minutes. This activation then triggers trigeminal pathways leading to the headache and associated nausea.",
+          "would_make_right": "Add that the visual symptoms expand slowly over minutes and resolve before the headache begins, matching cortical spreading depression timing."
+        },
+        {
+          "letter": "B",
+          "text": "Embolic stroke from atrial fibrillation causing sudden focal deficits",
+          "correct": false,
+          "why": "Ischemic strokes typically cause abrupt-onset focal deficits rather than a gradual spreading pattern. The vignette also shows a normal neurologic exam between stereotyped episodes without cardiac history.",
+          "would_make_right": "Change the aura to sudden maximal deficit at onset and add evidence of atrial fibrillation with persistent deficits requiring vascular imaging."
+        },
+        {
+          "letter": "C",
+          "text": "Ruptured saccular aneurysm causing thunderclap headache",
+          "correct": false,
+          "why": "Subarachnoid hemorrhage presents with sudden, severe headache (thunderclap) and often altered mental status. The patient’s symptoms are recurrent and begin with a stereotyped aura.",
+          "would_make_right": "Replace the gradual aura with a sudden “worst headache” onset and add vomiting/neck stiffness with concern for hemorrhage."
+        },
+        {
+          "letter": "D",
+          "text": "Temporal lobe seizure with postictal confusion",
+          "correct": false,
+          "why": "Seizures usually produce brief stereotyped episodes with impaired awareness and postictal confusion, not a progressive visual pattern that expands over 10 minutes. The patient’s exam is normal between episodes.",
+          "would_make_right": "Add impaired awareness during the event and follow the episode with postictal confusion and short duration events."
+        },
+        {
+          "letter": "E",
+          "text": "Raised intracranial pressure from hydrocephalus",
+          "correct": false,
+          "why": "Hydrocephalus-related headaches are typically persistent/progressive and often accompanied by papilledema and other signs of raised intracranial pressure. The aura pattern here is stereotyped and resolves before headache.",
+          "would_make_right": "Add papilledema, progressively worsening headache, and imaging showing enlarged ventricles."
+        }
+      ],
+      "rule": "Migraine aura symptoms progress gradually over minutes and reflect cortical spreading depression before headache pain begins.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neuroanatomy and Neurologic Disorders (Headache/Migraine section)",
+        "American Migraine Foundation (Migraine with aura clinical features)"
+      ],
+      "id": "neuro-migraine-with-aura-they-confuse-aura-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-19",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Lung Abscess",
+      "difficulty": 3,
+      "hook": "Airway drainage can trick you into thinking pneumonia is uncomplicated—what feature suggests a lung abscess instead?",
+      "key_finding": "Foul sputum with cavitation",
+      "vignette": "A 61-year-old man with a history of alcohol use disorder and poor dentition develops sudden fever and productive cough for 5 days. He is intermittently confused. Vitals: T 39.2°C, HR 112/min, BP 118/72 mmHg, RR 24/min, SpO2 93% on room air. Labs show WBC 18,500/µL. Chest CT demonstrates a thick-walled cavity in the right lower lobe with an air-fluid level. Sputum is described as foul-smelling. Blood cultures show no growth after 48 hours.",
+      "short_vignette": "Alcohol use disorder, foul sputum, CT shows thick-walled cavity with air-fluid level—suggesting lung abscess.",
+      "stem": "Which finding best explains the diagnosis of lung abscess?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Thick-walled cavitary lesion with an air-fluid level",
+          "correct": true,
+          "why": "Lung abscess classically presents as a cavitary lesion formed by necrotizing infection, often with an air-fluid level on imaging. Foul sputum and aspiration risk support anaerobic lung abscess.",
+          "would_make_right": "Make the CT finding explicitly a thick-walled cavity with air-fluid level and describe foul sputum as in the vignette."
+        },
+        {
+          "letter": "B",
+          "text": "Diffuse interstitial infiltrates without cavitation",
+          "correct": false,
+          "why": "Diffuse interstitial disease without cavitation is more consistent with atypical pneumonia or viral pneumonitis. Lung abscess requires necrotic cavitation.",
+          "would_make_right": "Replace the CT cavity/air-fluid level with diffuse interstitial infiltrates and remove foul sputum."
+        },
+        {
+          "letter": "C",
+          "text": "Pleural effusion with mediastinal shift",
+          "correct": false,
+          "why": "Mediastinal shift indicates tension physiology (eg, tension pneumothorax), not a localized necrotizing lung infection. Pleural effusion alone does not define a lung abscess.",
+          "would_make_right": "Change the imaging to show a large pneumothorax with mediastinal shift and eliminate the cavitary lesion."
+        },
+        {
+          "letter": "D",
+          "text": "Segmental atelectasis from mucus plugging",
+          "correct": false,
+          "why": "Mucus plugging causing atelectasis can mimic infection symptoms but does not produce a thick-walled cavitary lesion with an air-fluid level. Atelectasis lacks necrosis-based cavity formation.",
+          "would_make_right": "Replace CT cavitation with obstructing mucus and atelectasis, without cavity or air-fluid level."
+        },
+        {
+          "letter": "E",
+          "text": "Thin-walled apical cavity after reactivation of tuberculosis",
+          "correct": false,
+          "why": "Reactivation TB more classically causes thin-walled apical cavities and may have different clinical context (eg, chronic constitutional symptoms). The vignette instead suggests acute aspiration-related necrotizing infection.",
+          "would_make_right": "Add chronic symptoms, positive TB risk factors, and specify thin-walled apical cavities rather than thick-walled lower-lobe cavity."
+        }
+      ],
+      "rule": "Lung abscess is suggested by aspiration risk plus foul sputum and a thick-walled cavitary lesion with an air-fluid level.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pulmonary Infections",
+        "UpToDate/IDSA guideline overview: Lung abscess (diagnosis and imaging)"
+      ],
+      "id": "resp-lung-abscess-airway-drainage-ca",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-19",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "gi",
+      "topic": "Crohn Disease Immunopathogenesis",
+      "difficulty": 3,
+      "hook": "He asks if Crohn’s is mainly from IgE-mediated allergy.",
+      "key_finding": "Transmural inflammation with noncaseating granulomas",
+      "vignette": "A 28-year-old woman has 3 months of crampy abdominal pain, intermittent nonbloody diarrhea, and weight loss. She also reports perianal discomfort. Vitals are T 38.1 C, HR 98/min, BP 112/70 mmHg, RR 16/min. Labs show WBC 12,500/mm3 and CRP 5.2 mg/dL. Colonoscopy reveals skip lesions in the terminal ileum with deep ulcerations. Biopsy demonstrates transmural lymphoid aggregates and noncaseating granulomas.",
+      "short_vignette": "28F with weight loss, diarrhea, terminal ileum skip lesions; biopsy shows transmural granulomas—what mechanism is expected?",
+      "stem": "Which immunologic mechanism best explains her Crohn disease findings?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Th1-driven inflammation with activated macrophages forming noncaseating granulomas",
+          "correct": true,
+          "why": "Crohn disease is associated with a Th1/Th17-skewed immune response that activates macrophages, promoting granuloma formation. The vignette’s noncaseating granulomas and transmural ulcers point to this mechanism.",
+          "would_make_right": "Change the vignette to include elevated IFN-γ–mediated macrophage activation markers supporting Th1 activity."
+        },
+        {
+          "letter": "B",
+          "text": "IgE cross-linking of mast cells causing immediate hypersensitivity symptoms",
+          "correct": false,
+          "why": "IgE-mediated (type I) hypersensitivity causes immediate reactions such as urticaria, bronchospasm, or anaphylaxis. The patient instead has chronic transmural ulceration and granulomas.",
+          "would_make_right": "Replace granulomas with eosinophil-rich biopsies and add acute allergic reactions (eg, hives and wheezing) after exposures."
+        },
+        {
+          "letter": "C",
+          "text": "Neutrophil recruitment due to immune complex deposition in small vessels",
+          "correct": false,
+          "why": "Immune complex (type III) hypersensitivity can cause vasculitis and glomerulonephritis. Crohn disease pathology is characterized by granulomatous transmural inflammation, not vascular immune complex disease.",
+          "would_make_right": "Add findings of small-vessel vasculitis (eg, palpable purpura) and biopsy showing immune complex deposition in vessel walls."
+        },
+        {
+          "letter": "D",
+          "text": "Cytotoxic T-cell–mediated destruction of epithelial cells causing linear ulcerations",
+          "correct": false,
+          "why": "Cytotoxic (type IIb) processes target cells directly and are classically linked to hemolysis or transfusion reactions. Crohn disease features transmural inflammation and granulomas rather than direct epithelial cell lysis.",
+          "would_make_right": "Change biopsy to show primarily epithelial cell apoptosis with no granulomas and describe a pattern like direct cytotoxic injury."
+        },
+        {
+          "letter": "E",
+          "text": "Loss of mucosal epithelial barrier leading solely to passive leakage without granulomas",
+          "correct": false,
+          "why": "Although barrier dysfunction contributes, Crohn disease is not purely passive leakage; it involves active immune-mediated inflammation with granuloma formation. The vignette explicitly notes noncaseating granulomas.",
+          "would_make_right": "Remove granuloma findings and substitute superficial mucosal erosions without transmural lymphoid aggregates."
+        }
+      ],
+      "rule": "Crohn disease is an immune-mediated, transmural granulomatous inflammation—think Th1/Th17-driven macrophage activation rather than IgE allergy.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Gastrointestinal Disorders",
+        "ACG/AGA Crohn disease pathogenesis overview (Th1/Th17-macrophage/granuloma concept)"
+      ],
+      "id": "gi-crohn-disease-immunopathogenesis-he-asks-if-crohn-s",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-19",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

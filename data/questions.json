@@ -17877,6 +17877,301 @@
         "date": "2026-12-20",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Statins: Mechanism and Effect on LDL",
+      "difficulty": 2,
+      "hook": "Don’t confuse statins with drugs that increase LDL clearance by increasing excretion?",
+      "key_finding": "Increased LDL receptor expression",
+      "vignette": "A 58-year-old man with hypercholesterolemia has LDL 190 mg/dL and triglycerides 110 mg/dL. He begins therapy with a statin. Two weeks later, his LDL decreases to 140 mg/dL. Liver enzymes and creatine kinase remain normal. He asks why cholesterol fell so quickly, since he assumed statins “remove cholesterol from the body.” Vitals are T 37.0 C, HR 78/min, BP 128/76 mmHg. What mechanism best explains the LDL reduction in this scenario?",
+      "short_vignette": "58M starts statin; LDL 190→140 mg/dL in 2 weeks; normal LFTs/CK; asks how body removes cholesterol.",
+      "stem": "Which statin action most directly lowers LDL in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increases hepatic LDL receptor expression",
+          "correct": true,
+          "why": "Statins inhibit HMG-CoA reductase, decreasing hepatic cholesterol synthesis. Lower intracellular cholesterol upregulates LDL receptors, increasing LDL uptake and lowering serum LDL.",
+          "would_make_right": "Specify that his hepatic cholesterol synthesis decreases and LDL receptor activity increases, leading to faster LDL clearance."
+        },
+        {
+          "letter": "B",
+          "text": "Inhibits cholesterol absorption in the small intestine",
+          "correct": false,
+          "why": "That mechanism is characteristic of ezetimibe, which reduces intestinal cholesterol uptake. The vignette asks about statin-specific LDL lowering.",
+          "would_make_right": "Change therapy to ezetimibe and include evidence of reduced intestinal cholesterol absorption."
+        },
+        {
+          "letter": "C",
+          "text": "Increases bile acid excretion by binding bile acids in the gut",
+          "correct": false,
+          "why": "Bile-acid sequestrants lower LDL by binding bile acids, forcing cholesterol to be used to synthesize new bile acids. Statins do not work by gut bile acid binding.",
+          "would_make_right": "State he was started on a bile-acid sequestrant and show effects consistent with increased fecal bile acid loss."
+        },
+        {
+          "letter": "D",
+          "text": "Decreases hepatic triglyceride synthesis via impaired VLDL assembly",
+          "correct": false,
+          "why": "Impaired VLDL assembly is more consistent with fibrates and related mechanisms affecting triglyceride metabolism. The key observation is LDL reduction, not VLDL/triglyceride-targeted effects.",
+          "would_make_right": "Change the main lipid abnormality to markedly elevated triglycerides with low HDL and mention VLDL changes."
+        },
+        {
+          "letter": "E",
+          "text": "Promotes conversion of LDL to HDL by increasing reverse cholesterol transport",
+          "correct": false,
+          "why": "Statins primarily reduce hepatic cholesterol synthesis and increase LDL receptor–mediated clearance. They do not directly “convert LDL to HDL” as their main effect.",
+          "would_make_right": "Replace the therapeutic target with drugs specifically increasing HDL/ABCA1-mediated reverse cholesterol transport and adjust the question focus."
+        }
+      ],
+      "rule": "Statins lower LDL by decreasing cholesterol synthesis, which increases hepatic LDL receptor expression and LDL clearance.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: HMG-CoA Reductase Inhibitors (Statins)",
+        "ACC/AHA cholesterol management overview (Mechanism section)"
+      ],
+      "id": "pharm-statins-mechanism-and-effect-on-ldl-don-t-confuse-stat",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-20",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "gi",
+      "topic": "Ulcerative Colitis Pathology",
+      "difficulty": 2,
+      "hook": "This diarrhea isn’t from Crohn disease—what histology best confirms ulcerative colitis?",
+      "key_finding": "Continuous mucosal involvement with crypt abscesses",
+      "vignette": "A 32-year-old woman presents with 3 weeks of bloody diarrhea and urgency. She has 6 bowel movements daily, mild lower abdominal cramping, and no perianal pain. Vitals are T 37.8 C (100.0 F), HR 96/min, BP 118/72 mmHg, RR 14/min. CBC shows Hb 10.8 g/dL, WBC 12,200/mm3. Stool studies are negative for bacterial pathogens and ova/parasites. Colonoscopy reveals inflammation starting at the rectum and extending proximally without skip lesions. Biopsy shows neutrophils within crypt lumens.",
+      "short_vignette": "Bloody diarrhea starting at the rectum with continuous colonic disease; biopsy shows neutrophils in crypt lumens.",
+      "stem": "Which histologic feature best supports ulcerative colitis in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Continuous mucosal inflammation with crypt abscesses",
+          "correct": true,
+          "why": "Ulcerative colitis characteristically involves the mucosa and submucosa continuously, with crypt abscesses.",
+          "would_make_right": "Add to the vignette: biopsy reports crypt abscesses and disease is continuous from rectum without skip lesions."
+        },
+        {
+          "letter": "B",
+          "text": "Transmural inflammation with granulomas and skip lesions",
+          "correct": false,
+          "why": "Crohn disease can be transmural and may form granulomas, often with skip lesions rather than continuous rectal-to-proximal involvement.",
+          "would_make_right": "Change colonoscopy to show segmental skip lesions and biopsy to reveal noncaseating granulomas."
+        },
+        {
+          "letter": "C",
+          "text": "Villous atrophy with intraepithelial lymphocytosis",
+          "correct": false,
+          "why": "That histology suggests celiac disease, which causes chronic diarrhea but not rectal-predominant bloody colitis with crypt abscesses.",
+          "would_make_right": "Replace biopsy findings with villous atrophy and intraepithelial lymphocytosis in the small intestine."
+        },
+        {
+          "letter": "D",
+          "text": "Caseating granulomas in the intestinal wall",
+          "correct": false,
+          "why": "Caseating granulomas point to intestinal tuberculosis, not ulcerative colitis.",
+          "would_make_right": "Add: biopsy shows caseating granulomas and imaging suggests infectious etiology."
+        },
+        {
+          "letter": "E",
+          "text": "Absence of mucosal involvement on biopsy",
+          "correct": false,
+          "why": "Ulcerative colitis involves the mucosa; lack of mucosal inflammation contradicts the diagnosis implied by colonoscopy and bloody diarrhea.",
+          "would_make_right": "Change biopsy to show no mucosal inflammation and remove the colonoscopy evidence of rectal-to-proximal colitis."
+        }
+      ],
+      "rule": "Ulcerative colitis is a continuous rectal-to-proximal mucosal process with crypt abscesses.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Gastrointestinal Inflammation/IBD (Ulcerative Colitis vs Crohn Disease)",
+        "ACG guideline on ulcerative colitis (clinical features and pathologic patterns)"
+      ],
+      "id": "gi-ulcerative-colitis-pathology-this-diarrhea-isn-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-20",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "gi",
+      "topic": "Colorectal Cancer Mechanism",
+      "difficulty": 2,
+      "hook": "This pain-free rectal bleeding is not from hemorrhoids—consider mismatch repair and microsatellite instability, correct?",
+      "key_finding": "Tumor shows microsatellite instability",
+      "vignette": "A 42-year-old man reports 3 months of painless rectal bleeding. He denies weight loss but says his father was diagnosed with colon cancer at age 39. Physical exam shows no anal fissures or external hemorrhoids. Vitals are normal: T 36.8 C, HR 78/min, BP 118/72 mmHg. CBC shows mild microcytic anemia: Hb 10.8 g/dL, MCV 78 fL. Colonoscopy reveals a nonobstructing colonic mass. Testing the tumor demonstrates loss of mismatch repair protein expression. Which genetic alteration best explains this pattern?",
+      "short_vignette": "42M with painless rectal bleeding, father with early colon cancer, anemia; tumor shows mismatch repair loss. Which genetic alteration explains it?",
+      "stem": "Which genetic alteration best explains this patient's colorectal cancer pattern?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Germline inactivation of MLH1 or MSH2",
+          "correct": true,
+          "why": "Loss of mismatch repair protein expression with early-onset colorectal cancer suggests Lynch syndrome due to germline defects in MLH1/MSH2. Microsatellite instability results from defective DNA mismatch repair during replication.",
+          "would_make_right": "Add that his tumor has high microsatellite instability with loss of MLH1/MSH2 staining."
+        },
+        {
+          "letter": "B",
+          "text": "Activation of KRAS via point mutation",
+          "correct": false,
+          "why": "KRAS activation is associated more with sporadic colorectal cancers and does not specifically predict mismatch repair protein loss. It does not directly cause microsatellite instability.",
+          "would_make_right": "Replace mismatch repair protein loss with a sequencing result showing only KRAS activation."
+        },
+        {
+          "letter": "C",
+          "text": "Loss of APC tumor suppressor leading to early adenoma formation",
+          "correct": false,
+          "why": "APC loss is characteristic of the adenoma-carcinoma sequence involving familial adenomatous polyposis, not mismatch repair deficiency. That pattern does not feature microsatellite instability from defective mismatch repair.",
+          "would_make_right": "Change the vignette to hundreds of adenomatous polyps on colonoscopy."
+        },
+        {
+          "letter": "D",
+          "text": "Constitutive activation of EGFR signaling",
+          "correct": false,
+          "why": "EGFR pathway activation is a signaling event seen in some cancers but does not explain mismatch repair protein loss. It would not cause microsatellite instability.",
+          "would_make_right": "Replace mismatch repair findings with evidence of EGFR pathway overactivation only."
+        },
+        {
+          "letter": "E",
+          "text": "Biallelic silencing of CDKN2A",
+          "correct": false,
+          "why": "CDKN2A silencing is linked to dysregulation of cell-cycle control (e.g., melanoma/pancreatic cancer pathways) rather than mismatch repair deficiency. It does not specifically produce microsatellite instability.",
+          "would_make_right": "Replace mismatch repair protein loss with tumor suppressor loss confined to CDKN2A."
+        }
+      ],
+      "rule": "Painless rectal bleeding plus early family colon cancer with mismatch repair loss indicates Lynch syndrome from defective DNA mismatch repair.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - GI Malignancies / Hereditary Colorectal Cancer",
+        "National Comprehensive Cancer Network (NCCN) guidelines for Lynch syndrome (for conceptual support)"
+      ],
+      "id": "gi-colorectal-cancer-mechanism-this-pain-free-rec",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-20",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "biostats",
+      "topic": "Case-Control Study Design",
+      "difficulty": 2,
+      "hook": "They start with disease status—what design is this, and which statement is correct?",
+      "key_finding": "Participants selected by outcome status",
+      "vignette": "A 52-year-old woman presents for evaluation after sudden onset dyspnea. Her physician asks whether an observational study could have been done to compare prior statin use between patients with and without pulmonary embolism. A researcher identifies 120 patients already diagnosed with pulmonary embolism and 240 patients without pulmonary embolism from the same hospital records. Both groups are interviewed about prior statin use during the prior year. The study reports an odds ratio for exposure and then estimates a relative measure comparing groups. Vital signs include BP 128/76 mmHg, HR 96/min, RR 22/min, and O2 saturation 95% on room air.",
+      "short_vignette": "120 PE cases and 240 non-PE controls are chosen from records, then prior statin exposure is assessed.",
+      "stem": "In this study, which feature best identifies the design as case-control, and what is the correct statement?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Subjects are chosen based on outcome status; the study estimates the odds ratio for exposure.",
+          "correct": true,
+          "why": "Case-control studies enroll participants by having the outcome (cases) or not (controls), then assess prior exposure. Because the outcome is fixed by selection, the natural measure is the odds ratio for exposure.",
+          "would_make_right": "Keep the same enrollment: select participants by diagnosed PE vs no PE, then compare prior statin exposure to compute an odds ratio."
+        },
+        {
+          "letter": "B",
+          "text": "Subjects are chosen based on exposure status; the study directly estimates risk ratio.",
+          "correct": false,
+          "why": "In cohort studies, participants are selected by exposure status and followed to measure incidence. A case-control design cannot directly estimate risk ratio because the outcome frequency is determined by study selection.",
+          "would_make_right": "Change the vignette so participants are selected by statin use (exposed vs unexposed) before PE occurs, then follow them to measure incident PE and compute a risk ratio."
+        },
+        {
+          "letter": "C",
+          "text": "Subjects are randomly assigned to statin use; the odds ratio is an outcome measure.",
+          "correct": false,
+          "why": "Random assignment would make this an experimental trial. Also, odds ratios are a measure commonly used in case-control designs; trials typically report risk differences or relative risks based on observed incidence.",
+          "would_make_right": "Change the vignette to randomize statin initiation at baseline and follow participants forward for PE incidence."
+        },
+        {
+          "letter": "D",
+          "text": "Participants are enrolled by symptoms at presentation; exposure is assessed after diagnosis.",
+          "correct": false,
+          "why": "Enrolling by symptoms at presentation describes neither the defining feature of case-control sampling nor exposure-based sampling. The defining feature is selection by outcome status (diagnosed disease vs not), not by nonspecific symptoms.",
+          "would_make_right": "Replace the sampling frame with explicit selection of cases as diagnosed PE and controls as explicitly without PE, as already described, and keep exposure assessment afterward."
+        },
+        {
+          "letter": "E",
+          "text": "The primary measure must be risk ratio because outcomes are measured directly.",
+          "correct": false,
+          "why": "Risk ratio requires knowing the incidence in both groups. In case-control studies, the number of cases and controls is fixed by design, so incidence cannot be directly computed, making odds ratio the appropriate measure.",
+          "would_make_right": "Modify the study to follow a defined at-risk exposed and unexposed population over time to compute incidence and then risk ratio."
+        }
+      ],
+      "rule": "In a case-control study, select participants by outcome status first, then assess prior exposure; analyze with odds ratios.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Biostatistics",
+        "Epidemiology study design (case-control vs cohort) review"
+      ],
+      "id": "biostats-case-control-study-design-they-start-with-di",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-20",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "biostats",
+      "topic": "Randomized Controlled Trials",
+      "difficulty": 2,
+      "hook": "This trial’s results can be biased if randomization wasn’t truly concealed—what feature prevents that?",
+      "key_finding": "Allocation concealment by sealed, sequential envelopes",
+      "vignette": "A 62-year-old man with hypertension is enrolled in a randomized controlled trial comparing Drug X versus placebo. After consenting, each participant’s assignment is generated by a computer. At the clinic, research staff open a sequentially numbered, opaque envelope prepared off-site. Baseline characteristics are similar: systolic blood pressure 152 mmHg (placebo) vs 150 mmHg (Drug X), and both arms include 120 participants. After 12 months, mean systolic reduction is larger with Drug X. However, investigators are concerned because they sometimes inferred future assignments earlier in the study.",
+      "short_vignette": "Computer generates assignments; clinic opens opaque sequential envelopes. Staff once inferred future assignments. Which feature prevents selection bias?",
+      "stem": "Which design element most directly supports unbiased treatment group assignment in this randomized trial?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Baseline characteristics are similar between groups",
+          "correct": false,
+          "why": "Similarity at baseline suggests balance but does not ensure the assignment process prevented selection bias.",
+          "would_make_right": "Change the vignette to state only that groups look similar, with no mention of opaque envelopes or concealment."
+        },
+        {
+          "letter": "B",
+          "text": "Allocation concealment using sequential, opaque envelopes prepared off-site",
+          "correct": true,
+          "why": "Concealed allocation prevents investigators from predicting assignments and selectively enrolling participants.",
+          "would_make_right": "Specify envelopes are opaque, sequentially numbered, and prepared off-site before enrollment."
+        },
+        {
+          "letter": "C",
+          "text": "Blinding outcome assessors to treatment assignment",
+          "correct": false,
+          "why": "Blinding reduces detection bias after assignment, but it does not prevent selection bias from nonconcealed randomization.",
+          "would_make_right": "Modify the vignette to remove envelope concealment details but add that outcomes are measured by blinded assessors."
+        },
+        {
+          "letter": "D",
+          "text": "Including only men to reduce variability",
+          "correct": false,
+          "why": "Restricting participants affects generalizability and does not address selection bias or allocation concealment.",
+          "would_make_right": "Change the vignette to a men-only trial while describing fully concealed allocation; option would still be wrong."
+        },
+        {
+          "letter": "E",
+          "text": "Analyzing results with a p-value threshold of 0.05",
+          "correct": false,
+          "why": "Choosing a significance threshold is not a mechanism of bias prevention; it affects statistical decision-making, not assignment validity.",
+          "would_make_right": "Add that p<0.05 was used despite nonconsealed assignment; the correct concept would remain allocation concealment."
+        }
+      ],
+      "rule": "In RCTs, allocation concealment prevents selection bias; blinding prevents detection bias.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Biostatistics",
+        "CONSORT guidelines"
+      ],
+      "id": "biostats-randomized-controlled-trials-this-trial-s-resul",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-20",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

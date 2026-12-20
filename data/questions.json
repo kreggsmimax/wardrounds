@@ -17582,6 +17582,301 @@
         "date": "2026-12-20",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Opioid Pharmacodynamics",
+      "difficulty": 3,
+      "hook": "These symptoms are opioid intoxication—guess which receptor explains the respiratory depression?",
+      "key_finding": "Respiratory depression from μ receptor activation",
+      "vignette": "A 34-year-old man is found somnolent after taking an unknown pill. His oxygen saturation is 84% on room air, respiratory rate is 6/min, and pupils are 2 mm and reactive. Blood pressure is 110/70 mmHg, heart rate 78/min. Arterial blood gas shows pH 7.28, PaCO2 58 mmHg, and PaO2 62 mmHg. A rapid urine drug screen is positive for an opioid. Which receptor subtype mediates the respiratory depression in this presentation?",
+      "short_vignette": "Somnolence, miosis, RR 6/min, hypercapnia after opioid exposure—what receptor causes respiratory depression?",
+      "stem": "Which receptor subtype mediates the respiratory depression in opioid intoxication?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Mu (μ) receptors in the brainstem",
+          "correct": true,
+          "why": "μ receptor activation decreases brainstem respiratory drive, causing hypoventilation and hypercapnia. This is the hallmark mechanism of opioid-induced respiratory depression.",
+          "would_make_right": "Change the question to ask about the receptor mediating hypoventilation with miosis and hypercapnia after opioid exposure."
+        },
+        {
+          "letter": "B",
+          "text": "Kappa (κ) receptors in the brainstem",
+          "correct": false,
+          "why": "κ activation is associated more with dysphoria and psychotomimetic effects rather than classic opioid-induced respiratory depression. The vignette specifically describes typical μ-mediated intoxication.",
+          "would_make_right": "Include prominent dysphoria/visual hallucinations without respiratory depression, and ask about the receptor mediating those effects."
+        },
+        {
+          "letter": "C",
+          "text": "Delta (δ) receptors in the dorsal horn",
+          "correct": false,
+          "why": "δ receptors are implicated in analgesia and modulation of pain pathways, not the primary mechanism of opioid intoxication respiratory depression. The vignette centers on hypoventilation.",
+          "would_make_right": "Alter the vignette to focus on spinal analgesia without somnolence, miosis, or CO2 retention."
+        },
+        {
+          "letter": "D",
+          "text": "Nicotinic acetylcholine receptors at the neuromuscular junction",
+          "correct": false,
+          "why": "Nicotine receptor activation at the NMJ relates to neuromuscular effects, not central hypoventilation and miosis. The positive opioid screen and presentation point to opioids.",
+          "would_make_right": "Change the vignette to include muscle fasciculations and weakness after nicotine exposure, and ask about NMJ receptor effects."
+        },
+        {
+          "letter": "E",
+          "text": "GABA-A receptors in the medulla",
+          "correct": false,
+          "why": "GABA-A activation suppresses neuronal firing and can also cause sedation, but it is not the primary receptor mediating opioid-induced respiratory depression. The vignette is opioid intoxication.",
+          "would_make_right": "Replace the opioid exposure with a benzodiazepine ingestion (and keep the rest similar) and ask about the medullary receptor responsible."
+        }
+      ],
+      "rule": "Opioid respiratory depression is primarily μ-receptor mediated in the brainstem.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Opioids",
+        "USMLE Step 1 pharmacology: Opioid receptor subtypes (μ, κ, δ)"
+      ],
+      "id": "pharm-opioid-pharmacodynamics-these-symptoms-are",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-20",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "gi",
+      "topic": "Gastroesophageal Reflux Disease",
+      "difficulty": 2,
+      "hook": "This patient’s symptoms aren’t from a cardiac cause—think reflux and acid exposure.",
+      "key_finding": "Heartburn worse after meals supine",
+      "vignette": "A 48-year-old man reports burning retrosternal pain that begins 30 minutes after meals. He says it worsens when he lies down and improves when he sits upright. He has had these symptoms for 3 months. Vitals are normal: T 98.6°F (37°C), HR 86/min, BP 128/78 mmHg, RR 16/min, SpO2 99% on room air. ECG shows normal sinus rhythm without ischemic changes. No dysphagia or weight loss. Basic labs are normal: WBC 7,200/mm3, hemoglobin 14.2 g/dL. What is the most likely cause of his symptoms?",
+      "short_vignette": "48M has post-meal burning worse supine, better upright; normal ECG. Most consistent with reflux due to incompetent lower esophageal sphincter.",
+      "stem": "What mechanism best explains his post-meal, supine-worse burning retrosternal pain?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Reduced lower esophageal sphincter tone leading to acid reflux",
+          "correct": true,
+          "why": "GERD is driven by transient relaxation or decreased tone of the lower esophageal sphincter, allowing gastric contents to reflux into the esophagus. Positional worsening when supine and improvement upright support reflux.",
+          "would_make_right": "Change the vignette to note symptoms improve with sitting upright and worsen after eating or during recumbency, with no ischemic ECG changes."
+        },
+        {
+          "letter": "B",
+          "text": "Increased gastric acid secretion from gastrin-producing cells",
+          "correct": false,
+          "why": "Hypersecretion alone would not specifically explain why symptoms worsen when supine and improve when upright. The vignette pattern strongly suggests reflux mechanics rather than diffuse acid overproduction.",
+          "would_make_right": "Add recurrent peptic ulcers or diarrhea with markedly elevated gastrin and hypercalcemia to indicate gastrinoma physiology."
+        },
+        {
+          "letter": "C",
+          "text": "Mechanical obstruction causing impaired esophageal bolus transit",
+          "correct": false,
+          "why": "Mechanical obstruction typically causes dysphagia (especially to solids) and progressive symptoms independent of body position. This vignette describes heartburn related to meals and recumbency.",
+          "would_make_right": "Include progressive dysphagia to solids with a history of esophageal stricture and symptoms not tied to lying down."
+        },
+        {
+          "letter": "D",
+          "text": "Bacterial infection leading to esophageal inflammation and pain",
+          "correct": false,
+          "why": "Infectious esophagitis would more often present with odynophagia and risk factors such as immunosuppression. The meal/position relationship is characteristic of GERD.",
+          "would_make_right": "Add immunosuppression (eg, recent chemotherapy) and severe odynophagia with fever or neutropenia."
+        },
+        {
+          "letter": "E",
+          "text": "Autoimmune destruction of parietal cells causing loss of intrinsic factor",
+          "correct": false,
+          "why": "Autoimmune gastritis causes pernicious anemia and usually presents with fatigue or neurologic symptoms, not post-meal positional burning. Heartburn pattern is not explained by intrinsic factor deficiency.",
+          "would_make_right": "Add macrocytic anemia with low B12 and absent intrinsic factor antibodies, rather than positional heartburn."
+        }
+      ],
+      "rule": "GERD symptoms classically worsen after meals and when supine, improving upright due to lower esophageal sphincter dysfunction.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - GI Reflux Disease",
+        "ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease"
+      ],
+      "id": "gi-gastroesophageal-reflux-disease-this-patient-s-sym",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-20",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "gi",
+      "topic": "Esophageal Varices",
+      "difficulty": 2,
+      "hook": "Don’t blame hematemesis on a duodenal ulcer—think portal hypertension and variceal bleeding.",
+      "key_finding": "Dilated submucosal esophageal veins",
+      "vignette": "A 56-year-old man with long-standing alcohol use disorder presents with sudden large-volume hematemesis. He feels lightheaded and has had worsening abdominal distension over months. Vitals: BP 92/58 mm Hg, HR 118/min, RR 20/min, T 36.8°C. Labs show Hb 8.1 g/dL, platelets 72,000/mm3, INR 1.8, total bilirubin 3.2 mg/dL. Bedside exam reveals caput medusae and a non-tender enlarged liver. He has no history of NSAID use. After stabilization, upper endoscopy shows serpiginous, bluish submucosal veins in the distal esophagus that can bleed with minimal contact. What is the most likely underlying mechanism causing his bleeding?",
+      "short_vignette": "56M with cirrhosis, thrombocytopenia, INR↑, caput medusae, hematemesis. Endoscopy shows bleeding distal esophageal varices—what mechanism drives portal hypertension?",
+      "stem": "What underlying mechanism best explains this patient’s esophageal variceal bleeding?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increased portal venous pressure from cirrhosis",
+          "correct": true,
+          "why": "Cirrhosis increases resistance to portal blood flow, raising portal venous pressure. Varices form at portosystemic anastomoses (including esophageal veins) and rupture to cause hematemesis.",
+          "would_make_right": "Keep cirrhosis and caput medusae, and specify that endoscopy shows varices at the distal esophagus; the answer remains portal hypertension from increased resistance."
+        },
+        {
+          "letter": "B",
+          "text": "Direct gastric mucosal injury from NSAIDs",
+          "correct": false,
+          "why": "NSAID-related injury causes gastric or duodenal erosions/ulcers, typically not serpiginous submucosal esophageal veins. The vignette denies NSAID use and endoscopy identifies varices.",
+          "would_make_right": "Change endoscopy to show a discrete gastric antral ulcer with clean base or adherent clot, and add a recent NSAID history; then mucosal injury would be correct."
+        },
+        {
+          "letter": "C",
+          "text": "Autoimmune destruction of parietal cells",
+          "correct": false,
+          "why": "Parietal cell loss leads to decreased intrinsic factor and B12 deficiency, not portal hypertension or varices. There is no anemia pattern or autoimmune history here.",
+          "would_make_right": "Add chronic macrocytic anemia with low B12 and positive anti–intrinsic factor antibodies; replace variceal endoscopy findings with normal esophageal mucosa."
+        },
+        {
+          "letter": "D",
+          "text": "Increased mucosal prostaglandin synthesis inhibition by alcohol",
+          "correct": false,
+          "why": "Alcohol can worsen gastritis and ulcer risk, but the mechanism described in the vignette is portal-systemic venous dilation. The definitive clue is endoscopic varices, not mucosal prostaglandin impairment.",
+          "would_make_right": "Replace endoscopy findings with diffuse erosive gastritis and add NSAID exposure or documented mucosal ulceration rather than varices."
+        },
+        {
+          "letter": "E",
+          "text": "Formation of venous thrombi from hypercoagulability",
+          "correct": false,
+          "why": "Variceal bleeding is due to elevated portal pressure and fragile portosystemic collaterals, not primary venous thrombus formation. The vignette emphasizes cirrhosis and portal hypertension signs.",
+          "would_make_right": "Add a history of thrombophilia and imaging showing portal vein thrombosis with non-variceal bleeding source; endoscopy would not show characteristic varices rupturing."
+        }
+      ],
+      "rule": "In cirrhosis, portal hypertension raises pressure in portosystemic anastomoses, causing varices that can bleed massively.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Gastrointestinal Bleeding / Liver Disease",
+        "AASLD practice guidance on variceal hemorrhage"
+      ],
+      "id": "gi-esophageal-varices-don-t-blame-hemate",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-20",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "biostats",
+      "topic": "Sensitivity And Specificity",
+      "difficulty": 2,
+      "hook": "“If sensitivity is high, does that mean false positives are rare?”",
+      "key_finding": "Low specificity: many false positives",
+      "vignette": "A 58-year-old man undergoes screening for a disease. Fifty patients truly have the disease and 50 do not. The test reports positive in 45 of the diseased patients and 20 of the nondiseased patients. Results: true positives 45, false negatives 5, false positives 20, true negatives 30. The clinician wants to know how well a positive result rules in the disease versus missing it.",
+      "short_vignette": "TP=45, FN=5, FP=20, TN=30. Sensitivity 90% but specificity 60%—positive results are not very specific.",
+      "stem": "Which test property is most directly reflected by this high false-positive rate?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Sensitivity",
+          "correct": false,
+          "why": "Sensitivity measures the proportion of diseased patients with a positive test (TP/(TP+FN)). The false-positive count (FP) does not determine sensitivity.",
+          "would_make_right": "Change the vignette so FP=0 while FN remains nonzero; then sensitivity, not specificity, would be the key differentiator."
+        },
+        {
+          "letter": "B",
+          "text": "Specificity",
+          "correct": true,
+          "why": "Specificity measures the proportion of nondiseased patients with a negative test (TN/(TN+FP)). Here, FP=20 leads to low specificity.",
+          "would_make_right": "Increase TN while keeping TP and FN the same (e.g., change FP from 20 to 5 and TN from 30 to 45)."
+        },
+        {
+          "letter": "C",
+          "text": "Positive predictive value",
+          "correct": false,
+          "why": "Positive predictive value depends on disease prevalence and the balance of TP and FP, not on separating nondiseased patients' outcomes alone.",
+          "would_make_right": "Change prevalence by altering the number with disease while keeping FP and TN fixed; then PPV—not specificity—would be emphasized."
+        },
+        {
+          "letter": "D",
+          "text": "Negative predictive value",
+          "correct": false,
+          "why": "Negative predictive value reflects the probability of no disease given a negative test, which depends on TP, FN, TN, and prevalence, not specifically FP.",
+          "would_make_right": "Change FN so that NPV changes substantially while keeping FP and TN constant; then NPV would be tested."
+        },
+        {
+          "letter": "E",
+          "text": "Accuracy",
+          "correct": false,
+          "why": "Accuracy is (TP+TN)/(total) and can be misleading; a test can have high accuracy while still having low specificity if the base rates are imbalanced.",
+          "would_make_right": "Modify total counts while maintaining the same specificity ratio (TN/(TN+FP)) but altering TP+TN/(total)."
+        }
+      ],
+      "rule": "Sensitivity answers “How many diseased test positive?” while specificity answers “How many nondiseased test negative?”",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Biostatistics (Sensitivity/Specificity)",
+        "Standard biostatistics definitions: TP, FP, TN, FN"
+      ],
+      "id": "biostats-sensitivity-and-specificity-if-sensitivity-is-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-20",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "biostats",
+      "topic": "Cohort Study Design",
+      "difficulty": 2,
+      "hook": "A researcher labels outcomes first; cohort studies should establish exposure before assessing disease, right?",
+      "key_finding": "Exposure status measured at baseline",
+      "vignette": "A 42-year-old man with no prior cancer is enrolled in a study. At enrollment, researchers record whether each participant has occupational exposure to diesel exhaust. They then follow everyone for 5 years, recording incident lung cancer. At study end, they compare lung cancer incidence between exposed and unexposed participants. In the dataset, exposure status is known for all participants, and cancer is only identified during follow-up. The study reports an incidence of lung cancer of 22 per 1,000 person-years in exposed participants and 8 per 1,000 person-years in unexposed participants.",
+      "short_vignette": "Exposure recorded first, then follow-up for new lung cancer; compare incidence between exposed and unexposed groups.",
+      "stem": "Which feature makes this study a cohort study rather than a case-control study?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Participants are selected based on current exposure status and followed forward",
+          "correct": true,
+          "why": "Cohort studies define exposure groups at baseline and observe new (incident) disease over time. Case-control studies start with outcome status and look backward to exposures.",
+          "would_make_right": "Explicitly state participants are enrolled by exposure (diesel vs none) and followed forward for incident lung cancer."
+        },
+        {
+          "letter": "B",
+          "text": "Participants are selected based on having lung cancer, then exposure history is assessed",
+          "correct": false,
+          "why": "Selecting subjects by disease status defines a case-control design. It evaluates exposure retrospectively, not prospectively from baseline.",
+          "would_make_right": "Instead enroll only lung cancer cases and matched controls, then ask about diesel exposure in the past."
+        },
+        {
+          "letter": "C",
+          "text": "The study calculates odds of lung cancer without accounting for person-time",
+          "correct": false,
+          "why": "Cohort studies commonly use incidence measures based on person-time (incidence rate) to handle varying follow-up. Ignoring person-time leans away from the incidence-rate approach.",
+          "would_make_right": "Remove follow-up duration tracking and report only cross-sectional odds at a single time point."
+        },
+        {
+          "letter": "D",
+          "text": "Exposure is measured only after participants are found to have cancer",
+          "correct": false,
+          "why": "Measuring exposure after cancer identification makes the direction of assessment backward and closer to case-control. Cohort requires exposure assessment before outcomes occur.",
+          "would_make_right": "Change the study so exposure measurement occurs after diagnosis, not at enrollment."
+        },
+        {
+          "letter": "E",
+          "text": "The outcome is assessed only once at baseline",
+          "correct": false,
+          "why": "A single assessment at baseline resembles a cross-sectional design, not a cohort. Cohort studies require follow-up to determine incident cases.",
+          "would_make_right": "Assess lung cancer status only at enrollment and eliminate follow-up for new cases."
+        }
+      ],
+      "rule": "In a cohort study, you classify exposure first and then follow participants to measure incident disease.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Biostatistics (Study Designs)",
+        "Epidemiology (Cohort vs Case-Control) fundamentals"
+      ],
+      "id": "biostats-cohort-study-design-a-researcher-label",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-20",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

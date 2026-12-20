@@ -17110,6 +17110,183 @@
         "date": "2026-12-20",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "gi",
+      "topic": "Portal Hypertension",
+      "difficulty": 3,
+      "hook": "He has variceal bleeding, but does this mean liver failure is the primary cause?",
+      "key_finding": "Increased portal venous pressure",
+      "vignette": "A 52-year-old man with longstanding heavy alcohol use is evaluated after vomiting blood. He reports 2 episodes of hematemesis over 6 hours. Vitals are T 36.8°C, HR 112/min, BP 92/60 mmHg, RR 20/min, SpO2 97% on room air. Exam shows jaundice and tense ascites. Labs: AST 180 U/L, ALT 85 U/L, total bilirubin 6.2 mg/dL, INR 2.0, platelets 78,000/mm3. Upper endoscopy shows actively bleeding esophageal varices. What underlying hemodynamic change best explains the varices?",
+      "short_vignette": "52M with esophageal varices and ascites. Labs show cirrhosis. Explain variceal bleeding by identifying the core hemodynamic change.",
+      "stem": "Which hemodynamic abnormality best explains his esophageal varices?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increased portal venous pressure from splanchnic vasodilation",
+          "correct": true,
+          "why": "Portal hypertension develops when portal venous inflow increases and outflow resistance rises, leading to elevated portal pressure. This pressure drives portosystemic collateral formation, including esophageal varices.",
+          "would_make_right": "Add a history of worsening portal hypertension signs (e.g., progressive ascites) and note imaging with dilated portal vein/splanchnic collaterals."
+        },
+        {
+          "letter": "B",
+          "text": "Primary reduction in platelet production causing varices",
+          "correct": false,
+          "why": "Thrombocytopenia occurs in chronic liver disease due to splenic sequestration and decreased thrombopoietin, but it does not create the collateral veins that form varices. The key problem is abnormal portal pressure.",
+          "would_make_right": "Change the vignette to immune thrombocytopenia without liver disease findings, so thrombocytopenia would be the direct cause of bleeding."
+        },
+        {
+          "letter": "C",
+          "text": "Decreased systemic vascular resistance leading to atherosclerotic ulcers",
+          "correct": false,
+          "why": "Decreased systemic vascular resistance can occur in advanced cirrhosis, but varices are not due to atherosclerotic ulceration. The bleeding source is venous collateral enlargement from portal hypertension.",
+          "would_make_right": "Include a primary vascular diagnosis (e.g., mesenteric ischemia from atherosclerosis) with corresponding findings, replacing varices as the bleeding source."
+        },
+        {
+          "letter": "D",
+          "text": "Obstruction of the superior vena cava causing esophageal varices",
+          "correct": false,
+          "why": "Superior vena cava obstruction causes collateral venous circulation in the upper body, not portal-systemic collaterals in the esophagus. Esophageal varices specifically result from portal hypertension.",
+          "would_make_right": "Replace endoscopy findings with upper-body venous congestion (e.g., facial swelling, distended neck veins) and describe absence of liver disease."
+        },
+        {
+          "letter": "E",
+          "text": "Primary defect in coagulation factors independent of venous pressure",
+          "correct": false,
+          "why": "Cirrhosis impairs coagulation factor production, increasing bleeding risk. However, it does not explain why esophageal submucosal veins become dilated and form varices; that requires increased portal pressure.",
+          "would_make_right": "Change the presentation to mucosal oozing without varices and remove the endoscopic evidence of dilated collateral veins."
+        }
+      ],
+      "rule": "Esophageal varices result from portal hypertension, where increased portal pressure forms portosystemic collaterals.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - GI: Liver Disease and Portal Hypertension",
+        "Cirrhosis/portal hypertension hemodynamics (splanchnic vasodilation and increased portal pressure)"
+      ],
+      "id": "gi-portal-hypertension-he-has-variceal-bl",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-20",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "gi",
+      "topic": "Cholelithiasis",
+      "difficulty": 2,
+      "hook": "This RUQ pain is not pancreatitis—look for biliary colic features instead.",
+      "key_finding": "RUQ pain after fatty meal",
+      "vignette": "A 45-year-old woman presents with episodic right upper quadrant abdominal pain that began 2 hours after eating a greasy meal. The pain lasts about 60 minutes and then improves spontaneously. She is afebrile and has no jaundice. Vitals: T 37.0°C, HR 84/min, BP 122/78 mmHg. Exam shows mild RUQ tenderness without guarding. Labs show AST 28 U/L, ALT 26 U/L, alkaline phosphatase 96 U/L, total bilirubin 0.6 mg/dL, and lipase 48 U/L.",
+      "short_vignette": "Episodic RUQ pain after fatty food lasting ~1 hour, normal LFTs and lipase: consistent with biliary colic.",
+      "stem": "Which diagnosis best explains her recurrent RUQ pain pattern?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cholelithiasis causing biliary colic",
+          "correct": true,
+          "why": "Her pain is episodic, postprandial (fatty meals), lasts about an hour, and labs do not indicate hepatobiliary obstruction or pancreatic inflammation.",
+          "would_make_right": "Add intermittent RUQ pain triggered by fatty foods and keep AST/ALT, bilirubin, and lipase normal—consistent with biliary colic from gallstones."
+        },
+        {
+          "letter": "B",
+          "text": "Acute pancreatitis due to gallstone obstruction",
+          "correct": false,
+          "why": "Acute pancreatitis would require significant lipase elevation and more severe, persistent epigastric pain often radiating to the back.",
+          "would_make_right": "Increase lipase to several times the upper limit of normal and change pain to constant epigastric pain radiating to the back."
+        },
+        {
+          "letter": "C",
+          "text": "Cholangitis due to common bile duct obstruction",
+          "correct": false,
+          "why": "Cholangitis requires infection/obstruction with fever and abnormal cholestatic labs (e.g., elevated bilirubin and alkaline phosphatase).",
+          "would_make_right": "Add fever and increase bilirubin and alkaline phosphatase with RUQ pain to reflect obstructed infected bile flow."
+        },
+        {
+          "letter": "D",
+          "text": "Acute cholecystitis",
+          "correct": false,
+          "why": "Acute cholecystitis typically causes prolonged RUQ pain (>6 hours) with systemic inflammation (often fever) and more concerning exam findings.",
+          "would_make_right": "Extend pain duration to >6 hours and add fever with worsening RUQ tenderness to indicate gallbladder inflammation."
+        },
+        {
+          "letter": "E",
+          "text": "Peptic ulcer disease causing duodenal pain",
+          "correct": false,
+          "why": "Peptic ulcer pain is related to meals or acid and is not characteristically triggered by fatty foods with a short, self-limited RUQ colic pattern.",
+          "would_make_right": "Describe burning epigastric pain linked to acid (e.g., relieved by antacids) with no RUQ post-fatty-meal pattern."
+        }
+      ],
+      "rule": "Biliary colic is episodic post–fatty meal RUQ pain that resolves, with normal bilirubin/liver enzymes and lipase.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Gastrointestinal Tract Disorders",
+        "Biliary colic vs acute cholecystitis vs pancreatitis clinical differentiation (standard Step 1 approach)"
+      ],
+      "id": "gi-cholelithiasis-this-ruq-pain-is-n",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-20",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "gi",
+      "topic": "Ascending Cholangitis",
+      "difficulty": 3,
+      "hook": "Sepsis with jaundice makes you think viral hepatitis, but the key clue is a biliary obstruction with infection.",
+      "key_finding": "Charcot triad plus RUQ pain",
+      "vignette": "A 62-year-old man presents with 2 days of fever and worsening right upper quadrant abdominal pain. He is also confused and increasingly lethargic. He has yellowing of his eyes for 1 day. Vitals show temperature 39.2 C (102.6 F), heart rate 112/min, blood pressure 96/58 mmHg, respiratory rate 22/min. Labs: total bilirubin 6.8 mg/dL, alkaline phosphatase 520 U/L, AST 98 U/L, ALT 110 U/L, WBC 18,500/µL. Ultrasound shows a dilated common bile duct with an obstructing gallstone.",
+      "short_vignette": "Fever, RUQ pain, jaundice, hypotension, confusion; obstructing CBD stone and cholestatic labs.",
+      "stem": "Which next step best addresses the underlying cause of this patient’s infection?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Start broad-spectrum antibiotics and arrange urgent ERCP for biliary decompression",
+          "correct": true,
+          "why": "Ascending cholangitis is caused by bacterial infection of an obstructed biliary system. Rapid source control with biliary decompression (eg, ERCP) plus antibiotics treats both infection and the obstruction.",
+          "would_make_right": "If the obstructing common bile duct stone and dilatation are confirmed, then ERCP after initiating antibiotics is the correct urgent intervention."
+        },
+        {
+          "letter": "B",
+          "text": "Provide supportive care only while monitoring liver enzymes trend",
+          "correct": false,
+          "why": "Supportive care alone does not relieve biliary obstruction, so infection persists and can progress to septic shock. Liver enzyme trends do not address the obstructed infected bile.",
+          "would_make_right": "Would require the vignette to show no biliary obstruction and stable vitals without sepsis; that would shift away from cholangitis needing decompression."
+        },
+        {
+          "letter": "C",
+          "text": "Initiate hepatitis antiviral therapy targeting HBV polymerase",
+          "correct": false,
+          "why": "HBV causes hepatitis, not infection of an obstructed biliary tree. The presence of common bile duct dilation with a stone and acute septic physiology points to cholangitis rather than viral hepatitis.",
+          "would_make_right": "If the ultrasound showed no duct obstruction and labs showed HBV-positive serologies with predominant hepatocellular injury, antiviral therapy could become relevant."
+        },
+        {
+          "letter": "D",
+          "text": "Perform urgent splenectomy for suspected intra-abdominal hemorrhage",
+          "correct": false,
+          "why": "There is no evidence of traumatic or spontaneous bleeding (no anemia, no imaging suggesting hemorrhage). The obstructing biliary stone and cholestatic pattern make hemorrhage an incorrect framework.",
+          "would_make_right": "Would need CT or labs suggesting active intra-abdominal bleeding (eg, falling hemoglobin with hemorrhage on imaging) instead of CBD obstruction."
+        },
+        {
+          "letter": "E",
+          "text": "Give corticosteroids to reduce inflammation without addressing obstruction",
+          "correct": false,
+          "why": "Steroids do not treat bacterial infection or the obstructed bile flow that drives ascending cholangitis. Immunosuppression could worsen infection.",
+          "would_make_right": "If this were an autoimmune cholangitis scenario without obstruction and without septic features, immunosuppressive therapy might be considered."
+        }
+      ],
+      "rule": "In ascending cholangitis, treat bacterial sepsis and urgently decompress the obstructed bile duct.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Gastrointestinal Infections/Cholangitis",
+        "Tokyo Guidelines for Acute Cholangitis and Cholecystitis (general principles)"
+      ],
+      "id": "gi-ascending-cholangitis-sepsis-with-jaundi",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-20",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

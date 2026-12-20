@@ -17287,6 +17287,301 @@
         "date": "2026-12-20",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "neuro",
+      "topic": "Brown-Sequard Syndrome",
+      "difficulty": 3,
+      "hook": "They confuse dorsal column vs spinothalamic tract laterality at the lesion site.",
+      "key_finding": "Ipsilateral loss of vibration/proprioception",
+      "vignette": "A 34-year-old man is brought to the ED after a knife injury to the left side of his thoracic back. He is alert and he reports that his left leg feels numb in a “deep way,” while pain and temperature are reduced on the right side below the injury. Vitals are stable: T 37.0 C, HR 88/min, BP 128/76 mmHg. Neuro exam shows decreased vibration and joint position sense in the left leg, with normal light touch there. Pain and temperature are decreased in the right leg below T8. No sensory deficits are present above the lesion.",
+      "short_vignette": "Left thoracic hemisection: ipsilateral dorsal column loss; contralateral pain/temp loss starting below lesion.",
+      "stem": "Which pathway explains his pain and temperature deficit below the lesion?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Contralateral spinothalamic tract after decussation",
+          "correct": true,
+          "why": "Brown-Sequard causes pain and temperature loss on the opposite side below the lesion because spinothalamic fibers cross near their entry and ascend contralaterally. Thus a left hemisection disrupts the right-sided anterolateral system below the injury.",
+          "would_make_right": "Change the vignette so pain and temperature loss is on the right side below the left thoracic lesion while vibration/proprioception loss remains ipsilateral."
+        },
+        {
+          "letter": "B",
+          "text": "Ipsilateral dorsal column/medial lemniscus",
+          "correct": false,
+          "why": "Dorsal column fibers subserve vibration and proprioception, and in Brown-Sequard their deficit is ipsilateral. They do not explain contralateral pain and temperature loss.",
+          "would_make_right": "Change the vignette so vibration/proprioception loss occurs on the contralateral side, matching dorsal column laterality."
+        },
+        {
+          "letter": "C",
+          "text": "Contralateral corticospinal tract above the lesion",
+          "correct": false,
+          "why": "Corticospinal tract damage produces motor weakness ipsilateral to the lesion level only after descending pathway effects; it does not account for selective pain and temperature deficits. The vignette emphasizes sensory dissociation, not UMN signs patterning.",
+          "would_make_right": "Add clear ipsilateral UMN weakness findings at and below the lesion and remove pain/temperature dissociation to match corticospinal involvement."
+        },
+        {
+          "letter": "D",
+          "text": "Ipsilateral spinothalamic tract before decussation",
+          "correct": false,
+          "why": "Spinothalamic fibers decussate soon after entering the spinal cord, so they ascend contralaterally. Ipsilateral pain/temperature loss would be expected with a different lesion pattern than Brown-Sequard.",
+          "would_make_right": "Change the lesion location to one where fibers have not decussated (eg, contralateral entry-side deficit level) and make pain/temperature loss ipsilateral below the lesion."
+        },
+        {
+          "letter": "E",
+          "text": "Ventral spinothalamic pathway causes ipsilateral pain loss",
+          "correct": false,
+          "why": "The spinothalamic system, including ventral components, is responsible for pain and temperature and ascends contralaterally after decussation. The vignette’s contralateral deficit below the lesion contradicts ipsilateral involvement.",
+          "would_make_right": "Modify the vignette so pain and temperature loss is ipsilateral below the lesion, while keeping dorsal column loss ipsilateral only."
+        }
+      ],
+      "rule": "In Brown-Sequard, ipsilateral dorsal column modalities are lost and contralateral pain/temperature is lost below the lesion.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Nervous System (Spinal Cord Tracts)",
+        "BRS Neurology / spinal cord hemisection tract laterality"
+      ],
+      "id": "neuro-brown-sequard-syndrome-they-confuse-dorsa",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-20",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "gi",
+      "topic": "Crohn Disease: Transmural Inflammation and Fistulas",
+      "difficulty": 2,
+      "hook": "They confuse Crohn disease’s transmural inflammation with ulcerative colitis’s mucosal-only disease—what happens next?",
+      "key_finding": "Transmural inflammation causing fistulas",
+      "vignette": "28-year-old woman presents with 3 months of crampy abdominal pain and nonbloody diarrhea. She now reports painful drainage of pus near the anus. Vitals: T 38.1 C (100.6 F), HR 98/min, BP 112/70 mmHg. Labs show WBC 14,200/mm3 and CRP 58 mg/L. Colonoscopy shows skip lesions with deep linear ulcerations, and CT enterography demonstrates thickened bowel wall involving more than one layer. Biopsy confirms chronic granulomatous inflammation. Which complication best explains her current perianal symptoms?",
+      "short_vignette": "Crohn: deep linear ulcers, skip lesions, granulomas, and transmural disease → perianal fistula with pus drainage.",
+      "stem": "Which complication most directly results from Crohn disease’s pathologic process?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Perianal fistula formation with purulent drainage",
+          "correct": true,
+          "why": "Crohn disease causes transmural inflammation that can extend through the bowel wall, forming fistulas and abscesses that drain near the anus.",
+          "would_make_right": "Add CT or exam wording showing abnormal tract connection between bowel and perianal tissue; her symptoms already indicate pus drainage."
+        },
+        {
+          "letter": "B",
+          "text": "Backflow of blood causing esophageal varices",
+          "correct": false,
+          "why": "Varices occur from portal hypertension due to liver disease, not from the transmural bowel inflammation of Crohn disease.",
+          "would_make_right": "Include evidence of cirrhosis/portal hypertension (e.g., ascites, nodular liver) rather than granulomatous intestinal inflammation."
+        },
+        {
+          "letter": "C",
+          "text": "Autoimmune demyelination of peripheral nerves",
+          "correct": false,
+          "why": "Peripheral neuropathy can be associated with systemic autoimmune conditions, but Crohn’s hallmark pathology is transmural intestinal inflammation, not demyelination.",
+          "would_make_right": "Replace the vignette’s GI findings with progressive weakness and MRI/CSF findings consistent with demyelination."
+        },
+        {
+          "letter": "D",
+          "text": "Mucosal ulceration limited to the colon with pseudopolyps",
+          "correct": false,
+          "why": "This describes ulcerative colitis, which is limited to the mucosa/submucosa and classically does not form deep transmural fistulas as a primary mechanism.",
+          "would_make_right": "Change colonoscopy description to continuous lesions starting at the rectum and emphasize mucosal-only involvement."
+        },
+        {
+          "letter": "E",
+          "text": "Development of colon adenocarcinoma from dysplastic goblet cells",
+          "correct": false,
+          "why": "Colorectal cancer risk increases in chronic inflammatory bowel disease, but perianal pus drainage in this vignette most directly indicates fistulizing disease.",
+          "would_make_right": "Alter the presentation to chronic rectal bleeding and include long-standing disease history without perianal purulent drainage."
+        }
+      ],
+      "rule": "Transmural Crohn inflammation can penetrate the bowel wall, causing fistulas and abscesses.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Gastrointestinal Disorders",
+        "ACG Crohn Disease clinical overview"
+      ],
+      "id": "gi-crohn-disease-transmural-inflammation-an-they-confuse-crohn",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-20",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "gi",
+      "topic": "Acute Appendicitis",
+      "difficulty": 2,
+      "hook": "“He has right lower quadrant pain—so it’s probably just gastroenteritis, right?”",
+      "key_finding": "Migration to RLQ with rebound",
+      "vignette": "A 19-year-old man presents with 10 hours of abdominal pain. The pain began near his umbilicus and then moved to the right lower quadrant. He now has nausea and anorexia. Vitals are T 38.3°C, HR 105/min, BP 118/74 mmHg, RR 16/min, SpO2 99% on room air. Exam shows focal tenderness at McBurney point with guarding and rebound tenderness. Labs show WBC 14,500/mm3 with neutrophil predominance. Supine palpation worsens pain and he refuses to “bounce” his abdomen.",
+      "short_vignette": "Umbilical pain migrating to RLQ, fever, guarding/rebound, neutrophilic leukocytosis: acute appendicitis.",
+      "stem": "Which finding best supports the diagnosis of acute appendicitis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pain that began in the right lower quadrant",
+          "correct": false,
+          "why": "This pattern argues against the classic migratory visceral-to-parietal pain of appendicitis and instead supports a different abdominal process.",
+          "would_make_right": "Change the vignette so pain began directly in the RLQ without umbilical origin or migration."
+        },
+        {
+          "letter": "B",
+          "text": "Diffuse watery diarrhea with no focal abdominal tenderness",
+          "correct": false,
+          "why": "Watery diarrhea without localized peritoneal signs suggests gastroenteritis rather than appendicitis.",
+          "would_make_right": "Add frequent watery stools and remove guarding/rebound so the exam is nonfocal."
+        },
+        {
+          "letter": "C",
+          "text": "Migration of pain from the periumbilical area to the right lower quadrant",
+          "correct": true,
+          "why": "Visceral irritation in early appendicitis produces periumbilical pain, which later localizes to the RLQ when parietal peritoneum is involved.",
+          "would_make_right": "Keep RLQ tenderness but explicitly preserve the umbilical-to-RLQ migration described in the stem."
+        },
+        {
+          "letter": "D",
+          "text": "Severe vomiting with early diffuse abdominal distention and high-pitched bowel sounds",
+          "correct": false,
+          "why": "This presentation is more consistent with mechanical small bowel obstruction rather than inflammatory peritoneal irritation at McBurney point.",
+          "would_make_right": "Replace appendicitis findings with distention, hyperactive bowel sounds, and no focal RLQ tenderness."
+        },
+        {
+          "letter": "E",
+          "text": "Urinary frequency and dysuria without abdominal wall tenderness",
+          "correct": false,
+          "why": "Urinary symptoms without focal abdominal tenderness suggest a urinary tract cause rather than appendicitis.",
+          "would_make_right": "Change the vignette to emphasize dysuria/urinary frequency and remove rebound/guarding."
+        }
+      ],
+      "rule": "Migratory periumbilical pain to the right lower quadrant with peritoneal signs is most suggestive of acute appendicitis.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Gastrointestinal Tract: Appendicitis",
+        "N/A"
+      ],
+      "id": "gi-acute-appendicitis-he-has-right-lower",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-20",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "gi",
+      "topic": "Small Bowel Obstruction",
+      "difficulty": 3,
+      "hook": "A patient with prior surgery sounds like ileus, but the key clue is who passes gas?",
+      "key_finding": "High-pitched bowel sounds with distention",
+      "vignette": "A 72-year-old woman presents with 2 days of crampy abdominal pain and progressively worsening distention. She had a laparotomy 3 years ago for ovarian cancer. She has nausea and vomiting. Vitals: T 37.2 C, HR 112/min, BP 128/78 mmHg, RR 18/min, SpO2 99% on room air. Exam shows abdominal distention with tympany and occasional high-pitched, tinkling bowel sounds. She has not passed flatus. Labs: WBC 9,800/mm3, Na 136 mEq/L, K 4.1 mEq/L, creatinine 0.9 mg/dL. Abdominal radiograph shows multiple dilated small-bowel loops with air-fluid levels.",
+      "short_vignette": "72F with prior laparotomy has crampy pain, distention, vomiting, no flatus, and radiograph with dilated small-bowel loops and air-fluid levels.",
+      "stem": "Which finding would most strongly support small bowel obstruction rather than postoperative ileus?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Continues to pass flatus and has normal bowel sounds",
+          "correct": false,
+          "why": "Passing flatus and having normal bowel sounds argue against a mechanical blockage causing ongoing upstream gas buildup. Postoperative ileus also typically presents with diffuse low/absent bowel sounds and delayed return of bowel function rather than continued gas passage.",
+          "would_make_right": "Change the vignette to include ongoing flatus and document normal bowel sounds on exam."
+        },
+        {
+          "letter": "B",
+          "text": "Bowel sounds are absent with diffuse symmetric distention and slow symptom onset",
+          "correct": false,
+          "why": "Absent bowel sounds with diffuse symmetric distention and gradual onset fits ileus more than a mechanical obstruction with focal high-pitched sounds. Mechanical obstruction classically causes hyperactive bowel sounds early.",
+          "would_make_right": "Modify the exam to show absent bowel sounds and a uniformly diffuse distention with gradual onset after surgery."
+        },
+        {
+          "letter": "C",
+          "text": "Tympany with high-pitched, intermittent bowel sounds plus no flatus",
+          "correct": true,
+          "why": "Hyperactive, high-pitched, intermittent bowel sounds with tympany and failure to pass flatus support a mechanical small bowel obstruction with trapped gas proximal to the blockage, not ileus.",
+          "would_make_right": "Ensure the vignette explicitly documents high-pitched tinkling sounds and confirms no flatus (as already present)."
+        },
+        {
+          "letter": "D",
+          "text": "Sudden severe pain followed by peritonitis and fever",
+          "correct": false,
+          "why": "Peritonitis and fever suggest strangulation, ischemia, or perforation rather than simply distinguishing obstruction from ileus. The question asks for findings that specifically favor obstruction over ileus.",
+          "would_make_right": "Add guarding/rebound tenderness and fever, but then the diagnosis shifts toward complicated obstruction (strangulation), not the ileus distinction."
+        },
+        {
+          "letter": "E",
+          "text": "Dilated colon with little small-bowel gas and delayed gastric emptying",
+          "correct": false,
+          "why": "Predominant colonic dilation with minimal small-bowel gas and delayed gastric emptying points away from small bowel obstruction and toward other motility patterns or obstruction at different segments. The vignette already supports small bowel dilation.",
+          "would_make_right": "Change the imaging description to show predominantly colonic dilation with minimal small-bowel air-fluid levels."
+        }
+      ],
+      "rule": "Mechanical small bowel obstruction causes upstream dilation with obstructive symptoms and hyperactive bowel sounds early; ileus typically shows reduced or absent sounds.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - GI: Small Bowel Obstruction",
+        "Review of small bowel obstruction vs ileus clinical findings"
+      ],
+      "id": "gi-small-bowel-obstruction-a-patient-with-pri",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-20",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "gi",
+      "topic": "Hepatocellular Carcinoma",
+      "difficulty": 3,
+      "hook": "He tells you cirrhosis with a hepatic mass is always cholangiocarcinoma—what’s the tumor’s classic marker?",
+      "key_finding": "Elevated AFP with cirrhosis",
+      "vignette": "A 62-year-old man with long-standing hepatitis C cirrhosis comes to the clinic for worsening fatigue and a dull right upper quadrant ache for 6 weeks. Exam shows jaundice and mild ascites. Vitals are T 37.1 C, HR 92/min, BP 128/74 mmHg. Labs: AST 98 U/L, ALT 74 U/L, total bilirubin 3.1 mg/dL, platelets 92,000/µL. Ultrasound shows a single dominant liver mass in a nodular cirrhotic liver. Serum AFP is 820 ng/mL. Liver biopsy shows malignant hepatocytes arranged in trabeculae.",
+      "short_vignette": "Cirrhotic hepatitis C patient with single liver mass and AFP 820 ng/mL; biopsy shows hepatocyte trabeculae—most consistent with hepatocellular carcinoma.",
+      "stem": "Which tumor marker is classically elevated in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Alpha-fetoprotein (AFP)",
+          "correct": true,
+          "why": "Hepatocellular carcinoma often produces AFP, especially in the setting of chronic viral hepatitis and cirrhosis. A markedly elevated AFP level supports the diagnosis.",
+          "would_make_right": "Keep the vignette identical but change AFP to a clearly elevated value (e.g., from 820 to 1200 ng/mL); AFP remains the best marker."
+        },
+        {
+          "letter": "B",
+          "text": "Carcinoembryonic antigen (CEA)",
+          "correct": false,
+          "why": "CEA is a nonspecific tumor marker most associated with colorectal adenocarcinoma and other GI malignancies. It is not the classic marker for hepatocellular carcinoma.",
+          "would_make_right": "Add a history of colon cancer screening concern and change the dominant mass to colon findings; then CEA could be relevant—without changing the primary topic away from liver mass."
+        },
+        {
+          "letter": "C",
+          "text": "CA 19-9",
+          "correct": false,
+          "why": "CA 19-9 is more characteristic of cholangiocarcinoma and pancreaticobiliary adenocarcinomas. This patient’s context and marker pattern point to hepatocellular carcinoma.",
+          "would_make_right": "Replace the biopsy description of malignant hepatocyte trabeculae with malignant bile duct epithelium forming glands; then CA 19-9 would become the best classic marker."
+        },
+        {
+          "letter": "D",
+          "text": "Chromogranin A",
+          "correct": false,
+          "why": "Chromogranin A is a marker for neuroendocrine tumors. There is no vignette feature suggesting a neuroendocrine tumor.",
+          "would_make_right": "Change the biopsy finding to neuroendocrine cells with organoid nesting and granular cytoplasm; then chromogranin A could be tested."
+        },
+        {
+          "letter": "E",
+          "text": "PSA",
+          "correct": false,
+          "why": "PSA is specific for prostate tissue and is used for prostate cancer. It has no classic role in hepatocellular carcinoma evaluation.",
+          "would_make_right": "Add urinary symptoms, abnormal digital rectal exam, and elevated PSA while removing the liver-dominant mass presentation; then PSA would fit."
+        }
+      ],
+      "rule": "In a cirrhotic patient with a liver mass, hepatocellular carcinoma classically elevates AFP.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Hepatocellular Carcinoma/Markers (AFP)",
+        "ACG/ASLD guidance on hepatocellular carcinoma diagnosis"
+      ],
+      "id": "gi-hepatocellular-carcinoma-he-tells-you-cirrh",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-20",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

@@ -16815,6 +16815,301 @@
         "date": "2026-12-19",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "cardiology",
+      "topic": "HFrEF Pharmacologic Target: RAAS",
+      "difficulty": 3,
+      "hook": "In HFrEF, which medication relieves symptoms by lowering preload through reduced aldosterone-mediated sodium retention?",
+      "key_finding": "Reduced EF with elevated BNP",
+      "vignette": "A 62-year-old man with progressive dyspnea and orthopnea reports a 10-kg weight gain over 2 months. Vitals show BP 108/68 mmHg, HR 98/min, RR 22/min, and oxygen saturation 93% on room air. Exam reveals elevated JVP, bilateral basal crackles, and 2+ pitting edema. ECG shows Q waves from prior myocardial infarction. Labs: BNP 980 pg/mL (elevated). Transthoracic echo demonstrates LVEF 25%. Which medication would most directly counter aldosterone-driven sodium retention?",
+      "short_vignette": "62M with orthopnea, edema, high BNP, and LVEF 25%; question asks which drug blocks aldosterone’s sodium retention.",
+      "stem": "Which medication is most directly expected to reduce sodium retention via aldosterone blockade?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Spironolactone",
+          "correct": true,
+          "why": "It is a mineralocorticoid receptor antagonist that blocks aldosterone effects in the kidney, reducing sodium and water retention and improving congestion in HFrEF.",
+          "would_make_right": "If the vignette instead showed worsening edema with high serum aldosterone and persistent low LVEF (e.g., 25%), spironolactone would still be the direct RAAS-blockade answer."
+        },
+        {
+          "letter": "B",
+          "text": "Hydralazine plus isosorbide dinitrate",
+          "correct": false,
+          "why": "This combination reduces afterload and preload through vasodilation, not through aldosterone-mediated renal sodium retention.",
+          "would_make_right": "If the vignette emphasized high systemic vascular resistance and asked for afterload reduction in HFrEF, hydralazine/isosorbide could become correct."
+        },
+        {
+          "letter": "C",
+          "text": "Metoprolol",
+          "correct": false,
+          "why": "A beta-1 blocker improves outcomes by decreasing heart rate and sympathetic signaling, but it does not directly antagonize aldosterone’s sodium-retention pathway.",
+          "would_make_right": "If the vignette specifically asked for therapy to blunt sympathetic activation with tachycardia while minimizing immediate effects on sodium retention, metoprolol would fit."
+        },
+        {
+          "letter": "D",
+          "text": "Furosemide",
+          "correct": false,
+          "why": "Loop diuretics increase urinary sodium excretion by inhibiting the Na-K-2Cl cotransporter, but they do not block aldosterone signaling.",
+          "would_make_right": "If the vignette asked for rapid relief of congestion by directly increasing renal sodium excretion (without mention of aldosterone), furosemide would be correct."
+        },
+        {
+          "letter": "E",
+          "text": "SGLT2 inhibitor",
+          "correct": false,
+          "why": "SGLT2 inhibitors improve HFrEF via mechanisms including natriuresis and osmotic diuresis, but they do not directly antagonize aldosterone at the mineralocorticoid receptor.",
+          "would_make_right": "If the vignette asked for a therapy that improves HFrEF outcomes by causing glucose/Na loss through SGLT2 inhibition, the SGLT2 inhibitor would become correct."
+        }
+      ],
+      "rule": "In HFrEF, therapies that improve congestion and outcomes often target neurohormonal activation—especially RAAS.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiovascular Pharmacology",
+        "2017 ACC/AHA/HFSA Guideline for the Management of Heart Failure"
+      ],
+      "id": "cardiology-hfref-pharmacologic-target-raas-in-hfref-which-med",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-20",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Opioid Adverse Effects and Management",
+      "difficulty": 3,
+      "hook": "Naloxone will fix everything once you see respiratory depression, right?",
+      "key_finding": "Hypercapnia with pinpoint pupils",
+      "vignette": "A 42-year-old woman is found unresponsive in a park. EMS reports slow respirations and notes pinpoint pupils. Vitals: T 36.8°C, HR 86/min, BP 138/82 mmHg, RR 6/min, SpO2 84% on room air. Bag-valve ventilation is started. An arterial blood gas shows pH 7.27, PaCO2 58 mmHg, PaO2 62 mmHg on supplemental oxygen. She becomes more arousable after IV naloxone in the ED, but continues to have recurrent somnolence 45 minutes later despite additional doses.",
+      "short_vignette": "Unresponsive with RR 6/min, pinpoint pupils, ABG pH 7.27/PaCO2 58. Improves transiently with naloxone then resedates.",
+      "stem": "What change in management best addresses her recurrent symptoms after naloxone?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Start a continuous naloxone infusion with monitoring",
+          "correct": true,
+          "why": "Naloxone has a shorter duration than many opioids, so respiratory depression can recur after initial reversal. A continuous infusion with close monitoring prevents re-narcotization.",
+          "would_make_right": "Add that her last opioid exposure was likely long-acting (e.g., extended-release formulation) and document recurrent respiratory depression after naloxone wears off; this would make infusion the clearly correct fix."
+        },
+        {
+          "letter": "B",
+          "text": "Give flumazenil for presumed benzodiazepine overdose",
+          "correct": false,
+          "why": "Flumazenil reverses benzodiazepines, not opioids, and does not address opioid-induced respiratory depression. The vignette’s pinpoint pupils and naloxone responsiveness point away from benzodiazepines.",
+          "would_make_right": "Change pupils to dilated with a history of benzodiazepine ingestion, and note no improvement with naloxone; then flumazenil would become correct."
+        },
+        {
+          "letter": "C",
+          "text": "Administer atropine for opioid-induced bradycardia",
+          "correct": false,
+          "why": "Opioids more classically cause miosis and respiratory depression; atropine targets bradycardia due to vagal excess. Her HR is not bradycardic, and the critical problem is ventilation.",
+          "would_make_right": "Modify vitals to show significant bradycardia (e.g., HR 40/min with hypotension) as the dominant abnormality; then atropine could be plausible."
+        },
+        {
+          "letter": "D",
+          "text": "Treat with activated charcoal because the overdose is recent",
+          "correct": false,
+          "why": "Activated charcoal may help for certain oral ingestions early on, but it does not rapidly reverse opioid receptor activity causing immediate hypoventilation. Her immediate naloxone responsiveness and recurrence emphasizes duration mismatch instead.",
+          "would_make_right": "Add a clear recent oral ingestion within an appropriate short time window and no response to naloxone would be needed to make activated charcoal the best next step."
+        },
+        {
+          "letter": "E",
+          "text": "Provide supplemental oxygen only and avoid further naloxone",
+          "correct": false,
+          "why": "Oxygen alone does not correct hypercapnia from ventilatory failure and does not reverse opioid receptor effects. Recurrence despite initial naloxone indicates need for continued antagonism.",
+          "would_make_right": "If she improved permanently after a single naloxone dose and ABG normalized without recurrence, then oxygen-only might be sufficient."
+        }
+      ],
+      "rule": "When reversing opioids with naloxone, match the naloxone duration to the opioid’s duration to prevent recurrent respiratory depression.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Opioids; Antidotes/Poisoning",
+        "Naloxone: duration mismatch and need for repeat dosing/infusion"
+      ],
+      "id": "pharm-opioid-adverse-effects-and-management-naloxone-will-fix-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-20",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Enzyme Induction Antiepileptic Drugs",
+      "difficulty": 3,
+      "hook": "He says his seizures are controlled, so his oral contraceptive should still work—what drug interaction is likely?",
+      "key_finding": "Pregnancy test negative; menses irregular",
+      "vignette": "A 26-year-old woman with focal epilepsy is started on an antiepileptic medication. Two months later, she reports frequent spotting and missed periods despite daily combined oral contraceptives. She denies vomiting or diarrhea. Vitals are normal: T 36.8°C, HR 78/min, BP 112/68 mmHg. Urine pregnancy test is negative. Labs show normal liver enzymes. Her seizure control is unchanged. She asks whether stopping her contraceptive is necessary. Which medication effect best explains the contraceptive failure?",
+      "short_vignette": "Woman on oral contraceptives develops irregular menses; pregnancy test negative—how does an antiepileptic affect contraceptive efficacy?",
+      "stem": "Which antiepileptic most likely causes contraceptive failure by increasing steroid metabolism?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Carbamazepine",
+          "correct": true,
+          "why": "Carbamazepine induces hepatic CYP enzymes, increasing metabolism of ethinyl estradiol and lowering contraceptive effectiveness. The vignette shows negative pregnancy testing with contraceptive failure without GI illness.",
+          "would_make_right": "Specify she is taking carbamazepine and include irregular breakthrough bleeding with a negative pregnancy test."
+        },
+        {
+          "letter": "B",
+          "text": "Valproate",
+          "correct": false,
+          "why": "Valproate is not a clinically significant CYP inducer of steroid hormones; it is more associated with inhibition or other effects rather than increased contraceptive metabolism. Therefore contraceptive failure is less attributable to valproate.",
+          "would_make_right": "Change the vignette to a drug like carbamazepine or phenytoin, not valproate."
+        },
+        {
+          "letter": "C",
+          "text": "Levetiracetam",
+          "correct": false,
+          "why": "Levetiracetam has minimal hepatic enzyme induction and few drug-drug interactions. It would not be expected to lower oral contraceptive effectiveness.",
+          "would_make_right": "Replace the antiepileptic with carbamazepine (or phenytoin) and keep the contraceptive failure details."
+        },
+        {
+          "letter": "D",
+          "text": "Ethosuximide",
+          "correct": false,
+          "why": "Ethosuximide is used for absence seizures and is not a CYP enzyme inducer that would meaningfully reduce steroid contraceptive levels. The mechanism does not fit contraceptive failure.",
+          "would_make_right": "Indicate she takes carbamazepine and that seizures are treated with an enzyme-inducing drug."
+        },
+        {
+          "letter": "E",
+          "text": "Gabapentin",
+          "correct": false,
+          "why": "Gabapentin is not a hepatic enzyme inducer and has limited interactions with oral contraceptives. Thus, it should not cause the observed contraceptive failure.",
+          "would_make_right": "Use carbamazepine and remove/avoid an enzyme-noninducing antiepileptic."
+        }
+      ],
+      "rule": "Enzyme-inducing antiepileptics increase metabolism of steroid hormones, reducing effectiveness of hormonal contraception.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Antiseizure/Antiepileptic Drugs: Drug interactions",
+        "FDA label or standard pharmacology review on CYP induction (carbamazepine/phenytoin/phenobarbital)"
+      ],
+      "id": "pharm-enzyme-induction-antiepileptic-drugs-he-says-his-seizur",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-20",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Asthma Exacerbation Management",
+      "difficulty": 2,
+      "hook": "The trap is confusing asthma control with inhaled corticosteroids taking immediate effect during an attack.",
+      "key_finding": "Wheezing with high peak flows",
+      "vignette": "A 22-year-old man with known asthma develops sudden shortness of breath and wheezing after dust exposure. He cannot speak full sentences. Vitals are HR 120/min, RR 28/min, BP 122/74 mmHg, SpO2 90% on room air. Peak expiratory flow (PEF) is 55% of his personal best. He is using his albuterol inhaler but still feels worse. Chest exam shows diffuse expiratory wheezes. He has no fever. Which immediate medication is most appropriate to reverse bronchoconstriction?",
+      "short_vignette": "Asthmatic triggered wheeze, SpO2 90%, PEF 55%: needs rapid bronchodilation for immediate symptom relief.",
+      "stem": "Which immediate medication best reverses his bronchoconstriction during this acute asthma attack?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Inhaled short-acting beta2 agonist",
+          "correct": true,
+          "why": "Beta2 agonists rapidly relax airway smooth muscle, improving airflow during acute bronchoconstriction.",
+          "would_make_right": "Keep the vignette as-is but ask for the medication providing the fastest bronchodilation to improve PEF and SpO2."
+        },
+        {
+          "letter": "B",
+          "text": "Oral leukotriene receptor antagonist",
+          "correct": false,
+          "why": "Leukotriene receptor antagonists help primarily with baseline control and have slower onset, not rapid reversal in an acute attack.",
+          "would_make_right": "Change the vignette to a stable outpatient needing long-term prevention with minimal symptoms and normal SpO2."
+        },
+        {
+          "letter": "C",
+          "text": "Inhaled corticosteroid given once",
+          "correct": false,
+          "why": "Inhaled corticosteroids reduce airway inflammation but do not produce immediate bronchodilation during the first minutes.",
+          "would_make_right": "Add that symptoms have resolved and the question targets preventing future exacerbations over weeks."
+        },
+        {
+          "letter": "D",
+          "text": "Oral theophylline",
+          "correct": false,
+          "why": "Theophylline is not the preferred immediate agent for acute asthma due to a slower and less reliable effect and narrow therapeutic window.",
+          "would_make_right": "Specify he has already received a beta2 agonist and is being considered for refractory long-term control, stable vitals."
+        },
+        {
+          "letter": "E",
+          "text": "IV ceftriaxone for presumed pneumonia",
+          "correct": false,
+          "why": "No fever, focal findings, or infectious signs are present; antibiotics do not treat bronchoconstriction.",
+          "would_make_right": "Include high fever, pleuritic pain, focal crackles, and infiltrate on chest X-ray suggesting bacterial pneumonia."
+        }
+      ],
+      "rule": "During acute asthma, choose therapies that act immediately to relieve bronchoconstriction, while anti-inflammatory drugs are not instant.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory Disorders (Asthma) ",
+        "Global Initiative for Asthma (GINA) guideline: acute exacerbation initial management"
+      ],
+      "id": "resp-asthma-exacerbation-management-the-trap-is-confus",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-20",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "gi",
+      "topic": "Crohn Disease Pathogenesis",
+      "difficulty": 2,
+      "hook": "A patient asks why Crohn can cause strictures—it's not just inflammation, right?",
+      "key_finding": "Transmural inflammation causing fistulas",
+      "vignette": "A 26-year-old woman has 3 months of crampy abdominal pain and nonbloody diarrhea. She reports weight loss and intermittent fevers. Vitals show T 38.1 C (100.6 F), HR 104/min, BP 118/72 mmHg. Exam reveals RLQ tenderness. Colonoscopy shows skip lesions and ulcerations in the terminal ileum. CT abdomen demonstrates an enteroenteric fistula and mild thickening of the bowel wall. Labs show WBC 13,200/mm3 and CRP 6.2 mg/dL. Stool studies are negative for pathogens.",
+      "short_vignette": "Terminal ileum skip lesions plus enteroenteric fistula suggest Crohn’s transmural inflammation.",
+      "stem": "Which underlying feature best explains her enteroenteric fistula?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Mucosal-only inflammation leading to continuous bleeding",
+          "correct": false,
+          "why": "Ulcerative colitis involves mucosa and submucosa, typically causing continuous lesions without fistulas.",
+          "would_make_right": "Change CT to show contiguous colonic disease with no fistula and normal bowel wall thickness beyond mucosa."
+        },
+        {
+          "letter": "B",
+          "text": "Transmural granulomatous inflammation with fistula formation",
+          "correct": true,
+          "why": "Crohn disease causes transmural inflammation, which promotes deep ulceration, strictures, and fistulas.",
+          "would_make_right": "Add biopsy demonstrating noncaseating granulomas and describe transmural bowel wall thickening."
+        },
+        {
+          "letter": "C",
+          "text": "Cecal inflammation limited to the mucosa causing cobblestoning",
+          "correct": false,
+          "why": "Cobblestoning can occur in Crohn, but a fistula requires transmural disease, not mucosal-only limitation.",
+          "would_make_right": "Replace the enteroenteric fistula on CT with superficial mucosal ulceration only."
+        },
+        {
+          "letter": "D",
+          "text": "Ischemic colitis from watershed hypoperfusion",
+          "correct": false,
+          "why": "Ischemic colitis presents with acute abdominal pain and typically lacks chronic fistulas and skip lesions.",
+          "would_make_right": "Change onset to sudden pain after hypotension and remove colonoscopy findings of skip lesions."
+        },
+        {
+          "letter": "E",
+          "text": "H. pylori-associated ulceration causing perforation",
+          "correct": false,
+          "why": "H. pylori causes peptic ulcer disease with epigastric symptoms, not terminal ileum skip lesions and fistulas.",
+          "would_make_right": "Change the location to stomach/duodenum with positive H. pylori testing and no terminal ileum involvement."
+        }
+      ],
+      "rule": "Crohn disease causes transmural inflammation, leading to strictures and fistulas; ulcerative colitis is mucosal-only and continuous.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Gastrointestinal Pathology (Inflammatory Bowel Disease)",
+        "AGA Clinical Practice Guidelines: Crohn disease overview"
+      ],
+      "id": "gi-crohn-disease-pathogenesis-a-patient-asks-why",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-20",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

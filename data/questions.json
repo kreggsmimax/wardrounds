@@ -18467,6 +18467,183 @@
         "date": "2026-12-21",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Chemotherapy-Induced Neutropenia",
+      "difficulty": 2,
+      "hook": "He says his fever is from the cancer itself, not chemotherapy’s bone marrow suppression—what’s the mechanism?",
+      "key_finding": "Absolute neutrophil count 400/µL",
+      "vignette": "A 56-year-old man receiving chemotherapy for non-Hodgkin lymphoma presents 7 days after his last infusion with fever and sore throat. He reports chills and fatigue but no cough or urinary symptoms. Vitals show T 39.0°C, HR 112/min, BP 118/72 mmHg, RR 18/min, SpO2 99% on room air. CBC shows WBC 1,000/µL with neutrophils 40%. Absolute neutrophil count is 400/µL. Hemoglobin and platelets are near baseline. What is the most direct cause of his infection risk?",
+      "short_vignette": "Day 7 after chemo: fever, ANC 400/µL. Infection risk due to impaired neutrophil production from myelosuppression.",
+      "stem": "Which mechanism best explains his markedly increased infection risk after chemotherapy?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Reduced neutrophil production from chemotherapy myelosuppression",
+          "correct": true,
+          "why": "Many cytotoxic chemotherapies inhibit rapidly dividing cells, causing bone marrow suppression and a low ANC. Neutropenia directly increases risk of bacterial and fungal infections.",
+          "would_make_right": "Change the vignette to include a day-7 post-chemo ANC of 400/µL with otherwise stable hemoglobin and platelets."
+        },
+        {
+          "letter": "B",
+          "text": "Direct impairment of neutrophil chemotaxis by chemotherapy metabolites",
+          "correct": false,
+          "why": "Chemotaxis defects would not primarily present as low circulating neutrophils. You would expect neutropenia to be absent or less severe.",
+          "would_make_right": "Replace the CBC with normal ANC and instead describe recurrent infections with normal counts but poor migration on testing."
+        },
+        {
+          "letter": "C",
+          "text": "Thrombocytopenia causing mucosal bleeding that triggers fever",
+          "correct": false,
+          "why": "Thrombocytopenia causes bleeding, not neutropenia-driven infection. His platelets are near baseline and fever is associated with ANC 400/µL.",
+          "would_make_right": "Alter the vignette so platelets are profoundly low and ANC is normal, with bleeding-focused symptoms rather than sore throat."
+        },
+        {
+          "letter": "D",
+          "text": "Bacterial colonization from indwelling catheter as the primary cause",
+          "correct": false,
+          "why": "Catheter infection risk can cause fever, but the vignette explicitly shows profound neutropenia, which is the dominant mechanism increasing susceptibility.",
+          "would_make_right": "Add an actively infected catheter site and normalize ANC, making catheter source the more compelling cause."
+        },
+        {
+          "letter": "E",
+          "text": "Hemolysis leading to splenic sequestration of neutrophils",
+          "correct": false,
+          "why": "Hemolysis would suggest anemia with elevated bilirubin/LDH and would not explain an isolated severe drop in ANC with near-baseline hemoglobin.",
+          "would_make_right": "Include lab evidence of hemolysis and make ANC only mildly reduced while hemoglobin is clearly falling."
+        }
+      ],
+      "rule": "Chemotherapy that causes bone marrow suppression leads to neutropenia, increasing infection risk—especially days after dosing.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology (Chemotherapy Adverse Effects/Myelosuppression)",
+        "ASCO or NCCN supportive care guidance for febrile neutropenia (conceptual timing and risk)"
+      ],
+      "id": "pharm-chemotherapy-induced-neutropenia-he-says-his-fever-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-21",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Phenytoin Mechanism of Action",
+      "difficulty": 2,
+      "hook": "Phenytoin blocks voltage-gated sodium channels—so which effect should you expect at high doses?",
+      "key_finding": "Sodium channel inactivation stabilization",
+      "vignette": "A 28-year-old woman with focal epilepsy is started on phenytoin. After 3 days, she reports worsening ataxia and slurred speech. Vitals are T 37.0°C, HR 78/min, BP 118/70 mmHg, RR 14/min, SpO2 99% on room air. Labs show no metabolic abnormality: Na+ 140 mEq/L, glucose 96 mg/dL. A phenytoin level is 28 mcg/mL. Which physiologic effect best explains phenytoin’s primary antiepileptic action?",
+      "short_vignette": "Woman on phenytoin develops ataxia with elevated level; ask for primary mechanism at voltage-gated sodium channels.",
+      "stem": "Which physiologic effect best explains phenytoin’s primary antiepileptic action?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Stabilizes voltage-gated sodium channels in the inactivated state",
+          "correct": true,
+          "why": "Phenytoin reduces repetitive firing by preventing sodium channels from returning to the active state. This directly limits high-frequency action potential generation in neurons.",
+          "would_make_right": "Change the key finding to describe reduced repetitive action potential firing due to persistent sodium-channel inactivation, with no mention of GABA-A modulation."
+        },
+        {
+          "letter": "B",
+          "text": "Increases GABA-A–mediated chloride influx to enhance synaptic inhibition",
+          "correct": false,
+          "why": "That mechanism fits benzodiazepines or barbiturates, not phenytoin. The vignette is specifically about phenytoin’s primary action.",
+          "would_make_right": "Replace phenytoin with a benzodiazepine in the vignette while keeping elevated drug level and neurologic toxicity."
+        },
+        {
+          "letter": "C",
+          "text": "Blocks T-type calcium channels to prevent thalamic burst firing",
+          "correct": false,
+          "why": "T-type calcium channel blockade is characteristic of ethosuximide. Phenytoin does not primarily act through T-type calcium channels.",
+          "would_make_right": "Change the patient’s seizure type to absence attacks and switch the medication to ethosuximide."
+        },
+        {
+          "letter": "D",
+          "text": "Inhibits synaptic vesicle release of glutamate by blocking SV2A",
+          "correct": false,
+          "why": "SV2A inhibition is the mechanism of levetiracetam. The prompt asks for phenytoin’s primary mechanism.",
+          "would_make_right": "Replace phenytoin with levetiracetam and keep the same seizure history and neurologic toxicity."
+        },
+        {
+          "letter": "E",
+          "text": "Augments GABA synthesis by inhibiting glutamate decarboxylase",
+          "correct": false,
+          "why": "Inhibiting GABA synthesis would decrease inhibition and worsen seizures. Phenytoin’s mechanism is not via altering GABA synthesis.",
+          "would_make_right": "Modify the vignette to describe a medication that increases GABA levels (eg, gabapentin) and then test the new drug’s mechanism."
+        }
+      ],
+      "rule": "Most AEDs work by reducing excitatory signaling or enhancing inhibitory signaling; phenytoin specifically stabilizes inactive sodium channels.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neuropharmacology: Antiseizure Drugs (Phenytoin/Na+ channel inactivation)",
+        "First Aid for the USMLE Step 1 - Side Effects: Phenytoin (ataxia, slurred speech)"
+      ],
+      "id": "neuro-phenytoin-mechanism-of-action-phenytoin-blocks-v",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-21",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "gi",
+      "topic": "Crohn Disease Pathology",
+      "difficulty": 3,
+      "hook": "Severe diarrhea and weight loss aren’t always ulcerative colitis—think transmural inflammation.",
+      "key_finding": "Transmural, skip lesions on colonoscopy",
+      "vignette": "A 24-year-old man has 3 months of crampy abdominal pain and nonbloody diarrhea. He has lost 8 kg and reports occasional low-grade fevers. Exam shows mild right lower quadrant tenderness. Vitals: T 38.2 C, HR 98/min, BP 118/74 mmHg, RR 16/min. Labs show WBC 12,500/mm3 and CRP 9.6 mg/dL. Colonoscopy shows patchy areas of ulceration separated by normal mucosa in the ileum and ascending colon. Biopsy demonstrates transmural inflammation with lymphoid aggregates.",
+      "short_vignette": "24M: crampy pain, nonbloody diarrhea, weight loss, fever; colonoscopy shows patchy ulcers with normal intervening mucosa.",
+      "stem": "Which pathologic feature best explains his Crohn disease?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Transmural inflammation with skip lesions",
+          "correct": true,
+          "why": "Crohn disease classically involves transmural inflammation and has discontinuous “skip” lesions, producing patchy involvement rather than continuous mucosal disease.",
+          "would_make_right": "No change needed; the vignette already includes patchy ulcerations and biopsy showing transmural inflammation."
+        },
+        {
+          "letter": "B",
+          "text": "Continuous mucosal inflammation starting at the rectum",
+          "correct": false,
+          "why": "Ulcerative colitis typically involves continuous mucosal disease beginning in the rectum, not patchy transmural inflammation.",
+          "would_make_right": "Replace colonoscopy description with continuous ulceration beginning at the rectum and biopsy showing mucosa-limited inflammation."
+        },
+        {
+          "letter": "C",
+          "text": "Transmural inflammation limited to the appendix and cecum",
+          "correct": false,
+          "why": "Crohn disease can affect any part of the GI tract, but it is not limited to only appendix and cecum.",
+          "would_make_right": "Change colonoscopy to show disease only in the appendix and cecum with no other intestinal involvement."
+        },
+        {
+          "letter": "D",
+          "text": "Granulomas confined to the submucosa without wall involvement",
+          "correct": false,
+          "why": "Crohn granulomatous inflammation is not restricted to submucosa; the key distinguishing feature is transmural involvement.",
+          "would_make_right": "Modify biopsy result to indicate inflammation limited to submucosa only, explicitly without transmural involvement."
+        },
+        {
+          "letter": "E",
+          "text": "Intraepithelial neutrophils producing crypt abscesses",
+          "correct": false,
+          "why": "Crypt abscesses and intraepithelial neutrophils are characteristic of ulcerative colitis rather than Crohn disease’s transmural, patchy pattern.",
+          "would_make_right": "Change biopsy to show crypt abscesses and remove the transmural, skip-lesion description from the vignette."
+        }
+      ],
+      "rule": "Crohn disease causes transmural, discontinuous (skip) GI inflammation; ulcerative colitis causes continuous mucosal disease starting at the rectum.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Gastrointestinal Disorders (Inflammatory Bowel Disease)",
+        "ACG guideline concepts: Crohn disease vs ulcerative colitis (anatomic distribution and pathology)"
+      ],
+      "id": "gi-crohn-disease-pathology-severe-diarrhea-an",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-21",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

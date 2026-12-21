@@ -18644,6 +18644,301 @@
         "date": "2026-12-21",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Chemotherapy-Induced Cardiotoxicity",
+      "difficulty": 2,
+      "hook": "This is not demand ischemia—doxorubicin cardiotoxicity causes a different kind of heart failure.",
+      "key_finding": "Low-voltage ECG and dilated cardiomyopathy",
+      "vignette": "A 58-year-old man recently completed doxorubicin-based chemotherapy for lymphoma. Three months later, he develops progressive shortness of breath on exertion and bilateral leg swelling. Vitals are T 36.8 C, HR 98/min, BP 118/74 mmHg, RR 20/min, and O2 saturation 96% on room air. Exam shows elevated jugular venous pressure and bibasilar crackles. ECG shows low QRS voltage without ischemic ST-T changes. Echocardiogram demonstrates a dilated left ventricle with reduced ejection fraction. High-sensitivity troponin is normal and BNP is elevated.",
+      "short_vignette": "After doxorubicin, progressive dyspnea and edema with dilated cardiomyopathy and low-voltage ECG; troponin normal.",
+      "stem": "Which mechanism best explains his chemotherapy-related heart failure?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Topoisomerase IIβ–mediated cardiomyocyte DNA damage",
+          "correct": true,
+          "why": "Doxorubicin causes dose- and time-dependent cardiotoxicity from free radical formation and Topo IIβ–associated DNA damage in cardiomyocytes, leading to dilated cardiomyopathy.",
+          "would_make_right": "Change the vignette to note cumulative doxorubicin exposure and add that echocardiogram shows declining ejection fraction without ischemic symptoms; keep troponin normal."
+        },
+        {
+          "letter": "B",
+          "text": "Permanent beta-blocker–like suppression of myocardial contractility",
+          "correct": false,
+          "why": "Doxorubicin toxicity is not due to receptor blockade and does not present with bradycardia or a mechanism resembling sympathetic inhibition.",
+          "would_make_right": "Replace doxorubicin with a beta-blocker (not chemotherapy) and describe bradycardia/hypotension to make this mechanism plausible."
+        },
+        {
+          "letter": "C",
+          "text": "Immune-mediated myocarditis triggered by checkpoint inhibitors",
+          "correct": false,
+          "why": "Immune myocarditis typically shows active myocardial injury with markedly elevated troponin and may include conduction abnormalities or inflammatory signs.",
+          "would_make_right": "Change the chemotherapy to checkpoint inhibitor therapy and add elevated troponin with arrhythmias/conduction block on ECG."
+        },
+        {
+          "letter": "D",
+          "text": "Coronary vasospasm causing transient ischemia",
+          "correct": false,
+          "why": "Vasospasm produces ischemic ECG changes and often angina; this vignette lacks ischemic ST-T changes and has normal troponin.",
+          "would_make_right": "Add recurrent chest pain with transient ischemic ST changes that improve with nitrates."
+        },
+        {
+          "letter": "E",
+          "text": "Primary aldosterone excess leading to volume overload",
+          "correct": false,
+          "why": "Aldosterone excess causes hypokalemia and hypertension, not chemotherapy-associated dilated cardiomyopathy with the described ECG pattern.",
+          "would_make_right": "Add labs showing hypokalemia and hypertension with suppressed renin to shift the etiology toward mineralocorticoid excess."
+        }
+      ],
+      "rule": "If chemotherapy causes delayed heart failure, think direct cardiomyocyte injury from the drug’s specific toxin mechanism.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Antineoplastic Drugs",
+        "USMLE High-Yield Pharmacology cardiotoxicity (doxorubicin)"
+      ],
+      "id": "pharm-chemotherapy-induced-cardiotoxicity-this-is-not-demand",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-21",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Lithium Toxicity and Nephrogenic Diabetes Insipidus",
+      "difficulty": 3,
+      "hook": "This patient’s polyuria is from lithium, but the key mechanism is what causes it?",
+      "key_finding": "Nephrogenic diabetes insipidus",
+      "vignette": "A 43-year-old man with bipolar disorder takes lithium and reports worsening thirst and large-volume urine output for 2 weeks. He feels fatigued but denies dysuria. Vitals are T 37.0°C, BP 110/70 mm Hg, HR 92/min. Exam shows mild confusion. Labs: Na 152 mEq/L, serum osmolality 305 mOsm/kg, creatinine 1.0 mg/dL. Urine is dilute with low osmolality. Which medication change best addresses the cause of his polyuria?",
+      "short_vignette": "Lithium patient with hypernatremia and dilute urine from nephrogenic DI. Which drug targets collecting-duct ADH resistance?",
+      "stem": "Which medication would most directly reduce his lithium-induced polyuria by counteracting collecting-duct ADH resistance?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Amiloride",
+          "correct": true,
+          "why": "Lithium enters collecting duct principal cells via the epithelial sodium channel (ENaC). Blocking ENaC with amiloride reduces lithium uptake, improving nephrogenic diabetes insipidus.",
+          "would_make_right": "If the vignette included dilute urine with persistent hypernatremia despite hydration and explicitly stated lithium is causing nephrogenic diabetes insipidus, amiloride would be the best choice."
+        },
+        {
+          "letter": "B",
+          "text": "Desmopressin",
+          "correct": false,
+          "why": "Desmopressin is an ADH analog that increases aquaporin-2 insertion, but in nephrogenic diabetes insipidus the collecting duct is resistant to ADH.",
+          "would_make_right": "It would become correct if the vignette showed central diabetes insipidus with low ADH (eg, pituitary surgery) rather than lithium use with ADH resistance."
+        },
+        {
+          "letter": "C",
+          "text": "Hydrochlorothiazide",
+          "correct": false,
+          "why": "Thiazides can reduce urine volume in nephrogenic diabetes insipidus via mild volume depletion and enhanced proximal sodium reabsorption, but they do not directly counter the core mechanism of lithium entry through ENaC.",
+          "would_make_right": "It would become the best answer if the question asked for a general urine-volume reduction option without specifying ENaC/lithium uptake mechanism."
+        },
+        {
+          "letter": "D",
+          "text": "Spironolactone",
+          "correct": false,
+          "why": "Spironolactone antagonizes aldosterone at the mineralocorticoid receptor, which does not prevent lithium entry through ENaC as directly as amiloride.",
+          "would_make_right": "It would become correct if the vignette implicated aldosterone-driven sodium reabsorption as the primary driver and lithium’s ENaC mechanism were not central."
+        },
+        {
+          "letter": "E",
+          "text": "Indomethacin",
+          "correct": false,
+          "why": "NSAIDs like indomethacin may lessen nephrogenic diabetes insipidus by reducing renal prostaglandins, but the most direct mechanism against lithium-induced collecting-duct resistance is blocking lithium uptake via ENaC.",
+          "would_make_right": "It would be correct if the question stem emphasized prostaglandin-mediated worsening of ADH action rather than lithium uptake through ENaC."
+        }
+      ],
+      "rule": "Lithium causes nephrogenic diabetes insipidus by blocking ADH effect at the collecting duct, often via ENaC-mediated lithium entry.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Bipolar Disorder; Lithium",
+        "Guideline: Standard pharmacology teaching on lithium-induced nephrogenic diabetes insipidus (ENaC mechanism)"
+      ],
+      "id": "pharm-lithium-toxicity-and-nephrogenic-diabete-this-patient-s-pol",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-21",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Sodium Channel Blockade",
+      "difficulty": 2,
+      "hook": "They think seizures are fixed by blocking NMDA receptors, but which drug stops voltage-gated sodium channels?",
+      "key_finding": "Focal seizures with abnormal EEG",
+      "vignette": "A 32-year-old woman with a history of focal impaired-awareness seizures presents after missing doses. She has 2 generalized tonic-clonic seizures lasting about 2 minutes each. Vitals are T 36.8 C, HR 98/min, BP 118/74 mmHg, RR 16/min, SpO2 99% on room air. Serum sodium is 139 mEq/L and glucose is 96 mg/dL. A prior EEG during symptoms showed focal onset with temporal spikes. Which medication best helps prevent recurrence by reducing action potential propagation in neurons?",
+      "short_vignette": "Missed doses cause focal-to-bilateral seizures; EEG shows temporal spikes. Which antiepileptic prevents AP propagation via sodium channel blockade?",
+      "stem": "Which antiepileptic prevents seizure recurrence by blocking neuronal voltage-gated sodium channels?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Carbamazepine",
+          "correct": true,
+          "why": "Carbamazepine blocks voltage-gated sodium channels, decreasing sustained high-frequency neuronal firing. It is effective for focal seizures and reduces action potential propagation.",
+          "would_make_right": "Change the vignette to emphasize focal seizures and describe an antiepileptic choice targeted at voltage-gated sodium channels."
+        },
+        {
+          "letter": "B",
+          "text": "Ethosuximide",
+          "correct": false,
+          "why": "Ethosuximide is used for absence seizures by blocking T-type calcium channels. The vignette describes focal impaired-awareness seizures and temporal spikes, not absence.",
+          "would_make_right": "Change the vignette to brief staring spells with 3-Hz  EEG spike-and-wave, occurring many times daily."
+        },
+        {
+          "letter": "C",
+          "text": "Valproic acid",
+          "correct": false,
+          "why": "Valproic acid increases brain GABA and has multiple mechanisms, rather than specifically blocking voltage-gated sodium channels as the key action tested here. The question asks for sodium channel blockade.",
+          "would_make_right": "Replace the question stem to ask for the primary mechanism of valproate (increasing GABA) instead of sodium channel blockade."
+        },
+        {
+          "letter": "D",
+          "text": "Levetiracetam",
+          "correct": false,
+          "why": "Levetiracetam modulates synaptic vesicle protein SV2A to reduce neurotransmitter release. It does not act primarily by blocking voltage-gated sodium channels.",
+          "would_make_right": "Alter the stem to ask for SV2A-mediated reduction of vesicle release."
+        },
+        {
+          "letter": "E",
+          "text": "Gabapentin",
+          "correct": false,
+          "why": "Gabapentin reduces excitatory signaling by binding the alpha-2-delta subunit of voltage-gated calcium channels. The vignette targets the mechanism of sodium channel blockade.",
+          "would_make_right": "Change the stem to ask for binding the alpha-2-delta subunit of calcium channels."
+        }
+      ],
+      "rule": "Voltage-gated sodium channel blockers prevent high-frequency neuronal firing and are used for focal seizures.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurology/Antiseizure Drugs",
+        "First Aid for the USMLE Step 1 - Pharmacology/Antiepileptic Drugs"
+      ],
+      "id": "neuro-sodium-channel-blockade-they-think-seizure",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-21",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Acute Asthma Treatment Mechanism",
+      "difficulty": 2,
+      "hook": "You hear someone say, “Give a beta-blocker to stop the wheeze.”",
+      "key_finding": "Diffuse expiratory wheezing",
+      "vignette": "A 22-year-old woman with known asthma presents with worsening shortness of breath and chest tightness after seasonal pollen exposure. She can only speak in phrases. Vitals: HR 122/min, RR 28/min, BP 122/72 mmHg, SpO2 89% on room air, and she is afebrile. Exam shows diffuse wheezing with prolonged expiration. Peak expiratory flow is 42% of predicted. In the ED, you consider giving medication options to rapidly reverse bronchoconstriction. Which immediate medication best targets her pathophysiology?",
+      "short_vignette": "22F with asthma worsens after pollen; RR 28, SpO2 89%, diffuse expiratory wheeze, PEF 42% predicted—best immediate reversal?",
+      "stem": "Which medication is most appropriate to rapidly relieve her bronchoconstriction?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Inhaled short-acting beta2 agonist",
+          "correct": true,
+          "why": "Beta2 agonists increase cAMP in airway smooth muscle, causing relaxation and rapid bronchodilation. This directly counteracts asthma-induced bronchoconstriction during acute exacerbation.",
+          "would_make_right": "Keep the vignette the same but specify she is currently receiving an inhaled albuterol-like beta2 agonist in the ED."
+        },
+        {
+          "letter": "B",
+          "text": "Inhaled short-acting beta1 blocker",
+          "correct": false,
+          "why": "Beta blockers promote bronchoconstriction, especially in asthma, by blocking beta-mediated bronchodilation. The vignette focuses on acute wheezing from bronchospasm.",
+          "would_make_right": "Replace asthma with a diagnosis of tachyarrhythmia from atrial fibrillation and remove wheezing/PEF data."
+        },
+        {
+          "letter": "C",
+          "text": "Inhaled anticholinergic bronchodilator without other changes",
+          "correct": false,
+          "why": "Anticholinergics can help bronchodilation, but they are not as rapid/primary as beta2 agonists for immediate relief in acute asthma. The question tests the best rapid target for bronchoconstriction.",
+          "would_make_right": "Add that she cannot receive any beta2 agonist due to prior severe adverse reaction, making anticholinergic therapy the best option."
+        },
+        {
+          "letter": "D",
+          "text": "Leukotriene receptor antagonist",
+          "correct": false,
+          "why": "Leukotriene receptor antagonists are more useful for prevention and milder disease, not rapid reversal of acute bronchospasm. The vignette describes an acute exacerbation with significant hypoxemia.",
+          "would_make_right": "Change the vignette to a stable patient with nocturnal symptoms seeking long-term prevention, with no wheeze or low SpO2."
+        },
+        {
+          "letter": "E",
+          "text": "Inhaled corticosteroid as the immediate single agent",
+          "correct": false,
+          "why": "Corticosteroids reduce airway inflammation but have delayed onset and are not the immediate best bronchodilator for acute relief. The key need now is rapid reversal of bronchoconstriction.",
+          "would_make_right": "Modify the vignette to a prior day onset with persistent airway inflammation but no acute hypoxemia, asking for the best long-term anti-inflammatory controller."
+        }
+      ],
+      "rule": "In acute asthma, rapidly relieve bronchoconstriction by increasing airway smooth muscle cAMP with beta2 agonists.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory Pharmacology",
+        "GINA asthma management (acute exacerbation bronchodilator-first concept)"
+      ],
+      "id": "resp-acute-asthma-treatment-mechanism-you-hear-someone-s",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-21",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "gi",
+      "topic": "Cirrhosis Complications: Portal Hypertension",
+      "difficulty": 3,
+      "hook": "This patient’s anemia is from variceal bleeding, not from intrinsic iron deficiency.",
+      "key_finding": "Hematemesis with melena and high portal pressure",
+      "vignette": "A 58-year-old man with alcohol use disorder presents with black tarry stools and vomiting blood for 1 day. He reports progressive abdominal distention and lower-extremity swelling over months. Vitals: T 37.1°C, HR 112/min, BP 98/60 mmHg, RR 20/min, SpO2 98% on room air. Exam shows jaundice, spider angiomas, and a tense abdomen with mild ascites. Labs: Hgb 8.2 g/dL, platelets 72,000/mm3, INR 2.1, AST 96 U/L, ALT 38 U/L. Upper endoscopy reveals actively bleeding esophageal varices.",
+      "short_vignette": "58M with cirrhosis symptoms develops hematemesis and melena; Hgb low, platelets low; endoscopy shows bleeding esophageal varices.",
+      "stem": "Which mechanism best explains his bleeding risk from cirrhosis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increased portal venous pressure from hepatic architectural distortion",
+          "correct": true,
+          "why": "Cirrhosis causes nodules and fibrosis that increase resistance to portal blood flow, raising portal pressure and distending portosystemic veins (eg, esophageal varices), which can bleed.",
+          "would_make_right": "Keep cirrhosis findings but add explicit statement of elevated portal pressure with esophageal varices as the bleeding source."
+        },
+        {
+          "letter": "B",
+          "text": "Decreased gastric acid secretion leading to peptic ulcer disease",
+          "correct": false,
+          "why": "Peptic ulcers from impaired mucosal protection are not the primary driver of esophageal variceal bleeding. The vignette specifically shows bleeding esophageal varices on endoscopy.",
+          "would_make_right": "Change endoscopy finding to a gastric duodenal ulcer with clean-based or actively bleeding ulcer crater instead of esophageal varices."
+        },
+        {
+          "letter": "C",
+          "text": "Impaired platelet production due to bone marrow failure",
+          "correct": false,
+          "why": "Thrombocytopenia in cirrhosis is most often due to hypersplenism from portal hypertension and reduced hepatic production of thrombopoietin, not primary bone marrow failure.",
+          "would_make_right": "Add findings of pancytopenia with macrocytosis and bone marrow pathology consistent with marrow failure, and remove endoscopic variceal bleeding."
+        },
+        {
+          "letter": "D",
+          "text": "Deficiency of vitamin K causing reduced factor VII–dependent clotting",
+          "correct": false,
+          "why": "Vitamin K deficiency affects coagulation factors and increases bleeding tendency, but the vignette’s decisive bleeding source is actively bleeding esophageal varices caused by portal hypertension.",
+          "would_make_right": "Alter the vignette to show elevated INR without varices (eg, diffuse mucosal bleeding with no varices) and add cholestasis/poor intake suggesting vitamin K deficiency."
+        },
+        {
+          "letter": "E",
+          "text": "Hyperfibrinolysis producing thrombosis and bleeding simultaneously",
+          "correct": false,
+          "why": "Hyperfibrinolysis is not the classic mechanism of cirrhosis-related variceal hemorrhage. The key pathology is portal hypertension with ruptured portosystemic varices.",
+          "would_make_right": "Add lab evidence of hyperfibrinolysis (eg, markedly increased D-dimer with supportive coagulation studies) and describe bleeding from diffuse fibrin degradation rather than varices."
+        }
+      ],
+      "rule": "In cirrhosis, portal hypertension from increased resistance to portal flow explains variceal bleeding.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - GI: Cirrhosis and portal hypertension",
+        "ACG clinical guidance on portal hypertensive bleeding"
+      ],
+      "id": "gi-cirrhosis-complications-portal-hypertens-this-patient-s-ane",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-21",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

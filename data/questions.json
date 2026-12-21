@@ -18172,6 +18172,301 @@
         "date": "2026-12-20",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Statins and Hepatic Enzyme Effects",
+      "difficulty": 2,
+      "hook": "He’s asking if statins cause hepatitis—what lab pattern actually matters?",
+      "key_finding": "Mild AST/ALT rise, asymptomatic",
+      "vignette": "A 52-year-old man with hyperlipidemia started atorvastatin 6 weeks ago. He has no abdominal pain, pruritus, jaundice, fever, or fatigue. Vitals are normal. Labs show AST 96 U/L and ALT 110 U/L (both about 2-3× the upper limit of normal). Total bilirubin is 0.9 mg/dL, and alkaline phosphatase is normal. Which next step best manages his situation?",
+      "short_vignette": "52M on atorvastatin, asymptomatic; AST/ALT ~2–3× ULN, normal bilirubin and Alk Phos—what should be done?",
+      "stem": "What is the best next step in managing his abnormal liver tests from statin therapy?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Continue the statin and repeat AST/ALT in several weeks",
+          "correct": true,
+          "why": "Asymptomatic transaminase elevations <3× ULN without cholestatic or hyperbilirubinemic abnormalities are often transient. Monitoring and continuation is appropriate rather than immediate discontinuation or treatment for liver injury.",
+          "would_make_right": "Change the vignette to include normal bilirubin and alkaline phosphatase with AST/ALT remaining <3× ULN and no symptoms."
+        },
+        {
+          "letter": "B",
+          "text": "Stop the statin immediately and start corticosteroids",
+          "correct": false,
+          "why": "Corticosteroids are not used for statin-related mild transaminase elevations. Immediate cessation is reserved for more severe injury or concerning features (eg, symptoms or significant bilirubin elevation).",
+          "would_make_right": "Make bilirubin elevated and/or AST/ALT rise to >10× ULN with symptoms, prompting discontinuation rather than continuation."
+        },
+        {
+          "letter": "C",
+          "text": "Order hepatitis B and C testing before any change",
+          "correct": false,
+          "why": "The vignette already shows a mild, isolated aminotransferase increase temporally related to statin initiation. Routine testing is not the best immediate next step when the pattern is mild and non-cholestatic.",
+          "would_make_right": "Add risk factors and a history suggesting viral hepatitis (eg, prior exposure, markedly higher transaminases with systemic symptoms) to justify additional testing."
+        },
+        {
+          "letter": "D",
+          "text": "Switch to a bile acid sequestrant only if alkaline phosphatase is elevated",
+          "correct": false,
+          "why": "Bile acid sequestrants do not address statin-related hepatocellular enzyme elevations, and the vignette does not show cholestasis (alkaline phosphatase is normal).",
+          "would_make_right": "Make the pattern cholestatic (elevated alkaline phosphatase and/or bilirubin) and symptomatic, making statin discontinuation and alternative therapy more appropriate."
+        },
+        {
+          "letter": "E",
+          "text": "Obtain urgent liver biopsy to confirm drug-induced liver injury",
+          "correct": false,
+          "why": "A biopsy is not indicated for mild asymptomatic enzyme elevations with no evidence of severe hepatic dysfunction. Management is typically observation and repeat testing.",
+          "would_make_right": "Include evidence of severe liver injury (marked bilirubin elevation, coagulopathy/INR increase) to justify escalation of evaluation."
+        }
+      ],
+      "rule": "In statin users, mild isolated AST/ALT increases without symptoms or bilirubin elevation are usually monitored rather than treated or biopsied.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Statins (HMG-CoA reductase inhibitors) section",
+        "ACC/AHA guideline overview for statin monitoring"
+      ],
+      "id": "pharm-statins-and-hepatic-enzyme-effects-he-s-asking-if-sta",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-21",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "biostats",
+      "topic": "Randomized Controlled Trial",
+      "difficulty": 2,
+      "hook": "They claim higher outcome rates mean the treatment works, but the assignment wasn’t randomized.",
+      "key_finding": "Random allocation balances confounders",
+      "vignette": "A 55-year-old man with hypertension joins a study comparing Drug X versus placebo to reduce stroke. Investigators enroll 1,000 participants and record baseline characteristics. However, allocation is performed by alternating clinic days: all patients seen on day 1 receive Drug X, day 2 receive placebo, and so on. At 24 months, stroke occurs in 18/500 Drug X patients and 28/500 placebo patients. Baseline systolic blood pressure is higher in the Drug X group than in the placebo group, but the investigators argue the outcome difference proves efficacy.",
+      "short_vignette": "Alternating clinic days assigned treatment; baseline BP differs. Stroke rates favor Drug X. Is this a true RCT?",
+      "stem": "Which design change most directly turns this into a randomized controlled trial?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Use computer-generated random sequence with allocation concealment",
+          "correct": true,
+          "why": "A randomized controlled trial requires random assignment to treatment groups, ideally with allocation concealment to prevent selection bias. This best matches the RCT definition and the stem’s key flaw.",
+          "would_make_right": "Change allocation from alternating clinic days to concealed computer-random assignment for each participant."
+        },
+        {
+          "letter": "B",
+          "text": "Match participants by baseline systolic blood pressure before allocation",
+          "correct": false,
+          "why": "Matching improves balance but is not the same as randomization, especially if the matching process still allows systematic differences. The question targets the requirement of random assignment.",
+          "would_make_right": "Add baseline BP matching but keep allocation by alternating clinic days."
+        },
+        {
+          "letter": "C",
+          "text": "Require participants to choose their group after signing consent",
+          "correct": false,
+          "why": "Participant choice introduces selection bias and confounding by indication. This is not random allocation, so it does not create an RCT.",
+          "would_make_right": "Let patients select Drug X or placebo while keeping outcome collection identical."
+        },
+        {
+          "letter": "D",
+          "text": "Blinding outcome assessors only, with the same alternating assignment",
+          "correct": false,
+          "why": "Blinding reduces measurement bias, but the stem’s major problem is the lack of randomization, which leaves confounding. It would not fix the RCT requirement.",
+          "would_make_right": "Keep alternating clinic days for treatment but blind the person recording strokes."
+        },
+        {
+          "letter": "E",
+          "text": "Stop the study once results appear statistically significant",
+          "correct": false,
+          "why": "Stopping early can bias estimates (e.g., through random high performers) but does not address whether assignment was randomized. It is not the primary fix for converting to an RCT.",
+          "would_make_right": "Keep alternating assignment but terminate once p-value threshold is reached."
+        }
+      ],
+      "rule": "An RCT requires randomized, concealed assignment so baseline confounders are balanced by chance.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Biostatistics",
+        "CONSORT (randomization and allocation concealment principles)"
+      ],
+      "id": "biostats-randomized-controlled-trial-they-claim-higher-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-21",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "biostats",
+      "topic": "Lead-Time Bias",
+      "difficulty": 2,
+      "hook": "“Earlier diagnosis automatically means fewer deaths, right?”",
+      "key_finding": "Survival time increases without mortality change",
+      "vignette": "A 55-year-old man undergoes yearly screening colonoscopy for colon cancer. In a 10-year study, the screened group is diagnosed at a median of 2 years earlier than the unscreened group. At 10 years, colon-cancer–specific mortality is 12% in screened patients and 12% in unscreened patients. However, the screened group’s reported median survival from diagnosis is 8 years versus 6 years. Which interpretation best explains this finding?",
+      "short_vignette": "Screening diagnoses cancers earlier. Mortality is unchanged, but median survival from diagnosis rises.",
+      "stem": "What concept best explains longer survival from diagnosis despite identical cancer mortality?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Lead-time bias from earlier detection",
+          "correct": true,
+          "why": "Diagnosis is shifted earlier in time, so survival measured from diagnosis appears longer even if the time of death is unchanged. Mortality being identical supports no true reduction in death risk.",
+          "would_make_right": "Change the vignette to show cancer-specific mortality remains identical while diagnosis occurs earlier, and survival is measured from diagnosis time."
+        },
+        {
+          "letter": "B",
+          "text": "Better therapy effectiveness reduces deaths",
+          "correct": false,
+          "why": "If treatment truly reduced death risk, cancer-specific mortality would be lower in the screened group. The vignette shows identical mortality.",
+          "would_make_right": "Change the vignette so cancer-specific mortality is lower in the screened group (eg, 12% vs 18%)."
+        },
+        {
+          "letter": "C",
+          "text": "Length-biased sampling overrepresents slower-progressing tumors",
+          "correct": false,
+          "why": "Length-biased sampling mainly affects the observed distribution of tumor duration/sojourn times, but it does not specifically predict longer survival from diagnosis with unchanged mortality as the primary explanation in this setup.",
+          "would_make_right": "Add data comparing tumor growth rates/sojourn times showing tumors with longer preclinical duration are preferentially detected."
+        },
+        {
+          "letter": "D",
+          "text": "Overdiagnosis causes more aggressive disease to be labeled",
+          "correct": false,
+          "why": "Overdiagnosis increases detected cases, often without affecting mortality from true disease, but the vignette focuses on survival measured from diagnosis rather than incidence or overtreatment outcomes.",
+          "would_make_right": "Change the vignette to include increased incidence of low-grade cancers with no increase in cancer-specific deaths."
+        },
+        {
+          "letter": "E",
+          "text": "Confounding by healthier screening participants",
+          "correct": false,
+          "why": "Healthier individuals might have lower mortality, but the vignette shows equal mortality in both groups, arguing against this being the main driver of the survival difference.",
+          "would_make_right": "Change the vignette so the screened group has lower mortality and baseline risk differences favor screening."
+        }
+      ],
+      "rule": "If screening shifts diagnosis earlier without changing mortality, longer survival from diagnosis reflects lead-time bias.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Biostatistics (Screening, Bias)",
+        "Epidemiology/biostatistics texts: lead-time bias vs length-biased sampling"
+      ],
+      "id": "biostats-lead-time-bias-earlier-diagnosis-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-21",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "biostats",
+      "topic": "Number Needed to Treat",
+      "difficulty": 2,
+      "hook": "Remember NNT uses absolute risk reduction, not relative risk reduction—do you? ",
+      "key_finding": "ARR = 0.10",
+      "vignette": "A 60-year-old woman participates in a randomized trial of Drug X for preventing a first stroke. In the placebo group, 20 of 200 participants have a stroke. In the Drug X group, 14 of 200 participants have a stroke after 2 years. The clinician asks how many patients must be treated with Drug X to prevent one additional stroke compared with placebo. What is the number needed to treat for Drug X? ",
+      "short_vignette": "Placebo: 20/200 strokes; Drug X: 14/200 strokes. Ask for NNT over 2 years.",
+      "stem": "What is the number needed to treat (NNT) for Drug X?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "10",
+          "correct": true,
+          "why": "Absolute risk reduction is 20/200 − 14/200 = 0.10. NNT = 1/0.10 = 10.",
+          "would_make_right": "If the vignette changed to placebo 20/200 and Drug X 18/200, then ARR would be 0.02 and NNT would change to 50 (not 10), so only 14/200 supports NNT=10."
+        },
+        {
+          "letter": "B",
+          "text": "20",
+          "correct": false,
+          "why": "This corresponds to using the placebo event risk as if it were absolute benefit. NNT depends on the difference between risks, not the control risk.",
+          "would_make_right": "If the vignette changed to placebo 20/200 and Drug X 20/200 (no difference), then NNT would be infinite, not 20."
+        },
+        {
+          "letter": "C",
+          "text": "5",
+          "correct": false,
+          "why": "This reflects relative risk reduction (0.30 RR reduction would suggest a smaller number). NNT specifically uses absolute risk reduction, which here is only 0.10.",
+          "would_make_right": "If the vignette changed to placebo 20/200 and Drug X 10/200, ARR would be 0.05 and NNT would become 20, not 5."
+        },
+        {
+          "letter": "D",
+          "text": "7",
+          "correct": false,
+          "why": "This value would require an ARR of about 0.14. The actual ARR here is 0.06 (30% of 0.20) expressed as 0.10, yielding NNT=10.",
+          "would_make_right": "If the vignette changed to placebo 20/200 and Drug X 6/200, ARR=0.07 and NNT≈14, not 7."
+        },
+        {
+          "letter": "E",
+          "text": "40",
+          "correct": false,
+          "why": "This corresponds to an ARR of 0.025. Here, the absolute reduction is 0.10, so NNT is much smaller than 40.",
+          "would_make_right": "If the vignette changed to placebo 20/200 and Drug X 15/200, ARR=0.025 and NNT=40."
+        }
+      ],
+      "rule": "NNT = 1 divided by absolute risk reduction (event rate_control − event rate_treatment).",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Biostatistics",
+        "Relative risk vs absolute risk reduction; NNT definition"
+      ],
+      "id": "biostats-number-needed-to-treat-remember-nnt-uses-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-21",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "biostats",
+      "topic": "Incidence Versus Prevalence",
+      "difficulty": 2,
+      "hook": "This study counts all current cases—do you mistakenly treat it like incidence?",
+      "key_finding": "Prevalence rises when duration increases",
+      "vignette": "A 40-year-old man visits a clinic for a screening study. Investigators review medical records over one day and find 120 men with diagnosed chronic kidney disease among 10,000 enrolled patients. They also note that most affected patients have had the diagnosis for years, with similar outcomes across participants. Over the same period, clinicians report no change in new diagnoses compared with prior years. The study reports only this point estimate: 120/10,000.",
+      "short_vignette": "Point-in-time case count: many long-standing cases. No change in new diagnoses. Ask which measure corresponds to the reported fraction.",
+      "stem": "Which epidemiologic measure best matches the fraction 120/10,000 from this one-day record review?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Prevalence proportion",
+          "correct": true,
+          "why": "Prevalence reflects the proportion of individuals who have the disease at a specific time. A one-day record review counts existing cases regardless of when they started.",
+          "would_make_right": "Have the investigators specify a single-day cross-sectional snapshot and report the ratio of existing CKD cases to total enrolled."
+        },
+        {
+          "letter": "B",
+          "text": "Incidence proportion",
+          "correct": false,
+          "why": "Incidence measures new cases occurring over a defined time period among those at risk. The vignette does not restrict to patients without disease at baseline.",
+          "would_make_right": "Change the vignette to enroll CKD-free men at the start and count how many develop CKD during a specified follow-up interval."
+        },
+        {
+          "letter": "C",
+          "text": "Incidence rate",
+          "correct": false,
+          "why": "Incidence rate requires person-time denominators (eg, cases per person-year). The study provides only a point-in-time fraction without person-time.",
+          "would_make_right": "Add that participants were followed for varying durations with person-time tracked, then report cases per person-year."
+        },
+        {
+          "letter": "D",
+          "text": "Prevalence of disease duration",
+          "correct": false,
+          "why": "The vignette reports how many people have the condition now, not the distribution or average duration of disease among cases.",
+          "would_make_right": "Add data on time since diagnosis and require computing the average or median duration among the 120 affected patients."
+        },
+        {
+          "letter": "E",
+          "text": "Case fatality rate",
+          "correct": false,
+          "why": "Case fatality rate is the proportion of people with the disease who die over a specified time. No mortality outcomes are provided.",
+          "would_make_right": "Add deaths among the CKD patients during a defined follow-up period so the ratio of deaths to cases can be computed."
+        }
+      ],
+      "rule": "Prevalence counts existing cases at a time; incidence counts new cases over time (and incidence rate uses person-time).",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Biostatistics (Epidemiology)",
+        "USPSTF/CDC epidemiology definitions (prevalence vs incidence)"
+      ],
+      "id": "biostats-incidence-versus-prevalence-this-study-counts-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-21",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

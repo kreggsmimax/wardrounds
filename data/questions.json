@@ -19706,6 +19706,301 @@
         "date": "2026-12-22",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "resp",
+      "topic": "Asthma Controller Versus Rescue",
+      "difficulty": 2,
+      "hook": "She keeps asking for a pill that works immediately, but controller therapy targets the airway inflammation.",
+      "key_finding": "Reversible airflow limitation between attacks",
+      "vignette": "A 19-year-old woman with a 2-year history of asthma reports that she has nighttime cough and wheezing most weeks. She uses an albuterol inhaler only when symptoms occur and has been waking up twice weekly. Today she is speaking in full sentences. Vitals: T 36.8 C, HR 98/min, RR 18/min, SpO2 96% on room air. Spirometry shows FEV1 of 68% predicted, improving to 85% predicted after albuterol. She has no fever or chest pain, and her eosinophils are elevated. Which medication best reduces future symptoms by decreasing airway inflammation?",
+      "short_vignette": "Asthma with nocturnal symptoms and reversible spirometry; needs medication that prevents future attacks by reducing airway inflammation.",
+      "stem": "Which medication best reduces future asthma symptoms by decreasing airway inflammation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Inhaled corticosteroid",
+          "correct": true,
+          "why": "Inhaled corticosteroids reduce airway inflammation and hyperresponsiveness, decreasing frequency of symptoms and exacerbations. They act as controller therapy rather than immediate bronchodilation.",
+          "would_make_right": "Change vignette to frequent nocturnal symptoms despite rescue albuterol, and add that she has been using albuterol for weeks without control; controller therapy becomes indicated."
+        },
+        {
+          "letter": "B",
+          "text": "Short-acting beta-2 agonist",
+          "correct": false,
+          "why": "Short-acting beta-2 agonists provide rapid bronchodilation but do not treat the underlying inflammatory process. Overreliance increases risk of poor control.",
+          "would_make_right": "Change vignette to acute severe wheezing with low SpO2 that improves within minutes after albuterol; then a rescue agent would be the best choice."
+        },
+        {
+          "letter": "C",
+          "text": "Oral theophylline",
+          "correct": false,
+          "why": "Theophylline is a bronchodilator with a narrow therapeutic index and is not first-line controller therapy for asthma inflammation. It would not directly address eosinophilic airway inflammation.",
+          "would_make_right": "Include intolerance or contraindication to inhaled steroids and poor response to other controllers; then theophylline might be considered."
+        },
+        {
+          "letter": "D",
+          "text": "Oral leukotriene receptor antagonist",
+          "correct": false,
+          "why": "Leukotriene receptor antagonists can help some patients, but they are not as effective as inhaled corticosteroids for controlling persistent asthma. In this vignette, the most decisive controller is inhaled corticosteroid.",
+          "would_make_right": "Add that she has mild symptoms with aspirin-exacerbated respiratory disease or prominent exercise-induced bronchoconstriction; then leukotriene blockade could be preferred."
+        },
+        {
+          "letter": "E",
+          "text": "Systemic glucocorticoid burst",
+          "correct": false,
+          "why": "Oral systemic steroids are reserved for acute exacerbations or severe flares. They are not the best routine prevention strategy for chronic control due to systemic adverse effects.",
+          "would_make_right": "Change vignette to an active exacerbation with inability to speak full sentences and declining peak flow; then a systemic steroid burst would be best."
+        }
+      ],
+      "rule": "Persistent asthma symptoms are best reduced long-term with inhaled corticosteroids that treat airway inflammation, not just with rescue bronchodilators.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory Disorders (Asthma)",
+        "GINA guideline (Asthma management: controller vs reliever)"
+      ],
+      "id": "resp-asthma-controller-versus-rescue-she-keeps-asking-f",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-22",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "biostats",
+      "topic": "Confidence Intervals",
+      "difficulty": 2,
+      "hook": "Don’t confuse a 95% confidence interval with the probability the true mean is inside it.",
+      "key_finding": "95% CI does not imply probability",
+      "vignette": "A 45-year-old man has serum creatinine measured in a random sample of 50 adults. Investigators estimate the population mean creatinine and report a 95% confidence interval of 1.0 to 1.6 mg/dL. The study is repeated many times using the same method. On this specific sample, which statement best describes what the 95% confidence interval means?",
+      "short_vignette": "95% CI for mean creatinine is 1.0–1.6 mg/dL; you need interpretation, not a diagnosis.",
+      "stem": "What is the best interpretation of this 95% confidence interval?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "There is a 95% probability the true mean is between 1.0 and 1.6.",
+          "correct": false,
+          "why": "This treats the confidence interval endpoints as random probabilities for the fixed parameter. In frequentist statistics, the parameter is fixed and the interval either contains it or not.",
+          "would_make_right": "Change the study to explicitly use a Bayesian framework with a prior for the population mean, then ask for P(true mean within interval)."
+        },
+        {
+          "letter": "B",
+          "text": "If the study were repeated many times, 95% of similar intervals would contain the true mean.",
+          "correct": true,
+          "why": "This is the standard frequentist interpretation: the procedure generates intervals that capture the true parameter 95% of the time.",
+          "would_make_right": "Add wording that the interval is computed using a specified method repeatedly across many samples."
+        },
+        {
+          "letter": "C",
+          "text": "The sample mean is guaranteed to fall between 1.0 and 1.6.",
+          "correct": false,
+          "why": "A confidence interval is centered near the sample estimate, but it does not guarantee the sample mean must lie within the reported endpoints in general interpretations.",
+          "would_make_right": "Modify the reported results to claim a confidence interval for a different quantity than the sample mean (eg, for a regression coefficient), making B the only coherent interpretation."
+        },
+        {
+          "letter": "D",
+          "text": "There is a 5% probability that the true mean is outside this interval.",
+          "correct": false,
+          "why": "This again incorrectly assigns probability to the parameter being inside/outside for a single computed interval; the 5% refers to long-run coverage failure rate of intervals.",
+          "would_make_right": "State that the confidence level is derived from a Bayesian posterior credible interval instead of a confidence interval."
+        },
+        {
+          "letter": "E",
+          "text": "The interval width equals the probability of measurement error in creatinine.",
+          "correct": false,
+          "why": "Interval width relates to variability and sample size (standard error) and the chosen confidence level, not directly to probability of a measurement error event.",
+          "would_make_right": "Provide a model equating interval width to a known measurement-error probability, such as misclassification rate, which is not how CIs are defined."
+        }
+      ],
+      "rule": "A 95% confidence interval means the method produces intervals that contain the true parameter 95% of the time in repeated sampling.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Biostatistics (Confidence Intervals)",
+        "Frequentist interpretation: coverage probability"
+      ],
+      "id": "biostats-confidence-intervals-don-t-confuse-a-95",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-22",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "obgyn",
+      "topic": "Preeclampsia: Endothelial Dysfunction and Eclampsia Risk",
+      "difficulty": 3,
+      "hook": "The trap is mixing up chronic hypertension with preeclampsia-related endothelial injury.",
+      "key_finding": "Proteinuria with new hypertension after 20 weeks",
+      "vignette": "A 29-year-old primigravida at 34 weeks presents with a severe headache and new swelling. Her blood pressure was 118/74 mmHg early in pregnancy. Today, her BP is 168/112 mmHg. She has 3+ pitting edema and right upper quadrant discomfort. Urinalysis shows 3+ protein. Serum creatinine is 1.1 mg/dL, platelets are 145,000/mm3, and AST is 62 U/L. She has no history of renal disease. What is the most appropriate interpretation of this presentation?",
+      "short_vignette": "34 weeks pregnant with new BP 168/112 and 3+ proteinuria plus headache—what diagnosis best fits?",
+      "stem": "Which diagnosis best explains her new-onset hypertension and proteinuria after 20 weeks?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Preeclampsia",
+          "correct": true,
+          "why": "New hypertension after 20 weeks plus proteinuria indicates preeclampsia. Her symptoms (headache, elevated AST) support systemic endothelial dysfunction.",
+          "would_make_right": "Add or keep BP ≥140/90 after 20 weeks and maintain ≥1+ protein on urinalysis or quantitative protein ≥300 mg/day."
+        },
+        {
+          "letter": "B",
+          "text": "Chronic hypertension with superimposed preeclampsia",
+          "correct": false,
+          "why": "Chronic hypertension requires hypertension before 20 weeks or earlier documentation. Her BP was normal early in pregnancy, so chronic hypertension is not supported.",
+          "would_make_right": "Change early-pregnancy BP (before 20 weeks) to ≥140/90 on two occasions."
+        },
+        {
+          "letter": "C",
+          "text": "Eclampsia without preeclampsia",
+          "correct": false,
+          "why": "Eclampsia is seizures due to preeclampsia; it cannot occur without the underlying preeclampsia syndrome. She has no seizure activity in the vignette.",
+          "would_make_right": "Add a witnessed generalized seizure and document proteinuria or other preeclampsia features."
+        },
+        {
+          "letter": "D",
+          "text": "Gestational hypertension",
+          "correct": false,
+          "why": "Gestational hypertension is hypertension after 20 weeks without proteinuria or end-organ dysfunction. She has 3+ protein and elevated AST.",
+          "would_make_right": "Set urinalysis protein to negative/trace and normalize AST."
+        },
+        {
+          "letter": "E",
+          "text": "HELLP syndrome",
+          "correct": false,
+          "why": "HELLP requires hemolysis, elevated liver enzymes, and low platelets (commonly platelets <100,000/mm3). Platelets are 145,000/mm3, making HELLP unlikely.",
+          "would_make_right": "Lower platelets to <100,000/mm3 while keeping AST/ALT elevated and include evidence of hemolysis (eg, abnormal smear or LDH)."
+        }
+      ],
+      "rule": "After 20 weeks, new hypertension plus proteinuria indicates preeclampsia—use the timing and proteinuria to distinguish it from other hypertensive disorders.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - OB/GYN (Hypertensive Disorders of Pregnancy)",
+        "ACOG Practice Bulletin: Gestational Hypertension and Preeclampsia"
+      ],
+      "id": "obgyn-preeclampsia-endothelial-dysfunction-and-the-trap-is-mixing",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-22",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "obgyn",
+      "topic": "Gestational Diabetes",
+      "difficulty": 3,
+      "hook": "They think it’s preeclampsia-related, but ask about insulin resistance mechanism instead.",
+      "key_finding": "Fasting glucose exceeds 95 mg/dL",
+      "vignette": "A 29-year-old G2P1 woman at 26 weeks’ gestation is evaluated after screening. She reports no headache, vision changes, or right upper quadrant pain. Blood pressure is 118/72 mmHg. Labs show fasting plasma glucose 102 mg/dL, and 1-hour glucose 198 mg/dL after a 50-g oral glucose challenge. HbA1c is 5.6%. Which metabolic change best explains the hyperglycemia in pregnancy?",
+      "short_vignette": "At 26 weeks, fasting glucose 102 and 1-hour 198; normotensive. What metabolic change causes gestational hyperglycemia?",
+      "stem": "Which metabolic change best explains this patient’s gestational hyperglycemia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Placental hormone–driven insulin resistance with compensatory hyperinsulinemia",
+          "correct": true,
+          "why": "Gestational diabetes results from pregnancy-related increases in insulin resistance, mainly due to placental hormones. In some patients, pancreatic compensation is insufficient, leading to hyperglycemia.",
+          "would_make_right": "Keep gestational age 26 weeks and add: “Fasting insulin is elevated but not enough to normalize glucose.”"
+        },
+        {
+          "letter": "B",
+          "text": "Autoimmune β-cell destruction causing absolute insulin deficiency",
+          "correct": false,
+          "why": "Absolute insulin deficiency from autoimmune type 1 diabetes is typically present outside pregnancy and is associated with islet autoantibodies and very low insulin production.",
+          "would_make_right": "Change labs to show islet autoantibodies positive with markedly low fasting C-peptide."
+        },
+        {
+          "letter": "C",
+          "text": "Reduced renal insulin clearance leading to hypoglycemia",
+          "correct": false,
+          "why": "Decreased insulin clearance would increase insulin action and predispose to lower glucose levels, not hyperglycemia.",
+          "would_make_right": "Include evidence of chronic kidney disease with insulin-treated hypoglycemia rather than elevated glucose."
+        },
+        {
+          "letter": "D",
+          "text": "Inadequate cortisol due to adrenal insufficiency",
+          "correct": false,
+          "why": "Adrenal insufficiency causes hypotension, fatigue, and typically hypoglycemia due to impaired gluconeogenesis—not isolated gestational hyperglycemia.",
+          "would_make_right": "Add symptoms of weakness and hypotension with low morning cortisol."
+        },
+        {
+          "letter": "E",
+          "text": "Glucose malabsorption from decreased brush-border disaccharidase activity",
+          "correct": false,
+          "why": "Malabsorption mechanisms would lower glucose availability and would not elevate fasting or post-challenge plasma glucose.",
+          "would_make_right": "Replace the elevated glucose results with diarrhea and weight loss plus low postprandial glucose."
+        }
+      ],
+      "rule": "Gestational diabetes is driven by pregnancy-induced insulin resistance; it becomes clinically apparent when compensation fails.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine",
+        "ACOG Practice Bulletin (Gestational Diabetes Mellitus)"
+      ],
+      "id": "obgyn-gestational-diabetes-they-think-it-s-pr",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-22",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "obgyn",
+      "topic": "Endometriosis",
+      "difficulty": 3,
+      "hook": "She reports cyclic pain with menses—don’t confuse endometriosis with PID.",
+      "key_finding": "Cyclic pelvic pain with dyschezia",
+      "vignette": "28-year-old woman presents with 2 years of progressively worsening pelvic pain that occurs exactly with menses and improves between periods. She reports painful bowel movements during menstruation and dyspareunia. Pelvic exam shows uterine tenderness but no cervical motion tenderness. Vitals: T 98.6°F (37°C), HR 82/min, BP 114/70 mmHg. Transvaginal ultrasound shows no tubo-ovarian mass. Labs: WBC 6,200/mm3, STI NAAT negative. Endometrial implants are suspected based on symptoms.",
+      "short_vignette": "28F has cyclic pelvic pain with dyschezia and dyspareunia; afebrile, no cervical motion tenderness, STI tests negative.",
+      "stem": "Which mechanism best explains her symptoms of endometriosis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Retrograde menstruation with ectopic endometrial implantation",
+          "correct": true,
+          "why": "Endometriosis classically results from endometrial tissue reaching and implanting outside the uterus, often producing cyclical symptoms during menses.",
+          "would_make_right": "In the vignette, add a history of retrograde flow (eg, confirm she has similar cyclical symptoms that worsen around ovulation) and describe ectopic endometrial tissue on laparoscopy."
+        },
+        {
+          "letter": "B",
+          "text": "Ascending infection from the cervix causing cervical motion tenderness",
+          "correct": false,
+          "why": "PID typically presents with fever, cervical motion tenderness, and often positive STI testing; her exam and NAAT results argue against infection.",
+          "would_make_right": "Include fever, cervical motion tenderness, purulent cervical discharge, and positive chlamydia/gonorrhea NAAT to make PID correct."
+        },
+        {
+          "letter": "C",
+          "text": "Disordered estrogen synthesis leading to noncystic uterine fibroids",
+          "correct": false,
+          "why": "Uterine fibroids are benign smooth muscle tumors causing heavy bleeding and pressure, not cyclical pain with dyschezia during menstruation.",
+          "would_make_right": "Replace dyschezia and dyspareunia with menorrhagia and a uterine mass on ultrasound consistent with leiomyoma."
+        },
+        {
+          "letter": "D",
+          "text": "Immune-mediated destruction of ovarian follicles causing primary amenorrhea",
+          "correct": false,
+          "why": "Autoimmune ovarian failure would more likely cause irregular or absent menses rather than cyclic symptoms tied to each period.",
+          "would_make_right": "Change the vignette to primary amenorrhea or consistently absent menses with elevated FSH and low estrogen."
+        },
+        {
+          "letter": "E",
+          "text": "Malignant transformation of endometrial tissue into sarcoma",
+          "correct": false,
+          "why": "Endometrial sarcoma would not typically cause the characteristic cyclic pain pattern and would be suggested by abnormal uterine findings rather than isolated cyclical pelvic symptoms.",
+          "would_make_right": "Add persistent, progressive abnormal uterine bleeding with imaging showing a uterine mass suspicious for malignancy."
+        }
+      ],
+      "rule": "Cyclic pelvic symptoms that track with menses suggest endometrial tissue outside the uterus from retrograde implantation.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - OB/GYN: Endometriosis",
+        "ACOG Practice Bulletin (Endometriosis)"
+      ],
+      "id": "obgyn-endometriosis-she-reports-cyclic",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-22",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

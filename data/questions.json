@@ -19411,6 +19411,301 @@
         "date": "2026-12-22",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "cardiology",
+      "topic": "HFrEF Pharmacologic Treatment Selection",
+      "difficulty": 3,
+      "hook": "With reduced EF and hypotension, you should avoid ACE inhibitor—right?",
+      "key_finding": "MAP 62 mmHg; K 5.8 mmol/L",
+      "vignette": "A 67-year-old man with a history of ischemic cardiomyopathy presents with worsening dyspnea and orthopnea. Vitals: BP 88/54 mmHg, HR 102/min, RR 24/min, SpO2 94% on room air. Exam shows elevated JVP and bilateral basal crackles. Echocardiogram from 1 month ago showed LVEF 28%. Labs today: creatinine 1.8 mg/dL (baseline 1.1), potassium 5.8 mmol/L, sodium 133 mmol/L. Which medication should be held initially while stabilizing perfusion?",
+      "short_vignette": "HFrEF with LVEF 28% but BP 88/54 and K 5.8: which drug to hold initially?",
+      "stem": "In this patient with HFrEF and low blood pressure with hyperkalemia, which medication should be held?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Start an ACE inhibitor immediately",
+          "correct": false,
+          "why": "ACE inhibitors can worsen hypotension and increase serum potassium, especially with acute kidney injury and hyperkalemia.",
+          "would_make_right": "Change vitals to BP 118/74, potassium 4.3 mmol/L, and creatinine at baseline 1.1 mg/dL."
+        },
+        {
+          "letter": "B",
+          "text": "Hold an ACE inhibitor being taken at home",
+          "correct": true,
+          "why": "Active hypotension and hyperkalemia are reasons to temporarily withhold ACE inhibitors in HFrEF while stabilizing hemodynamics and renal function.",
+          "would_make_right": "Add that he has already been taking lisinopril at home; the vignette would match holding it."
+        },
+        {
+          "letter": "C",
+          "text": "Start spironolactone despite potassium 5.8",
+          "correct": false,
+          "why": "Mineralocorticoid receptor antagonists further raise potassium and are unsafe with significant hyperkalemia.",
+          "would_make_right": "Reduce potassium to 4.6 mmol/L and show stable renal function (creatinine 1.1 mg/dL)."
+        },
+        {
+          "letter": "D",
+          "text": "Increase loop diuretic dose to achieve euvolemia",
+          "correct": false,
+          "why": "Diuresis is appropriate for congestion; the question targets medication safety in HFrEF with hypotension and hyperkalemia, not diuretic intensification.",
+          "would_make_right": "Change the clinical picture to severe edema with normal BP (eg, 122/70) and potassium 4.4 mmol/L."
+        },
+        {
+          "letter": "E",
+          "text": "Give an SGLT2 inhibitor during acute hemodynamic instability",
+          "correct": false,
+          "why": "SGLT2 inhibitors are generally considered safe for many patients with HFrEF but are not the immediate answer for this acute hypotension/hyperkalemia safety decision.",
+          "would_make_right": "Add that the key issue is persistent hyperglycemia or that ACE inhibitor is not the concern; set BP 120/78 and potassium 4.5 mmol/L."
+        }
+      ],
+      "rule": "In HFrEF, hold RAAS blockade temporarily if the patient has hypotension or dangerous hyperkalemia, then restart once stable.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiovascular pharmacology (ACE inhibitors; ARBs; aldosterone antagonists)",
+        "ACC/AHA/HFSA Heart Failure Guideline (RAAS/MRA monitoring and when to withhold)"
+      ],
+      "id": "cardiology-hfref-pharmacologic-treatment-selection-with-reduced-ef-an",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-22",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "renal",
+      "topic": "Hyperkalemia ECG Patterns",
+      "difficulty": 3,
+      "hook": "He asks, “With hyperkalemia, should the ECG show peaked T waves or something else?”",
+      "key_finding": "Peaked T waves, widened QRS",
+      "vignette": "A 67-year-old man with chronic kidney disease presents with palpitations and weakness after missing dialysis. Vitals are BP 138/78 mmHg, HR 88/min, RR 16/min, and oxygen saturation 99% on room air. Labs show creatinine 6.2 mg/dL and potassium 6.4 mEq/L. An ECG demonstrates tall, narrow-based T waves. After 30 minutes, the ECG shows further slowing of intraventricular conduction with a widened QRS. He is not taking ACE inhibitors or potassium supplements.",
+      "short_vignette": "CKD patient missed dialysis: K 6.4 mEq/L with tall, narrow T waves, then widened QRS from slowed conduction.",
+      "stem": "Which ECG abnormality best reflects the effect of hyperkalemia on ventricular conduction?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Peaked, narrow-based T waves followed by PR prolongation",
+          "correct": false,
+          "why": "PR prolongation can occur with electrolyte disturbances, but the vignette emphasizes early ventricular effects and progression to intraventricular delay. The key hyperkalemia pattern starts with T-wave changes and then QRS widening.",
+          "would_make_right": "Add that the ECG shows primarily PR prolongation without QRS widening while potassium is rising modestly (e.g., K 5.6) and no progression over 30 minutes."
+        },
+        {
+          "letter": "B",
+          "text": "Peaked, narrow-based T waves followed by widened QRS complexes",
+          "correct": true,
+          "why": "Hyperkalemia reduces the resting membrane potential, inactivating fast sodium channels and slowing phase 0 upstroke. This produces tall peaked T waves, then slowed conduction with QRS widening as severity increases.",
+          "would_make_right": "Change the vignette’s ECG description to explicitly note tall peaked T waves and a widened QRS during worsening hyperkalemia (already present)."
+        },
+        {
+          "letter": "C",
+          "text": "ST-segment elevation with reciprocal ST depression in adjacent leads",
+          "correct": false,
+          "why": "This pattern suggests acute myocardial infarction rather than electrolyte-driven conduction changes. Hyperkalemia classically alters repolarization and depolarization timing without reciprocal ST depression framing.",
+          "would_make_right": "Replace the ECG description with ST elevation plus reciprocal ST depression and change the story to crushing chest pain with normal potassium (e.g., 4.2 mEq/L)."
+        },
+        {
+          "letter": "D",
+          "text": "Sustained wide-complex tachycardia with twisting of the QRS",
+          "correct": false,
+          "why": "That describes torsades de pointes, typically due to prolonged QT. Hyperkalemia can cause conduction slowing and bradyarrhythmias; torsades is not the defining ECG pattern here.",
+          "would_make_right": "State that potassium is normal (e.g., 4.1 mEq/L) and instead QT prolongation is present with medications that prolong QT, plus intermittent twisting QRS."
+        },
+        {
+          "letter": "E",
+          "text": "Diffuse ST depression with tall R waves in precordial leads",
+          "correct": false,
+          "why": "Diffuse ST depression with tall R waves is not the hallmark of hyperkalemia. Hyperkalemia primarily shows peaked T waves and QRS widening due to slowed conduction from sodium channel inactivation.",
+          "would_make_right": "Alter the ECG findings to diffuse ST depression and include a normal potassium with symptoms better matching ischemia rather than hyperkalemia."
+        }
+      ],
+      "rule": "Hyperkalemia progressively alters ECGs by making cells less excitable—peaked T waves first, then QRS widening.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiovascular: ECG Abnormalities",
+        "Tintinalli/Clinical ECG electrolyte patterns (conceptual guideline)"
+      ],
+      "id": "renal-hyperkalemia-ecg-patterns-he-asks-with-hyper",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-22",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "gi",
+      "topic": "Cirrhosis and Variceal Bleeding",
+      "difficulty": 3,
+      "hook": "This patient has hematemesis, but don’t assume infection or ulcer pain explains it—think portal hypertension.",
+      "key_finding": "Dilated esophageal varices with portal HTN",
+      "vignette": "A 58-year-old man with 10-year alcohol use history presents after 3 episodes of vomiting blood. He feels lightheaded. Vitals: HR 118/min, BP 92/58 mmHg, RR 22/min, T 36.7°C. Exam shows jaundice, spider angiomas, and a distended abdomen with shifting dullness. Labs: hemoglobin 8.2 g/dL, platelets 70,000/mm³, INR 1.9, total bilirubin 4.1 mg/dL, AST 96 U/L, ALT 52 U/L. Upper endoscopy shows actively bleeding dilated esophageal submucosal veins. Which complication best explains the bleeding source?",
+      "short_vignette": "58M cirrhosis with hematemesis; endoscopy shows actively bleeding esophageal varices—what portal HTN complication causes bleeding?",
+      "stem": "What complication of cirrhosis most directly leads to actively bleeding esophageal varices?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increased portal venous pressure from hepatic architectural distortion",
+          "correct": true,
+          "why": "Cirrhosis causes portal hypertension by increasing resistance to portal blood flow through fibrotic, nodular liver. This drives portosystemic collateral formation, including esophageal varices prone to rupture and bleeding.",
+          "would_make_right": "Change the vignette to include a measured elevated portal pressure or mention portal hypertension signs (eg, large varices) without changing endoscopy that shows esophageal submucosal bleeding."
+        },
+        {
+          "letter": "B",
+          "text": "Autoimmune destruction of hepatocytes causing loss of albumin synthesis",
+          "correct": false,
+          "why": "Autoimmune hepatitis can cause cirrhosis but the bleeding site here is from portosystemic varices due to portal hypertension, not hypoalbuminemia. Low albumin would contribute to edema/ascites, not esophageal variceal rupture.",
+          "would_make_right": "Replace endoscopy findings with mucosal bleeding without varices and add prominent autoimmune markers; then a low albumin/oncotic pressure explanation would become relevant."
+        },
+        {
+          "letter": "C",
+          "text": "Defective coagulation factor production causing isolated mucosal microbleeds",
+          "correct": false,
+          "why": "INR elevation reflects reduced synthesis of coagulation factors in advanced liver disease, but esophageal variceal bleeding is anatomically driven by dilated submucosal venous collaterals under high portal pressure. Factor deficiency alone would not specifically localize bleeding to varices.",
+          "would_make_right": "Change the vignette so endoscopy shows diffuse oozing from gastritis/ulcer base without varices, while INR remains elevated."
+        },
+        {
+          "letter": "D",
+          "text": "Sequestration of platelets causing thrombocytopenia without portal hypertension",
+          "correct": false,
+          "why": "Thrombocytopenia in cirrhosis often results from hypersplenism due to portal hypertension, but thrombocytopenia is not the direct mechanical cause of bleeding from esophageal varices. The key driver is increased portal pressure forming varices.",
+          "would_make_right": "Alter the vignette to show thrombocytopenia and splenomegaly but remove variceal findings on endoscopy, replacing bleeding with nonvariceal sites."
+        },
+        {
+          "letter": "E",
+          "text": "Infectious vasculitis eroding esophageal arteries",
+          "correct": false,
+          "why": "Infectious vasculitis would suggest systemic infection signs and bleeding from arterial lesions, not actively bleeding esophageal submucosal veins. The vignette emphasizes classic cirrhosis stigmata and varices on endoscopy.",
+          "would_make_right": "Add high fever, positive blood cultures, and endoscopy describing arterial ulceration/bleeding rather than dilated submucosal varices."
+        }
+      ],
+      "rule": "Cirrhosis leads to portal hypertension, which forms esophageal varices that can rupture and cause hematemesis.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Gastrointestinal Bleeding / Cirrhosis",
+        "AASLD practice guidance (portal hypertension and variceal bleeding overview)"
+      ],
+      "id": "gi-cirrhosis-and-variceal-bleeding-this-patient-has-h",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-22",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "biostats",
+      "topic": "Meta-Analysis and Heterogeneity",
+      "difficulty": 3,
+      "hook": "They assume more studies means more precision, but heterogeneity changes how results should be pooled—what should you do?",
+      "key_finding": "I² = 78% with differing effects",
+      "vignette": "A 54-year-old woman participates in a clinical journal club discussing a meta-analysis of 12 trials evaluating Drug X for preventing stroke. Each trial reports a different effect estimate: risk ratios range from 0.60 to 1.40. The authors report I² = 78% and a Q-test P value of 0.002. Despite this, they pool all trials using a fixed-effect model and conclude Drug X is beneficial. In the forest plot, studies cluster by baseline risk—trials in high-risk populations show benefit, while low-risk trials show no benefit. What is the best interpretation and next analytic step?",
+      "short_vignette": "Meta-analysis of Drug X shows wide RR range (0.60–1.40) with I²=78% and P=0.002. Baseline risk modifies effects; fixed-effect pooling may be inappropriate—what now?",
+      "stem": "Given substantial heterogeneity, what is the best approach to analyze and interpret the results?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Continue using a fixed-effect model because all trials estimate the same underlying effect.",
+          "correct": false,
+          "why": "Fixed-effect assumes a common true treatment effect across all studies. Here, large I² and differing RRs indicate real between-study variation likely from effect modification.",
+          "would_make_right": "Change the vignette to report I² near 0% and a narrow RR range (e.g., 0.90–1.05) with no subgroup differences."
+        },
+        {
+          "letter": "B",
+          "text": "Use a random-effects model and interpret the pooled estimate as an average of different effects.",
+          "correct": true,
+          "why": "High I² (78%) indicates substantial heterogeneity, so random-effects is appropriate. It accounts for between-study variance and supports interpreting the pooled effect as an average across different underlying effects.",
+          "would_make_right": "Replace I²=78% with a low value (e.g., I²=5%) and set Q-test P to non-significant to make fixed-effect acceptable instead."
+        },
+        {
+          "letter": "C",
+          "text": "Ignore heterogeneity and report only the study with the largest sample size.",
+          "correct": false,
+          "why": "Selecting one study defeats the purpose of meta-analysis and does not address heterogeneity. Precision from sample size does not resolve inconsistent effects.",
+          "would_make_right": "Provide a vignette where only one trial exists or where all studies show identical effects (low I²), making “largest trial only” less clearly wrong."
+        },
+        {
+          "letter": "D",
+          "text": "Conclude heterogeneity means the drug has no effect, so the pooled estimate is meaningless.",
+          "correct": false,
+          "why": "Heterogeneity does not imply absence of effect; it implies effect differs across studies. With effect modification by baseline risk, a pooled average can still be informative if modeled correctly.",
+          "would_make_right": "Alter the vignette so all trials have effect estimates close to 1.0 with overlapping confidence intervals and low I²."
+        },
+        {
+          "letter": "E",
+          "text": "Use subgroup analyses only; do not perform any pooled estimate.",
+          "correct": false,
+          "why": "Subgroup analyses can explore sources of heterogeneity, but a pooled estimate is still typically provided under a random-effects framework. The vignette does not suggest precluding pooling.",
+          "would_make_right": "Add that the authors prespecified and reported that subgroups must be analyzed separately with no single overarching population; otherwise random-effects pooling remains appropriate."
+        }
+      ],
+      "rule": "High heterogeneity (large I²) suggests different underlying effects, so interpret pooling cautiously and use a random-effects model.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Biostatistics (Meta-analysis, Heterogeneity, I²)",
+        "Cochrane Handbook for Systematic Reviews of Interventions (heterogeneity and random-effects)"
+      ],
+      "id": "biostats-meta-analysis-and-heterogeneity-they-assume-more-s",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-22",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "obgyn",
+      "topic": "Ectopic Pregnancy",
+      "difficulty": 3,
+      "hook": "Don’t assume a positive pregnancy test and pelvic pain always mean an intrauterine pregnancy.",
+      "key_finding": "No intrauterine gestational sac",
+      "vignette": "A 28-year-old woman, G2P1, presents with 2 weeks of irregular vaginal spotting and 6 hours of worsening one-sided lower abdominal pain. She reports lightheadedness. Vitals: BP 92/60 mmHg, HR 112/min, RR 18/min, T 36.8°C. Serum β-hCG is 1,900 mIU/mL. Transvaginal ultrasound shows an adnexal mass and free pelvic fluid, but no intrauterine gestational sac. CBC shows Hb 10.8 g/dL. What is the most likely diagnosis?",
+      "short_vignette": "Pregnant with pain and spotting; β-hCG 1,900; transvaginal US shows adnexal mass + free fluid, no uterine sac.",
+      "stem": "Given this presentation and imaging, what is the most likely diagnosis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ectopic pregnancy",
+          "correct": true,
+          "why": "β-hCG is above the discriminatory zone and transvaginal ultrasound shows no intrauterine gestational sac with an adnexal mass and free fluid.",
+          "would_make_right": "Keep β-hCG at ~1,900 and ultrasound as described (adnexal mass, free fluid, no intrauterine sac)."
+        },
+        {
+          "letter": "B",
+          "text": "Threatened miscarriage",
+          "correct": false,
+          "why": "Threatened miscarriage can present with vaginal bleeding and a viable intrauterine pregnancy, typically with an intrauterine sac seen on transvaginal ultrasound.",
+          "would_make_right": "Change ultrasound to show an intrauterine gestational sac with no adnexal mass."
+        },
+        {
+          "letter": "C",
+          "text": "Complete abortion",
+          "correct": false,
+          "why": "Complete abortion is suggested by low/declining β-hCG and lack of retained products, not an adnexal mass with free pelvic fluid at a relatively high β-hCG.",
+          "would_make_right": "Lower β-hCG to near 0–200 mIU/mL and remove the adnexal mass/free fluid finding."
+        },
+        {
+          "letter": "D",
+          "text": "Ovarian torsion",
+          "correct": false,
+          "why": "Ovarian torsion causes acute unilateral pelvic pain but does not explain a β-hCG level consistent with pregnancy plus lack of intrauterine sac.",
+          "would_make_right": "Set β-hCG to negative and include Doppler evidence of decreased ovarian blood flow."
+        },
+        {
+          "letter": "E",
+          "text": "Pelvic inflammatory disease",
+          "correct": false,
+          "why": "PID can cause pelvic pain and abnormal bleeding, but pregnancy with adnexal mass and no intrauterine gestational sac does not fit PID as the unifying diagnosis.",
+          "would_make_right": "Make β-hCG negative and include fever, cervical motion tenderness, and positive gonorrhea/chlamydia testing."
+        }
+      ],
+      "rule": "In suspected ectopic pregnancy, a positive pregnancy test plus no intrauterine sac on transvaginal ultrasound and adnexal findings indicates ectopic implantation.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Ob/Gyn (Ectopic Pregnancy; Pregnancy of Unknown Location; Ultrasound and β-hCG concepts)",
+        "ACOG Practice Bulletin: Tubal Ectopic Pregnancy / Early Pregnancy Evaluation (discriminatory zone concept)"
+      ],
+      "id": "obgyn-ectopic-pregnancy-don-t-assume-a-pos",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-22",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

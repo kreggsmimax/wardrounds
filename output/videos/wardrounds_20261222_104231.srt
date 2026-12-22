@@ -1,0 +1,863 @@
+1
+00:00:00,100 --> 00:00:01,434
+This is Ward Rounds.
+
+2
+00:00:01,668 --> 00:00:03,713
+Step 1, question by question.
+
+3
+00:00:03,945 --> 00:00:05,845
+Today's set has 3 questions.
+
+4
+00:00:06,076 --> 00:00:08,201
+Pause whenever you need to, and commit to
+
+5
+00:00:08,221 --> 00:00:10,161
+an answer before the explanation.
+
+6
+00:00:11,150 --> 00:00:13,341
+They mistake ring forms in blood smears for
+
+7
+00:00:13,361 --> 00:00:16,696
+normal RBC artifacts—so identify the true
+
+8
+00:00:16,716 --> 00:00:20,050
+malaria pattern. This one is infectious disease.
+
+9
+00:00:20,282 --> 00:00:21,510
+Question 1 of 3.
+
+10
+00:00:22,550 --> 00:00:25,425
+A 28-year-old man returns from a 2-week trip
+
+11
+00:00:25,445 --> 00:00:27,924
+to Ghana and presents with fevers and chills.
+
+12
+00:00:28,155 --> 00:00:37,226
+Vitals: T 39.6°C, HR 112/min, BP 108/66 mmHg,
+
+13
+00:00:37,432 --> 00:00:41,858
+RR 18/min, SpO2 99% on room air.
+
+14
+00:00:42,089 --> 00:00:44,989
+He reports worsening fatigue and mild headaches.
+
+15
+00:00:46,033 --> 00:00:51,525
+CBC shows Hb 10.8 g/dL and platelets 98,000/mm3.
+
+16
+00:00:54,325 --> 00:00:56,555
+A thick and thin peripheral blood smear is
+
+17
+00:00:56,575 --> 00:00:59,713
+obtained. Thick smear demonstrates intracellular
+
+18
+00:00:59,733 --> 00:01:02,358
+ring-shaped forms in erythrocytes, with some
+
+19
+00:01:02,378 --> 00:01:04,621
+forms appearing as delicate double chromatin
+
+20
+00:01:04,641 --> 00:01:05,304
+dots.
+
+21
+00:01:06,283 --> 00:01:08,052
+Here is the finding that decides it.
+
+22
+00:01:08,283 --> 00:01:10,499
+Ring trophozoites within RBCs
+
+23
+00:01:11,211 --> 00:01:13,705
+Which blood-smear finding best supports malaria
+
+24
+00:01:13,725 --> 00:01:15,203
+as the cause of his illness?
+
+25
+00:01:15,926 --> 00:01:18,383
+Pause here. Commit to an answer before the
+
+26
+00:01:18,403 --> 00:01:19,329
+explanation.
+
+27
+00:01:23,843 --> 00:01:25,138
+The answer is A.
+
+28
+00:01:25,238 --> 00:01:27,521
+Intracellular ring-shaped trophozoites within
+
+29
+00:01:27,541 --> 00:01:28,493
+RBCs.
+
+30
+00:01:29,139 --> 00:01:32,264
+Option A. Intracellular ring-shaped trophozoites
+
+31
+00:01:32,284 --> 00:01:35,343
+within RBCs. Malaria trophozoites are seen
+
+32
+00:01:35,363 --> 00:01:38,368
+inside erythrocytes as ring forms on thin/thick
+
+33
+00:01:38,863 --> 00:01:42,146
+smears. Intracellular location distinguishes it
+
+34
+00:01:42,166 --> 00:01:45,026
+from nonerythrocyte artifacts or bacteria.
+
+35
+00:01:46,106 --> 00:01:49,204
+Option B. Bilateral pulmonary infiltrates with
+
+36
+00:01:49,224 --> 00:01:52,875
+hemosiderin-laden macrophages. Hemosiderin-laden
+
+37
+00:01:52,895 --> 00:01:55,270
+macrophages indicate chronic alveolar
+
+38
+00:01:55,290 --> 00:01:58,073
+hemorrhage, not malaria. No stem feature
+
+39
+00:01:58,093 --> 00:02:00,468
+suggests lung bleeding. For B to be the
+
+40
+00:02:00,488 --> 00:02:02,875
+answer, you would need this: Add cough with
+
+41
+00:02:02,895 --> 00:02:05,704
+recurrent hemoptysis and iron studies consistent
+
+42
+00:02:05,724 --> 00:02:07,848
+with repeated pulmonary blood loss.
+
+43
+00:02:08,956 --> 00:02:12,015
+Option C. Thick smear showing extracellular
+
+44
+00:02:12,035 --> 00:02:14,224
+crescent forms on the slide surface.
+
+45
+00:02:14,459 --> 00:02:17,294
+Malaria is characterized by parasites within
+
+46
+00:02:17,314 --> 00:02:20,570
+RBCs (or liver forms not seen here), not
+
+47
+00:02:20,590 --> 00:02:24,057
+extracellular crescent organisms. Extracellular
+
+48
+00:02:24,077 --> 00:02:26,478
+forms suggest contamination or a different
+
+49
+00:02:26,498 --> 00:02:29,018
+organism. For C to be the answer, you
+
+50
+00:02:29,038 --> 00:02:31,531
+would need this: Change the smear description to
+
+51
+00:02:31,551 --> 00:02:34,215
+clearly show intracellular parasite rings in
+
+52
+00:02:34,235 --> 00:02:35,214
+RBCs.
+
+53
+00:02:36,239 --> 00:02:38,667
+Option D. Wright-stained smear showing
+
+54
+00:02:38,687 --> 00:02:41,496
+neutrophil hypersegmentation. Neutrophil
+
+55
+00:02:41,516 --> 00:02:44,981
+hypersegmentation suggests megaloblastic anemia
+
+56
+00:02:45,174 --> 00:02:48,613
+(folate/B12 deficiency), not malaria.
+
+57
+00:02:48,845 --> 00:02:51,364
+The vignette points to infection with travel and
+
+58
+00:02:51,384 --> 00:02:54,469
+thrombocytopenia. For D to be the answer, you
+
+59
+00:02:54,489 --> 00:02:58,351
+would need this: Add macrocytosis (high MCV) and
+
+60
+00:02:58,371 --> 00:03:02,113
+neuropathy, and remove travel/exposure details.
+
+61
+00:03:03,306 --> 00:03:06,181
+Option E. Peripheral smear with schistocytes and
+
+62
+00:03:06,201 --> 00:03:09,168
+helmet-shaped RBC fragments. Schistocytes
+
+63
+00:03:09,188 --> 00:03:12,719
+indicate microangiopathic hemolytic anemia (eg,
+
+64
+00:03:12,872 --> 00:03:17,273
+TTP/HUS), not malaria. Malaria can cause
+
+65
+00:03:17,293 --> 00:03:20,023
+hemolysis, but the classic smear finding is
+
+66
+00:03:20,043 --> 00:03:22,694
+intracellular ring forms. For E to be the
+
+67
+00:03:22,714 --> 00:03:25,431
+answer, you would need this: Replace the smear
+
+68
+00:03:25,451 --> 00:03:28,181
+finding with intracellular ring forms and remove
+
+69
+00:03:28,201 --> 00:03:31,009
+the emphasis on helmet-shaped RBC fragments.
+
+70
+00:03:32,139 --> 00:03:35,264
+For suspected malaria, confirm by identifying
+
+71
+00:03:35,284 --> 00:03:38,264
+intracellular ring forms (trophozoites) on
+
+72
+00:03:38,284 --> 00:03:39,592
+peripheral blood smear.
+
+73
+00:03:40,244 --> 00:03:42,369
+“He has kidney stones, so this must be
+
+74
+00:03:42,389 --> 00:03:46,343
+PTH-resistant hypoparathyroidism, right?” This
+
+75
+00:03:46,363 --> 00:03:48,947
+one is endocrine. Question 2 of 3.
+
+76
+00:03:49,603 --> 00:03:52,583
+A 58-year-old woman has recurrent kidney stones
+
+77
+00:03:52,603 --> 00:03:54,701
+and constipation for 3 months.
+
+78
+00:03:54,932 --> 00:03:57,569
+She reports bone aches but no fractures.
+
+79
+00:03:57,801 --> 00:04:02,990
+Vitals are normal: T 36.8 C (98.2 F),
+
+80
+00:04:03,235 --> 00:04:08,859
+HR 84/min, BP 132/78 mmHg.
+
+81
+00:04:09,090 --> 00:04:11,911
+Physical exam shows no thyroid enlargement.
+
+82
+00:04:12,937 --> 00:04:17,351
+Labs show: serum calcium 11.8 mg/dL, phosphate
+
+83
+00:04:17,371 --> 00:04:17,671
+2.1 mg/dL, creatinine 1.0 mg/dL, and serum PTH
+
+84
+00:04:17,371 --> 00:04:17,671
+168 pg/mL. Urinalysis shows calcium oxalate
+
+85
+00:04:17,371 --> 00:04:17,671
+crystals. What mechanism best explains the
+
+86
+00:04:17,371 --> 00:04:17,921
+elevated PTH level?
+
+87
+00:04:35,337 --> 00:04:37,105
+Here is the finding that decides it.
+
+88
+00:04:37,337 --> 00:04:39,395
+Low phosphate and high calcium
+
+89
+00:04:40,052 --> 00:04:42,374
+What mechanism best explains her markedly
+
+90
+00:04:42,394 --> 00:04:44,017
+elevated PTH?
+
+91
+00:04:44,701 --> 00:04:47,157
+Pause here. Commit to an answer before the
+
+92
+00:04:47,177 --> 00:04:48,103
+explanation.
+
+93
+00:04:52,668 --> 00:04:53,949
+The answer is A.
+
+94
+00:04:54,076 --> 00:04:56,937
+Autonomous parathyroid hormone secretion from a
+
+95
+00:04:56,957 --> 00:04:58,134
+single adenoma.
+
+96
+00:04:58,846 --> 00:05:01,918
+Option A. Autonomous parathyroid hormone
+
+97
+00:05:01,938 --> 00:05:03,943
+secretion from a single adenoma.
+
+98
+00:05:04,177 --> 00:05:06,670
+Primary hyperparathyroidism features
+
+99
+00:05:06,690 --> 00:05:10,131
+inappropriately elevated PTH with hypercalcemia
+
+100
+00:05:10,151 --> 00:05:13,342
+and hypophosphatemia. A parathyroid adenoma
+
+101
+00:05:13,362 --> 00:05:16,578
+causes autonomous PTH production independent of
+
+102
+00:05:16,598 --> 00:05:17,696
+serum calcium.
+
+103
+00:05:18,746 --> 00:05:21,660
+Option B. Defective calcium-sensing leading to
+
+104
+00:05:21,680 --> 00:05:24,369
+low PTH despite hypercalcemia.
+
+105
+00:05:24,604 --> 00:05:28,360
+Hypocalcemia with low PTH would be expected, not
+
+106
+00:05:28,380 --> 00:05:30,819
+hypercalcemia with high PTH.
+
+107
+00:05:31,051 --> 00:05:33,965
+The case shows PTH is elevated and calcium
+
+108
+00:05:33,985 --> 00:05:36,161
+is high. For B to be the answer,
+
+109
+00:05:36,275 --> 00:05:38,676
+you would need this: Change labs to calcium
+
+110
+00:05:38,696 --> 00:05:41,005
+7.8 mg/dL with phosphate 4.8 mg/dL and PTH
+
+111
+00:05:41,025 --> 00:05:41,575
+low-normal.
+
+112
+00:05:46,879 --> 00:05:50,464
+Option C. Ectopic PTH secretion from a malignant
+
+113
+00:05:50,484 --> 00:05:53,809
+tumor. Ectopic PTH is rare and not the
+
+114
+00:05:53,829 --> 00:05:56,322
+most likely mechanism for typical primary
+
+115
+00:05:56,342 --> 00:05:59,375
+hyperparathyroidism. The vignette emphasizes
+
+116
+00:05:59,395 --> 00:06:02,138
+classic biochemical pattern without malignancy
+
+117
+00:06:02,158 --> 00:06:04,599
+clues. For C to be the answer, you
+
+118
+00:06:04,619 --> 00:06:06,717
+would need this: Add a chest mass with
+
+119
+00:06:06,737 --> 00:06:10,006
+biopsy confirming ectopic PTH production and
+
+120
+00:06:10,026 --> 00:06:12,676
+remove stones as the primary presentation.
+
+121
+00:06:13,746 --> 00:06:16,528
+Option D. Loss of renal function causing
+
+122
+00:06:16,548 --> 00:06:19,689
+secondary hyperparathyroidism. Secondary
+
+123
+00:06:19,709 --> 00:06:22,597
+hyperparathyroidism is driven by chronic kidney
+
+124
+00:06:22,617 --> 00:06:25,728
+disease, usually with low calcitriol and often
+
+125
+00:06:25,748 --> 00:06:28,478
+hypocalcemia (or normal) rather than
+
+126
+00:06:28,498 --> 00:06:31,609
+hypercalcemia. Her creatinine is normal.
+
+127
+00:06:31,840 --> 00:06:33,610
+For D to be the answer, you would
+
+128
+00:06:33,630 --> 00:06:38,439
+need this: Increase creatinine to 4.5 mg/dL and
+
+129
+00:06:38,459 --> 00:06:39,009
+set calcium 8.2 mg/dL with high phosphate.
+
+130
+00:06:44,212 --> 00:06:47,429
+Option E. Vitamin D deficiency causing increased
+
+131
+00:06:47,449 --> 00:06:49,283
+PTH with low calcium.
+
+132
+00:06:49,518 --> 00:06:52,642
+Vitamin D deficiency typically causes low or
+
+133
+00:06:52,662 --> 00:06:55,919
+low-normal calcium and elevated PTH, not
+
+134
+00:06:55,939 --> 00:06:58,168
+hypercalcemia with low phosphate.
+
+135
+00:06:58,399 --> 00:07:00,194
+Her calcium is clearly high.
+
+136
+00:07:00,426 --> 00:07:02,129
+For E to be the answer, you would
+
+137
+00:07:02,149 --> 00:07:06,353
+need this: Lower calcium to 8.3 mg/dL and
+
+138
+00:07:06,373 --> 00:07:06,923
+add 25-OH vitamin D of 8 ng/mL.
+
+139
+00:07:11,746 --> 00:07:15,502
+In primary hyperparathyroidism, elevated PTH
+
+140
+00:07:15,522 --> 00:07:18,792
+causes hypercalcemia with hypophosphatemia and
+
+141
+00:07:18,812 --> 00:07:20,633
+renal calcium stone risk.
+
+142
+00:07:21,337 --> 00:07:23,093
+He says his fever is from the cancer
+
+143
+00:07:23,113 --> 00:07:25,593
+itself, not chemotherapy’s bone marrow
+
+144
+00:07:25,613 --> 00:07:28,372
+suppression—what’s the mechanism? This one is
+
+145
+00:07:28,392 --> 00:07:31,016
+pharmacology. Question 3 of 3.
+
+146
+00:07:32,170 --> 00:07:35,176
+A 56-year-old man receiving chemotherapy for
+
+147
+00:07:35,196 --> 00:07:37,624
+non-Hodgkin lymphoma presents 7 days after his
+
+148
+00:07:37,644 --> 00:07:37,944
+last infusion with fever and sore throat.
+
+149
+00:07:37,644 --> 00:07:37,944
+He reports chills and fatigue but no cough
+
+150
+00:07:37,644 --> 00:07:38,194
+or urinary symptoms.
+
+151
+00:07:46,103 --> 00:07:53,345
+Vitals show T 39.0°C, HR 112/min, BP 118/72
+
+152
+00:07:54,353 --> 00:07:59,819
+mmHg, RR 18/min, SpO2 99% on room air.
+
+153
+00:08:00,053 --> 00:08:06,414
+CBC shows WBC 1,000/µL with neutrophils 40%.
+
+154
+00:08:06,646 --> 00:08:09,072
+Absolute neutrophil count is 400/µL.
+
+155
+00:08:10,106 --> 00:08:12,572
+Hemoglobin and platelets are near baseline.
+
+156
+00:08:12,803 --> 00:08:14,468
+What is the most direct cause of his
+
+157
+00:08:14,488 --> 00:08:15,585
+infection risk?
+
+158
+00:08:16,553 --> 00:08:18,322
+Here is the finding that decides it.
+
+159
+00:08:18,553 --> 00:08:20,822
+Absolute neutrophil count 400/µL
+
+160
+00:08:22,174 --> 00:08:24,536
+Which mechanism best explains his markedly
+
+161
+00:08:24,556 --> 00:08:27,364
+increased infection risk after chemotherapy?
+
+162
+00:08:28,054 --> 00:08:30,511
+Pause here. Commit to an answer before the
+
+163
+00:08:30,531 --> 00:08:31,457
+explanation.
+
+164
+00:08:35,971 --> 00:08:37,266
+The answer is A.
+
+165
+00:08:37,498 --> 00:08:40,070
+Reduced neutrophil production from chemotherapy
+
+166
+00:08:40,090 --> 00:08:41,253
+myelosuppression.
+
+167
+00:08:41,894 --> 00:08:44,611
+Option A. Reduced neutrophil production from
+
+168
+00:08:44,631 --> 00:08:48,045
+chemotherapy myelosuppression. Many cytotoxic
+
+169
+00:08:48,065 --> 00:08:51,005
+chemotherapies inhibit rapidly dividing cells,
+
+170
+00:08:51,105 --> 00:08:54,360
+causing bone marrow suppression and a low ANC.
+
+171
+00:08:54,579 --> 00:08:57,730
+Neutropenia directly increases risk of bacterial
+
+172
+00:08:57,750 --> 00:08:59,163
+and fungal infections.
+
+173
+00:09:00,211 --> 00:09:02,902
+Option B. Direct impairment of neutrophil
+
+174
+00:09:02,922 --> 00:09:05,808
+chemotaxis by chemotherapy metabolites.
+
+175
+00:09:06,043 --> 00:09:09,009
+Chemotaxis defects would not primarily present
+
+176
+00:09:09,029 --> 00:09:11,048
+as low circulating neutrophils.
+
+177
+00:09:11,279 --> 00:09:13,759
+You would expect neutropenia to be absent or
+
+178
+00:09:13,779 --> 00:09:16,232
+less severe. For B to be the answer,
+
+179
+00:09:16,398 --> 00:09:19,036
+you would need this: Replace the CBC with
+
+180
+00:09:19,056 --> 00:09:21,931
+normal ANC and instead describe recurrent
+
+181
+00:09:21,951 --> 00:09:24,707
+infections with normal counts but poor migration
+
+182
+00:09:24,727 --> 00:09:25,508
+on testing.
+
+183
+00:09:26,494 --> 00:09:29,988
+Option C. Thrombocytopenia causing mucosal
+
+184
+00:09:30,008 --> 00:09:31,658
+bleeding that triggers fever.
+
+185
+00:09:31,889 --> 00:09:34,567
+Thrombocytopenia causes bleeding, not
+
+186
+00:09:34,587 --> 00:09:37,461
+neutropenia-driven infection. His platelets are
+
+187
+00:09:37,481 --> 00:09:40,922
+near baseline and fever is associated with ANC
+
+188
+00:09:40,942 --> 00:09:44,277
+400/µL. For C to be the answer, you
+
+189
+00:09:44,297 --> 00:09:47,080
+would need this: Alter the vignette so platelets
+
+190
+00:09:47,100 --> 00:09:50,106
+are profoundly low and ANC is normal, with
+
+191
+00:09:50,126 --> 00:09:52,277
+bleeding-focused symptoms rather than sore
+
+192
+00:09:52,297 --> 00:09:52,868
+throat.
+
+193
+00:09:53,894 --> 00:09:57,045
+Option D. Bacterial colonization from indwelling
+
+194
+00:09:57,065 --> 00:09:59,150
+catheter as the primary cause.
+
+195
+00:09:59,381 --> 00:10:02,309
+Catheter infection risk can cause fever, but the
+
+196
+00:10:02,329 --> 00:10:05,308
+vignette explicitly shows profound neutropenia,
+
+197
+00:10:05,592 --> 00:10:07,795
+which is the dominant mechanism increasing
+
+198
+00:10:07,815 --> 00:10:10,611
+susceptibility. For D to be the answer, you
+
+199
+00:10:10,631 --> 00:10:13,059
+would need this: Add an actively infected
+
+200
+00:10:13,079 --> 00:10:16,703
+catheter site and normalize ANC, making catheter
+
+201
+00:10:16,723 --> 00:10:18,544
+source the more compelling cause.
+
+202
+00:10:19,528 --> 00:10:22,074
+Option E. Hemolysis leading to splenic
+
+203
+00:10:22,094 --> 00:10:25,060
+sequestration of neutrophils. Hemolysis would
+
+204
+00:10:25,080 --> 00:10:29,060
+suggest anemia with elevated bilirubin/LDH and
+
+205
+00:10:29,080 --> 00:10:31,481
+would not explain an isolated severe drop in
+
+206
+00:10:31,501 --> 00:10:34,020
+ANC with near-baseline hemoglobin.
+
+207
+00:10:34,251 --> 00:10:35,942
+For E to be the answer, you would
+
+208
+00:10:35,962 --> 00:10:39,218
+need this: Include lab evidence of hemolysis and
+
+209
+00:10:39,238 --> 00:10:42,600
+make ANC only mildly reduced while hemoglobin is
+
+210
+00:10:42,620 --> 00:10:43,704
+clearly falling.
+
+211
+00:10:44,728 --> 00:10:47,524
+Chemotherapy that causes bone marrow suppression
+
+212
+00:10:47,544 --> 00:10:50,208
+leads to neutropenia, increasing infection
+
+213
+00:10:50,228 --> 00:10:52,733
+risk—especially days after dosing.
+
+214
+00:10:53,440 --> 00:10:57,778
+Next: Aortic stenosis. Same format, same honesty
+
+215
+00:10:57,798 --> 00:10:59,132
+about the wrong answers.
+
+216
+00:10:59,363 --> 00:11:01,171
+Subscribe so you don't miss it.

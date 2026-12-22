@@ -1,13 +1,13 @@
 {
   "brand": "WARD ROUNDS",
   "handle": "@wardrounds",
-  "timestamp": "20261221_110349",
-  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261221_110349.mp4",
-  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261221_110349_short.mp4",
-  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261221_110349.jpg",
-  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261221_110349.srt",
-  "title": "USMLE Step 1: Listen closely: which maneuver causes an increase in the… — 3 Questions",
-  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Hypertrophic Cardiomyopathy\n04:00  Q2 · Nephrolithiasis\n08:00  Q3 · ARDS Diagnostic Criteria and Pathophysiology\n\nSOURCES\n· First Aid for the USMLE Step 1 - Cardiovascular System\n· Dynamic LV outflow obstruction (HCM) preload maneuvers\n· First Aid for the USMLE Step 1 - Renal Pathology\n· AUA/UpToDate review on nephrolithiasis imaging (ultrasound echogenic stone with posterior acoustic shadowing)\n· First Aid for the USMLE Step 1 - Respiratory Distress Syndrome/Acute Respiratory Distress Syndrome\n· Berlin Definition of ARDS (concept of noncardiogenic origin via normal wedge pressure)\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
+  "timestamp": "20261222_104231",
+  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261222_104231.mp4",
+  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261222_104231_short.mp4",
+  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261222_104231.jpg",
+  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261222_104231.srt",
+  "title": "USMLE Step 1: They mistake ring forms in blood smears for normal RBC… — 3 Questions",
+  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Malaria Diagnosis and Smear Findings\n04:00  Q2 · Primary Hyperparathyroidism\n08:00  Q3 · Chemotherapy-Induced Neutropenia\n\nSOURCES\n· First Aid for the USMLE Step 1 - Malaria\n· CDC Malaria Diagnosis (peripheral blood smear)\n· First Aid for the USMLE Step 1 - Endocrinology (Parathyroid Disorders)\n· U.S. Endocrine Society guideline for primary hyperparathyroidism (evaluation and management)\n· First Aid for the USMLE Step 1 - Pharmacology (Chemotherapy Adverse Effects/Myelosuppression)\n· ASCO or NCCN supportive care guidance for febrile neutropenia (conceptual timing and risk)\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
   "tags": [
     "usmle",
     "usmle step 1",
@@ -17,17 +17,17 @@
     "question bank",
     "medical student",
     "vignette",
-    "hypertrophic cardiomyopathy",
-    "cardiology",
-    "nephrolithiasis",
-    "nephrology",
-    "ards diagnostic criteria and pathophysiology",
-    "respiratory"
+    "malaria diagnosis and smear findings",
+    "infectious disease",
+    "primary hyperparathyroidism",
+    "endocrine",
+    "chemotherapy-induced neutropenia",
+    "pharmacology"
   ],
-  "hashtags": "#usmle #step1 #medschool #medicaleducation #cardiology",
-  "duration_seconds": 662.23,
-  "minutes": 11.04,
-  "render_minutes": 14.68,
+  "hashtags": "#usmle #step1 #medschool #medicaleducation #id",
+  "duration_seconds": 661.79,
+  "minutes": 11.03,
+  "render_minutes": 18.57,
   "scenes": [
     {
       "index": 0,
@@ -38,31 +38,31 @@
     {
       "index": 1,
       "kind": "titlecard",
-      "seconds": 9.87,
+      "seconds": 11.4,
       "beat": "QUESTION 1 OF 3"
     },
     {
       "index": 2,
       "kind": "prose",
-      "seconds": 23.9,
+      "seconds": 23.43,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 3,
       "kind": "prose",
-      "seconds": 19.2,
+      "seconds": 20.3,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 4,
       "kind": "keyfind",
-      "seconds": 5.13,
+      "seconds": 4.88,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 5,
       "kind": "prose",
-      "seconds": 5.34,
+      "seconds": 4.72,
       "beat": "THE QUESTION"
     },
     {
@@ -80,73 +80,73 @@
     {
       "index": 8,
       "kind": "reveal",
-      "seconds": 4.46,
+      "seconds": 5.3,
       "beat": "THE ANSWER"
     },
     {
       "index": 9,
       "kind": "elim",
-      "seconds": 15.83,
-      "beat": "WHY C IS RIGHT"
+      "seconds": 16.97,
+      "beat": "WHY A IS RIGHT"
     },
     {
       "index": 10,
       "kind": "elim",
-      "seconds": 25.37,
-      "beat": "WHY A IS WRONG"
+      "seconds": 22.8,
+      "beat": "WHY B IS WRONG"
     },
     {
       "index": 11,
       "kind": "elim",
-      "seconds": 25.1,
-      "beat": "WHY B IS WRONG"
+      "seconds": 27.33,
+      "beat": "WHY C IS WRONG"
     },
     {
       "index": 12,
       "kind": "elim",
-      "seconds": 30.87,
+      "seconds": 27.07,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 13,
       "kind": "elim",
-      "seconds": 27.07,
+      "seconds": 28.83,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 14,
       "kind": "prose",
-      "seconds": 8.34,
+      "seconds": 8.11,
       "beat": "THE RULE"
     },
     {
       "index": 15,
       "kind": "titlecard",
-      "seconds": 8.34,
+      "seconds": 9.36,
       "beat": "QUESTION 2 OF 3"
     },
     {
       "index": 16,
       "kind": "prose",
-      "seconds": 23.53,
+      "seconds": 23.33,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 17,
       "kind": "prose",
-      "seconds": 20.13,
+      "seconds": 22.4,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 18,
       "kind": "keyfind",
-      "seconds": 5.62,
+      "seconds": 4.72,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 19,
       "kind": "prose",
-      "seconds": 5.39,
+      "seconds": 4.6,
       "beat": "THE QUESTION"
     },
     {
@@ -164,73 +164,73 @@
     {
       "index": 22,
       "kind": "reveal",
-      "seconds": 4.41,
+      "seconds": 6.18,
       "beat": "THE ANSWER"
     },
     {
       "index": 23,
       "kind": "elim",
-      "seconds": 16.03,
+      "seconds": 19.9,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 24,
       "kind": "elim",
-      "seconds": 33.37,
+      "seconds": 28.13,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 25,
       "kind": "elim",
-      "seconds": 32.5,
+      "seconds": 26.87,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 26,
       "kind": "elim",
-      "seconds": 29.3,
+      "seconds": 30.47,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 27,
       "kind": "elim",
-      "seconds": 28.33,
+      "seconds": 27.53,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 28,
       "kind": "prose",
-      "seconds": 8.73,
+      "seconds": 9.59,
       "beat": "THE RULE"
     },
     {
       "index": 29,
       "kind": "titlecard",
-      "seconds": 9.29,
+      "seconds": 10.83,
       "beat": "QUESTION 3 OF 3"
     },
     {
       "index": 30,
       "kind": "prose",
-      "seconds": 25.0,
+      "seconds": 13.93,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 31,
       "kind": "prose",
-      "seconds": 23.03,
+      "seconds": 30.5,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 32,
       "kind": "keyfind",
-      "seconds": 4.97,
+      "seconds": 5.62,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 33,
       "kind": "prose",
-      "seconds": 5.97,
+      "seconds": 5.83,
       "beat": "THE QUESTION"
     },
     {
@@ -248,43 +248,43 @@
     {
       "index": 36,
       "kind": "reveal",
-      "seconds": 5.81,
+      "seconds": 5.92,
       "beat": "THE ANSWER"
     },
     {
       "index": 37,
       "kind": "elim",
-      "seconds": 21.37,
+      "seconds": 18.27,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 38,
       "kind": "elim",
-      "seconds": 26.5,
+      "seconds": 26.33,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 39,
       "kind": "elim",
-      "seconds": 25.47,
+      "seconds": 27.4,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 40,
       "kind": "elim",
-      "seconds": 26.87,
+      "seconds": 25.63,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 41,
       "kind": "elim",
-      "seconds": 19.7,
+      "seconds": 25.2,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 42,
       "kind": "prose",
-      "seconds": 8.64,
+      "seconds": 8.66,
       "beat": "THE RULE"
     },
     {
@@ -294,24 +294,24 @@
       "beat": "NEXT"
     }
   ],
-  "caption_cues": 226,
+  "caption_cues": 216,
   "questions": [
     {
-      "id": "cardiology-hypertrophic-cardiomyopathy-listen-closely-whi",
-      "system": "cardiology",
-      "topic": "Hypertrophic Cardiomyopathy",
-      "correct": "C"
-    },
-    {
-      "id": "renal-nephrolithiasis-you-hear-flank-pai",
-      "system": "renal",
-      "topic": "Nephrolithiasis",
+      "id": "id-malaria-diagnosis-and-smear-findings-they-mistake-ring-",
+      "system": "id",
+      "topic": "Malaria Diagnosis and Smear Findings",
       "correct": "A"
     },
     {
-      "id": "resp-ards-diagnostic-criteria-and-pathophysio-don-t-confuse-ards",
-      "system": "resp",
-      "topic": "ARDS Diagnostic Criteria and Pathophysiology",
+      "id": "endocrine-primary-hyperparathyroidism-he-has-kidney-ston",
+      "system": "endocrine",
+      "topic": "Primary Hyperparathyroidism",
+      "correct": "A"
+    },
+    {
+      "id": "pharm-chemotherapy-induced-neutropenia-he-says-his-fever-",
+      "system": "pharm",
+      "topic": "Chemotherapy-Induced Neutropenia",
       "correct": "A"
     }
   ],

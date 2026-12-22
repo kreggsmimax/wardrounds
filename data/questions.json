@@ -19234,6 +19234,183 @@
         "date": "2026-12-22",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "id",
+      "topic": "Malaria Diagnosis",
+      "difficulty": 2,
+      "hook": "Could this be bacterial sepsis without considering malaria on a smear?",
+      "key_finding": "Ring forms on peripheral smear",
+      "vignette": "A 28-year-old man returns from a 3-week trip to rural Nigeria and presents with fevers and chills for 2 days. He reports headaches and nausea. T 39.7 C (103.5 F), HR 112/min, BP 104/66 mmHg, RR 18/min, SpO2 99% on room air. Labs show WBC 6,800/mm3, platelets 98,000/mm3, total bilirubin 3.2 mg/dL, and creatinine 0.9 mg/dL. A thick and thin peripheral blood smear is performed. Which morphologic finding confirms the diagnosis?",
+      "short_vignette": "After travel to Nigeria with fever and thrombocytopenia/bilirubin, smear shows ring forms—confirming malaria.",
+      "stem": "Which peripheral blood smear finding confirms malaria as the cause of his symptoms?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ring-shaped intracellular trophozoites in RBCs",
+          "correct": true,
+          "why": "Malaria is confirmed by identifying Plasmodium forms within erythrocytes, classically ring-shaped trophozoites on thin smear.",
+          "would_make_right": "Keep the same vitals and labs, and specify the smear shows ring-shaped intracellular trophozoites in RBCs."
+        },
+        {
+          "letter": "B",
+          "text": "Spherocytes with positive direct Coombs test",
+          "correct": false,
+          "why": "Spherocytes and a positive direct Coombs test indicate warm autoimmune hemolytic anemia, not Plasmodium infection.",
+          "would_make_right": "Change the vignette to include autoimmune features and add a direct Coombs-positive result with spherocytes, removing travel context."
+        },
+        {
+          "letter": "C",
+          "text": "Tear-drop erythrocytes with marked microcytosis",
+          "correct": false,
+          "why": "Tear-drop cells and microcytosis suggest marrow infiltration or iron deficiency; they do not specifically identify Plasmodium organisms.",
+          "would_make_right": "Replace the smear description with tear-drop erythrocytes and iron studies consistent with iron deficiency, and remove thrombocytopenia/bilirubin pattern for malaria."
+        },
+        {
+          "letter": "D",
+          "text": "Budding yeast with pseudohyphae on Gram stain",
+          "correct": false,
+          "why": "Budding yeast with pseudohyphae points to Candida, which can cause sepsis but is not diagnosed by finding RBC intracellular ring forms.",
+          "would_make_right": "Add positive blood cultures for Candida and describe smear showing yeast forms rather than RBC intracellular parasites."
+        },
+        {
+          "letter": "E",
+          "text": "Schistocytes without any intracellular parasites",
+          "correct": false,
+          "why": "Schistocytes suggest microangiopathic hemolysis (eg, DIC/TTP), but malaria diagnosis requires detection of Plasmodium in RBCs.",
+          "would_make_right": "Change the vignette to include severe ADAMTS13 suspicion or coagulation abnormalities and ensure smear shows schistocytes only, not intracellular rings."
+        }
+      ],
+      "rule": "In malaria, diagnosis hinges on seeing Plasmodium forms on thick/thin peripheral smears, not nonspecific hemolysis changes.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Malaria",
+        "CDC Yellow Book: Malaria diagnosis with blood smear"
+      ],
+      "id": "id-malaria-diagnosis-could-this-be-bact",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-22",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Mechanism of Lamotrigine",
+      "difficulty": 2,
+      "hook": "They confuse drug effects by thinking lamotrigine enhances GABA activity rather than blocking sodium channels.",
+      "key_finding": "Voltage-gated Na+ channel blockade",
+      "vignette": "A 28-year-old woman with a history of focal seizures reports new medication changes and asks about mechanism. Her last three seizures involved impaired awareness with automatisms and lasted about 2 minutes. Vitals are stable: T 37.0°C, HR 78/min, BP 116/70 mmHg, RR 14/min. Labs show normal CBC and electrolytes. Her neurologist starts lamotrigine. Within days, she experiences fewer seizures without sedation. Which mechanism best explains this therapeutic effect?",
+      "short_vignette": "Focal seizures treated with lamotrigine; fewer seizures without sedation. Ask for mechanism: what is lamotrigine doing?",
+      "stem": "What mechanism best explains lamotrigine’s antiepileptic effect in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Blocks voltage-gated sodium channels",
+          "correct": true,
+          "why": "Lamotrigine inhibits voltage-gated Na+ channels, stabilizing neuronal membranes and reducing repetitive firing. This is a primary antiepileptic mechanism consistent with focal seizure control.",
+          "would_make_right": "Keep the vignette the same but specify lamotrigine use for focal seizures and ask explicitly for its ion-channel mechanism; the correct answer remains Na+ channel blockade."
+        },
+        {
+          "letter": "B",
+          "text": "Increases synaptic GABA by inhibiting GABA transaminase",
+          "correct": false,
+          "why": "Inhibiting GABA transaminase is the mechanism of vigabatrin, not lamotrigine. This misunderstanding links lamotrigine to the GABA-increasing mechanism.",
+          "would_make_right": "Replace lamotrigine with vigabatrin in the vignette; then the correct answer would become GABA transaminase inhibition."
+        },
+        {
+          "letter": "C",
+          "text": "Blocks NMDA receptors to reduce glutamate-mediated excitation",
+          "correct": false,
+          "why": "NMDA receptor blockade is characteristic of drugs like ketamine (not a standard antiepileptic MOA for lamotrigine). Students confusing drug classes may pick glutamate receptor antagonism.",
+          "would_make_right": "Change lamotrigine to a known NMDA-targeting antiepileptic (e.g., describe use of felbamate) and ask for its target; then NMDA blockade would be defensible."
+        },
+        {
+          "letter": "D",
+          "text": "Enhances GABA-A chloride channel opening",
+          "correct": false,
+          "why": "GABA-A chloride channel opening is typical of benzodiazepines (and barbiturates) rather than lamotrigine. This distractor tests confusion between GABAergic agents.",
+          "would_make_right": "Modify the vignette so her neurologist starts a benzodiazepine for seizure prophylaxis; then GABA-A potentiation would be correct."
+        },
+        {
+          "letter": "E",
+          "text": "Inhibits T-type calcium channels in thalamic neurons",
+          "correct": false,
+          "why": "T-type calcium channel inhibition is associated with ethosuximide for absence seizures. The vignette describes focal seizures, and the mechanism is not lamotrigine’s.",
+          "would_make_right": "Change seizure type to absence seizures (staring spells with 3-Hz spike-and-wave) and use ethosuximide; then T-type calcium channel blockade would become correct."
+        }
+      ],
+      "rule": "For ion-channel antiepileptics, match the mechanism to the drug: lamotrigine stabilizes membranes by blocking voltage-gated sodium channels.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Antiepileptic Drugs",
+        "BRS Neuropharmacology (mechanism of antiepileptic agents)"
+      ],
+      "id": "neuro-mechanism-of-lamotrigine-they-confuse-drug-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-22",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "obgyn",
+      "topic": "Placenta Previa",
+      "difficulty": 2,
+      "hook": "“She’s bleeding but feels contractions—could this be placental abruption instead?”",
+      "key_finding": "Painless bleeding with closed cervix",
+      "vignette": "A 28-year-old G3P1 woman at 32 weeks’ gestation arrives after a sudden episode of painless vaginal bleeding. She reports soaking a pad but denies abdominal trauma. She also denies uterine tenderness and says the fetus is moving normally. Vitals are T 36.8°C, HR 96/min, BP 112/70 mmHg, RR 16/min. Fetal heart rate is 148/min. Speculum exam shows blood in the vagina with no cervical dilation; the cervix is closed. Ultrasound shows placenta covering the internal cervical os. CBC: Hb 12.3 g/dL, platelets 240,000/µL, WBC 9,200/µL.",
+      "short_vignette": "32 weeks with sudden painless bleeding, closed cervix, and ultrasound placenta over internal os.",
+      "stem": "Which finding best supports placenta previa rather than abruption as the cause of bleeding?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Placenta covering the internal cervical os on ultrasound",
+          "correct": true,
+          "why": "Placenta previa is defined by placental tissue overlying the internal cervical os, causing bleeding when the lower uterine segment develops. This directly distinguishes it from placental abruption, which is due to premature placental separation.",
+          "would_make_right": "Change ultrasound result to placenta covering the internal cervical os while keeping cervix closed and bleeding painless."
+        },
+        {
+          "letter": "B",
+          "text": "Uterine tenderness and constant abdominal pain",
+          "correct": false,
+          "why": "Uterine tenderness and severe pain are more consistent with placental abruption. Placenta previa classically presents with painless bleeding.",
+          "would_make_right": "Add uterine tenderness and continuous abdominal pain and remove the internal os coverage finding on ultrasound."
+        },
+        {
+          "letter": "C",
+          "text": "Vaginal bleeding with cervical dilation and contractions",
+          "correct": false,
+          "why": "Cervical dilation with contractions suggests preterm labor. Placenta previa typically causes bleeding with no cervical dilation, and contractions are not the primary feature.",
+          "would_make_right": "Introduce progressive cervical dilation and active contractions while deleting the placenta-over-os ultrasound finding."
+        },
+        {
+          "letter": "D",
+          "text": "Hypertension and proteinuria that preceded bleeding",
+          "correct": false,
+          "why": "Hypertension with proteinuria points toward preeclampsia, which can be associated with abruption but does not define placenta previa. The key localizing finding for previa is internal os coverage.",
+          "would_make_right": "Include preeclampsia labs/history and ultrasound showing placental separation instead of internal os coverage."
+        },
+        {
+          "letter": "E",
+          "text": "Fetal distress with decreased fetal heart rate baseline",
+          "correct": false,
+          "why": "Fetal distress can occur in both conditions, but constant fetal bradycardia is more strongly associated with abruption from impaired fetal oxygenation. Placenta previa more classically presents with painless bleeding and a closed cervix.",
+          "would_make_right": "Change vitals to show abnormal/declining fetal heart rate and replace ultrasound result with evidence of placental separation."
+        }
+      ],
+      "rule": "Placenta previa presents with painless third-trimester bleeding and placenta covering the internal cervical os.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Obstetrics: Placenta Previa",
+        "ACOG Practice Bulletin (placenta previa clinical features and diagnosis)"
+      ],
+      "id": "obgyn-placenta-previa-she-s-bleeding-but",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-22",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

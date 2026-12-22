@@ -18939,6 +18939,301 @@
         "date": "2026-12-21",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "id",
+      "topic": "Malaria: Hemolysis and Treatment Timing",
+      "difficulty": 3,
+      "hook": "Assume this is bacterial sepsis—don’t forget malaria can cause hemolysis before meds begin.",
+      "key_finding": "Peripheral smear: ring forms",
+      "vignette": "A 28-year-old man returns from a 3-week trip to coastal Ghana. Two days of fever with chills began after a week of mosquito exposure. Exam shows mild jaundice and scleral icterus. Vitals: T 39.4°C (103°F), HR 112/min, BP 108/64 mmHg, RR 18/min, SpO2 99% on room air. Labs: hemoglobin 9.2 g/dL, platelets 120,000/µL, total bilirubin 3.1 mg/dL, AST 62 U/L. Peripheral blood smear shows multiple intraerythrocytic ring forms. Lactate is 1.6 mmol/L and blood cultures are pending.",
+      "short_vignette": "Traveler with fever and hemolytic anemia; smear shows intraerythrocytic ring forms—what is the most likely correct immediate management?",
+      "stem": "What is the single best immediate next step to manage this patient's malaria?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Treat with an artemisinin-based combination immediately based on smear",
+          "correct": true,
+          "why": "In malaria, confirmed intraerythrocytic ring forms require prompt antimalarial therapy; waiting for culture results is unnecessary. Artemisinin-based combinations are first-line for Plasmodium falciparum and are appropriate when smear confirms malaria.",
+          "would_make_right": "Keep the vignette the same but add that he is not pregnant and has no signs of severe malaria (eg, no seizures, no respiratory distress, no very high parasitemia)."
+        },
+        {
+          "letter": "B",
+          "text": "Start vancomycin and ceftriaxone for presumed bacterial sepsis",
+          "correct": false,
+          "why": "The decisive finding is intraerythrocytic ring forms on smear, which indicates malaria rather than bacterial sepsis. Antibiotics do not address the parasitic lifecycle in RBCs.",
+          "would_make_right": "Change the peripheral smear to show no parasites and instead show Gram-positive cocci on blood culture with no hemolysis pattern consistent with malaria."
+        },
+        {
+          "letter": "C",
+          "text": "Provide only supportive care and wait 48 hours for definitive speciation",
+          "correct": false,
+          "why": "Delaying antimalarial therapy after smear confirmation risks progression, especially with falciparum malaria. Management should not depend on culture speciation.",
+          "would_make_right": "Alter the vignette so the smear is negative but malaria antibody is pending; then waiting could be justified while pursuing alternative diagnoses."
+        },
+        {
+          "letter": "D",
+          "text": "Give high-dose corticosteroids for suspected immune hemolysis",
+          "correct": false,
+          "why": "Corticosteroids treat immune-mediated hemolysis but do not eliminate Plasmodium in erythrocytes. The cause here is parasitic infection shown directly on smear.",
+          "would_make_right": "Change smear results to show no parasites and add evidence of autoimmune hemolytic anemia (eg, positive direct Coombs) with no travel-associated exposure."
+        },
+        {
+          "letter": "E",
+          "text": "Treat with oseltamivir because fever and chills suggest influenza",
+          "correct": false,
+          "why": "Influenza does not cause intraerythrocytic ring forms or the hemolytic bilirubin pattern described. Antivirals like oseltamivir would miss the true diagnosis.",
+          "would_make_right": "Remove the smear finding and instead provide influenza-specific findings (eg, myalgias, cough, positive rapid influenza test)."
+        }
+      ],
+      "rule": "If malaria is confirmed on peripheral smear, begin prompt antimalarial therapy immediately—do not wait for culture speciation.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Malaria",
+        "CDC Malaria Treatment (general guideline)"
+      ],
+      "id": "id-malaria-hemolysis-and-treatment-timing-assume-this-is-bac",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-22",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Vancomycin Adverse Effects",
+      "difficulty": 2,
+      "hook": "This patient’s creatinine rose after vancomycin—don’t confuse its nephrotoxicity with allergic rash.",
+      "key_finding": "Rising creatinine during therapy",
+      "vignette": "A 67-year-old man is hospitalized with a hospital-acquired pneumonia and is started on IV vancomycin. On day 4, he develops worsening fatigue and decreased urine output. Vitals are stable: T 37.2 C (99.0 F), HR 90/min, BP 128/76 mm Hg. Labs show creatinine rising from 1.0 mg/dL to 2.3 mg/dL. Urinalysis demonstrates muddy brown granular casts. He has no rash or eosinophilia, and vancomycin trough level is above the usual therapeutic target. What is the most likely mechanism of the kidney injury?",
+      "short_vignette": "Day 4 vancomycin: creatinine rises, muddy brown casts, high trough, no rash. Mechanism of nephrotoxicity?",
+      "stem": "Which mechanism best explains his vancomycin-associated kidney injury?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Allergic interstitial nephritis from vancomycin",
+          "correct": false,
+          "why": "Allergic interstitial nephritis typically presents with fever, rash, eosinophilia, and WBC casts. The vignette emphasizes no allergic findings and shows tubular injury (muddy brown casts).",
+          "would_make_right": "Add new pruritic rash, eosinophilia, and urine WBC casts while keeping creatinine rising."
+        },
+        {
+          "letter": "B",
+          "text": "Inhibition of bacterial cell wall synthesis by blocking transglycosylation",
+          "correct": false,
+          "why": "That mechanism explains vancomycin’s antibacterial effect, not kidney injury. The question asks about his renal damage mechanism.",
+          "would_make_right": "Change the question stem to ask about vancomycin’s antibacterial mechanism against gram-positive bacteria."
+        },
+        {
+          "letter": "C",
+          "text": "Accumulation in proximal tubular cells causing oxidative stress and tubular damage",
+          "correct": true,
+          "why": "Vancomycin nephrotoxicity is classically dose- and trough-dependent, causing direct tubular toxicity (proximal tubular injury) and can lead to acute tubular necrosis patterns like muddy brown casts.",
+          "would_make_right": "Keep the high trough and muddy brown casts, and explicitly note vancomycin trough is elevated and urine output decreases."
+        },
+        {
+          "letter": "D",
+          "text": "Cholestatic liver injury from uptake by hepatocytes via bile acid transporters",
+          "correct": false,
+          "why": "Cholestatic liver injury would present with elevated bilirubin and cholestatic enzymes, not rising creatinine or muddy brown casts.",
+          "would_make_right": "Add jaundice and elevated alkaline phosphatase and total bilirubin with normal creatinine."
+        },
+        {
+          "letter": "E",
+          "text": "Hemodynamic renal hypoperfusion due to NSAID-mediated afferent arteriolar constriction",
+          "correct": false,
+          "why": "NSAID nephrotoxicity causes prerenal azotemia with bland urinalysis (often no muddy brown casts). The vignette supports intrinsic tubular injury.",
+          "would_make_right": "Include a recent NSAID use and urinalysis showing no granular casts, with creatinine improving after fluid resuscitation."
+        }
+      ],
+      "rule": "Vancomycin nephrotoxicity is dose/level dependent and causes proximal tubular injury, not an allergic rash picture.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Antibiotics; Adverse effects",
+        "IDSA/vancomycin monitoring guidance (therapeutic trough target concepts)"
+      ],
+      "id": "pharm-vancomycin-adverse-effects-this-patient-s-cre",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-22",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "gi",
+      "topic": "Crohn Disease Pathophysiology",
+      "difficulty": 3,
+      "hook": "Diarrhea with abdominal pain: which histology pattern distinguishes Crohn from ulcerative colitis?",
+      "key_finding": "Transmural inflammation with skip lesions",
+      "vignette": "A 28-year-old man presents with 6 weeks of crampy abdominal pain and nonbloody diarrhea. He has fevers to 38.2 C and reports weight loss. Vitals are T 38.1 C, HR 104/min, BP 118/72 mmHg, RR 16/min. Labs show WBC 12,400/mm3 and CRP 8.2 mg/dL. Colonoscopy with biopsies reveals patchy areas of inflamed mucosa separated by normal segments. Histology demonstrates inflammation extending through the bowel wall with granuloma formation. No cytomegalovirus inclusion bodies are seen.",
+      "short_vignette": "28M with nonbloody diarrhea and weight loss; colonoscopy shows patchy lesions; histology shows transmural inflammation and granulomas—Crohn.",
+      "stem": "Which biopsy finding best explains this patient’s Crohn disease?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Transmural inflammation with skip lesions and noncaseating granulomas",
+          "correct": true,
+          "why": "Crohn disease characteristically causes transmural inflammation and discontinuous (“skip”) involvement, often with noncaseating granulomas. These features distinguish it from purely mucosal ulcerative colitis.",
+          "would_make_right": "Add phrasing that biopsies show granulomas and inflammation involves the full thickness of the intestinal wall."
+        },
+        {
+          "letter": "B",
+          "text": "Continuous mucosal inflammation beginning at the rectum",
+          "correct": false,
+          "why": "Continuous rectal-to-proximal disease confined to the mucosa is typical of ulcerative colitis, not Crohn disease.",
+          "would_make_right": "Change colonoscopy description to continuous lesions starting at the rectum with histology limited to mucosa."
+        },
+        {
+          "letter": "C",
+          "text": "Caseating granulomas centered on draining lymphatics",
+          "correct": false,
+          "why": "Caseating granulomas suggest Mycobacterium tuberculosis or other specific infections rather than the classic Crohn pattern.",
+          "would_make_right": "Replace granuloma description with caseating necrosis and add evidence of mycobacterial infection."
+        },
+        {
+          "letter": "D",
+          "text": "Goblet cell depletion limited to the superficial mucosa",
+          "correct": false,
+          "why": "Goblet cell depletion restricted to superficial mucosa points toward ulcerative colitis rather than Crohn’s transmural inflammation.",
+          "would_make_right": "State that inflammation is limited to superficial mucosa without skip lesions or transmural involvement."
+        },
+        {
+          "letter": "E",
+          "text": "Inclusion bodies within endothelial cells in an otherwise normal mucosa",
+          "correct": false,
+          "why": "Inclusion bodies in endothelial cells suggest cytomegalovirus colitis, which can mimic inflammatory bowel disease but is not Crohn histology.",
+          "would_make_right": "Change biopsy to show cytomegalovirus inclusion bodies and describe a clear infectious etiology."
+        }
+      ],
+      "rule": "Crohn disease causes transmural, patchy “skip” inflammation often with noncaseating granulomas.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Gastrointestinal Inflammation/IBD section",
+        "ACG clinical guidelines (Inflammatory Bowel Disease) overview"
+      ],
+      "id": "gi-crohn-disease-pathophysiology-diarrhea-with-abdo",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-22",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "biostats",
+      "topic": "Selection Bias",
+      "difficulty": 2,
+      "hook": "Why does a study of clinic patients overestimate disease risk compared with the general population?",
+      "key_finding": "Clinic sample is not random",
+      "vignette": "A 52-year-old woman participates in a study of a new diagnostic test for a chronic kidney condition. Researchers recruit only patients who already visited the nephrology clinic for suspected symptoms. Of 200 enrolled patients, 80 test positive. The same test is then considered for screening in the general population, but the investigators report the 40% positivity rate as if it reflects true prevalence. Vital signs and basic labs are similar across participants. There is no random sampling from the community.",
+      "short_vignette": "Researchers only enroll nephrology clinic patients with symptoms, then report positivity as prevalence for screening.",
+      "stem": "Which bias most directly explains why the reported 40% positivity overestimates prevalence?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Selection bias from nonrandom enrollment of symptomatic clinic patients",
+          "correct": true,
+          "why": "Participants were not randomly sampled from the population; they were selected based on healthcare-seeking for suspected disease. This can enrich the sample with higher-risk individuals, inflating positivity.",
+          "would_make_right": "Change the vignette to enroll a random community sample (eg, residents selected by registry) before testing."
+        },
+        {
+          "letter": "B",
+          "text": "Measurement bias because the test was not perfectly calibrated",
+          "correct": false,
+          "why": "The stem does not mention calibration errors, inconsistent reading, or differential test performance. Inflated positivity from nonrepresentative sampling is the key issue.",
+          "would_make_right": "Add that test interpretation differs systematically between groups or readers without blinding."
+        },
+        {
+          "letter": "C",
+          "text": "Confounding by a third variable affecting both enrollment and outcomes",
+          "correct": false,
+          "why": "A confounder is a variable associated with both exposure and outcome. Here, the problem is that enrollment is restricted to those already suspected, directly changing the risk composition.",
+          "would_make_right": "Add an explicit exposure (eg, a risk factor) that influences both who enrolls and who tests positive."
+        },
+        {
+          "letter": "D",
+          "text": "Recall bias because participants with symptoms report them more accurately",
+          "correct": false,
+          "why": "Recall bias applies to self-reported past exposures or symptoms used for grouping. The vignette instead specifies enrollment based on clinic attendance and then uses test positivity as prevalence.",
+          "would_make_right": "Include that subjects self-report past exposures and those with symptoms are systematically more likely to recall."
+        },
+        {
+          "letter": "E",
+          "text": "Publication bias because studies with low positivity are more likely unpublished",
+          "correct": false,
+          "why": "Publication bias concerns which studies are published, not who is sampled within a given study. The vignette describes the recruitment method in the study itself.",
+          "would_make_right": "Add that only studies showing high positivity were included in the meta-analysis, with missing low-positivity studies."
+        }
+      ],
+      "rule": "If study participants are not representative of the target population, the resulting estimate is biased—often from selection bias.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Biostatistics (Bias and Study Design)",
+        "Selection bias in epidemiology/clinical research texts"
+      ],
+      "id": "biostats-selection-bias-why-does-a-study-o",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-22",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "biostats",
+      "topic": "Type I And Type II Errors",
+      "difficulty": 2,
+      "hook": "Don’t assume “statistically significant” means the finding is true—think Type I error.",
+      "key_finding": "False positive: reject true null",
+      "vignette": "A 55-year-old man is enrolled in a screening program for colon cancer. His test is evaluated against colonoscopy. The null hypothesis states: “The test has no ability to detect cancer.” Investigators set α = 0.05 and flag a positive result if p = 0.03. During quality review, it’s confirmed the man truly has no cancer. What error best explains this flagged result?",
+      "short_vignette": "Screening uses α=0.05; test gives p=0.03 in a truly cancer-free patient. What error occurred?",
+      "stem": "If the null hypothesis is truly correct, which error most directly explains rejecting it?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Type I error (false positive)",
+          "correct": true,
+          "why": "Rejecting a true null hypothesis produces a false positive. With p < α, the test is flagged even when no disease is present.",
+          "would_make_right": "Specify that the patient truly has no cancer (null is correct) while the study reports p=0.03."
+        },
+        {
+          "letter": "B",
+          "text": "Type II error (false negative)",
+          "correct": false,
+          "why": "Type II error occurs when the null is false but you fail to reject it. Here, the investigators did reject the null (p = 0.03).",
+          "would_make_right": "Change the vignette so the patient truly has cancer but the test does not flag him (p ≥ 0.05)."
+        },
+        {
+          "letter": "C",
+          "text": "Confounding bias",
+          "correct": false,
+          "why": "Confounding is a systematic error from an extraneous variable associated with both exposure and outcome. This vignette is about hypothesis-testing decisions (α and p).",
+          "would_make_right": "Add a specific third factor (e.g., diet) affecting test performance and true cancer status, without changing α/p logic."
+        },
+        {
+          "letter": "D",
+          "text": "Selection bias",
+          "correct": false,
+          "why": "Selection bias reflects nonrepresentative sampling and affects generalizability. The scenario focuses on a correct null being rejected, which is classification error in hypothesis testing.",
+          "would_make_right": "Alter the stem to describe a nonrandom sample that overrepresents high-risk patients, without changing the p-value decision."
+        },
+        {
+          "letter": "E",
+          "text": "Measurement bias",
+          "correct": false,
+          "why": "Measurement bias is error in how variables are measured (e.g., imperfect assay). The vignette already defines the statistical decision and the truth (no cancer).",
+          "would_make_right": "Specify that colonoscopy and the test systematically misclassify results (e.g., known lab calibration error), then relate it to hypothesis testing."
+        }
+      ],
+      "rule": "Type I error is a false positive: rejecting a true null hypothesis; Type II error is a false negative: failing to reject a false null.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Biostatistics",
+        "Hypothesis testing: Type I and Type II errors (general biostats reference)"
+      ],
+      "id": "biostats-type-i-and-type-ii-errors-don-t-assume-stati",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-22",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

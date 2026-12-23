@@ -20296,6 +20296,183 @@
         "date": "2026-12-23",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "biostats",
+      "topic": "Screening Test Characteristics",
+      "difficulty": 2,
+      "hook": "They confuse sensitivity with positive predictive value—don’t forget prevalence changes PPV.",
+      "key_finding": "Sensitivity: 95% among diseased",
+      "vignette": "A 55-year-old man without symptoms undergoes routine screening for a rare cancer. His screening test is positive in 95% of people who truly have the cancer (sensitivity 95%) and false-positive in 2% of people without cancer. In the screening population, cancer prevalence is 1%. Vitals are normal and he has no complaints. Using these values, which metric describes the probability of cancer given a positive screening result?",
+      "short_vignette": "Test sensitivity 95%, false-positive rate 2%, prevalence 1%; ask P(disease | positive).",
+      "stem": "What is the probability of having cancer given a positive screening test?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "95%",
+          "correct": false,
+          "why": "95% is the sensitivity, P(positive | disease). The question asks P(disease | positive).",
+          "would_make_right": "Change the question to ask for P(test positive | cancer present) instead."
+        },
+        {
+          "letter": "B",
+          "text": "2%",
+          "correct": false,
+          "why": "2% is the false-positive rate, P(positive | no disease). It is not the probability of disease after a positive result.",
+          "would_make_right": "Change the vignette question to ask for P(test positive | cancer absent)."
+        },
+        {
+          "letter": "C",
+          "text": "About 32%",
+          "correct": true,
+          "why": "PPV = [sensitivity × prevalence] / [(sensitivity × prevalence) + (false-positive rate × (1 − prevalence))]. With 0.95×0.01 / (0.95×0.01 + 0.02×0.99) ≈ 0.323.",
+          "would_make_right": "If prevalence increased to 10% while test characteristics stayed the same, this option would no longer match the correct PPV."
+        },
+        {
+          "letter": "D",
+          "text": "About 98%",
+          "correct": false,
+          "why": "98% would be near the specificity-related terms but ignores that the test positivity is driven by the low prevalence with nontrivial false positives, reducing PPV.",
+          "would_make_right": "Set prevalence much higher (e.g., 50%) so PPV becomes close to 98%."
+        },
+        {
+          "letter": "E",
+          "text": "About 5%",
+          "correct": false,
+          "why": "5% resembles prevalence or NPV intuition, not the posterior probability after a positive test. The false-positive rate is large enough relative to prevalence to raise PPV above 5%.",
+          "would_make_right": "Reduce the false-positive rate to near 0.1% (while keeping sensitivity and prevalence the same) to make PPV closer to 5%."
+        }
+      ],
+      "rule": "For screening, PPV depends on sensitivity, false-positive rate, and disease prevalence: PPV falls when prevalence is low.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Biostatistics (Sensitivity, Specificity, PPV, NPV)",
+        "USPSTF screening interpretation basics (prevalence/conditional probability principles)"
+      ],
+      "id": "biostats-screening-test-characteristics-they-confuse-sensi",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-23",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "obgyn",
+      "topic": "Ovarian Torsion",
+      "difficulty": 3,
+      "hook": "Severe unilateral pelvic pain with nausea is not always ectopic—think torsion and loss of Doppler flow.",
+      "key_finding": "Absent Doppler flow to ovary",
+      "vignette": "23-year-old woman presents with sudden, severe right lower quadrant pain that began 2 hours ago and is associated with nausea and vomiting. She reports a history of intermittent pelvic discomfort. Vitals: T 37.1 C, HR 110/min, BP 112/70 mmHg. Pelvic exam shows marked right adnexal tenderness with minimal cervical motion tenderness. Pregnancy test is negative. Transvaginal ultrasound shows an enlarged right ovary with a heterogeneous mass-like appearance. Color Doppler shows no detectable blood flow to the right ovary.",
+      "short_vignette": "Sudden severe unilateral adnexal pain, negative pregnancy test, enlarged ovary on US, and no Doppler flow.",
+      "stem": "Which ultrasound finding most strongly supports ovarian torsion?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Absent color Doppler flow to the affected ovary",
+          "correct": true,
+          "why": "Torsion compromises venous outflow first and can progress to arterial occlusion, causing decreased or absent Doppler flow. The vignette’s negative pregnancy test and abrupt unilateral pain support a torsion mechanism.",
+          "would_make_right": "Keep the same sudden unilateral pain, negative pregnancy test, enlarged ovary on ultrasound, and specify that Doppler shows absent flow."
+        },
+        {
+          "letter": "B",
+          "text": "Increased Doppler flow with peripheral ovarian hyperemia",
+          "correct": false,
+          "why": "Hyperemia suggests inflammatory processes (eg, pelvic inflammatory disease) rather than torsion-related vascular occlusion. Torsion is characterized by reduced or absent flow.",
+          "would_make_right": "Replace the Doppler result with increased peripheral flow while describing fever or mucopurulent discharge."
+        },
+        {
+          "letter": "C",
+          "text": "Normal-sized ovary with a thin-walled simple cyst and no adnexal tenderness",
+          "correct": false,
+          "why": "A normal-sized ovary and lack of significant tenderness argues against torsion. Simple cyst findings alone are not consistent with the acute torsion presentation.",
+          "would_make_right": "Change the ultrasound to normal ovarian size and the exam to minimal or no adnexal tenderness."
+        },
+        {
+          "letter": "D",
+          "text": "Positive pregnancy test with free pelvic fluid on ultrasound",
+          "correct": false,
+          "why": "A positive pregnancy test with free fluid raises concern for ectopic pregnancy, not torsion. The vignette explicitly provides a negative pregnancy test.",
+          "would_make_right": "Change the pregnancy test result to positive and describe findings consistent with ectopic pregnancy."
+        },
+        {
+          "letter": "E",
+          "text": "Thickened fallopian tube with tubo-ovarian abscess fluid collection",
+          "correct": false,
+          "why": "A tubo-ovarian abscess reflects infection with inflammation and abscess formation rather than a twisted vascular pedicle. Doppler flow loss is not the defining feature described.",
+          "would_make_right": "Add fever and cervical motion tenderness and describe a tubo-ovarian abscess on ultrasound rather than Doppler flow absence."
+        }
+      ],
+      "rule": "In suspected ovarian torsion, acute unilateral pain plus ultrasound evidence of impaired ovarian blood flow is decisive.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - OB/GYN (Pelvic Pain; Gynecologic Emergencies)",
+        "ACOG practice bulletin or standard gynecologic emergency references on torsion imaging (Doppler flow)"
+      ],
+      "id": "obgyn-ovarian-torsion-severe-unilateral-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-23",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "obgyn",
+      "topic": "Fetal Heart Rate Tracing Interpretation",
+      "difficulty": 3,
+      "hook": "Don’t confuse decreased variability with reassuring status—this tracing is concerning for fetal acidemia, isn’t it?",
+      "key_finding": "Late decelerations with absent variability",
+      "vignette": "A 29-year-old G2P1 at 41 weeks is in labor with painful contractions every 2 minutes. Fetal monitoring shows a baseline heart rate of 145/min. During three consecutive contractions, fetal heart rate begins to fall after the contraction starts, reaching the nadir after the contraction ends. Between contractions, beat-to-beat variation is minimal. Maternal vitals are HR 98/min, BP 118/74 mmHg, afebrile. Urine dip is negative for protein. Amniotic fluid is meconium-stained. What is the interpretation of the fetal heart rate tracing?",
+      "short_vignette": "Baseline 145/min with minimal variability; three late decelerations after contractions end; meconium present. What does this indicate?",
+      "stem": "How should this fetal heart rate tracing be classified?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Reassuring (Category I) fetal status",
+          "correct": false,
+          "why": "Category I requires reassuring baseline, moderate variability, and no late/variable/prolonged decelerations. Late decelerations and absent variability are not compatible with Category I.",
+          "would_make_right": "Change the tracing to show moderate variability and decelerations only early (mirror contractions)."
+        },
+        {
+          "letter": "B",
+          "text": "Indeterminate (Category II) fetal status",
+          "correct": false,
+          "why": "Category II includes many patterns, but recurrent late decelerations with minimal/absent variability indicate fetal compromise trending toward Category III.",
+          "would_make_right": "Change variability to moderate (not minimal/absent) while keeping late decelerations."
+        },
+        {
+          "letter": "C",
+          "text": "Pathologic (Category III) fetal status",
+          "correct": true,
+          "why": "Category III is defined by recurrent late decelerations and/or recurrent variable decelerations with minimal/absent variability, consistent with fetal hypoxia/acidemia risk.",
+          "would_make_right": "Keep minimal variability and recurrent late decelerations but ensure baseline remains abnormal or persists as described."
+        },
+        {
+          "letter": "D",
+          "text": "Chorioamnionitis until proven otherwise",
+          "correct": false,
+          "why": "Chorioamnionitis is suggested by maternal fever, uterine tenderness, and fetal tachycardia. This stem provides no maternal fever or specific inflammatory signs.",
+          "would_make_right": "Add maternal fever (e.g., 38.5°C) and uterine tenderness with fetal tachycardia."
+        },
+        {
+          "letter": "E",
+          "text": "Fetal sleep cycle (normal physiologic variation)",
+          "correct": false,
+          "why": "A sleep cycle can reduce variability briefly, but it does not produce recurrent late decelerations associated with uterine contractions.",
+          "would_make_right": "Change decelerations to none or early decelerations and make variability reduced only transiently (not recurrent late decels)."
+        }
+      ],
+      "rule": "Recurrent late decelerations with minimal/absent variability on fetal monitoring indicates Category III fetal acidemia risk.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Obstetrics/Gynecology: Fetal monitoring and labor complications",
+        "ACOG Practice Bulletin: Intrapartum fetal heart rate monitoring"
+      ],
+      "id": "obgyn-fetal-heart-rate-tracing-interpretation-don-t-confuse-decr",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-23",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

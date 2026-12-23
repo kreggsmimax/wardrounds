@@ -20768,6 +20768,301 @@
         "date": "2026-12-23",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "obgyn",
+      "topic": "Placental Abruption",
+      "difficulty": 3,
+      "hook": "Heavy vaginal bleeding in late pregnancy is not always placenta previa—what complication causes this pain?",
+      "key_finding": "Fetal distress with painful bleeding",
+      "vignette": "A 29-year-old G2P1 at 36 weeks gestation presents with sudden, severe uterine pain and dark vaginal bleeding for 30 minutes. She reports a fall yesterday. Vitals are: HR 118/min, BP 98/64 mmHg, RR 18/min, T 37.0°C. On abdominal exam, the uterus is firm and markedly tender. Fetal heart rate tracing shows recurrent late decelerations. CBC shows hemoglobin 10.8 g/dL. Coagulation studies reveal prolonged PT and a low fibrinogen level.",
+      "short_vignette": "36-week sudden pain + dark bleeding + tender uterus + fetal late decels; low fibrinogen suggests abruption with consumptive coagulopathy.",
+      "stem": "Which diagnosis best explains her painful bleeding and worsening maternal coagulation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Placental abruption",
+          "correct": true,
+          "why": "Placental abruption causes painful vaginal bleeding, uterine tenderness, and fetal heart rate abnormalities. Tissue factor release can lead to DIC-like coagulopathy with decreased fibrinogen and prolonged PT.",
+          "would_make_right": "Change the vignette to include a firm, tender uterus with dark bleeding and add late decelerations plus low fibrinogen/↑PT."
+        },
+        {
+          "letter": "B",
+          "text": "Placenta previa",
+          "correct": false,
+          "why": "Placenta previa typically presents with painless bright red bleeding and does not cause the uterine tenderness/fetal distress pattern described. Coagulopathy with low fibrinogen is not expected.",
+          "would_make_right": "Replace uterine tenderness with a non-tender abdomen and change bleeding to painless bright red bleeding; remove low fibrinogen and prolonged PT."
+        },
+        {
+          "letter": "C",
+          "text": "Normal labor with cervical dilation",
+          "correct": false,
+          "why": "Normal labor pain is due to rhythmic uterine contractions and usually lacks uterine boardlike tenderness and consumptive coagulopathy. Sudden late pregnancy fetal heart rate changes with DIC features suggest a pathology.",
+          "would_make_right": "Add regular contraction timing with cervical dilation findings and normalize PT/fibrinogen."
+        },
+        {
+          "letter": "D",
+          "text": "Uterine rupture",
+          "correct": false,
+          "why": "Uterine rupture often occurs in the setting of prior uterine surgery and is associated with loss of fetal station and severe maternal instability. The vignette lacks prior uterine scar history and highlights coagulopathy consistent with placental abruption.",
+          "would_make_right": "Add a history of prior cesarean with progressive contractions, sudden loss of fetal heart tones, and exam suggesting fetal parts outside the uterus."
+        },
+        {
+          "letter": "E",
+          "text": "Vasa previa",
+          "correct": false,
+          "why": "Vasa previa classically causes painless bleeding after rupture of membranes with acute fetal bradycardia. Maternal uterine tenderness and DIC-type lab abnormalities are not typical.",
+          "would_make_right": "Change to painless bleeding with ruptured membranes and sudden fetal bradycardia; remove uterine tenderness and coagulopathy."
+        }
+      ],
+      "rule": "In placental abruption, painful vaginal bleeding plus fetal distress can be accompanied by consumptive coagulopathy (low fibrinogen, prolonged PT).",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Ob/Gyn: Pregnancy Complications",
+        "ACOG practice bulletin on management of placenta previa and placental abruption"
+      ],
+      "id": "obgyn-placental-abruption-heavy-vaginal-blee",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-23",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "peds",
+      "topic": "Neonatal Jaundice",
+      "difficulty": 2,
+      "hook": "Think unconjugated hyperbilirubinemia, not hepatic failure—when does “physiologic” jaundice peak?",
+      "key_finding": "Peak at 3–5 days",
+      "vignette": "A 3-day-old male infant is brought for yellowing of the skin noticed at birth discharge. He was born at 39 weeks by spontaneous vaginal delivery. He feeds well and has normal urine and stool output. Vitals: T 36.7°C (98.1°F), HR 140/min, RR 40/min. Physical exam shows mild jaundice without hepatosplenomegaly. Labs: total bilirubin 12.8 mg/dL (normal for age range), direct bilirubin 0.3 mg/dL, hemoglobin 14.5 g/dL, and reticulocyte count 2%. No family history of hemolysis is reported. The mother says the jaundice seems worse today. Which timing pattern best explains this presentation?",
+      "short_vignette": "Term infant with worsening jaundice at day 3, T bili 12.8 mg/dL mostly unconjugated, normal exam. When should physiologic jaundice peak?",
+      "stem": "This infant’s presentation is most consistent with physiologic jaundice; when does it typically peak?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Within the first 24 hours of life",
+          "correct": false,
+          "why": "Physiologic jaundice is due to increased bilirubin production and immature conjugation, which typically worsens after birth rather than peaking immediately. Early marked jaundice suggests a pathologic process.",
+          "would_make_right": "Change the vignette to start jaundice and measure bilirubin at 12 hours of age, with rapid rise to a high total bilirubin."
+        },
+        {
+          "letter": "B",
+          "text": "At 3 to 5 days of life",
+          "correct": true,
+          "why": "In term neonates, physiologic unconjugated hyperbilirubinemia usually peaks around days 3–5. The low direct (conjugated) bilirubin and benign clinical exam support this.",
+          "would_make_right": "Keep the infant at 3 days with low direct bilirubin and mild total bilirubin, and ask when it peaks."
+        },
+        {
+          "letter": "C",
+          "text": "At 1 to 2 weeks of life",
+          "correct": false,
+          "why": "Peak bilirubin levels for physiologic jaundice occur earlier in term infants. A later peak should prompt evaluation for prolonged breastfeeding-associated jaundice or other causes.",
+          "would_make_right": "Change the vignette to 10–14 days of age with persistent jaundice and ask about the expected peak timing."
+        },
+        {
+          "letter": "D",
+          "text": "Within 1 to 2 days after birth discharge",
+          "correct": false,
+          "why": "Discharge timing varies and is not a standard physiologic peak reference. The question is about neonatal physiologic bilirubin kinetics, which are age-specific.",
+          "would_make_right": "Specify discharge occurred at day 1 and then set jaundice worsening to occur at day 2, asking when physiologic jaundice peaks instead."
+        },
+        {
+          "letter": "E",
+          "text": "After 3 weeks of life, when breastfeeding ends",
+          "correct": false,
+          "why": "Physiologic jaundice does not peak after 3 weeks and is not defined by weaning. Prolonged jaundice beyond typical windows should suggest pathology or breastfeeding-related causes, not physiologic kinetics.",
+          "would_make_right": "Change the vignette to a 4-week-old with jaundice and cessation of feeds, then ask about causes of prolonged jaundice rather than physiologic peak."
+        }
+      ],
+      "rule": "In term neonates, physiologic unconjugated jaundice rises after birth and peaks around days 3–5.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Peds: Jaundice",
+        "Physiologic neonatal hyperbilirubinemia timing (standard pediatrics references)"
+      ],
+      "id": "peds-neonatal-jaundice-think-unconjugated",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-23",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "peds",
+      "topic": "Neonatal Respiratory Distress Syndrome",
+      "difficulty": 3,
+      "hook": "This newborn’s breathing problem is not from infection or airway obstruction—it's surfactant deficiency, right?",
+      "key_finding": "Diffuse ground-glass opacities on CXR",
+      "vignette": "A 2-day-old male is born at 30 weeks gestation to a mother with no prenatal infections. He develops progressive tachypnea and grunting since birth. Vitals: HR 172/min, RR 78/min, SpO2 84% on room air, temp 36.6°C. Exam shows mild retractions and decreased air movement bilaterally without focal crackles. Chest x-ray shows diffuse reticulogranular “ground-glass” appearance and low lung volumes. ABG on room air: pH 7.22, PaCO2 58 mmHg, PaO2 46 mmHg. CBC: WBC 14,000/mm3. Blood cultures are pending.",
+      "short_vignette": "Preterm 2-day-old with diffuse ground-glass CXR and hypoxemia. What mechanism best explains this?",
+      "stem": "Which mechanism best explains this infant’s respiratory distress?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Surfactant deficiency causing alveolar collapse and low lung compliance",
+          "correct": true,
+          "why": "Neonatal RDS is classically caused by insufficient surfactant from immature type II pneumocytes, leading to alveolar collapse and impaired gas exchange.",
+          "would_make_right": "Keep the preterm gestational age and diffuse ground-glass/low-volume CXR; specify maternal diabetes or lack of antenatal steroids to increase surfactant immaturity."
+        },
+        {
+          "letter": "B",
+          "text": "Surfactant overproduction leading to pulmonary edema and shunt physiology",
+          "correct": false,
+          "why": "RDS results from too little surfactant, not excess. Pulmonary edema/shunt physiology would be expected to present differently and not cause the classic diffuse atelectasis pattern.",
+          "would_make_right": "Change the CXR to focal airspace opacities with cardiomegaly and include an echocardiogram supporting congenital cardiac failure, making a volume-overload mechanism relevant."
+        },
+        {
+          "letter": "C",
+          "text": "Mechanical obstruction from retained secretions causing focal collapse",
+          "correct": false,
+          "why": "Airway obstruction typically causes asymmetric findings or focal atelectasis. RDS is diffuse due to widespread alveolar collapse from surfactant deficiency.",
+          "would_make_right": "Alter the exam to show focal decreased breath sounds and make the CXR demonstrate a single-lobe atelectasis pattern rather than diffuse ground-glass changes."
+        },
+        {
+          "letter": "D",
+          "text": "Transplacental infection causing neutrophil-driven alveolar filling",
+          "correct": false,
+          "why": "While sepsis can mimic RDS, the stem provides no infectious symptoms and the decisive imaging pattern is characteristic of surfactant deficiency rather than infiltrates from infection.",
+          "would_make_right": "Add fever, maternal chorioamnionitis, elevated inflammatory markers (e.g., markedly high CRP), and CXR showing focal lobar consolidation to support neonatal pneumonia."
+        },
+        {
+          "letter": "E",
+          "text": "A lack of pulmonary vasoconstriction leading to excessive pulmonary blood flow",
+          "correct": false,
+          "why": "Failure of vasoconstriction is associated with persistent fetal circulation physiology and pulmonary overcirculation, not the diffuse alveolar collapse seen in RDS.",
+          "would_make_right": "Include evidence of persistent pulmonary hypertension (e.g., pre/post-ductal SpO2 differential) and a CXR not dominated by low-volume ground-glass atelectasis."
+        }
+      ],
+      "rule": "In a preterm neonate with diffuse ground-glass, low-volume chest imaging, think surfactant deficiency from immature type II pneumocytes.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory Distress Syndrome (Newborn)",
+        "UpToDate/Neonatal RDS overview (surfactant deficiency and CXR pattern)"
+      ],
+      "id": "peds-neonatal-respiratory-distress-syndrome-this-newborn-s-bre",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-23",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "peds",
+      "topic": "Intussusception",
+      "difficulty": 2,
+      "hook": "This child has bilious vomiting, but the trap is diagnosing obstruction without the classic currant jelly stool.",
+      "key_finding": "Currant jelly stool and sausage mass",
+      "vignette": "An 8-month-old boy is brought to the ED for episodes of severe, intermittent abdominal pain. The mother reports he has been crying suddenly every 10-15 minutes, then appears lethargic between episodes. Today he developed vomiting and became dehydrated. Rectal exam shows gross blood mixed with stool. Vitals: T 38.1°C, HR 160/min, RR 32/min. Abdomen shows a firm, mobile mass in the right lower quadrant. Abdominal ultrasound demonstrates a target-like mass.",
+      "short_vignette": "8-month-old with episodic crying, right lower quadrant sausage-shaped mass, blood per rectum, and target ultrasound.",
+      "stem": "Which bedside finding best supports the diagnosis of intussusception?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Currant jelly stool",
+          "correct": true,
+          "why": "Mucosal ischemia from telescoping bowel leads to blood and mucus in stool, classically described as currant jelly.",
+          "would_make_right": "Keep the current vignette and ensure rectal exam explicitly documents blood-tinged mucus, as stated."
+        },
+        {
+          "letter": "B",
+          "text": "A scaphoid abdomen with absent bowel sounds",
+          "correct": false,
+          "why": "A scaphoid, “empty” abdomen with absent bowel sounds suggests obstruction with ileus patterns such as paralytic ileus, not intussusception.",
+          "would_make_right": "Replace the mass and target ultrasound with generalized bowel distention consistent with paralytic ileus."
+        },
+        {
+          "letter": "C",
+          "text": "Painless hematochezia with normal abdominal exam",
+          "correct": false,
+          "why": "Painless bleeding and a normal exam are more consistent with conditions like Meckel diverticulum or vascular causes rather than a telescoping mass.",
+          "would_make_right": "Remove episodic pain/crying and the right lower quadrant mass, and change the ultrasound result to a normal study."
+        },
+        {
+          "letter": "D",
+          "text": "Green vomit plus severe metabolic alkalosis",
+          "correct": false,
+          "why": "Green (bilious) emesis can occur with many obstructions, but metabolic alkalosis classically points to prolonged gastric loss (eg, pyloric process), not intussusception.",
+          "would_make_right": "Change the age and add findings consistent with pyloric obstruction (eg, persistent nonbilious emesis turning bilious after worsening) and remove rectal bleeding."
+        },
+        {
+          "letter": "E",
+          "text": "Progressive abdominal distention without intermittent pain",
+          "correct": false,
+          "why": "Continuous distention without colicky episodes argues against intussusception, which typically presents with intermittent, crampy pain.",
+          "would_make_right": "Replace the intermittent crying episodes with constant pain and document no blood per rectum and no palpable mass."
+        }
+      ],
+      "rule": "In intussusception, mucosal ischemia from telescoping bowel causes intermittent colicky pain and blood-mucus “currant jelly” stool.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Gastrointestinal/Intussusception (Pediatrics)",
+        "SickKids/ACR Appropriateness Criteria for pediatric abdominal imaging (diagnostic context)"
+      ],
+      "id": "peds-intussusception-this-child-has-bil",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-23",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "peds",
+      "topic": "Hirschsprung Disease",
+      "difficulty": 2,
+      "hook": "This baby’s constipation is NOT from diet—it’s about absent enteric ganglion cells.",
+      "key_finding": "Failure to pass meconium",
+      "vignette": "A 2-day-old male newborn has not passed meconium. Over the next 24 hours, he develops progressive abdominal distension and bilious vomiting. Temperature is 36.8°C (98.2°F), heart rate 142/min, and blood pressure 78/44 mmHg. Abdominal exam shows tympany without focal peritonitis. Plain abdominal radiograph shows diffuse gaseous bowel distention. A rectal exam reveals an empty rectum with no stool. Later, a rectal suction biopsy demonstrates absent ganglion cells in the submucosal and myenteric plexuses.",
+      "short_vignette": "Newborn fails to pass meconium, distended abdomen, bilious emesis; rectal exam empty; biopsy lacks enteric ganglion cells.",
+      "stem": "Which embryologic problem best explains this patient’s Hirschsprung disease?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Failure of neural crest cells to migrate to the distal colon",
+          "correct": true,
+          "why": "Hirschsprung disease results from aganglionosis due to impaired migration of enteric nervous system precursors via the vagal pathway. Absence of submucosal (Meissner) and myenteric (Auerbach) ganglion cells causes functional obstruction.",
+          "would_make_right": "Change the vignette to mention failure of neural crest-derived enteric precursors to reach the distal bowel, while keeping absent ganglion cells on biopsy."
+        },
+        {
+          "letter": "B",
+          "text": "Autoimmune destruction of enteric neurons beginning after birth",
+          "correct": false,
+          "why": "Hirschsprung disease is congenital and presents in the neonatal period. Autoimmune-mediated destruction would not explain absent ganglion cells from impaired embryologic migration.",
+          "would_make_right": "Modify the vignette to include autoimmune findings (e.g., chronic inflammatory symptoms later in childhood) and remove the neonatal onset with absent ganglion cells."
+        },
+        {
+          "letter": "C",
+          "text": "Increased nitric oxide production causing colonic smooth muscle relaxation failure",
+          "correct": false,
+          "why": "Nitric oxide is an inhibitory neurotransmitter; the disorder is inadequate inhibitory enteric ganglia, not excess nitric oxide. The biopsy finding specifies absent ganglion cells.",
+          "would_make_right": "Replace biopsy language with intact ganglion cells but abnormal neurotransmitter signaling, and change onset away from failure to pass meconium."
+        },
+        {
+          "letter": "D",
+          "text": "Failure of apoptosis of fetal enterocytes leading to mechanical obstruction",
+          "correct": false,
+          "why": "That would suggest a mucosal/structural obstructive process, not aganglionosis of the enteric plexuses. The vignette explicitly shows absent ganglion cells.",
+          "would_make_right": "Change the biopsy result to show abnormal mucosal persistence with ganglion cells present, and describe an anatomic luminal blockage."
+        },
+        {
+          "letter": "E",
+          "text": "Inadequate myelination of the vagus nerve causing intermittent motility",
+          "correct": false,
+          "why": "Intermittent motility problems from peripheral nerve dysfunction do not produce absence of enteric ganglion cells. Hirschsprung presents as a functional obstruction from aganglionosis.",
+          "would_make_right": "Alter the vignette to describe intermittent symptoms with preserved biopsy ganglion cells and no distal aganglionosis."
+        }
+      ],
+      "rule": "Congenital constipation with failure to pass meconium and aganglionosis is explained by failed neural crest migration to the distal bowel.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Gastrointestinal Disorders (Hirschsprung disease)",
+        "Standard embryology/neural crest migration teaching for enteric nervous system"
+      ],
+      "id": "peds-hirschsprung-disease-this-baby-s-consti",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-23",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

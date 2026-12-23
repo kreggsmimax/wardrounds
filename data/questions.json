@@ -20473,6 +20473,301 @@
         "date": "2026-12-23",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Cyclosporine Adverse Effects",
+      "difficulty": 2,
+      "hook": "This immunosuppressant causes nephrotoxicity, but don’t confuse it with cisplatin.",
+      "key_finding": "Elevated serum creatinine",
+      "vignette": "A 45-year-old woman who received a kidney transplant 3 months ago is taking cyclosporine and low-dose prednisone. Over several days, she develops malaise and reduced urine output. Vitals are T 37.0 C, HR 92/min, BP 148/92 mm Hg, RR 16/min. Serum creatinine rises from a baseline of 0.9 mg/dL to 2.1 mg/dL. Urinalysis shows no casts and minimal protein. Which adverse effect mechanism best explains her kidney injury?",
+      "short_vignette": "3 months post-transplant on cyclosporine: rising creatinine without casts—likely vasoconstriction-driven nephrotoxicity.",
+      "stem": "What mechanism best explains this patient’s renal injury while taking cyclosporine?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Afferent arteriolar vasoconstriction with reduced renal perfusion",
+          "correct": true,
+          "why": "Cyclosporine commonly causes dose-dependent nephrotoxicity via vasoconstriction of the afferent arteriole, lowering GFR and raising creatinine. The vignette’s creatinine rise with minimal urinary findings fits a hemodynamic pattern.",
+          "would_make_right": "Include recent higher cyclosporine trough level and add that urine output decreased with stable urinalysis (no casts)."
+        },
+        {
+          "letter": "B",
+          "text": "Direct tubular epithelial toxicity causing granular casts",
+          "correct": false,
+          "why": "Direct tubular injury (eg, classic acute tubular necrosis) typically produces urinary casts and more pronounced urinalysis abnormalities. The vignette explicitly notes no casts and minimal protein.",
+          "would_make_right": "Add muddy brown granular casts on urinalysis and broaden symptoms to include more severe intrinsic AKI findings."
+        },
+        {
+          "letter": "C",
+          "text": "Interleukin-2 receptor blockade leading to chronic lymphocytic nephritis",
+          "correct": false,
+          "why": "Cyclosporine does not block the IL-2 receptor. Also, the clinical course described is typical nephrotoxicity rather than a lymphocytic nephritis pattern.",
+          "would_make_right": "Change the medication to a drug that blocks IL-2 signaling and add biopsy evidence of lymphocytic tubulointerstitial nephritis."
+        },
+        {
+          "letter": "D",
+          "text": "Increased potassium retention from aldosterone receptor antagonism",
+          "correct": false,
+          "why": "Cyclosporine’s key nephrotoxicity is hemodynamic vasoconstriction. Aldosterone antagonists would more directly cause hyperkalemia rather than the described renal perfusion issue pattern.",
+          "would_make_right": "Add hyperkalemia and ECG changes with a medication explicitly used as aldosterone antagonist."
+        },
+        {
+          "letter": "E",
+          "text": "Immune complex deposition causing hematuria and dysmorphic red cells",
+          "correct": false,
+          "why": "Immune complex glomerulonephritis would present with hematuria and specific urinary findings. This vignette shows minimal protein and no cast/hematuria features.",
+          "would_make_right": "Add new gross hematuria with dysmorphic RBCs on urinalysis and a timeline consistent with immune-mediated GN."
+        }
+      ],
+      "rule": "Cyclosporine nephrotoxicity is largely hemodynamic from afferent vasoconstriction, causing a creatinine rise.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Immunosuppressive Drugs / Cyclosporine",
+        "UpToDate review on cyclosporine nephrotoxicity (afferent arteriolar vasoconstriction)"
+      ],
+      "id": "pharm-cyclosporine-adverse-effects-this-immunosuppres",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-23",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "obgyn",
+      "topic": "Preeclampsia Pathophysiology",
+      "difficulty": 3,
+      "hook": "This patient has proteinuria, but the key mechanism is endothelial dysfunction—not primary kidney failure.",
+      "key_finding": "Systolic BP ≥ 140 with proteinuria",
+      "vignette": "A 31-year-old G2P1 woman at 34 weeks gestation presents with new-onset headache and blurry vision. Her BP is 168/104 mmHg. Urinalysis shows 3+ protein. Labs show platelets 98,000/µL, creatinine 1.2 mg/dL, and AST/ALT 68/74 U/L. She denies chronic hypertension. Fetal monitoring shows decreased variability. She asks what process in her blood vessels causes these findings.",
+      "short_vignette": "34 weeks, BP 168/104, 3+ protein, platelets 98k, elevated AST/ALT—what endothelial mechanism explains preeclampsia?",
+      "stem": "Which mechanism best explains the systemic endothelial dysfunction in preeclampsia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Placental ischemia increases antiangiogenic factors causing generalized endothelial activation",
+          "correct": true,
+          "why": "Preeclampsia is driven by abnormal placentation leading to ischemia and increased antiangiogenic signaling, which activates endothelium and causes hypertension, proteinuria, and multi-organ effects.",
+          "would_make_right": "Add a note that screening or serum markers show elevated antiangiogenic factor levels (e.g., sFlt-1), while maintaining the same BP, proteinuria, and labs."
+        },
+        {
+          "letter": "B",
+          "text": "Loss of podocyte nephrin directly causes isolated glomerulonephritis without systemic findings",
+          "correct": false,
+          "why": "That describes a primary glomerular podocyte disorder and would not explain thrombocytopenia, liver enzyme elevation, and the diffuse vascular/end-organ effects seen here.",
+          "would_make_right": "Change the vignette to a patient with isolated proteinuria and normal platelets and AST/ALT, with no hypertension or other end-organ involvement."
+        },
+        {
+          "letter": "C",
+          "text": "Inadequate thromboxane production leads to bleeding risk and hypotension",
+          "correct": false,
+          "why": "Preeclampsia is characterized by hypertension and endothelial dysfunction; inadequate thromboxane would not produce the vasoconstriction and multi-organ pattern.",
+          "would_make_right": "Replace hypertension with hypotension and remove proteinuria, thrombocytopenia, and transaminitis so a bleeding tendency becomes the focus."
+        },
+        {
+          "letter": "D",
+          "text": "Antithrombin deficiency causes arterial clots from defective coagulation control",
+          "correct": false,
+          "why": "This targets a primary hypercoagulable state; preeclampsia’s hallmark is endothelial activation from antiangiogenic signaling, not a coagulation factor deficiency as the primary driver.",
+          "would_make_right": "Add a history of recurrent arterial thromboses and confirm a hereditary antithrombin deficiency, while eliminating hypertension/proteinuria as presenting features."
+        },
+        {
+          "letter": "E",
+          "text": "Excess nitric oxide synthesis produces vasodilation and worsening renal perfusion",
+          "correct": false,
+          "why": "Excess nitric oxide would tend toward vasodilation, not the hypertension and endothelial dysfunction pattern of preeclampsia.",
+          "would_make_right": "Reverse the vascular phenotype in the vignette (e.g., hypotension and signs of vasodilation) and remove hypertension/proteinuria."
+        }
+      ],
+      "rule": "Preeclampsia results from abnormal placentation causing antiangiogenic-driven endothelial dysfunction, producing hypertension and proteinuria.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Preeclampsia",
+        "ACOG Practice Bulletin: Gestational Hypertension and Preeclampsia"
+      ],
+      "id": "obgyn-preeclampsia-pathophysiology-this-patient-has-p",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-23",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "obgyn",
+      "topic": "Endometrial Cancer",
+      "difficulty": 2,
+      "hook": "“She’s obese with irregular bleeding—so this must be estrogen deficiency, right?”",
+      "key_finding": "Unopposed estrogen: endometrial hyperplasia",
+      "vignette": "A 62-year-old postmenopausal woman presents with 6 months of progressively worsening vaginal spotting. She has central obesity and type 2 diabetes. Temperature is 37.0°C (98.6°F). Blood pressure is 128/78 mmHg, pulse 86/min. Pelvic ultrasound shows a thickened endometrial stripe. Endometrial biopsy demonstrates endometrioid adenocarcinoma. Labs show fasting glucose 162 mg/dL. Which underlying hormonal mechanism best explains her increased risk?",
+      "short_vignette": "Postmenopausal obese woman with thickened endometrium and endometrioid adenocarcinoma. Which hormonal mechanism increases risk?",
+      "stem": "Which underlying hormonal mechanism most explains her risk of endometrial cancer?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Chronic unopposed estrogen from peripheral aromatization",
+          "correct": true,
+          "why": "Postmenopausal women generate estrogen mainly through peripheral conversion of androgens. Without adequate progesterone opposition, continuous estrogen stimulates endometrial proliferation, predisposing to hyperplasia and cancer.",
+          "would_make_right": "Change the vignette to include anovulatory bleeding or anovulatory PCOS history (no progesterone opposition), and keep the endometrioid adenocarcinoma and thickened endometrium."
+        },
+        {
+          "letter": "B",
+          "text": "Low estrogen levels causing atrophic endometrium and carcinoma",
+          "correct": false,
+          "why": "Endometrial cancer classically involves estrogen-driven proliferation, not atrophic endometrium from estrogen deficiency.",
+          "would_make_right": "Make the biopsy show cervical squamous cell carcinoma instead, and specify risk factors like HPV—this would not be an endometrial mechanism."
+        },
+        {
+          "letter": "C",
+          "text": "Defective mismatch repair leading primarily to endometrial stromal sarcoma",
+          "correct": false,
+          "why": "Mismatch repair syndromes increase risk for endometrial (often endometrioid) carcinoma, but the vignette is asking for the major mechanism of risk presented by obesity in postmenopause. Also, the diagnosis provided is endometrioid adenocarcinoma.",
+          "would_make_right": "Add a family history of Lynch-associated cancers and specify mismatch repair loss on immunohistochemistry; that would better support an inherited mismatch repair mechanism."
+        },
+        {
+          "letter": "D",
+          "text": "HPV-driven malignant transformation of glandular cervical cells",
+          "correct": false,
+          "why": "HPV is associated with cervical cancer, not endometrial endometrioid adenocarcinoma. The lesion described is endometrial.",
+          "would_make_right": "Change the biopsy to show cervical glandular dysplasia/cancer and include abnormal Pap smear findings; then HPV would become the relevant mechanism."
+        },
+        {
+          "letter": "E",
+          "text": "Hyperprolactinemia causing direct endometrial invasion",
+          "correct": false,
+          "why": "Hyperprolactinemia can cause menstrual irregularities via gonadotropin suppression, but it is not the primary mechanism of endometrial cancer risk described by classic postmenopausal obesity.",
+          "would_make_right": "Add markedly elevated prolactin with galactorrhea and amenorrhea, and describe anovulatory cycles; this shifts the explanation toward hormonally mediated anovulation rather than peripheral estrogen excess."
+        }
+      ],
+      "rule": "In endometrial cancer risk, continuous estrogen without progesterone opposition promotes endometrial hyperplasia to carcinoma.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - OB/GYN (Endometrial Cancer/Hyperplasia)",
+        "Endometrial hyperplasia/cancer pathophysiology (major USMLE review summaries)"
+      ],
+      "id": "obgyn-endometrial-cancer-she-s-obese-with-i",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-23",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "obgyn",
+      "topic": "Ovarian Cancer Histology",
+      "difficulty": 3,
+      "hook": "Don’t confuse ovarian cancer with endometrial cancer—check histology and marker pattern, not symptoms.",
+      "key_finding": "Psammoma bodies and CA-125",
+      "vignette": "A 63-year-old postmenopausal woman reports progressive abdominal bloating and early satiety for 3 months. Exam shows mild distention with ascites; pelvic exam is limited by pain. Vitals are stable: BP 128/74 mmHg, HR 92/min, RR 16/min, T 36.8°C. Serum CA-125 is elevated at 540 U/mL. Transvaginal ultrasound shows a complex ovarian mass with peritoneal fluid. Paracentesis reveals malignant cells. Immunohistochemistry shows tumor cells staining positive for PAX8 and displaying numerous psammoma bodies. Which diagnosis best explains this pattern?",
+      "short_vignette": "63F with complex ovarian mass, ascites, CA-125 540, PAX8+ tumor, psammoma bodies—what ovarian cancer type?",
+      "stem": "Which specific histologic pattern best matches this ovarian malignancy?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "High-grade serous carcinoma with psammoma bodies",
+          "correct": true,
+          "why": "High-grade serous ovarian carcinoma commonly presents with ascites and elevated CA-125. Psammoma bodies are a classic histologic clue for serous tumors, and PAX8 supports Müllerian (ovarian) origin.",
+          "would_make_right": "Replace the vignette’s histology description with “numerous psammoma bodies in a serous tumor pattern” and keep PAX8 positivity and CA-125 elevation."
+        },
+        {
+          "letter": "B",
+          "text": "Mucinous cystadenocarcinoma with abundant extracellular mucin",
+          "correct": false,
+          "why": "Mucinous tumors typically show abundant extracellular mucin and different marker patterns; psammoma bodies are not the defining feature described here.",
+          "would_make_right": "Change the malignant cells description to “large pools of extracellular mucin” and remove psammoma bodies from the histology."
+        },
+        {
+          "letter": "C",
+          "text": "Clear cell carcinoma associated with endometriosis and hobnail cells",
+          "correct": false,
+          "why": "Clear cell carcinoma is linked to endometriosis and is characterized by clear cytoplasm and hobnail morphology, not psammoma bodies as the primary clue.",
+          "would_make_right": "Add “history of endometriosis” and specify “clear cells with hobnail morphology,” while keeping the rest similar."
+        },
+        {
+          "letter": "D",
+          "text": "Endometrioid adenocarcinoma resembling endometrial glands",
+          "correct": false,
+          "why": "Endometrioid tumors mimic endometrial glands/histology and are typically associated with endometrial pathology; the vignette emphasizes psammoma bodies and serous-type features.",
+          "would_make_right": "Replace psammoma bodies with “gland-forming tumor resembling endometrium” and add a description of concurrent endometrial findings."
+        },
+        {
+          "letter": "E",
+          "text": "Granulosa cell tumor producing inhibin and estrogen",
+          "correct": false,
+          "why": "Granulosa cell tumors often cause hyperestrogenic symptoms and show inhibin positivity rather than the serous pattern with psammoma bodies and CA-125-driven ascites presentation.",
+          "would_make_right": "Include symptoms of estrogen excess and add labs showing elevated inhibin, removing the psammoma bodies description."
+        }
+      ],
+      "rule": "In postmenopausal women with ascites and markedly elevated CA-125, ovarian serous tumors are suggested by psammoma bodies and Müllerian marker positivity.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Ovarian Cancer",
+        "ACOG Practice Bulletin: Management of Ovarian Cancer (histology patterns overview)"
+      ],
+      "id": "obgyn-ovarian-cancer-histology-don-t-confuse-ovar",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-23",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "obgyn",
+      "topic": "Menopause",
+      "difficulty": 2,
+      "hook": "You’re told hot flashes are from thyroid disease—identify the correct menopause mechanism instead.",
+      "key_finding": "Loss of ovarian estrogen production",
+      "vignette": "A 52-year-old woman reports 3 months of sudden episodes of warmth and sweating, followed by chills. She also has irregular menses that have become absent for 8 months. Vitals are T 36.8°C, HR 86/min, BP 122/74 mmHg. Pelvic exam shows vaginal dryness and decreased lubrication. Laboratory studies show FSH 78 mIU/mL and estradiol 18 pg/mL. TSH is 2.1 µIU/mL. She asks why these symptoms started abruptly at her age.",
+      "short_vignette": "52F with 8 months amenorrhea, FSH 78, estradiol low, hot flashes and vaginal dryness. Mechanism behind symptoms?",
+      "stem": "What mechanism best explains her hot flashes and vaginal dryness?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Reduced ovarian estrogen leads to widened hypothalamic thermoneutral zone",
+          "correct": true,
+          "why": "Menopause causes declining estrogen, which alters hypothalamic thermoregulation, producing hot flashes. The same low-estrogen state contributes to urogenital atrophy and dryness.",
+          "would_make_right": "Add a sentence noting declining estrogen from ovarian follicular depletion (e.g., “estradiol is low due to ovarian senescence”), keeping FSH high."
+        },
+        {
+          "letter": "B",
+          "text": "Low progesterone causes failure of endometrial shedding and prevents thermoregulation",
+          "correct": false,
+          "why": "Progesterone relates to endometrial stability and menstrual cycling, but it does not explain the hypothalamic thermoneutral zone change responsible for hot flashes.",
+          "would_make_right": "Change the vignette to show normal estrogen levels with isolated low progesterone while FSH and estradiol remain normal."
+        },
+        {
+          "letter": "C",
+          "text": "Autoimmune oophoritis destroys ovaries, requiring thyroid hormone replacement",
+          "correct": false,
+          "why": "Autoimmune causes can lead to ovarian failure, but the vignette specifically shows menopausal pattern with normal TSH and does not present features suggesting thyroid disease or autoimmune thyroid pathology.",
+          "would_make_right": "Replace TSH 2.1 with elevated TSH and low free T4, and add autoimmune history (eg, anti-thyroid antibodies) while ovarian failure remains secondary."
+        },
+        {
+          "letter": "D",
+          "text": "Increased LH directly causes vasodilation independent of estrogen",
+          "correct": false,
+          "why": "Although LH/FSH often rise in menopause, the central symptom mechanism is loss of estrogen’s effect on hypothalamic thermoregulation, not LH-driven vasodilation.",
+          "would_make_right": "Set estrogen to normal-high and keep FSH/LH high; then hot flashes would be less attributable to estrogen loss."
+        },
+        {
+          "letter": "E",
+          "text": "Chronic hyperestrogenism leads to endometrial proliferation and estrogen-dominant hot flashes",
+          "correct": false,
+          "why": "Hot flashes in menopause occur with estrogen withdrawal, not estrogen excess. Hyperestrogenism would not produce high FSH with low estradiol.",
+          "would_make_right": "Change estradiol from 18 pg/mL to elevated levels and make FSH not high, while keeping amenorrhea as the primary complaint."
+        }
+      ],
+      "rule": "In menopause, falling estrogen alters hypothalamic thermoregulation, causing hot flashes, and low estrogen causes vaginal atrophy.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - OB/GYN: Menopause and Hormonal Changes",
+        "ACOG Practice Bulletin: Management of Menopausal Symptoms"
+      ],
+      "id": "obgyn-menopause-you-re-told-hot-fl",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-23",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

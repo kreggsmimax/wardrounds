@@ -20001,6 +20001,301 @@
         "date": "2026-12-22",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "id",
+      "topic": "Malaria: Plasmodium Species Identification",
+      "difficulty": 3,
+      "hook": "You think fever timing alone identifies the species, but the blood smear pattern matters most.",
+      "key_finding": "RBCs with banana-shaped gametocytes",
+      "vignette": "A 28-year-old man returns from rural West Africa after 3 months. He develops recurrent fevers and chills every 48 hours for 2 weeks. Exam shows mild jaundice and splenomegaly. Vitals: T 39.6 C, HR 104/min, BP 112/68 mmHg. CBC shows hemoglobin 10.2 g/dL and platelets 95,000/mm3. Peripheral blood smear demonstrates multiple infected erythrocytes with banana-shaped forms and sometimes multiple parasites per red cell. Which Plasmodium species is most likely responsible?",
+      "short_vignette": "Traveler with 48-hour fevers has smear showing banana-shaped infected RBCs and multiple parasites per cell.",
+      "stem": "Which Plasmodium species best explains this smear finding?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Plasmodium falciparum",
+          "correct": true,
+          "why": "P. falciparum classically infects RBCs and can show banana-shaped gametocytes on smear. It is also associated with high parasitemia and more severe disease.",
+          "would_make_right": "Specify “banana-shaped gametocytes on smear” and “multiple parasites per RBC,” as already stated."
+        },
+        {
+          "letter": "B",
+          "text": "Plasmodium vivax",
+          "correct": false,
+          "why": "P. vivax is associated with enlargement of infected RBCs (“Schüffner dots”) and relapsing disease due to dormant liver hypnozoites. The vignette’s banana-shaped forms argue against it.",
+          "would_make_right": "Change smear to show “enlarged RBCs with Schüffner dots” and remove banana-shaped gametocytes."
+        },
+        {
+          "letter": "C",
+          "text": "Plasmodium malariae",
+          "correct": false,
+          "why": "P. malariae causes tertian malaria every 72 hours and typically shows band-form trophozoites (“fewer parasites”). The vignette emphasizes banana-shaped forms and multiple parasites per RBC.",
+          "would_make_right": "Alter fever pattern to every 72 hours and describe band-form trophozoites with sparse parasitemia."
+        },
+        {
+          "letter": "D",
+          "text": "Plasmodium ovale",
+          "correct": false,
+          "why": "P. ovale produces enlarged, oval RBCs with stippling (Schüffner dots), resembling P. vivax but with distinct RBC morphology. Banana-shaped gametocytes and multiple parasites per RBC point elsewhere.",
+          "would_make_right": "Replace banana-shaped description with “enlarged oval RBCs with Schüffner dots.”"
+        },
+        {
+          "letter": "E",
+          "text": "Trypanosoma brucei",
+          "correct": false,
+          "why": "African trypanosomiasis causes relapsing fevers and CNS involvement but does not produce intraerythrocytic banana-shaped forms on malaria blood smears.",
+          "would_make_right": "Replace the smear finding entirely with findings consistent with trypanosomes (e.g., trypomastigotes in blood) and remove malaria-specific phrasing."
+        }
+      ],
+      "rule": "In malaria, the blood smear morphology and infected RBC appearance identify the Plasmodium species.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Microbiology/Parasites: Malaria",
+        "CDC Malaria Species Identification/Match smear morphology to species"
+      ],
+      "id": "id-malaria-plasmodium-species-identificatio-you-think-fever-ti",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-23",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Opioid Effects on Respiration",
+      "difficulty": 2,
+      "hook": "He says, “Naloxone would help,” but his problem is bradypnea from opioid-induced respiratory depression.",
+      "key_finding": "Pinpoint pupils, RR 8/min",
+      "vignette": "A 34-year-old man is found unresponsive at home. His partner reports he recently took an opioid pain medicine after a dental procedure. On arrival, he is slow to respond and has shallow breathing. Vitals: T 36.8°C, BP 128/74 mmHg, HR 58/min, RR 8/min, SpO2 88% on room air. Pupils are 2 mm and nonreactive. A venous blood gas shows pH 7.28 and PCO2 58 mmHg. Which medication reverses the cause of his hypoventilation?",
+      "short_vignette": "Unresponsive patient with pinpoint pupils and RR 8/min; ABG shows hypercapnic acidosis—consistent with opioid respiratory depression.",
+      "stem": "Which medication would most directly reverse his opioid-induced hypoventilation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Naloxone",
+          "correct": true,
+          "why": "Naloxone is a competitive opioid receptor antagonist that reverses opioid-mediated respiratory depression by displacing opioids from μ receptors.",
+          "would_make_right": "Keep the vignette the same but specify the patient took an opioid agonist; the correct answer remains naloxone."
+        },
+        {
+          "letter": "B",
+          "text": "Flumazenil",
+          "correct": false,
+          "why": "Flumazenil reverses benzodiazepine effects at the GABA-A receptor, not opioid receptor–mediated hypoventilation.",
+          "would_make_right": "Change the history to benzodiazepine overdose (e.g., “took alprazolam”), and provide compatible findings; then flumazenil could become correct."
+        },
+        {
+          "letter": "C",
+          "text": "Physostigmine",
+          "correct": false,
+          "why": "Physostigmine inhibits acetylcholinesterase and treats anticholinergic toxicity; it would not reverse opioid receptor activation causing hypercapnic hypoventilation.",
+          "would_make_right": "Add anticholinergic tox features (e.g., dry skin, urinary retention, delirium, mydriasis) and remove opioid exposure; then physostigmine could be correct."
+        },
+        {
+          "letter": "D",
+          "text": "Bromocriptine",
+          "correct": false,
+          "why": "Bromocriptine is a dopamine agonist used for prolactinomas and Parkinson-related indications; it does not antagonize opioid receptors or reverse opioid respiratory depression.",
+          "would_make_right": "Replace the scenario with a concern for dopamine-responsive hyperprolactinemia symptoms (e.g., galactorrhea) and remove the hypoventilation/CO2 retention."
+        },
+        {
+          "letter": "E",
+          "text": "Romiplostim",
+          "correct": false,
+          "why": "Romiplostim is a thrombopoietin receptor agonist used for immune thrombocytopenia; it has no role in reversing opioid-induced hypoventilation.",
+          "would_make_right": "Change the case to thrombocytopenia with bleeding and omit CNS respiratory depression; then romiplostim could be relevant."
+        }
+      ],
+      "rule": "Opioid overdose causes CNS-mediated hypoventilation with pinpoint pupils; a competitive opioid receptor antagonist reverses it.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology (Opioids; Antidotes)",
+        "USMLE-style pharmacology principles (opioid receptor antagonists)"
+      ],
+      "id": "pharm-opioid-effects-on-respiration-he-says-naloxone-w",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-23",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "gi",
+      "topic": "Cirrhosis Complications",
+      "difficulty": 3,
+      "hook": "This patient’s confusion is from hepatic encephalopathy, not from alcohol withdrawal seizures.",
+      "key_finding": "Flapping tremor and elevated ammonia",
+      "vignette": "A 58-year-old man with long-standing alcohol use disorder presents with worsening confusion and sleep reversal for 3 days. He has known cirrhosis diagnosed 2 years ago. Vitals: T 37.0°C, HR 98/min, BP 112/70 mmHg, RR 16/min. Physical exam shows jaundice, spider angiomas, and asterixis. Labs: total bilirubin 3.4 mg/dL, INR 1.8, creatinine 0.9 mg/dL, and serum ammonia 98 µmol/L. He has no history of seizures, and there are no focal neurologic deficits.",
+      "short_vignette": "Cirrhotic man with confusion and asterixis; ammonia elevated. Ask best diagnosis rather than seizure/withdrawal.",
+      "stem": "Which condition best explains his confusion given his cirrhosis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hepatic encephalopathy",
+          "correct": true,
+          "why": "Cirrhosis with elevated INR and ammonia plus asterixis is classic for hepatic encephalopathy due to impaired hepatic detoxification of nitrogenous waste.",
+          "would_make_right": "Add a day after GI bleeding (e.g., melena) to increase risk of hepatic encephalopathy, keeping ammonia elevated."
+        },
+        {
+          "letter": "B",
+          "text": "Alcohol withdrawal seizures",
+          "correct": false,
+          "why": "Withdrawal seizures typically occur within 6–48 hours of cessation and are characterized by convulsions, not asterixis with elevated ammonia in a known cirrhotic patient.",
+          "would_make_right": "Change the vignette to describe abrupt alcohol cessation 24 hours ago with witnessed generalized tonic-clonic seizures and no asterixis or hyperammonemia."
+        },
+        {
+          "letter": "C",
+          "text": "Intracerebral hemorrhage",
+          "correct": false,
+          "why": "A hemorrhagic stroke would more likely present with sudden focal neurologic deficits and severe headache; ammonia elevation and asterixis point away from primary intracranial bleeding.",
+          "would_make_right": "Add sudden onset severe headache and focal deficits (e.g., right-sided weakness) plus a noncontrast head CT showing hemorrhage."
+        },
+        {
+          "letter": "D",
+          "text": "Hypercalcemic crisis",
+          "correct": false,
+          "why": "Hypercalcemia can cause confusion, but asterixis with elevated ammonia in a cirrhotic patient specifically indicates hepatic encephalopathy.",
+          "would_make_right": "Replace ammonia elevation with markedly increased calcium (e.g., 14 mg/dL) and remove asterixis findings."
+        },
+        {
+          "letter": "E",
+          "text": "Meningitis",
+          "correct": false,
+          "why": "Meningitis presents with fever, neck stiffness, and CSF abnormalities; this vignette lacks infectious signs and instead shows hepatic decompensation findings with asterixis.",
+          "would_make_right": "Add fever, neck stiffness, and CSF pleocytosis results while decreasing liver-specific markers."
+        }
+      ],
+      "rule": "In a patient with cirrhosis, new confusion with asterixis and high ammonia indicates hepatic encephalopathy.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cirrhosis and Complications (Hepatic Encephalopathy)",
+        "AASLD Practice Guidance for Hepatic Encephalopathy"
+      ],
+      "id": "gi-cirrhosis-complications-this-patient-s-con",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-23",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "biostats",
+      "topic": "Likelihood Ratios",
+      "difficulty": 2,
+      "hook": "Many students confuse likelihood ratios with predictive values when interpreting test accuracy.",
+      "key_finding": "LR+ = 10; LR− = 0.1",
+      "vignette": "A 42-year-old man undergoes screening for a disease with 20% baseline prevalence in the clinic. A diagnostic test is positive or negative. For this test, the likelihood ratio for a positive result is 10. The likelihood ratio for a negative result is 0.1. He tests positive. Using the pretest probability of 20% for this setting, what is his approximate posttest probability?",
+      "short_vignette": "Pretest probability 20%. Test LR+ = 10. Ask approximate posttest probability after a positive result.",
+      "stem": "Using the given likelihood ratio, what is the approximate posttest probability after a positive result?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "About 67% posttest probability",
+          "correct": true,
+          "why": "Convert 20% to odds: 0.2/0.8 = 0.25. Multiply by LR+ 10 → posttest odds 2.5. Convert back: 2.5/(1+2.5) = 0.714 (~67–71%).",
+          "would_make_right": "If the vignette changed LR+ from 10 to 7 and kept pretest 20%, the posttest probability would be ~64%, still matching this choice."
+        },
+        {
+          "letter": "B",
+          "text": "About 20% posttest probability",
+          "correct": false,
+          "why": "This assumes the test provides no information. A positive test with LR+ = 10 substantially increases odds relative to baseline.",
+          "would_make_right": "If LR+ were 1 (and LR− = 1), then posttest probability would remain ~20% after either result."
+        },
+        {
+          "letter": "C",
+          "text": "About 90% posttest probability",
+          "correct": false,
+          "why": "90% probability corresponds to odds of 9. With pretest odds 0.25, you would need LR+ = 36 to reach odds 9.",
+          "would_make_right": "If LR+ were 36 (keeping pretest probability at 20%), the posttest probability after a positive test would approach 90%."
+        },
+        {
+          "letter": "D",
+          "text": "About 10% posttest probability",
+          "correct": false,
+          "why": "This is a reversal and would be appropriate for a strong negative result (small LR−), not for a positive result.",
+          "would_make_right": "If the vignette asked about a negative result with LR− = 0.1 (instead of a positive result), posttest probability would be near 3–5%."
+        },
+        {
+          "letter": "E",
+          "text": "About 50% posttest probability",
+          "correct": false,
+          "why": "50% probability corresponds to odds of 1. From pretest odds 0.25, LR+ would need to be 4 to reach odds 1, not 10.",
+          "would_make_right": "If LR+ were 4 (keeping pretest probability 20%), the posttest probability after a positive result would be ~50%."
+        }
+      ],
+      "rule": "Likelihood ratios update odds: posterior odds = prior odds × LR.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Biostatistics (Likelihood Ratios)",
+        "Standard odds-to-probability conversion (Odds = p/(1−p))"
+      ],
+      "id": "biostats-likelihood-ratios-many-students-conf",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-23",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "obgyn",
+      "topic": "Uterine Fibroids",
+      "difficulty": 2,
+      "hook": "A patient with heavy menses asks if this is endometrial cancer—assess the fibroid pattern instead.",
+      "key_finding": "Enlarged, irregular uterine contour",
+      "vignette": "A 42-year-old G3P3 woman presents with 8 months of progressively heavier menstrual bleeding with passage of large clots. She also reports a dull pelvic pressure worse with standing. She is afebrile, and her vital signs are stable (BP 118/72 mmHg, HR 84/min). Pelvic exam shows a firm, irregularly enlarged uterus. Transvaginal ultrasound demonstrates well-circumscribed intramural masses. CBC shows Hb 9.8 g/dL, MCV 82 fL. What is the most likely pathophysiology of her condition?",
+      "short_vignette": "42F with heavy menses, pelvic pressure, firm irregular uterus, and well-circumscribed intramural masses—most consistent with fibroids.",
+      "stem": "Which pathophysiologic mechanism best explains her uterine fibroids?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Benign smooth muscle proliferation under estrogen influence",
+          "correct": true,
+          "why": "Uterine fibroids (leiomyomas) are benign smooth muscle tumors that commonly enlarge in response to estrogen, causing heavy bleeding and bulk symptoms.",
+          "would_make_right": "Keep the same vignette but specify that the intramural masses are well-circumscribed leiomyomas composed of smooth muscle cells."
+        },
+        {
+          "letter": "B",
+          "text": "Malignant glandular proliferation from endometrial hyperplasia",
+          "correct": false,
+          "why": "Endometrial hyperplasia/carcinoma involves malignant or atypical glandular epithelial proliferation, not smooth muscle masses on ultrasound.",
+          "would_make_right": "Change ultrasound to show diffuse endometrial thickening with irregular endometrial glands on biopsy."
+        },
+        {
+          "letter": "C",
+          "text": "Abnormal chorionic villi forming a malignant molar pregnancy",
+          "correct": false,
+          "why": "Molar pregnancy requires pregnancy/positive hCG and classically presents with abnormal uterine bleeding and different pathology than intramural leiomyomas.",
+          "would_make_right": "Add a positive urine pregnancy test with rising β-hCG and ultrasound showing a 'snowstorm' pattern."
+        },
+        {
+          "letter": "D",
+          "text": "Persistent ovulation-related endometrial proliferation causing chronic bleeding",
+          "correct": false,
+          "why": "Anovulatory dysfunction and unopposed estrogen can cause abnormal uterine bleeding, but it would not produce discrete intramural masses.",
+          "would_make_right": "Remove the pelvic exam finding of a firm irregular enlarged uterus and replace ultrasound with endometrial thickening only."
+        },
+        {
+          "letter": "E",
+          "text": "Hematologic malignancy causing infiltration of the uterine wall",
+          "correct": false,
+          "why": "Leukemia/lymphoma infiltration is not characterized by well-circumscribed intramural smooth muscle tumors and would suggest systemic findings and CBC abnormalities.",
+          "would_make_right": "Add systemic symptoms (fever, night sweats) and ultrasound findings consistent with diffuse infiltrative mass plus abnormal WBC differential."
+        }
+      ],
+      "rule": "Uterine fibroids are benign estrogen-responsive smooth muscle tumors causing heavy bleeding and bulk symptoms.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Ob/Gyn (Uterine Fibroids/Leiomyomas)",
+        "ACOG Practice Bulletin: Management of Symptomatic Leiomyomas"
+      ],
+      "id": "obgyn-uterine-fibroids-a-patient-with-hea",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-23",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

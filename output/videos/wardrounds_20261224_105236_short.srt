@@ -1,0 +1,61 @@
+1
+00:00:00,050 --> 00:00:02,897
+Remember NNT uses
+absolute risk reduction,
+
+2
+00:00:03,116 --> 00:00:05,147
+not relative risk
+reduction—do you?
+
+3
+00:00:05,860 --> 00:00:10,774
+Placebo: 20/200
+strokes; Drug X: 14/200
+
+4
+00:00:10,794 --> 00:00:13,723
+strokes. Ask for
+NNT over 2 years.
+
+5
+00:00:14,430 --> 00:00:16,359
+Pause. Pick
+your answer.
+
+6
+00:00:19,935 --> 00:00:21,139
+The answer is A.
+
+7
+00:00:21,159 --> 00:00:21,709
+10.
+
+8
+00:00:22,351 --> 00:00:25,186
+NNT = 1 divided
+by absolute risk
+
+9
+00:00:25,206 --> 00:00:28,239
+reduction (event
+rate_control − event
+
+10
+00:00:28,259 --> 00:00:29,606
+rate_treatment).
+
+11
+00:00:30,317 --> 00:00:32,613
+The full breakdown,
+with all four wrong
+
+12
+00:00:32,633 --> 00:00:34,205
+answers and what
+would have made each
+
+13
+00:00:34,225 --> 00:00:36,112
+one correct, is
+on the channel.

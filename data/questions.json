@@ -21358,6 +21358,183 @@
         "date": "2026-12-24",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Lithium Toxicity And Treatment",
+      "difficulty": 3,
+      "hook": "“They treated lithium toxicity with saline—should they?”",
+      "key_finding": "High anion gap metabolic acidosis",
+      "vignette": "A 42-year-old woman with bipolar disorder takes lithium. She presents with confusion and vomiting after a recent illness with poor oral intake. Vitals: T 36.9°C, HR 102/min, BP 96/58 mmHg, RR 20/min. Exam shows coarse tremor and mild ataxia. Labs: Na 132 mEq/L, K 4.1 mEq/L, Cl 93 mEq/L, HCO3- 14 mEq/L, BUN 26 mg/dL, creatinine 1.9 mg/dL, and a lithium level of 2.4 mEq/L. Urinalysis shows concentrated urine. Venous blood gas demonstrates metabolic acidosis.",
+      "short_vignette": "Bipolar patient on lithium, dehydrated with AKI and tremor. Lithium level 2.4 mEq/L with metabolic acidosis: next best management?",
+      "stem": "Which treatment is best for this patient’s lithium toxicity?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Continue lithium and give only oral fluids",
+          "correct": false,
+          "why": "This misconception ignores that lithium is already toxic and is renally cleared. Continuing lithium worsens intracellular accumulation, especially with AKI.",
+          "would_make_right": "Change the lithium level to clearly subtherapeutic (eg, 0.3 mEq/L), remove confusion/tremor/acid-base abnormalities, and add normal creatinine."
+        },
+        {
+          "letter": "B",
+          "text": "Administer IV normal saline to correct dehydration and support renal clearance",
+          "correct": true,
+          "why": "Dehydration and AKI reduce lithium excretion. IV isotonic saline increases renal sodium delivery, promoting lithium clearance and improving toxicity.",
+          "would_make_right": "Replace the bicarbonate 14 and creatinine 1.9 with normal acid-base and creatinine, and add mild symptoms only; then stopping lithium and IV fluids would still be the best choice, but would be less urgent."
+        },
+        {
+          "letter": "C",
+          "text": "Give a loop diuretic to force lithium excretion",
+          "correct": false,
+          "why": "Loop diuretics increase urine output but can worsen volume depletion and do not reliably enhance lithium clearance compared with restoring effective circulating volume.",
+          "would_make_right": "Add evidence of euvolemia with intact renal function (normal creatinine, normal vitals volume status) where diuresis is still unlikely; alternatively, specify severe hypovolemia such that loop diuretics would be contraindicated."
+        },
+        {
+          "letter": "D",
+          "text": "Administer sodium bicarbonate to alkalinize urine",
+          "correct": false,
+          "why": "Urine alkalinization has limited benefit for lithium toxicity and is not the primary immediate step when the key issue is decreased clearance from dehydration/AKI.",
+          "would_make_right": "Add persistent severe acidosis despite isotonic fluid resuscitation and emphasize simultaneous need for alkalinization; lithium level timing would need to show no improvement with IV fluids."
+        },
+        {
+          "letter": "E",
+          "text": "Start hemodialysis immediately without IV fluids",
+          "correct": false,
+          "why": "Dialysis is reserved for severe toxicity or significant renal failure. This vignette supports reversible decreased clearance with dehydration and moderate lithium level, so initial isotonic saline is best.",
+          "would_make_right": "Change creatinine to markedly higher (eg, anuric or severe AKI) and add life-threatening neurologic findings (eg, seizures) or a substantially higher lithium level consistent with dialysis indication."
+        }
+      ],
+      "rule": "In lithium toxicity, prioritize stopping lithium and reversing decreased renal clearance with isotonic IV fluids.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Mood Stabilizers (Lithium) and Lithium Toxicity",
+        "Clinical pharmacology principles for lithium toxicity management (isotonic saline; hemodialysis for severe cases)"
+      ],
+      "id": "pharm-lithium-toxicity-and-treatment-they-treated-lithi",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-24",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Bronchiolitis Mechanism",
+      "difficulty": 2,
+      "hook": "This looks like asthma, but bronchiolitis is driven by small-airway inflammation, not bronchial muscle constriction—right?",
+      "key_finding": "Age 2:1, wheeze with rhinorrhea",
+      "vignette": "A 7-month-old infant has 2 days of cough, rhinorrhea, and low-grade fever. Overnight, the parents note increased work of breathing and wheezing. Vitals: T 100.4°F (38.0°C), HR 170/min, RR 48/min, SpO2 90% on room air. Exam shows diffuse expiratory wheezes and fine crackles with mild retractions. A chest radiograph shows hyperinflation without focal consolidation. A nasopharyngeal swab is positive for respiratory syncytial virus. Which abnormality best explains the airflow limitation?",
+      "short_vignette": "7-month infant with RSV bronchiolitis: cough, rhinorrhea, wheeze, retractions, SpO2 90%. Mechanism of obstruction?",
+      "stem": "Which abnormality best explains the airflow limitation in bronchiolitis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Smooth-muscle bronchoconstriction within bronchi",
+          "correct": false,
+          "why": "This describes asthma physiology, where bronchial smooth-muscle constriction is central. The vignette emphasizes bronchiolar disease from RSV.",
+          "would_make_right": "Change the vignette to include a history of recurrent episodes with atopy and eosinophilia, and add no rhinorrhea or fine crackles."
+        },
+        {
+          "letter": "B",
+          "text": "Mucus plugging and submucosal edema in small bronchioles",
+          "correct": true,
+          "why": "RSV bronchiolitis causes inflammation of bronchioles leading to mucus plugging and edema, narrowing the lumen and increasing airflow resistance.",
+          "would_make_right": "Add a description of thick secretions and bronchiolar luminal narrowing on imaging or suctioning findings."
+        },
+        {
+          "letter": "C",
+          "text": "Loss of alveolar septa from emphysema",
+          "correct": false,
+          "why": "Emphysema is a diffused alveolar destruction process, not an acute small-airway inflammatory illness in an infant.",
+          "would_make_right": "Change the vignette to a teenager or smoker with chronic dyspnea and decreased breath sounds over years, not an acute RSV presentation."
+        },
+        {
+          "letter": "D",
+          "text": "Granulomatous inflammation forming noncaseating nodules",
+          "correct": false,
+          "why": "Noncaseating granulomas suggest sarcoidosis, which does not match the age, acute URI symptoms, and RSV positivity.",
+          "would_make_right": "Replace RSV with biopsy-proven sarcoidosis features and add chronic systemic symptoms like skin lesions."
+        },
+        {
+          "letter": "E",
+          "text": "Atelectasis due to surfactant deficiency",
+          "correct": false,
+          "why": "Surfactant deficiency affects alveoli (e.g., neonatal RDS), not bronchioles, and would not be triggered by RSV with rhinorrhea.",
+          "would_make_right": "Change the infant to be premature with immediate respiratory distress after birth and omit RSV/rhinorrhea."
+        }
+      ],
+      "rule": "In bronchiolitis, acute viral infection causes bronchiolar inflammation with mucus plugging and edema, not primary bronchial smooth-muscle constriction.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory Disorders",
+        "American Academy of Pediatrics bronchiolitis clinical practice guideline"
+      ],
+      "id": "resp-bronchiolitis-mechanism-this-looks-like-as",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-24",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "cardiology",
+      "topic": "Marfan Syndrome",
+      "difficulty": 3,
+      "hook": "“Is this just mitral valve prolapse from connective tissue?”",
+      "key_finding": "Lens dislocation: ectopia lentis",
+      "vignette": "A 17-year-old tall male presents with progressive vision blurring and difficulty seeing at night. On exam, he is slender with long extremities and fingers. Vitals: BP 132/78 mmHg, HR 78/min, RR 14/min, SpO2 99% on room air. Cardiac exam reveals a mid-systolic click without a harsh systolic murmur. Ophthalmologic exam shows displaced lenses bilaterally. Echocardiography demonstrates an enlarged aortic root measuring 4.8 cm. Serum labs are normal; no signs of infection or inflammatory disease are present.",
+      "short_vignette": "Tall teen with long fingers and bilaterally displaced lenses; echo shows enlarged aortic root.",
+      "stem": "Which additional genetic mechanism best explains his condition?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Fibrillin-1 defect causing increased TGF-β signaling",
+          "correct": true,
+          "why": "Marfan syndrome is due to mutations in fibrillin-1, which dysregulates TGF-β signaling and drives connective tissue/vascular and ocular findings. The vignette’s ectopia lentis and aortic root dilation point strongly to this.",
+          "would_make_right": "Specify that a targeted test shows an FBN1 mutation with TGF-β pathway upregulation."
+        },
+        {
+          "letter": "B",
+          "text": "Excess catecholamine release leading to hypertrophic remodeling",
+          "correct": false,
+          "why": "Catecholamine excess would suggest pheochromocytoma-related cardiomyopathy, not the classic ectopia lentis plus aortic root enlargement pattern. The vignette lacks episodic hypertension symptoms.",
+          "would_make_right": "Change the vignette to include episodic headaches, diaphoresis, and markedly elevated plasma metanephrines."
+        },
+        {
+          "letter": "C",
+          "text": "Failure of disulfide bonds causing skin fragility and scarring",
+          "correct": false,
+          "why": "A disulfide-bond–related defect suggests certain blistering disorders (eg, epidermolysis bullosa), not Marfan’s aortic root dilation and ectopia lentis. The ocular and vascular findings are inconsistent.",
+          "would_make_right": "Replace lens displacement with widespread blistering and scarring after minor trauma."
+        },
+        {
+          "letter": "D",
+          "text": "Increased elastin deposition causing rigid, narrowed coronary arteries",
+          "correct": false,
+          "why": "Rigid, narrowed arteries with elastin deposition describes atherosclerotic or other vascular pathology rather than a congenital fibrillin-1 connective tissue disorder. Marfan typically produces aortic root dilation and dissection risk.",
+          "would_make_right": "Add coronary artery disease findings with ischemic ECG changes and lipid panel abnormalities."
+        },
+        {
+          "letter": "E",
+          "text": "Autosomal dominant actin mutation causing concentric left ventricular hypertrophy",
+          "correct": false,
+          "why": "An actin mutation is a common framing for hypertrophic cardiomyopathy mechanisms, which would present with systolic murmur related to dynamic outflow obstruction rather than ectopia lentis and aortic root enlargement.",
+          "would_make_right": "Swap the ocular findings for asymmetric septal hypertrophy and a murmur that increases with standing."
+        }
+      ],
+      "rule": "Marfan syndrome is a fibrillin-1 connective tissue disorder causing ectopia lentis and aortic root dilation from dysregulated TGF-β signaling.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiovascular: Genetic Disorders (Marfan syndrome)",
+        "Optional: UpToDate/major review text on Marfan syndrome (FBN1 and TGF-β signaling)"
+      ],
+      "id": "cardiology-marfan-syndrome-is-this-just-mitra",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-24",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

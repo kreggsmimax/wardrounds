@@ -1,0 +1,887 @@
+1
+00:00:00,100 --> 00:00:01,434
+This is Ward Rounds.
+
+2
+00:00:01,668 --> 00:00:03,713
+Step 1, question by question.
+
+3
+00:00:03,945 --> 00:00:05,845
+Today's set has 3 questions.
+
+4
+00:00:06,076 --> 00:00:08,201
+Pause whenever you need to, and commit to
+
+5
+00:00:08,221 --> 00:00:10,161
+an answer before the explanation.
+
+6
+00:00:11,200 --> 00:00:14,443
+Remember NNT uses absolute risk reduction, not
+
+7
+00:00:14,463 --> 00:00:16,297
+relative risk reduction—do you?
+
+8
+00:00:16,532 --> 00:00:18,366
+This one is biostatistics.
+
+9
+00:00:18,597 --> 00:00:19,826
+Question 1 of 3.
+
+10
+00:00:20,536 --> 00:00:23,529
+A 60-year-old woman participates in a randomized
+
+11
+00:00:23,549 --> 00:00:25,661
+trial of Drug X for preventing a first
+
+12
+00:00:25,681 --> 00:00:28,861
+stroke. In the placebo group, 20 of 200
+
+13
+00:00:28,881 --> 00:00:30,439
+participants have a stroke.
+
+14
+00:00:30,670 --> 00:00:33,387
+In the Drug X group, 14 of 200
+
+15
+00:00:33,407 --> 00:00:35,926
+participants have a stroke after 2 years.
+
+16
+00:00:37,103 --> 00:00:39,556
+The clinician asks how many patients must be
+
+17
+00:00:39,576 --> 00:00:41,872
+treated with Drug X to prevent one additional
+
+18
+00:00:41,892 --> 00:00:43,700
+stroke compared with placebo.
+
+19
+00:00:43,934 --> 00:00:45,533
+What is the number needed to treat for
+
+20
+00:00:45,553 --> 00:00:46,426
+Drug X?
+
+21
+00:00:47,469 --> 00:00:49,238
+Here is the finding that decides it.
+
+22
+00:00:49,472 --> 00:00:50,214
+ARR = 0.10
+
+23
+00:00:52,695 --> 00:00:54,860
+What is the number needed to treat (NNT)
+
+24
+00:00:54,880 --> 00:00:55,911
+for Drug X?
+
+25
+00:00:56,597 --> 00:00:59,054
+Pause here. Commit to an answer before the
+
+26
+00:00:59,074 --> 00:01:00,000
+explanation.
+
+27
+00:01:04,564 --> 00:01:05,768
+The answer is A.
+
+28
+00:01:05,788 --> 00:01:06,338
+10.
+
+29
+00:01:06,980 --> 00:01:11,516
+Option A. 10. Absolute risk reduction is 20/200
+
+30
+00:01:11,536 --> 00:01:11,836
+− 14/200 = 0.10.
+
+31
+00:01:11,536 --> 00:01:12,086
+NNT = 1/0.10 = 10.
+
+32
+00:01:21,830 --> 00:01:25,258
+Option B. 20. This corresponds to using the
+
+33
+00:01:25,278 --> 00:01:27,666
+placebo event risk as if it were absolute
+
+34
+00:01:27,686 --> 00:01:30,626
+benefit. NNT depends on the difference between
+
+35
+00:01:30,646 --> 00:01:32,559
+risks, not the control risk.
+
+36
+00:01:32,791 --> 00:01:34,508
+For B to be the answer, you would
+
+37
+00:01:34,528 --> 00:01:37,179
+need this: If the vignette changed to placebo
+
+38
+00:01:37,199 --> 00:01:41,468
+20/200 and Drug X 20/200 (no difference), then
+
+39
+00:01:41,488 --> 00:01:43,796
+NNT would be infinite, not 20.
+
+40
+00:01:45,014 --> 00:01:48,615
+Option C. 5. This reflects relative risk
+
+41
+00:01:48,635 --> 00:01:52,378
+reduction (0.30 RR reduction would suggest a
+
+42
+00:01:52,398 --> 00:01:55,904
+smaller number). NNT specifically uses absolute
+
+43
+00:01:55,924 --> 00:01:59,482
+risk reduction, which here is only 0.10.
+
+44
+00:01:59,714 --> 00:02:01,496
+For C to be the answer, you would
+
+45
+00:02:01,516 --> 00:02:04,207
+need this: If the vignette changed to placebo
+
+46
+00:02:04,227 --> 00:02:08,154
+20/200 and Drug X 10/200, ARR would be
+
+47
+00:02:08,174 --> 00:02:12,864
+0.05 and NNT would become 20, not 5.
+
+48
+00:02:14,047 --> 00:02:17,280
+Option D. 7. This value would require an
+
+49
+00:02:17,300 --> 00:02:19,936
+ARR of about 0.14.
+
+50
+00:02:20,168 --> 00:02:24,451
+The actual ARR here is 0.06 (30% of
+
+51
+00:02:24,471 --> 00:02:29,397
+0.20) expressed as 0.10, yielding NNT=10.
+
+52
+00:02:30,379 --> 00:02:32,161
+For D to be the answer, you would
+
+53
+00:02:32,181 --> 00:02:34,766
+need this: If the vignette changed to placebo
+
+54
+00:02:34,786 --> 00:02:41,581
+20/200 and Drug X 6/200, ARR=0.07 and NNT≈14,
+
+55
+00:02:43,550 --> 00:02:44,318
+not 7.
+
+56
+00:02:45,347 --> 00:02:49,238
+Option E. 40. This corresponds to an ARR
+
+57
+00:02:49,258 --> 00:02:55,315
+of 0.025. Here, the absolute reduction is 0.10,
+
+58
+00:02:55,508 --> 00:02:57,842
+so NNT is much smaller than 40.
+
+59
+00:02:58,073 --> 00:02:59,764
+For E to be the answer, you would
+
+60
+00:02:59,784 --> 00:03:02,382
+need this: If the vignette changed to placebo
+
+61
+00:03:02,402 --> 00:03:09,605
+20/200 and Drug X 15/200, ARR=0.025 and NNT=40.
+
+62
+00:03:11,580 --> 00:03:15,112
+NNT = 1 divided by absolute risk reduction
+
+63
+00:03:15,291 --> 00:03:18,836
+(event rate_control − event rate_treatment).
+
+64
+00:03:19,546 --> 00:03:22,381
+Don’t confuse RMSF with erythema migrans—ask
+
+65
+00:03:22,823 --> 00:03:25,512
+about the rash pattern and likely transmission.
+
+66
+00:03:25,746 --> 00:03:27,738
+This one is infectious disease.
+
+67
+00:03:27,970 --> 00:03:29,265
+Question 2 of 3.
+
+68
+00:03:30,513 --> 00:03:33,072
+A 42-year-old man presents on day 3 of
+
+69
+00:03:33,092 --> 00:03:35,888
+fever with severe headache, myalgias, and
+
+70
+00:03:35,908 --> 00:03:38,706
+nausea. He reports recent tick exposure while
+
+71
+00:03:38,726 --> 00:03:40,271
+clearing brush near his home.
+
+72
+00:03:40,502 --> 00:03:45,996
+Vitals show temperature 39.8 C (103.6 F), heart
+
+73
+00:03:46,016 --> 00:03:51,325
+rate 118/min, blood pressure 92/58 mmHg, and
+
+74
+00:03:51,345 --> 00:03:51,895
+oxygen saturation 97% on room air.
+
+75
+00:03:56,013 --> 00:03:58,269
+On exam, he is confused and has a
+
+76
+00:03:58,289 --> 00:04:01,309
+faint maculopapular rash that is most prominent
+
+77
+00:04:01,329 --> 00:04:03,493
+on his wrists and ankles and involves the
+
+78
+00:04:03,513 --> 00:04:06,903
+palms and soles. Labs show platelets 78,000/mm3,
+
+79
+00:04:09,831 --> 00:04:15,009
+AST 156 U/L, and creatinine 1.0 mg/dL.
+
+80
+00:04:15,029 --> 00:04:15,579
+Which infectious agent should be suspected?
+
+81
+00:04:18,913 --> 00:04:20,681
+Here is the finding that decides it.
+
+82
+00:04:20,916 --> 00:04:23,026
+Rash appears on wrists, ankles
+
+83
+00:04:23,744 --> 00:04:26,158
+Which pathogen best explains his illness given
+
+84
+00:04:26,178 --> 00:04:28,605
+the rash distribution after tick exposure?
+
+85
+00:04:29,318 --> 00:04:31,774
+Pause here. Commit to an answer before the
+
+86
+00:04:31,794 --> 00:04:32,721
+explanation.
+
+87
+00:04:37,285 --> 00:04:38,606
+The answer is A.
+
+88
+00:04:38,798 --> 00:04:40,198
+Rickettsia rickettsii.
+
+89
+00:04:40,909 --> 00:04:43,256
+Option A. Rickettsia rickettsii.
+
+90
+00:04:43,491 --> 00:04:46,800
+RMSF classically causes fever, severe systemic
+
+91
+00:04:46,820 --> 00:04:49,997
+symptoms, and a maculopapular rash that begins
+
+92
+00:04:50,017 --> 00:04:52,707
+at the wrists/ankles and spreads to involve
+
+93
+00:04:52,727 --> 00:04:56,207
+palms/soles. Rickettsia rickettsii is an
+
+94
+00:04:56,227 --> 00:04:58,957
+obligate intracellular organism transmitted by
+
+95
+00:04:58,977 --> 00:05:00,022
+ixodid ticks.
+
+96
+00:05:01,042 --> 00:05:03,587
+Option B. Borrelia burgdorferi.
+
+97
+00:05:03,821 --> 00:05:06,958
+Lyme disease typically causes erythema migrans
+
+98
+00:05:07,071 --> 00:05:09,657
+(a slowly expanding lesion) and may later
+
+99
+00:05:09,677 --> 00:05:12,761
+involve neurologic or cardiac manifestations.
+
+100
+00:05:12,992 --> 00:05:15,578
+It does not classically produce a rash initially
+
+101
+00:05:15,598 --> 00:05:18,340
+centered on wrists/ankles with palms/soles.
+
+102
+00:05:19,466 --> 00:05:21,157
+For B to be the answer, you would
+
+103
+00:05:21,177 --> 00:05:23,604
+need this: Change the rash to a single
+
+104
+00:05:23,624 --> 00:05:25,959
+enlarging annular erythematous lesion at the
+
+105
+00:05:25,979 --> 00:05:26,866
+bite site.
+
+106
+00:05:28,076 --> 00:05:30,620
+Option C. Babesia microti.
+
+107
+00:05:30,855 --> 00:05:33,729
+Babesiosis presents with fever and can cause
+
+108
+00:05:33,749 --> 00:05:36,505
+hemolytic anemia with malaria-like symptoms.
+
+109
+00:05:36,736 --> 00:05:39,690
+Rash is not the classic defining feature, and
+
+110
+00:05:39,710 --> 00:05:41,598
+thrombocytopenia pattern with
+
+111
+00:05:41,618 --> 00:05:45,228
+wrist/ankle-centered rash suggests RMSF instead.
+
+112
+00:05:45,460 --> 00:05:47,256
+For C to be the answer, you would
+
+113
+00:05:47,276 --> 00:05:50,019
+need this: Replace thrombocytopenia with
+
+114
+00:05:50,039 --> 00:05:52,887
+hemolytic anemia evidence (eg, falling
+
+115
+00:05:52,907 --> 00:05:55,649
+hemoglobin with elevated indirect bilirubin).
+
+116
+00:05:56,909 --> 00:05:59,862
+Option D. Anaplasma phagocytophilum.
+
+117
+00:06:00,096 --> 00:06:03,891
+Anaplasmosis typically causes fever, leukopenia,
+
+118
+00:06:03,991 --> 00:06:06,997
+and thrombocytopenia after tick exposure, but
+
+119
+00:06:07,017 --> 00:06:09,418
+the characteristic RMSF rash involving
+
+120
+00:06:09,438 --> 00:06:13,298
+wrists/ankles and palms/soles is not typical.
+
+121
+00:06:13,530 --> 00:06:15,142
+For D to be the answer, you would
+
+122
+00:06:15,162 --> 00:06:18,286
+need this: Change exam to prominent leukopenia
+
+123
+00:06:18,306 --> 00:06:21,563
+and omit the wrist/ankle/palms-sole rash
+
+124
+00:06:21,583 --> 00:06:22,509
+distribution.
+
+125
+00:06:23,642 --> 00:06:26,213
+Option E. Ehrlichia chaffeensis.
+
+126
+00:06:26,448 --> 00:06:28,414
+Ehrlichiosis can cause fever and
+
+127
+00:06:28,434 --> 00:06:31,295
+thrombocytopenia, sometimes with rash.
+
+128
+00:06:31,527 --> 00:06:34,980
+However, the classic RMSF distribution (initial
+
+129
+00:06:35,000 --> 00:06:38,533
+wrists/ankles with palms/soles) points more
+
+130
+00:06:38,553 --> 00:06:40,650
+specifically to R. rickettsii.
+
+131
+00:06:40,882 --> 00:06:42,480
+For E to be the answer, you would
+
+132
+00:06:42,500 --> 00:06:45,441
+need this: Specify a different rash description
+
+133
+00:06:45,461 --> 00:06:49,217
+(eg, maculopapular rash without the classic RMSF
+
+134
+00:06:49,237 --> 00:06:52,532
+wrist/ankle/palm/sole pattern).
+
+135
+00:06:53,542 --> 00:06:56,549
+In RMSF, after tick exposure, expect severe
+
+136
+00:06:56,569 --> 00:06:58,957
+systemic illness with a rash that starts on
+
+137
+00:06:58,977 --> 00:07:01,521
+wrists/ankles and spreads to palms/soles.
+
+138
+00:07:03,060 --> 00:07:05,869
+A patient with hydrophobia is sometimes mistaken
+
+139
+00:07:05,889 --> 00:07:08,896
+for bacterial meningitis—what mechanism best
+
+140
+00:07:08,916 --> 00:07:11,776
+explains symptoms? This one is neurology.
+
+141
+00:07:12,008 --> 00:07:13,368
+Question 3 of 3.
+
+142
+00:07:14,444 --> 00:07:17,226
+A 34-year-old man is brought to the ED
+
+143
+00:07:17,246 --> 00:07:19,423
+after a dog bite 7 weeks ago.
+
+144
+00:07:19,657 --> 00:07:23,938
+He reports worsening anxiety, fever 38.6 C
+
+145
+00:07:24,117 --> 00:07:27,847
+(101.5 F), and painful spasms when trying to
+
+146
+00:07:27,867 --> 00:07:31,150
+drink water. Exam shows marked agitation and
+
+147
+00:07:31,170 --> 00:07:32,136
+photophobia.
+
+148
+00:07:33,344 --> 00:07:40,138
+Vitals are HR 118/min, BP 132/78 mm Hg,
+
+149
+00:07:40,317 --> 00:07:44,296
+RR 20/min, SpO2 99% on room air.
+
+150
+00:07:44,531 --> 00:07:47,865
+Lumbar puncture shows lymphocytic pleocytosis:
+
+151
+00:07:48,057 --> 00:07:52,088
+WBC 220/µL with no bacteria on Gram stain.
+
+152
+00:07:52,320 --> 00:07:54,537
+Which process is most responsible for the
+
+153
+00:07:54,557 --> 00:07:56,746
+progression from bite to brain symptoms?
+
+154
+00:07:57,844 --> 00:07:59,612
+Here is the finding that decides it.
+
+155
+00:07:59,846 --> 00:08:03,325
+Infected neurons via retrograde axonal transport
+
+156
+00:08:04,045 --> 00:08:06,669
+Which process best explains rabies progression
+
+157
+00:08:06,689 --> 00:08:08,287
+from a bite to brain involvement?
+
+158
+00:08:08,992 --> 00:08:11,448
+Pause here. Commit to an answer before the
+
+159
+00:08:11,468 --> 00:08:12,394
+explanation.
+
+160
+00:08:16,959 --> 00:08:18,280
+The answer is A.
+
+161
+00:08:18,656 --> 00:08:21,320
+Retrograde axonal transport of virus within
+
+162
+00:08:21,340 --> 00:08:22,438
+peripheral nerves.
+
+163
+00:08:23,160 --> 00:08:26,548
+Option A. Retrograde axonal transport of virus
+
+164
+00:08:26,568 --> 00:08:29,563
+within peripheral nerves. Rabies virus enters at
+
+165
+00:08:29,583 --> 00:08:32,524
+the bite site, replicates locally, then travels
+
+166
+00:08:32,544 --> 00:08:35,353
+to the CNS by retrograde transport along
+
+167
+00:08:35,373 --> 00:08:38,340
+peripheral nerves. This produces progressive
+
+168
+00:08:38,360 --> 00:08:40,998
+encephalitis with classic hydrophobia due to
+
+169
+00:08:41,018 --> 00:08:42,233
+neuronal involvement.
+
+170
+00:08:43,293 --> 00:08:46,260
+Option B. Hematogenous spread with primary
+
+171
+00:08:46,280 --> 00:08:48,772
+replication in blood-borne macrophages.
+
+172
+00:08:49,006 --> 00:08:50,947
+Rabies is acquired through peripheral
+
+173
+00:08:50,967 --> 00:08:53,381
+inoculation and characteristically involves
+
+174
+00:08:53,401 --> 00:08:55,894
+neuron-to-CNS travel rather than early
+
+175
+00:08:55,914 --> 00:08:58,577
+replication in circulating macrophages.
+
+176
+00:08:58,809 --> 00:09:01,605
+The stem’s timing and hydrophobia fit neuronal
+
+177
+00:09:01,625 --> 00:09:04,328
+transport. For B to be the answer, you
+
+178
+00:09:04,348 --> 00:09:06,894
+would need this: Change the vignette to describe
+
+179
+00:09:06,914 --> 00:09:09,328
+immunosuppression with clear viremia symptoms
+
+180
+00:09:09,348 --> 00:09:12,065
+immediately after exposure, plus lack of
+
+181
+00:09:12,085 --> 00:09:15,105
+nerve-related progression (eg, no localized
+
+182
+00:09:15,125 --> 00:09:16,340
+bite-site onset).
+
+183
+00:09:17,393 --> 00:09:20,860
+Option C. Spread by cerebrospinal fluid seeding
+
+184
+00:09:20,880 --> 00:09:23,043
+from a bacterial meningeal focus.
+
+185
+00:09:23,277 --> 00:09:25,310
+That mechanism would predict bacterial
+
+186
+00:09:25,330 --> 00:09:27,073
+meningitis features such as
+
+187
+00:09:27,093 --> 00:09:30,507
+neutrophil-predominant CSF and organisms on Gram
+
+188
+00:09:30,527 --> 00:09:33,349
+stain or culture. The vignette instead shows
+
+189
+00:09:33,369 --> 00:09:36,454
+lymphocytic pleocytosis and no bacteria.
+
+190
+00:09:36,685 --> 00:09:38,494
+For C to be the answer, you would
+
+191
+00:09:38,514 --> 00:09:41,073
+need this: Change CSF to neutrophils
+
+192
+00:09:41,093 --> 00:09:45,046
+predominating (eg, WBC with many neutrophils)
+
+193
+00:09:45,159 --> 00:09:47,888
+and include positive Gram stain for bacteria.
+
+194
+00:09:48,910 --> 00:09:51,179
+Option D. Myelin destruction from
+
+195
+00:09:51,199 --> 00:09:54,691
+autoantibody-mediated demyelination in the CNS.
+
+196
+00:09:54,923 --> 00:09:57,850
+Autoimmune demyelination causes neurologic
+
+197
+00:09:57,870 --> 00:10:00,824
+deficits but does not explain hydrophobia after
+
+198
+00:10:00,844 --> 00:10:04,205
+an animal bite. The exposure history and CSF
+
+199
+00:10:04,225 --> 00:10:06,113
+profile are not consistent with
+
+200
+00:10:06,133 --> 00:10:09,390
+antibody-mediated demyelination. For D to be the
+
+201
+00:10:09,410 --> 00:10:11,995
+answer, you would need this: Change the vignette
+
+202
+00:10:12,015 --> 00:10:14,916
+to remove animal exposure and instead describe
+
+203
+00:10:14,936 --> 00:10:17,153
+progressive focal deficits with MRI
+
+204
+00:10:17,173 --> 00:10:19,784
+demyelinating lesions typical of autoimmune
+
+205
+00:10:19,804 --> 00:10:20,810
+processes.
+
+206
+00:10:22,060 --> 00:10:25,158
+Option E. Direct toxin-mediated inhibition of
+
+207
+00:10:25,178 --> 00:10:27,132
+neurotransmitter release from synaptic
+
+208
+00:10:27,152 --> 00:10:30,608
+terminals. Rabies causes encephalitis from viral
+
+209
+00:10:30,628 --> 00:10:33,292
+infection of the nervous system, not a toxin
+
+210
+00:10:33,312 --> 00:10:35,503
+that immediately blocks neurotransmitter
+
+211
+00:10:35,523 --> 00:10:38,213
+release. The gradual progression over weeks
+
+212
+00:10:38,233 --> 00:10:40,449
+supports viral neuronal transport.
+
+213
+00:10:40,681 --> 00:10:42,345
+For E to be the answer, you would
+
+214
+00:10:42,365 --> 00:10:44,792
+need this: Change the vignette to an acute
+
+215
+00:10:44,812 --> 00:10:48,358
+foodborne exposure with rapid onset (hours) of
+
+216
+00:10:48,378 --> 00:10:51,212
+descending paralysis and no encephalitic course.
+
+217
+00:10:52,226 --> 00:10:54,693
+Rabies symptoms reflect viral entry into
+
+218
+00:10:54,713 --> 00:10:57,272
+peripheral nerves and retrograde transport to
+
+219
+00:10:57,292 --> 00:11:00,732
+the CNS, causing progressive encephalitis.
+
+220
+00:11:01,446 --> 00:11:05,784
+Next: Aortic stenosis. Same format, same honesty
+
+221
+00:11:05,804 --> 00:11:07,138
+about the wrong answers.
+
+222
+00:11:07,370 --> 00:11:09,178
+Subscribe so you don't miss it.

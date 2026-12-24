@@ -1,13 +1,13 @@
 {
   "brand": "WARD ROUNDS",
   "handle": "@wardrounds",
-  "timestamp": "20261223_104351",
-  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261223_104351.mp4",
-  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261223_104351_short.mp4",
-  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261223_104351.jpg",
-  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261223_104351.srt",
-  "title": "USMLE Step 1: With reduced EF and hypotension, you should avoid ACE… — 3 Questions",
-  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · HFrEF Pharmacologic Treatment Selection\n04:00  Q2 · Hypercalcemia Mechanism\n08:00  Q3 · HFrEF Pathophysiology\n\nSOURCES\n· First Aid for the USMLE Step 1 - Cardiovascular pharmacology (ACE inhibitors; ARBs; aldosterone antagonists)\n· ACC/AHA/HFSA Heart Failure Guideline (RAAS/MRA monitoring and when to withhold)\n· First Aid for the USMLE Step 1 - Endocrine Disorders: Hypercalcemia and Parathyroid Hormone\n· Endocrine physiology: PTH effects on calcium/phosphate and vitamin D feedback\n· First Aid for the USMLE Step 1 - Cardiovascular System (Heart Failure)\n· ACC/AHA Heart Failure guideline (general mechanism: neurohormonal activation in HFrEF)\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
+  "timestamp": "20261224_105236",
+  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261224_105236.mp4",
+  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261224_105236_short.mp4",
+  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261224_105236.jpg",
+  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261224_105236.srt",
+  "title": "USMLE Step 1: Remember NNT uses absolute risk reduction, not relative… — 3 Questions",
+  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Number Needed to Treat\n04:00  Q2 · Rocky Mountain Spotted Fever\n08:00  Q3 · Rabies Pathophysiology\n\nSOURCES\n· First Aid for the USMLE Step 1 - Biostatistics\n· Relative risk vs absolute risk reduction; NNT definition\n· First Aid for the USMLE Step 1 - Infectious Diseases: Rickettsial Infections\n· CDC RMSF clinical overview\n· First Aid for the USMLE Step 1 - Rabies\n· CDC Rabies Facts / Mechanism of infection\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
   "tags": [
     "usmle",
     "usmle step 1",
@@ -17,51 +17,52 @@
     "question bank",
     "medical student",
     "vignette",
-    "hfref pharmacologic treatment selection",
-    "cardiology",
-    "hypercalcemia mechanism",
-    "endocrine",
-    "hfref pathophysiology"
+    "number needed to treat",
+    "biostatistics",
+    "rocky mountain spotted fever",
+    "infectious disease",
+    "rabies pathophysiology",
+    "neurology"
   ],
-  "hashtags": "#usmle #step1 #medschool #medicaleducation #cardiology",
-  "duration_seconds": 717.53,
-  "minutes": 11.96,
-  "render_minutes": 14.83,
+  "hashtags": "#usmle #step1 #medschool #medicaleducation #biostats",
+  "duration_seconds": 669.8,
+  "minutes": 11.16,
+  "render_minutes": 13.41,
   "scenes": [
     {
       "index": 0,
       "kind": "titlecard",
-      "seconds": 11.17,
+      "seconds": 11.1,
       "beat": "USMLE STEP 1"
     },
     {
       "index": 1,
       "kind": "titlecard",
-      "seconds": 8.8,
+      "seconds": 9.34,
       "beat": "QUESTION 1 OF 3"
     },
     {
       "index": 2,
       "kind": "prose",
-      "seconds": 23.53,
+      "seconds": 16.57,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 3,
       "kind": "prose",
-      "seconds": 21.73,
+      "seconds": 10.37,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 4,
       "kind": "keyfind",
-      "seconds": 7.97,
+      "seconds": 5.23,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 5,
       "kind": "prose",
-      "seconds": 7.04,
+      "seconds": 3.9,
       "beat": "THE QUESTION"
     },
     {
@@ -79,73 +80,73 @@
     {
       "index": 8,
       "kind": "reveal",
-      "seconds": 4.95,
+      "seconds": 2.42,
       "beat": "THE ANSWER"
     },
     {
       "index": 9,
       "kind": "elim",
-      "seconds": 15.3,
-      "beat": "WHY B IS RIGHT"
+      "seconds": 14.9,
+      "beat": "WHY A IS RIGHT"
     },
     {
       "index": 10,
       "kind": "elim",
-      "seconds": 27.17,
-      "beat": "WHY A IS WRONG"
+      "seconds": 23.13,
+      "beat": "WHY B IS WRONG"
     },
     {
       "index": 11,
       "kind": "elim",
-      "seconds": 24.4,
+      "seconds": 29.03,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 12,
       "kind": "elim",
-      "seconds": 28.37,
+      "seconds": 31.3,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 13,
       "kind": "elim",
-      "seconds": 32.2,
+      "seconds": 26.23,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 14,
       "kind": "prose",
-      "seconds": 9.31,
+      "seconds": 7.97,
       "beat": "THE RULE"
     },
     {
       "index": 15,
       "kind": "titlecard",
-      "seconds": 9.31,
+      "seconds": 10.97,
       "beat": "QUESTION 2 OF 3"
     },
     {
       "index": 16,
       "kind": "prose",
-      "seconds": 26.57,
+      "seconds": 25.5,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 17,
       "kind": "prose",
-      "seconds": 21.7,
+      "seconds": 22.9,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 18,
       "kind": "keyfind",
-      "seconds": 4.6,
+      "seconds": 4.83,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 19,
       "kind": "prose",
-      "seconds": 4.51,
+      "seconds": 5.57,
       "beat": "THE QUESTION"
     },
     {
@@ -163,73 +164,73 @@
     {
       "index": 22,
       "kind": "reveal",
-      "seconds": 6.36,
+      "seconds": 3.62,
       "beat": "THE ANSWER"
     },
     {
       "index": 23,
       "kind": "elim",
-      "seconds": 19.17,
-      "beat": "WHY B IS RIGHT"
+      "seconds": 20.13,
+      "beat": "WHY A IS RIGHT"
     },
     {
       "index": 24,
       "kind": "elim",
-      "seconds": 26.1,
-      "beat": "WHY A IS WRONG"
+      "seconds": 27.03,
+      "beat": "WHY B IS WRONG"
     },
     {
       "index": 25,
       "kind": "elim",
-      "seconds": 29.0,
+      "seconds": 28.83,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 26,
       "kind": "elim",
-      "seconds": 28.03,
+      "seconds": 26.73,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 27,
       "kind": "elim",
-      "seconds": 29.37,
+      "seconds": 29.9,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 28,
       "kind": "prose",
-      "seconds": 11.93,
+      "seconds": 9.57,
       "beat": "THE RULE"
     },
     {
       "index": 29,
       "kind": "titlecard",
-      "seconds": 10.23,
+      "seconds": 11.33,
       "beat": "QUESTION 3 OF 3"
     },
     {
       "index": 30,
       "kind": "prose",
-      "seconds": 24.33,
+      "seconds": 18.9,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 31,
       "kind": "prose",
-      "seconds": 24.03,
+      "seconds": 24.5,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 32,
       "kind": "keyfind",
-      "seconds": 4.69,
+      "seconds": 6.2,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 33,
       "kind": "prose",
-      "seconds": 4.67,
+      "seconds": 4.95,
       "beat": "THE QUESTION"
     },
     {
@@ -247,43 +248,43 @@
     {
       "index": 36,
       "kind": "reveal",
-      "seconds": 7.01,
+      "seconds": 6.2,
       "beat": "THE ANSWER"
     },
     {
       "index": 37,
       "kind": "elim",
-      "seconds": 21.93,
+      "seconds": 20.13,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 38,
       "kind": "elim",
-      "seconds": 38.8,
+      "seconds": 34.1,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 39,
       "kind": "elim",
-      "seconds": 36.5,
+      "seconds": 31.57,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 40,
       "kind": "elim",
-      "seconds": 31.1,
+      "seconds": 33.1,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 41,
       "kind": "elim",
-      "seconds": 34.37,
+      "seconds": 30.17,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 42,
       "kind": "prose",
-      "seconds": 8.92,
+      "seconds": 9.22,
       "beat": "THE RULE"
     },
     {
@@ -293,24 +294,24 @@
       "beat": "NEXT"
     }
   ],
-  "caption_cues": 223,
+  "caption_cues": 222,
   "questions": [
     {
-      "id": "cardiology-hfref-pharmacologic-treatment-selection-with-reduced-ef-an",
-      "system": "cardiology",
-      "topic": "HFrEF Pharmacologic Treatment Selection",
-      "correct": "B"
+      "id": "biostats-number-needed-to-treat-remember-nnt-uses-",
+      "system": "biostats",
+      "topic": "Number Needed to Treat",
+      "correct": "A"
     },
     {
-      "id": "endocrine-hypercalcemia-mechanism-this-patient-s-cal",
-      "system": "endocrine",
-      "topic": "Hypercalcemia Mechanism",
-      "correct": "B"
+      "id": "id-rocky-mountain-spotted-fever-don-t-confuse-rmsf",
+      "system": "id",
+      "topic": "Rocky Mountain Spotted Fever",
+      "correct": "A"
     },
     {
-      "id": "cardiology-hfref-pathophysiology-he-thinks-his-flui",
-      "system": "cardiology",
-      "topic": "HFrEF Pathophysiology",
+      "id": "neuro-rabies-pathophysiology-a-patient-with-hyd",
+      "system": "neuro",
+      "topic": "Rabies Pathophysiology",
       "correct": "A"
     }
   ],

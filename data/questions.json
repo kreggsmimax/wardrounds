@@ -21771,6 +21771,242 @@
         "date": "2026-12-24",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Opioid Tolerance and Withdrawal",
+      "difficulty": 2,
+      "hook": "He stopped opioids abruptly—think withdrawal, not overdose, even if he looks sweaty and restless.",
+      "key_finding": "Pupils dilated, piloerection, anxiety",
+      "vignette": "A 45-year-old man with chronic oxycodone use for back pain stopped it completely 14 hours ago. He now reports intense anxiety, muscle aches, rhinorrhea, nausea, and diarrhea. On exam, he is diaphoretic and restless with a temperature of 100.2°F (37.9°C), blood pressure 148/86 mmHg, heart rate 112/min, and respiratory rate 18/min. Pupils are dilated and he has piloerection. He is not somnolent and can answer questions clearly. ECG shows sinus tachycardia. Which response mechanism best explains his symptoms?",
+      "short_vignette": "Chronic opioid stopped 14 hours ago: anxiety, diarrhea, rhinorrhea, piloerection, dilated pupils. Not sedation or respiratory depression.",
+      "stem": "Which mechanism best explains his symptoms after abrupt opioid cessation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Withdrawal from μ-opioid receptor downregulation after chronic exposure",
+          "correct": true,
+          "why": "Chronic opioid exposure leads to adaptation of μ receptors; abrupt cessation unmasks reduced opioid signaling, producing autonomic hyperactivity and GI symptoms.",
+          "would_make_right": "Change the vignette to ongoing opioid abstinence for 12–24 hours with dilated pupils, piloerection, diarrhea, and agitation, and ask again about withdrawal physiology."
+        },
+        {
+          "letter": "B",
+          "text": "Reactivation of μ receptors causes immediate oversedation and respiratory depression",
+          "correct": false,
+          "why": "That pattern characterizes opioid intoxication/overdose, with CNS depression and hypoventilation rather than dilated pupils, piloerection, and diarrhea.",
+          "would_make_right": "Add somnolence and low respiratory rate (eg, 8/min) with pinpoint pupils and hypoxia to make this answer correct."
+        },
+        {
+          "letter": "C",
+          "text": "Blockade of GABA-A receptors leads to seizures and fever",
+          "correct": false,
+          "why": "Seizures from benzodiazepine withdrawal involve GABA-A disruption; this vignette points to opioid withdrawal signs and does not describe seizures or a compatible medication history.",
+          "would_make_right": "Replace chronic oxycodone with chronic benzodiazepine use and include witnessed seizures or marked tremor to support this mechanism."
+        },
+        {
+          "letter": "D",
+          "text": "Direct histamine release from mast cells causes wheezing and urticaria",
+          "correct": false,
+          "why": "Histamine-mediated reactions (eg, pruritus/flushing, bronchospasm) occur with some opioids, but the vignette centers on autonomic hyperactivity and GI upset typical of withdrawal.",
+          "would_make_right": "Add pruritus, urticaria, and wheezing shortly after an opioid dose (no abstinence history) to fit histamine effects."
+        },
+        {
+          "letter": "E",
+          "text": "Accumulation of opioids in renal failure produces metabolic encephalopathy",
+          "correct": false,
+          "why": "Accumulation causes toxicity with CNS depression and respiratory compromise; the history of abrupt cessation and withdrawal signs argues against opioid accumulation.",
+          "would_make_right": "Change the vignette to acute kidney injury or significantly elevated creatinine with continued opioid use and add somnolence and hypoventilation."
+        }
+      ],
+      "rule": "Abrupt cessation of chronic opioids causes a sympathetic-GI withdrawal syndrome due to receptor adaptations that reverse when the drug is removed.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology (Opioids: tolerance and withdrawal)",
+        "USMLE Step 1 Review resources (Opioid withdrawal clinical features)"
+      ],
+      "id": "pharm-opioid-tolerance-and-withdrawal-he-stopped-opioids",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-24",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Pharmacokinetics: Enzyme Induction",
+      "difficulty": 3,
+      "hook": "He thinks phenytoin is renally cleared—what’s the mechanism behind its drug interactions?",
+      "key_finding": "Autoinduction with hepatic enzyme induction",
+      "vignette": "A 29-year-old man with epilepsy is started on phenytoin. He reports that his seizure-free roommate who takes warfarin says his INR fell after phenytoin began. Vitals are normal. Over the next 4 weeks, the patient develops symptoms consistent with subtherapeutic anticoagulation despite unchanged warfarin dosing. Labs show normal renal function: creatinine 0.9 mg/dL, BUN 14 mg/dL. Which antiepileptic drug interaction mechanism best explains the fall in INR?",
+      "short_vignette": "Phenytoin leads to lower warfarin effect (INR falls). Kidneys normal. What interaction mechanism explains this?",
+      "stem": "What mechanism best explains decreased warfarin effect after starting phenytoin?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Induction of hepatic CYP enzymes by phenytoin",
+          "correct": true,
+          "why": "Phenytoin induces hepatic drug-metabolizing enzymes, increasing metabolism of coadministered drugs like warfarin. This lowers warfarin exposure, reducing INR.",
+          "would_make_right": "Add that phenytoin increases clearance of coadministered drugs via CYP induction, then INR falls despite steady warfarin."
+        },
+        {
+          "letter": "B",
+          "text": "Reduced renal clearance because phenytoin is primarily renally excreted",
+          "correct": false,
+          "why": "Phenytoin is not primarily eliminated by the kidney, and the vignette shows normal renal function. The observed effect is metabolic, not renal impairment.",
+          "would_make_right": "Replace normal creatinine/BUN with severe renal failure causing accumulation of phenytoin or warfarin."
+        },
+        {
+          "letter": "C",
+          "text": "Direct competitive binding to warfarin at the same plasma protein site",
+          "correct": false,
+          "why": "Phenytoin’s key clinically tested interaction is enzyme induction, not a simple same-site displacement mechanism. Displacement alone would not reliably explain enzyme-driven INR changes over weeks.",
+          "would_make_right": "Change the timeline to immediate INR shift right after dosing with a statement of high-protein displacement competition."
+        },
+        {
+          "letter": "D",
+          "text": "Inhibition of hepatic CYP enzymes leading to warfarin accumulation",
+          "correct": false,
+          "why": "CYP inhibition would increase warfarin levels, raising INR rather than decreasing it. The vignette explicitly describes a fall in INR.",
+          "would_make_right": "Flip the anticoagulation effect so INR increases above goal after phenytoin begins."
+        },
+        {
+          "letter": "E",
+          "text": "Prolongation of neuromuscular blockade at the neuromuscular junction",
+          "correct": false,
+          "why": "Neuromuscular junction effects are not the relevant mechanism for warfarin’s anticoagulant effect. INR changes reflect vitamin K–dependent clotting factor metabolism.",
+          "would_make_right": "Include concurrent use of a neuromuscular blocker and describe weakness/respiratory compromise rather than INR changes."
+        }
+      ],
+      "rule": "Phenytoin and other enzyme-inducing antiepileptic drugs can lower levels of coadministered medications by increasing hepatic metabolism.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurotransmitters/Antiseizure Medications",
+        "Enzyme induction: AED drug interactions (phenytoin, carbamazepine, phenobarbital)"
+      ],
+      "id": "neuro-pharmacokinetics-enzyme-induction-he-thinks-phenytoi",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-24",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "peds",
+      "topic": "Epiglottitis",
+      "difficulty": 3,
+      "hook": "A child can’t swallow—don’t assume croup; epiglottitis requires immediate airway priority, not steroids.",
+      "key_finding": "Drooling with tripod position",
+      "vignette": "A 4-year-old boy has sudden severe sore throat and muffled “hot potato” voice for 4 hours. He is refusing oral intake and drooling. His parents report he appears to be struggling to breathe but has no cough. Vitals: T 39.8°C (103.6°F), HR 148/min, RR 34/min, BP 102/64 mmHg, SpO2 94% on room air. On exam, he sits leaning forward with his chin thrust out and is unable to handle secretions. There is no stridor noted at rest. Lateral neck imaging is not yet obtained.",
+      "short_vignette": "4-year-old with fever, drooling, muffled voice, tripod positioning, no cough—most consistent with epiglottitis requiring airway-first management.",
+      "stem": "Which next step is most appropriate for suspected epiglottitis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Attempt oropharyngeal visualization at bedside without securing the airway",
+          "correct": false,
+          "why": "Direct visualization can precipitate complete airway obstruction in epiglottitis. The vignette shows significant secretions and distress where airway management must come first.",
+          "would_make_right": "Add worsening hypoxia and imminent respiratory failure, then specify that visualization is deferred until after airway is secured."
+        },
+        {
+          "letter": "B",
+          "text": "Administer high-dose inhaled corticosteroids and send the child home",
+          "correct": false,
+          "why": "Corticosteroids are used for croup, but epiglottitis is a bacterial upper-airway infection with high risk of obstruction. The child has drooling and tripod positioning, not a mild outpatient picture.",
+          "would_make_right": "Change the presentation to a barking cough with mild fever, no drooling, and normal ability to handle secretions."
+        },
+        {
+          "letter": "C",
+          "text": "Provide supplemental oxygen and prepare for urgent airway management",
+          "correct": true,
+          "why": "Epiglottitis can rapidly progress to airway obstruction; the immediate priority is securing the airway. Supplemental oxygen while preparing for urgent airway intervention matches the high-risk signs in the vignette.",
+          "would_make_right": "Add a plan line in the vignette stating that anesthesia/ENT are being contacted to secure the airway urgently."
+        },
+        {
+          "letter": "D",
+          "text": "Order a lateral neck radiograph before any airway intervention",
+          "correct": false,
+          "why": "Imaging should not delay airway management in a child with drooling and inability to handle secretions. The vignette indicates a high likelihood of sudden decompensation.",
+          "would_make_right": "Change vitals to stable oxygenation without distress and explicitly note minimal secretions and no tripod posture."
+        },
+        {
+          "letter": "E",
+          "text": "Prescribe oral amoxicillin only and arrange outpatient follow-up",
+          "correct": false,
+          "why": "Outpatient-only oral therapy is unsafe because airway compromise can occur quickly. The child’s inability to swallow and severe presentation require inpatient care with airway priority.",
+          "would_make_right": "Replace the scenario with a fully stable child who is able to manage secretions, has no respiratory distress, and has mild symptoms for 1 day."
+        }
+      ],
+      "rule": "In epiglottitis, prioritize airway management immediately; avoid interventions that could worsen obstruction.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Upper Respiratory Tract Infections",
+        "Epiglottitis clinical management: airway first (pediatric emergency/ENT principles)"
+      ],
+      "id": "peds-epiglottitis-a-child-can-t-swal",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-24",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "peds",
+      "topic": "Fragile X Syndrome",
+      "difficulty": 3,
+      "hook": "Which lab finding indicates CGG expansion causing FMR1 silencing?",
+      "key_finding": "Hypermethylated CGG expansion in FMR1",
+      "vignette": "A 4-year-old boy is brought for evaluation of delayed speech and learning difficulties. His mother reports he has long, narrow facial features and prominent, enlarged ears. On exam, he shows mild hypotonia and gaze-evoked repetitive hand movements. Vitals are normal: T 36.8°C (98.2°F), HR 96/min, BP 92/54 mmHg. There is no history of seizures. Genetic testing is performed because the child has an affected maternal uncle. PCR shows an expanded CGG repeat in the FMR1 gene, and Southern blot demonstrates methylation of the expanded allele.",
+      "short_vignette": "4-year-old boy with developmental delay and long face; maternal uncle affected; FMR1 CGG expansion with methylation—what mechanism is tested?",
+      "stem": "Which result best explains why this patient has neurodevelopmental deficits?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hypermethylation of the expanded FMR1 allele reduces FMRP production",
+          "correct": true,
+          "why": "Fragile X is caused by CGG repeat expansion in FMR1 leading to promoter methylation and transcriptional silencing. Loss of FMRP disrupts synaptic function and causes the characteristic neurodevelopmental phenotype.",
+          "would_make_right": "Change the genetic result to explicitly state promoter hypermethylation with absent/reduced FMRP protein despite CGG expansion."
+        },
+        {
+          "letter": "B",
+          "text": "Chromosomal translocation creates a fusion protein expressed from the FMR1 promoter",
+          "correct": false,
+          "why": "Fragile X is not caused by translocations. The mechanism is repeat expansion with epigenetic silencing, not formation of a fusion oncogene/protein.",
+          "would_make_right": "Replace the vignette’s Southern blot methylation finding with evidence of a translocation breakpoint and a new fusion transcript."
+        },
+        {
+          "letter": "C",
+          "text": "Deletion of the FMR1 coding exons prevents production of any FMR1 protein",
+          "correct": false,
+          "why": "A deletion would reduce or abolish FMR1 protein, but the classic Fragile X mechanism is CGG expansion with methylation-mediated silencing, often detected on Southern blot. The vignette emphasizes methylation.",
+          "would_make_right": "Change the genetic test to show loss of FMR1 coding exons (e.g., exon-level deletion) without mention of CGG repeat expansion or methylation."
+        },
+        {
+          "letter": "D",
+          "text": "Loss-of-function mutation in MECP2 causes methylation defects leading to autistic features",
+          "correct": false,
+          "why": "MECP2-related disorders (eg, Rett) involve different gene targets and primarily affect girls after regression. The vignette specifically tests FMR1 and describes CGG expansion with methylation.",
+          "would_make_right": "Change the genetic testing to identify a MECP2 mutation and remove the FMR1 expansion/methylation details."
+        },
+        {
+          "letter": "E",
+          "text": "Increased CGG repeats produce additional FMRP that accelerates synaptic pruning",
+          "correct": false,
+          "why": "In Fragile X, CGG expansion causes epigenetic silencing and decreased FMRP, not increased protein. The directionality is opposite of what this choice claims.",
+          "would_make_right": "Modify the vignette to show unmethylated repeats with increased FMRP levels and no transcriptional silencing."
+        }
+      ],
+      "rule": "CGG repeat expansion in FMR1 leads to promoter methylation and decreased FMRP, disrupting synaptic development.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurogenetics",
+        "GeneReviews: Fragile X Syndrome"
+      ],
+      "id": "peds-fragile-x-syndrome-which-lab-finding-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-24",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

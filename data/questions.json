@@ -21063,6 +21063,301 @@
         "date": "2026-12-23",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Benzodiazepines",
+      "difficulty": 2,
+      "hook": "He says, 'Benzos block GABA receptors,' so he should not be affected—what’s the mechanism?",
+      "key_finding": "Enhanced GABA-A chloride channel opening",
+      "vignette": "A 48-year-old man is brought to the ED for severe anxiety and insomnia after stopping alcohol two days ago. He is restless, tremulous, and has a temperature of 37.1 C. Vitals are: BP 154/90 mmHg, HR 112/min, RR 18/min, SpO2 98% on room air. He asks for a medication that will “block GABA” and worsen his symptoms. Serum glucose is 96 mg/dL and electrolytes are within normal limits. What is the primary mechanism of benzodiazepines in this setting?",
+      "short_vignette": "Alcohol withdrawal. Patient requests GABA blockade. Identify benzo mechanism at GABA-A receptors.",
+      "stem": "What is the primary mechanism of benzodiazepines in this setting?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Inhibit GABA release from presynaptic neurons",
+          "correct": false,
+          "why": "Benzodiazepines do not reduce GABA release; they potentiate inhibitory signaling at GABA-A receptors.",
+          "would_make_right": "Change vignette to specify a drug that decreases presynaptic GABA release and worsens inhibitory tone."
+        },
+        {
+          "letter": "B",
+          "text": "Directly activate GABA-A receptors without receptor modulation",
+          "correct": false,
+          "why": "Benzodiazepines are not direct agonists; they allosterically modulate GABA-A receptor activity only in the presence of GABA.",
+          "would_make_right": "Change the medication description to a direct GABA-A agonist (e.g., a barbiturate-like direct channel opener) and remove the “potentiation” framing."
+        },
+        {
+          "letter": "C",
+          "text": "Allosterically potentiate GABA-A receptor opening of chloride channels",
+          "correct": true,
+          "why": "Benzodiazepines increase the frequency of GABA-A–mediated chloride channel opening, enhancing inhibition and reducing anxiety/withdrawal symptoms.",
+          "would_make_right": "No change needed; the stem already asks for the primary mechanism."
+        },
+        {
+          "letter": "D",
+          "text": "Block GABA-A receptors to reduce inhibitory neurotransmission",
+          "correct": false,
+          "why": "Blocking GABA-A would reduce inhibition, typically increasing anxiety, tremor, and seizure risk rather than treating withdrawal.",
+          "would_make_right": "Change the vignette to show worsening tremor and seizures after the drug, consistent with GABA-A antagonism."
+        },
+        {
+          "letter": "E",
+          "text": "Inhibit NMDA receptors to decrease excitatory transmission",
+          "correct": false,
+          "why": "NMDA inhibition is not the mechanism of benzodiazepines; it is characteristic of other sedative/anesthetic agents.",
+          "would_make_right": "Change the question to ask for an NMDA antagonist’s mechanism, and specify an agent like ketamine/phencyclidine."
+        }
+      ],
+      "rule": "Benzodiazepines enhance GABA-A–mediated inhibition by increasing chloride channel opening frequency.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology (Benzodiazepines/GABA-A)",
+        "Goodman & Gilman (Benzodiazepines: allosteric modulation of GABA-A)"
+      ],
+      "id": "pharm-benzodiazepines-he-says-benzos-blo",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-24",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Asthma Acute Exacerbation Pharmacology",
+      "difficulty": 3,
+      "hook": "“She wheezes and you give albuterol, but her pulse stays fast—what receptor explains it?”",
+      "key_finding": "Beta-2 activation reverses bronchospasm",
+      "vignette": "A 22-year-old woman with known asthma presents with 2 hours of worsening shortness of breath and diffuse wheezing. She cannot speak full sentences. Vitals: T 37.0°C, HR 118/min, BP 122/70 mmHg, RR 28/min, SpO2 90% on room air. She uses her albuterol inhaler with only partial relief. In the emergency department, she receives inhaled bronchodilator therapy. After treatment, she reports improved airflow and decreased work of breathing. Which mechanism best explains this immediate improvement?",
+      "short_vignette": "Asthma exacerbation improves right after inhaled bronchodilator; ask which receptor-mediated mechanism drives rapid bronchodilation.",
+      "stem": "What mechanism best explains her immediate improvement after inhaled bronchodilator therapy?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Activation of β2-adrenergic receptors increases cAMP in bronchial smooth muscle",
+          "correct": true,
+          "why": "β2 stimulation increases cAMP, leading to smooth muscle relaxation and rapid bronchodilation in asthma. This matches immediate symptom improvement after inhaled therapy.",
+          "would_make_right": "In the vignette, specify that inhaled therapy activates β2 receptors and that symptoms improve within minutes."
+        },
+        {
+          "letter": "B",
+          "text": "Inhibition of leukotriene synthesis reduces mucus production and airway edema",
+          "correct": false,
+          "why": "Leukotriene modifiers (eg, 5-lipoxygenase inhibition) mainly reduce inflammation and bronchoconstriction but are not the mechanism for immediate rescue improvement. The vignette emphasizes rapid relief.",
+          "would_make_right": "Change the vignette to describe initiation of a leukotriene modifier days earlier with gradual improvement."
+        },
+        {
+          "letter": "C",
+          "text": "Blockade of muscarinic receptors decreases acetylcholine-mediated bronchoconstriction",
+          "correct": false,
+          "why": "Antimuscarinics can help some patients, but the vignette focuses on the classic immediate bronchodilator response explained by β2-mediated cAMP. Also, the question asks best mechanism for inhaled bronchodilator therapy used as rescue.",
+          "would_make_right": "Add that the therapy given is an antimuscarinic bronchodilator (eg, ipratropium) with improvement after administration."
+        },
+        {
+          "letter": "D",
+          "text": "Downregulation of early-phase inflammatory cytokines prevents future airway remodeling",
+          "correct": false,
+          "why": "Corticosteroids reduce airway inflammation, but they do not explain immediate minutes-to-hours bronchodilation. Remodeling prevention is a longer-term effect.",
+          "would_make_right": "Modify the vignette to ask about starting controller therapy with expected improvement over days."
+        },
+        {
+          "letter": "E",
+          "text": "Direct activation of CFTR increases chloride secretion to hydrate airway mucus",
+          "correct": false,
+          "why": "CFTR activation is relevant to cystic fibrosis mucus hydration, not the immediate bronchospasm mechanism in asthma. Asthma symptoms improve via smooth muscle relaxation.",
+          "would_make_right": "Replace asthma history with cystic fibrosis and include chronic thick sputum as the primary problem."
+        }
+      ],
+      "rule": "In asthma, rapid relief comes from inhaled bronchodilators that relax bronchial smooth muscle via β2-cAMP signaling.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory: Asthma",
+        "GINA Asthma Strategy (acute symptom relief concepts)"
+      ],
+      "id": "resp-asthma-acute-exacerbation-pharmacology-she-wheezes-and-yo",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-24",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "peds",
+      "topic": "Pyloric Stenosis",
+      "difficulty": 2,
+      "hook": "A parent says, 'My baby vomits right after every feed,' confusing it with reflux—what actually confirms pyloric stenosis?",
+      "key_finding": "Ultrasound: enlarged pylorus with stenosis",
+      "vignette": "A 3-week-old male presents with progressive nonbilious vomiting after feeds. The mother reports the vomiting has become more forceful and frequent over 1 week. He is otherwise alert between episodes. Vitals: T 37.1°C (98.8°F), HR 164/min, RR 34/min, BP 86/54 mm Hg. Exam shows mild dehydration and a palpable, mobile “olive” in the epigastrium. Labs show Na 132 mEq/L, K 3.1 mEq/L, Cl 84 mEq/L, and bicarbonate 31 mEq/L.",
+      "short_vignette": "3-week-old with progressive postfeeds nonbilious projectile vomiting, hypochloremic metabolic alkalosis, and an “olive” epigastric mass.",
+      "stem": "Which diagnostic test best confirms pyloric stenosis in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Abdominal ultrasound showing pyloric muscle hypertrophy",
+          "correct": true,
+          "why": "Ultrasound directly visualizes hypertrophied pyloric muscle and confirms the stenosis. It is the diagnostic test of choice.",
+          "would_make_right": "Add an abdominal ultrasound report demonstrating pyloric muscle thickening and persistent narrowing during gastric emptying."
+        },
+        {
+          "letter": "B",
+          "text": "Upper endoscopy with biopsy to exclude infection",
+          "correct": false,
+          "why": "Endoscopy is not used to confirm pyloric stenosis and biopsy would not directly demonstrate the muscular hypertrophy causing obstruction.",
+          "would_make_right": "Replace the key finding question with one asking about endoscopy indicated when congenital mucosal lesions are suspected, then add supporting endoscopic abnormalities."
+        },
+        {
+          "letter": "C",
+          "text": "MRI brain to evaluate neurologic causes of vomiting",
+          "correct": false,
+          "why": "Neurologic imaging is unnecessary here because the presentation localizes to gastric outlet obstruction with classic metabolic findings.",
+          "would_make_right": "Add focal neurologic deficits, abnormal head circumference growth, or severe lethargy to make intracranial pathology plausible."
+        },
+        {
+          "letter": "D",
+          "text": "HIDA scan to assess gallbladder function",
+          "correct": false,
+          "why": "Gallbladder imaging does not evaluate gastric outlet obstruction. The vomiting pattern and epigastric “olive” point to pyloric pathology.",
+          "would_make_right": "Change the vignette to include right upper quadrant tenderness after feeds and add concern for biliary pathology rather than postfeed projectile vomiting."
+        },
+        {
+          "letter": "E",
+          "text": "CT abdomen with contrast to locate intestinal obstruction",
+          "correct": false,
+          "why": "CT exposes infants to radiation and is not the preferred confirmatory test. Ultrasound is the standard diagnostic confirmation.",
+          "would_make_right": "Explicitly ask about test choice when ultrasound is unavailable or inconclusive, and then provide CT findings demonstrating pyloric thickening."
+        }
+      ],
+      "rule": "In pyloric stenosis, progressive postfeed nonbilious projectile vomiting plus hypochloremic metabolic alkalosis is confirmed by pyloric ultrasound.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pyloric Stenosis",
+        "Pediatric pyloric stenosis diagnostic evaluation with ultrasound"
+      ],
+      "id": "peds-pyloric-stenosis-a-parent-says-my-b",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-24",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "peds",
+      "topic": "Croup",
+      "difficulty": 3,
+      "hook": "“It’s just asthma—give an inhaler,” but croup requires different airway management.",
+      "key_finding": "Barking cough and inspiratory stridor",
+      "vignette": "A 3-year-old boy is brought to the emergency department for a sudden onset of a harsh, barking cough and noisy breathing when inhaling. His symptoms began overnight after a mild runny nose. Vitals: T 37.3°C (99.1°F), HR 128/min, RR 28/min, SpO2 98% on room air. Exam shows inspiratory stridor at rest and mild subcostal retractions. He is able to drink some fluids. No drooling. A neck radiograph is not required. Which immediate management is best to reduce upper-airway swelling?",
+      "short_vignette": "3-year-old with sudden barking cough, inspiratory stridor, mild retractions, afebrile, SpO2 98%: best immediate treatment targets laryngeal edema.",
+      "stem": "Which immediate intervention most directly reduces laryngeal mucosal swelling in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Administer nebulized racemic epinephrine",
+          "correct": true,
+          "why": "Croup causes subglottic inflammation and edema; nebulized epinephrine transiently decreases mucosal swelling via alpha-adrenergic vasoconstriction. In the presence of stridor at rest, this provides rapid symptomatic relief.",
+          "would_make_right": "Change the vignette to include persistent stridor at rest with increasing work of breathing despite supportive care (and still no drooling), keeping SpO2 normal."
+        },
+        {
+          "letter": "B",
+          "text": "Give an albuterol inhalation for bronchoconstriction",
+          "correct": false,
+          "why": "Albuterol treats lower-airway bronchospasm (wheezing/expiratory difficulty), not upper-airway edema producing inspiratory stridor and a barking cough.",
+          "would_make_right": "Modify the vignette to show expiratory wheezing with prolonged expiratory phase and absent stridor; the best option would then be albuterol."
+        },
+        {
+          "letter": "C",
+          "text": "Administer antibiotics immediately for bacterial tracheitis",
+          "correct": false,
+          "why": "Bacterial tracheitis classically presents with high fever, toxicity, and often drooling/secretions; this vignette is afebrile with no drooling and suggests viral croup.",
+          "would_make_right": "Add high fever (eg, 39.5°C), toxic appearance, and drooling with inability to swallow; then immediate antibiotics would be appropriate."
+        },
+        {
+          "letter": "D",
+          "text": "Perform endotracheal intubation now in the emergency department",
+          "correct": false,
+          "why": "The patient has mild retractions and normal oxygenation, and there is no evidence of impending respiratory failure. Initial management should reduce swelling; intubation is reserved for severe or worsening obstruction.",
+          "would_make_right": "Increase severity by adding escalating retractions, hypoxia (eg, SpO2 <90% despite oxygen), and inability to manage secretions; then intubation becomes the best immediate step."
+        },
+        {
+          "letter": "E",
+          "text": "Start oral oseltamivir based on suspected influenza",
+          "correct": false,
+          "why": "Antivirals may treat influenza but do not provide immediate reduction of subglottic edema, and the presentation is classic for croup following a mild URI without systemic toxicity.",
+          "would_make_right": "Include confirmed influenza exposure and influenza-like systemic symptoms (high fever, myalgias) with less prominent barking cough/stridor; then antiviral therapy would be more defensible."
+        }
+      ],
+      "rule": "Croup presents with barking cough and inspiratory stridor; first-line acute therapy rapidly decreases subglottic edema.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Peds/Respiratory Infections (Croup)",
+        "AAP/UpToDate review of croup management (nebulized epinephrine for stridor at rest)"
+      ],
+      "id": "peds-croup-it-s-just-asthma-g",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-24",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "peds",
+      "topic": "Febrile Seizures",
+      "difficulty": 2,
+      "hook": "He had fever and a brief seizure—don’t assume meningitis is the diagnosis.",
+      "key_finding": "Return to baseline after brief event",
+      "vignette": "A 14-month-old previously healthy boy is brought to the emergency department after a 2-minute generalized seizure during a febrile illness. His parents report he was sleepy and irritable before the event, and he has had rhinorrhea for 2 days. Vitals: T 39.2°C (102.6°F), HR 160/min, RR 28/min, SpO2 99% on room air. After the seizure stopped, he returned to his normal playful behavior within 30 minutes. Exam shows no neck stiffness and no rash. Fingerstick glucose is 92 mg/dL, and a urinalysis is negative. What is the most appropriate next step?",
+      "short_vignette": "14-month-old with 2-min generalized seizure during fever; returns to baseline quickly; no meningismus or rash.",
+      "stem": "What is the most appropriate next step in management?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Perform lumbar puncture immediately",
+          "correct": false,
+          "why": "This misconception confuses febrile seizures with bacterial meningitis. A normal neurologic recovery soon after a brief seizure and lack of meningismus/rash lowers meningitis concern.",
+          "would_make_right": "Change the vignette to include persistent altered mental status >1 hour after the seizure and nuchal rigidity."
+        },
+        {
+          "letter": "B",
+          "text": "Administer empiric intravenous antibiotics",
+          "correct": false,
+          "why": "Empiric antibiotics are not indicated without clinical or exam findings suggesting serious bacterial infection. Febrile seizures are usually benign and linked to fever from another source.",
+          "would_make_right": "Add hypotension, toxic appearance, and a petechial rash, or specify CSF pleocytosis consistent with bacterial meningitis."
+        },
+        {
+          "letter": "C",
+          "text": "Start maintenance anticonvulsant therapy for prevention",
+          "correct": false,
+          "why": "Long-term antiepileptic therapy does not prevent recurrence of febrile seizures and is reserved for specific epilepsy syndromes. Most febrile seizures are self-limited.",
+          "would_make_right": "Change the vignette to recurrent unprovoked seizures outside febrile illnesses, not just one event during fever."
+        },
+        {
+          "letter": "D",
+          "text": "Give antipyretics and discharge with outpatient follow-up",
+          "correct": true,
+          "why": "This is a simple febrile seizure: generalized, <15 minutes, single event in 24 hours, and the child returns to baseline quickly. Management focuses on fever control and outpatient follow-up when no red flags exist.",
+          "would_make_right": "Change the vignette to include a second seizure within 24 hours or duration >15 minutes, making it complex and altering the next step."
+        },
+        {
+          "letter": "E",
+          "text": "Obtain a brain MRI urgently",
+          "correct": false,
+          "why": "Neuroimaging is not routinely performed after simple febrile seizures because structural brain disease is unlikely in this setting. MRI is considered when seizures are complex or neurologic abnormalities are present.",
+          "would_make_right": "Add focal neurologic deficits or abnormal neuro exam, or make the seizure complex (e.g., prolonged or focal) with persistent postictal deficits."
+        }
+      ],
+      "rule": "Simple febrile seizures are brief generalized events with quick return to baseline; manage with fever control and avoid unnecessary meningitis workup absent red flags.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Febrile Seizures",
+        "American Academy of Pediatrics (AAP) practice guideline on febrile seizures"
+      ],
+      "id": "peds-febrile-seizures-he-had-fever-and-a",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-24",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

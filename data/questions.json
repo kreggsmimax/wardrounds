@@ -21535,6 +21535,242 @@
         "date": "2026-12-24",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "peds",
+      "topic": "Meconium Aspiration Syndrome",
+      "difficulty": 3,
+      "hook": "Think the problem is infection, not airway obstruction with surfactant dysfunction—what best explains meconium aspiration?",
+      "key_finding": "Thick meconium obstructs small airways",
+      "vignette": "A term male newborn is born after prolonged fetal distress. At 2 hours of life, he has tachypnea and low oxygen saturation. Vitals: HR 160/min, RR 64/min, SpO2 84% on room air, temperature 36.8°C. Chest exam shows coarse crackles and decreased breath sounds bilaterally. Chest radiograph demonstrates patchy atelectasis and areas of hyperinflation. He is initially afebrile and has no leukocytosis. Tracheal suction at delivery reveals thick green meconium staining.",
+      "short_vignette": "Term infant with respiratory distress, hyperinflation/atelectasis, and thick green meconium; afebrile. Best mechanism?",
+      "stem": "What pathophysiologic mechanism best explains his respiratory findings?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Meconium obstructs small airways causing atelectasis and ventilation-perfusion mismatch",
+          "correct": true,
+          "why": "Meconium aspiration leads to airway obstruction, causing patchy atelectasis and impaired gas exchange. The radiograph pattern of atelectasis with hyperinflation supports this mechanism.",
+          "would_make_right": "If the vignette noted sudden worsening after thick airway suctioning and highlighted small-airway plugging on imaging, this would remain the best answer."
+        },
+        {
+          "letter": "B",
+          "text": "Surfactant deficiency causes diffuse alveolar collapse",
+          "correct": false,
+          "why": "Surfactant deficiency with diffuse collapse is characteristic of neonatal respiratory distress syndrome, not meconium aspiration. The vignette’s patchy atelectasis with hyperinflation argues against uniform collapse.",
+          "would_make_right": "If the delivery were preterm and the radiograph showed diffuse ground-glass opacities without hyperinflation, A would not be best and B would fit better."
+        },
+        {
+          "letter": "C",
+          "text": "Left-to-right shunting across a patent ductus arteriosus causes pulmonary overcirculation",
+          "correct": false,
+          "why": "PDA-related symptoms typically present with systemic findings like widened pulse pressure and may show cardiomegaly, not meconium-stained aspiration at delivery. The vignette emphasizes airway meconium and chest imaging patterns of aspiration.",
+          "would_make_right": "If the vignette included a preductal-to-postductal SpO2 differential and cardiomegaly suggesting pulmonary overcirculation, C would become more defensible."
+        },
+        {
+          "letter": "D",
+          "text": "Inhaled amniotic fluid triggers diffuse alveolar inflammation leading to ARDS",
+          "correct": false,
+          "why": "ARDS causes diffuse bilateral opacities and severe hypoxemia with generalized inflammation; meconium aspiration more classically causes airway obstruction with patchy atelectasis and hyperinflation. The described radiograph is not classic for diffuse ARDS.",
+          "would_make_right": "If the vignette added diffuse bilateral infiltrates consistent with ARDS and worsening refractory oxygenation without evidence of airway plugging, D would be more appropriate."
+        },
+        {
+          "letter": "E",
+          "text": "Chronic hypoxia from ductal constriction produces persistent pulmonary hypertension",
+          "correct": false,
+          "why": "Persistent pulmonary hypertension of the newborn can occur with meconium aspiration, but it is not the primary mechanism of the radiographic atelectasis/hyperinflation. The stem asks for the best explanation of the respiratory findings tied to meconium aspiration.",
+          "would_make_right": "If the vignette instead emphasized differential cyanosis, loud P2, and echocardiographic evidence of elevated pulmonary artery pressure as the primary driver, E would be more likely."
+        }
+      ],
+      "rule": "Meconium aspiration primarily causes small-airway obstruction and patchy atelectasis with impaired gas exchange.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiration (Neonatal Respiratory Distress Syndromes)",
+        "Nelson Textbook of Pediatrics (Meconium Aspiration Syndrome); AAP newborn respiratory distress references"
+      ],
+      "id": "peds-meconium-aspiration-syndrome-think-the-problem-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-24",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "peds",
+      "topic": "Epiglottitis Recognition And Management",
+      "difficulty": 3,
+      "hook": "Don't think this is croup—this presentation is epiglottitis; which airway sign matters most?",
+      "key_finding": "Drooling with muffled voice",
+      "vignette": "A 4-year-old boy is brought to the ED after 6 hours of worsening sore throat and difficulty swallowing. A parent reports he has refused oral intake. On exam, he sits leaning forward with his mouth open, drools, and has a muffled “hot potato” voice. Vital signs show T 39.1°C (102.4°F), HR 138/min, RR 28/min, and SpO2 92% on room air. Direct visualization of the oropharynx is attempted and promptly becomes more difficult due to agitation.",
+      "short_vignette": "4-year-old with drooling, muffled voice, forward-leaning posture, high fever; asking for next step recognizing epiglottitis airway risk.",
+      "stem": "Which immediate management best addresses the airway threat in suspected epiglottitis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Attempt urgent bedside oropharyngeal visualization to confirm diagnosis",
+          "correct": false,
+          "why": "In epiglottitis, agitation and airway manipulation can precipitate complete obstruction. The diagnosis is clinical, and airway control takes priority.",
+          "would_make_right": "Change the vignette to show stable breathing with minimal distress and request immediate visualization without any airway compromise, making bedside exam lower risk."
+        },
+        {
+          "letter": "B",
+          "text": "Provide outpatient oral antibiotics without airway monitoring",
+          "correct": false,
+          "why": "Epiglottitis can rapidly progress to respiratory failure. The vignette shows hypoxemia and significant airway symptoms requiring monitored airway management.",
+          "would_make_right": "Change vitals to normal oxygenation (e.g., SpO2 99% room air) and remove drooling/muffled voice and severe dysphagia, making outpatient care plausible."
+        },
+        {
+          "letter": "C",
+          "text": "Administer corticosteroids and racemic epinephrine for presumed croup",
+          "correct": false,
+          "why": "Croup is typically associated with barking cough and responds to steroids/epinephrine. The key findings here (drooling, muffled voice) point to epiglottitis, not laryngeal edema from croup.",
+          "would_make_right": "Replace drooling and muffled voice with a barking cough and stridor responsive to positioning, and add sick contacts, aligning with croup physiology."
+        },
+        {
+          "letter": "D",
+          "text": "Secure the airway with the most experienced team before further examination",
+          "correct": true,
+          "why": "Epiglottitis causes sudden airway obstruction due to supraglottic inflammation. The safest immediate step is prompt airway control by experienced personnel, avoiding provoking the patient with examination.",
+          "would_make_right": "Change the vignette to state the child is worsening with increasing work of breathing and shows no need for diagnostic testing before airway control, making this action clearly required."
+        },
+        {
+          "letter": "E",
+          "text": "Start nebulized bronchodilators and observe for improvement",
+          "correct": false,
+          "why": "Bronchodilators do not treat supraglottic inflammation. Observation risks rapid deterioration to complete airway obstruction in epiglottitis.",
+          "would_make_right": "Change the vignette to wheezing with prolonged expiratory phase and history of asthma, making bronchodilators appropriate."
+        }
+      ],
+      "rule": "In suspected epiglottitis, prioritize immediate airway control—avoid provoking airway exam because obstruction can occur quickly.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory Infections",
+        "UpToDate / ACEP Clinical Policy: Epiglottitis airway management"
+      ],
+      "id": "peds-epiglottitis-recognition-and-management-don-t-think-this-i",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-24",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Turner Syndrome",
+      "difficulty": 2,
+      "hook": "Think Turner syndrome causes endocrine issues, not primary ovarian failure from autoimmune disease—what karyotype confirms it?",
+      "key_finding": "Short stature with primary amenorrhea",
+      "vignette": "A 14-year-old phenotypic girl presents with height 142 cm (below the 3rd percentile) and no breast development. Her mother reports absent menses at age 14. On exam, she has widely spaced nipples and webbing of the neck. Vital signs are normal. A pelvic ultrasound shows small streak ovaries. Thyroid function tests are normal. Karyotype analysis is performed and results are pending. Which result would confirm the most likely diagnosis?",
+      "short_vignette": "14-year-old with short stature, webbed neck, primary amenorrhea, and streak ovaries—what karyotype confirms Turner syndrome?",
+      "stem": "Which karyotype result would confirm the most likely diagnosis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "45,X",
+          "correct": true,
+          "why": "Turner syndrome is most commonly due to monosomy X, producing gonadal streaks and primary amenorrhea with short stature and neck webbing.",
+          "would_make_right": "Set the pending karyotype result to 45,X."
+        },
+        {
+          "letter": "B",
+          "text": "46,XX with SRY translocation",
+          "correct": false,
+          "why": "An SRY translocation with 46,XX would lead to male/undervirilized phenotype with testes, not streak ovaries and Turner features.",
+          "would_make_right": "Change the vignette to phenotypic female with no amenorrhea but with virilization and testes."
+        },
+        {
+          "letter": "C",
+          "text": "46,XY",
+          "correct": false,
+          "why": "A normal male karyotype cannot explain primary amenorrhea with streak ovaries and neck webbing in a phenotypic girl.",
+          "would_make_right": "Change the patient to have a phenotypic male presentation."
+        },
+        {
+          "letter": "D",
+          "text": "47,XXX",
+          "correct": false,
+          "why": "Triple X (47,XXX) typically does not cause the classic Turner findings of streak ovaries, webbed neck, and markedly short stature.",
+          "would_make_right": "Replace neck webbing and streak ovaries with normal growth and normal ovarian development."
+        },
+        {
+          "letter": "E",
+          "text": "47,XXY",
+          "correct": false,
+          "why": "Klinefelter syndrome (47,XXY) causes male hypogonadism with small testes, not female primary amenorrhea due to streak ovaries.",
+          "would_make_right": "Change the patient to a phenotypic male with infertility and small firm testes."
+        }
+      ],
+      "rule": "Turner syndrome presents with X monosomy (often 45,X), causing streak ovaries and primary amenorrhea with short stature.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine/Genetics (Turner syndrome)",
+        "CDC/clinical genetics overview (Turner syndrome: monosomy X)"
+      ],
+      "id": "endocrine-turner-syndrome-think-turner-syndr",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-24",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "endocrine",
+      "topic": "Klinefelter Syndrome",
+      "difficulty": 2,
+      "hook": "This patient’s infertility is not from hemophilia or an adrenal problem—what chromosome pattern fits best?",
+      "key_finding": "Seminiferous tubule hyalinization",
+      "vignette": "A 28-year-old man presents with tall stature and reduced facial/body hair. He reports long-standing infertility and decreased libido. Exam shows small, firm testes. Vitals: BP 118/72 mmHg, HR 76/min, BMI 26. Serum labs: total testosterone 240 ng/dL (low), FSH 46 mIU/mL (high), LH 38 mIU/mL (high), estradiol 65 pg/mL (elevated). Semen analysis shows azoospermia. Scrotal ultrasound demonstrates small testicular volume. A karyotype is obtained.",
+      "short_vignette": "Tall, small firm testes; low testosterone with high FSH/LH; azoospermia suggests seminiferous failure from Klinefelter—what karyotype?",
+      "stem": "Which karyotype most likely explains this patient’s findings?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "47,XXY",
+          "correct": true,
+          "why": "Klinefelter syndrome is due to an extra X chromosome in a male (XXY), causing primary testicular failure with elevated FSH and LH and low testosterone.",
+          "would_make_right": "Keep the vignette unchanged; confirm that karyotyping identifies 47,XXY."
+        },
+        {
+          "letter": "B",
+          "text": "46,XY with androgen receptor mutation",
+          "correct": false,
+          "why": "Androgen insensitivity presents with an undervirilized phenotype, but typically involves normal testes that produce testosterone that cannot act due to receptor defects.",
+          "would_make_right": "Change the vignette to describe inguinal testes with normal or high testosterone and breast development from androgen resistance, without elevated FSH/LH pattern of primary gonadal failure."
+        },
+        {
+          "letter": "C",
+          "text": "47,XYY",
+          "correct": false,
+          "why": "XYY is associated with tall stature and may have behavioral issues, but it classically does not cause the marked primary testicular failure with elevated FSH/LH and infertility seen here.",
+          "would_make_right": "Replace the FSH and LH elevations with near-normal gonadotropins and provide a history suggesting normal fertility or only mild testicular dysfunction."
+        },
+        {
+          "letter": "D",
+          "text": "45,X (Turner syndrome)",
+          "correct": false,
+          "why": "Turner syndrome occurs in phenotypic females and lacks male secondary sex characteristics and a male-pattern endocrine profile.",
+          "would_make_right": "Switch the patient to phenotypic female features (e.g., primary amenorrhea) and revise labs accordingly."
+        },
+        {
+          "letter": "E",
+          "text": "48,XXXY",
+          "correct": false,
+          "why": "Triple X in males (XXXY) typically causes more severe intellectual disability and additional congenital findings; the vignette focuses on isolated adult hypogonadism/infertility.",
+          "would_make_right": "Add developmental delay and dysmorphic findings, and increase the severity of clinical abnormalities to fit XXXY rather than isolated Klinefelter features."
+        }
+      ],
+      "rule": "Primary testicular failure in a male with tall stature and infertility suggests Klinefelter syndrome (47,XXY) and elevated FSH/LH.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Endocrine (Klinefelter syndrome)",
+        "Medically relevant review: Step 1 Genetics/Sexual Development"
+      ],
+      "id": "endocrine-klinefelter-syndrome-this-patient-s-inf",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-24",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

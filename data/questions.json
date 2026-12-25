@@ -22479,6 +22479,124 @@
         "date": "2026-12-25",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "gi",
+      "topic": "Cirrhosis",
+      "difficulty": 3,
+      "hook": "This patient’s confusion suggests hepatic encephalopathy, not a primary electrolyte disorder.",
+      "key_finding": "High ammonia with asterixis",
+      "vignette": "A 58-year-old man with long-standing alcohol use presents with progressive confusion over 2 days. He is afebrile and has no focal neurologic deficits. On exam, he is disoriented and has a coarse flapping hand tremor when asked to extend his arms. Vitals are T 36.8°C, HR 96/min, BP 118/72 mmHg, RR 16/min, SpO2 99% on room air. Labs show AST 110 U/L, ALT 70 U/L, total bilirubin 3.2 mg/dL, INR 1.8, creatinine 0.9 mg/dL, sodium 140 mEq/L. Plasma ammonia is 128 µmol/L. What is the most likely diagnosis?",
+      "short_vignette": "Confusion in a cirrhotic patient with INR elevation and flapping tremor; ammonia is high.",
+      "stem": "Which diagnosis best explains this patient’s symptoms and exam findings?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hepatic encephalopathy due to impaired ammonia detoxification",
+          "correct": true,
+          "why": "Cirrhosis reduces hepatic clearance of ammonia, leading to neurologic dysfunction. Asterixis plus elevated ammonia strongly supports hepatic encephalopathy.",
+          "would_make_right": "Replace the ammonia value with 128 µmol/L and add asterixis on exam; keep cirrhosis labs (INR 1.8, bilirubin elevated)."
+        },
+        {
+          "letter": "B",
+          "text": "Wernicke encephalopathy from vitamin B1 deficiency",
+          "correct": false,
+          "why": "Wernicke classically presents with ophthalmoplegia and ataxia, not a flapping tremor. Ammonia elevation points away from thiamine deficiency as the primary mechanism.",
+          "would_make_right": "Add ophthalmoplegia and severe gait ataxia and remove the ammonia elevation."
+        },
+        {
+          "letter": "C",
+          "text": "Hyperammonemia from inherited urea cycle disorder",
+          "correct": false,
+          "why": "Urea cycle disorders typically present in childhood, not with an exam showing chronic liver dysfunction and elevated INR. The presence of cirrhosis labs makes hepatic failure the driver.",
+          "would_make_right": "Change the history to childhood onset and eliminate cirrhosis indicators (normal INR and bilirubin)."
+        },
+        {
+          "letter": "D",
+          "text": "Diabetic ketoacidosis causing metabolic encephalopathy",
+          "correct": false,
+          "why": "DKA would feature hyperglycemia and acidemia, not asterixis with high ammonia. Vitals and chemistries provided do not support DKA physiology.",
+          "would_make_right": "Add severe hyperglycemia and ketones with a low bicarbonate and exclude cirrhosis lab abnormalities."
+        },
+        {
+          "letter": "E",
+          "text": "Amnestic disorder due to hippocampal damage",
+          "correct": false,
+          "why": "An amnestic disorder causes memory impairment without fluctuating confusion and without asterixis. The metabolic trigger indicated by ammonia and cirrhosis is not hippocampal injury.",
+          "would_make_right": "Replace the fluctuating confusion and asterixis with isolated new memory deficits and normal ammonia."
+        }
+      ],
+      "rule": "In cirrhosis, flapping tremor plus elevated ammonia most strongly suggests hepatic encephalopathy from impaired ammonia clearance.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Gastrointestinal and Hepatic Disorders (Cirrhosis; Hepatic Encephalopathy)",
+        "AASLD guidance on hepatic encephalopathy"
+      ],
+      "id": "gi-cirrhosis-this-patient-s-con",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-25",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "id",
+      "topic": "Malaria",
+      "difficulty": 3,
+      "hook": "This looks like malaria, but the key is identifying the parasite stage causing the pattern.",
+      "key_finding": "Exflagellation: banana-shaped microgametocytes",
+      "vignette": "A 29-year-old man returns from Ghana after a 3-week vacation. He has recurrent fevers and chills every 48 hours. Exam shows mild anemia but no jaundice. Vitals: T 39.6 C (103.3 F), HR 110/min, BP 110/70 mmHg. Labs: Hb 9.8 g/dL, platelets 80,000/mm3, total bilirubin 1.2 mg/dL, and creatinine 0.9 mg/dL. A peripheral blood smear shows ring forms in erythrocytes. When the smear is warmed, the sample shows exflagellation. What is the most likely malaria species?",
+      "short_vignette": "Recurrent 48-hour fevers; smear with ring forms; exflagellation after warming confirms species. Which one?",
+      "stem": "Which malaria species best explains exflagellation after warming the blood smear?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Plasmodium falciparum",
+          "correct": true,
+          "why": "P. falciparum undergoes exflagellation in the blood once warmed, and it can cause severe, cyclic malaria with ring forms. Exflagellation supports this species specifically.",
+          "would_make_right": "Change the smear description to explicitly include “exflagellation after warming,” as written, confirming P. falciparum."
+        },
+        {
+          "letter": "B",
+          "text": "Plasmodium vivax",
+          "correct": false,
+          "why": "P. vivax forms Schüffner dots in infected RBCs and is classically associated with dormant liver hypnozoites causing relapses. Exflagellation after warming is not its defining feature on smear.",
+          "would_make_right": "Replace exflagellation with description of Schüffner dots and add history of recurrent episodes months after initial illness."
+        },
+        {
+          "letter": "C",
+          "text": "Plasmodium malariae",
+          "correct": false,
+          "why": "P. malariae causes quartan fever (every 72 hours) and has band forms rather than the classic exflagellation finding. The vignette’s 48-hour pattern conflicts with species physiology.",
+          "would_make_right": "Change fever pattern to every 72 hours and note “band forms” on smear rather than exflagellation."
+        },
+        {
+          "letter": "D",
+          "text": "Plasmodium ovale",
+          "correct": false,
+          "why": "P. ovale also causes hypnozoite relapses and has characteristic enlarged, oval RBCs (with possible fimbriation). Exflagellation after warming is not the key identifying clue here.",
+          "would_make_right": "Add enlarged oval RBCs and remove exflagellation; include relapsing symptoms after initial resolution."
+        },
+        {
+          "letter": "E",
+          "text": "Trypanosoma brucei",
+          "correct": false,
+          "why": "African trypanosomiasis causes lymphadenopathy and CNS involvement, not cyclic febrile episodes with ring forms and erythrocyte smear exflagellation.",
+          "would_make_right": "Replace erythrocyte ring forms/exflagellation with thick smear showing motile trypomastigotes and add chancre/lymphadenopathy."
+        }
+      ],
+      "rule": "In malaria, smear stage and species-specific morphologic/behavioral clues point to the organism responsible for the clinical periodicity.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Microbiology/Parasitology: Malaria",
+        "CDC Malaria Biology (exflagellation; species features)"
+      ],
+      "id": "id-malaria-this-looks-like-ma",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-25",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

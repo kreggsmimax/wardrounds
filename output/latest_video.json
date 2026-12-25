@@ -1,13 +1,13 @@
 {
   "brand": "WARD ROUNDS",
   "handle": "@wardrounds",
-  "timestamp": "20261224_105236",
-  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261224_105236.mp4",
-  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261224_105236_short.mp4",
-  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261224_105236.jpg",
-  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261224_105236.srt",
-  "title": "USMLE Step 1: Remember NNT uses absolute risk reduction, not relative… — 3 Questions",
-  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Number Needed to Treat\n04:00  Q2 · Rocky Mountain Spotted Fever\n08:00  Q3 · Rabies Pathophysiology\n\nSOURCES\n· First Aid for the USMLE Step 1 - Biostatistics\n· Relative risk vs absolute risk reduction; NNT definition\n· First Aid for the USMLE Step 1 - Infectious Diseases: Rickettsial Infections\n· CDC RMSF clinical overview\n· First Aid for the USMLE Step 1 - Rabies\n· CDC Rabies Facts / Mechanism of infection\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
+  "timestamp": "20261225_110300",
+  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261225_110300.mp4",
+  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261225_110300_short.mp4",
+  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261225_110300.jpg",
+  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261225_110300.srt",
+  "title": "USMLE Step 1: “If the PR interval gets longer, it must be a… — 3 Questions",
+  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Complete Heart Block\n04:00  Q2 · Lithium Toxicity and Nephrogenic DI\n08:00  Q3 · Cardiac Tamponade\n\nSOURCES\n· First Aid for the USMLE Step 1 - Cardiology: Arrhythmias\n· ACLS / AHA ECG concepts: AV block and AV dissociation\n· First Aid for the USMLE Step 1 - Lithium and Anticonvulsant/Antipsychotic Adverse Effects\n· Standard nephrogenic diabetes insipidus mechanism (aquaporin-2/ADH resistance)\n· First Aid for the USMLE Step 1 - Cardiovascular Infections/Cardiac Tamponade and Pericardial Disease\n· American College of Cardiology/American Heart Association guidance on pericardial disease\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
   "tags": [
     "usmle",
     "usmle step 1",
@@ -17,52 +17,51 @@
     "question bank",
     "medical student",
     "vignette",
-    "number needed to treat",
-    "biostatistics",
-    "rocky mountain spotted fever",
-    "infectious disease",
-    "rabies pathophysiology",
-    "neurology"
+    "complete heart block",
+    "cardiology",
+    "lithium toxicity and nephrogenic di",
+    "pharmacology",
+    "cardiac tamponade"
   ],
-  "hashtags": "#usmle #step1 #medschool #medicaleducation #biostats",
-  "duration_seconds": 669.8,
-  "minutes": 11.16,
-  "render_minutes": 13.41,
+  "hashtags": "#usmle #step1 #medschool #medicaleducation #cardiology",
+  "duration_seconds": 636.38,
+  "minutes": 10.61,
+  "render_minutes": 11.51,
   "scenes": [
     {
       "index": 0,
       "kind": "titlecard",
-      "seconds": 11.1,
+      "seconds": 11.37,
       "beat": "USMLE STEP 1"
     },
     {
       "index": 1,
       "kind": "titlecard",
-      "seconds": 9.34,
+      "seconds": 8.66,
       "beat": "QUESTION 1 OF 3"
     },
     {
       "index": 2,
       "kind": "prose",
-      "seconds": 16.57,
+      "seconds": 13.67,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 3,
       "kind": "prose",
-      "seconds": 10.37,
+      "seconds": 24.27,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 4,
       "kind": "keyfind",
-      "seconds": 5.23,
+      "seconds": 5.09,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 5,
       "kind": "prose",
-      "seconds": 3.9,
+      "seconds": 4.3,
       "beat": "THE QUESTION"
     },
     {
@@ -80,37 +79,37 @@
     {
       "index": 8,
       "kind": "reveal",
-      "seconds": 2.42,
+      "seconds": 4.99,
       "beat": "THE ANSWER"
     },
     {
       "index": 9,
       "kind": "elim",
-      "seconds": 14.9,
+      "seconds": 15.63,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 10,
       "kind": "elim",
-      "seconds": 23.13,
+      "seconds": 26.93,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 11,
       "kind": "elim",
-      "seconds": 29.03,
+      "seconds": 28.3,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 12,
       "kind": "elim",
-      "seconds": 31.3,
+      "seconds": 26.5,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 13,
       "kind": "elim",
-      "seconds": 26.23,
+      "seconds": 26.9,
       "beat": "WHY E IS WRONG"
     },
     {
@@ -122,31 +121,31 @@
     {
       "index": 15,
       "kind": "titlecard",
-      "seconds": 10.97,
+      "seconds": 8.13,
       "beat": "QUESTION 2 OF 3"
     },
     {
       "index": 16,
       "kind": "prose",
-      "seconds": 25.5,
+      "seconds": 18.73,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 17,
       "kind": "prose",
-      "seconds": 22.9,
+      "seconds": 25.03,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 18,
       "kind": "keyfind",
-      "seconds": 4.83,
+      "seconds": 4.34,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 19,
       "kind": "prose",
-      "seconds": 5.57,
+      "seconds": 4.18,
       "beat": "THE QUESTION"
     },
     {
@@ -164,73 +163,73 @@
     {
       "index": 22,
       "kind": "reveal",
-      "seconds": 3.62,
+      "seconds": 7.57,
       "beat": "THE ANSWER"
     },
     {
       "index": 23,
       "kind": "elim",
-      "seconds": 20.13,
+      "seconds": 18.9,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 24,
       "kind": "elim",
-      "seconds": 27.03,
+      "seconds": 28.03,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 25,
       "kind": "elim",
-      "seconds": 28.83,
+      "seconds": 26.5,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 26,
       "kind": "elim",
-      "seconds": 26.73,
+      "seconds": 27.5,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 27,
       "kind": "elim",
-      "seconds": 29.9,
+      "seconds": 28.37,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 28,
       "kind": "prose",
-      "seconds": 9.57,
+      "seconds": 8.9,
       "beat": "THE RULE"
     },
     {
       "index": 29,
       "kind": "titlecard",
-      "seconds": 11.33,
+      "seconds": 9.31,
       "beat": "QUESTION 3 OF 3"
     },
     {
       "index": 30,
       "kind": "prose",
-      "seconds": 18.9,
+      "seconds": 27.03,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 31,
       "kind": "prose",
-      "seconds": 24.5,
+      "seconds": 19.1,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 32,
       "kind": "keyfind",
-      "seconds": 6.2,
+      "seconds": 4.25,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 33,
       "kind": "prose",
-      "seconds": 4.95,
+      "seconds": 5.92,
       "beat": "THE QUESTION"
     },
     {
@@ -248,43 +247,43 @@
     {
       "index": 36,
       "kind": "reveal",
-      "seconds": 6.2,
+      "seconds": 7.48,
       "beat": "THE ANSWER"
     },
     {
       "index": 37,
       "kind": "elim",
-      "seconds": 20.13,
+      "seconds": 16.73,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 38,
       "kind": "elim",
-      "seconds": 34.1,
+      "seconds": 25.07,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 39,
       "kind": "elim",
-      "seconds": 31.57,
+      "seconds": 22.73,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 40,
       "kind": "elim",
-      "seconds": 33.1,
+      "seconds": 22.5,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 41,
       "kind": "elim",
-      "seconds": 30.17,
+      "seconds": 26.1,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 42,
       "kind": "prose",
-      "seconds": 9.22,
+      "seconds": 7.04,
       "beat": "THE RULE"
     },
     {
@@ -294,24 +293,24 @@
       "beat": "NEXT"
     }
   ],
-  "caption_cues": 222,
+  "caption_cues": 217,
   "questions": [
     {
-      "id": "biostats-number-needed-to-treat-remember-nnt-uses-",
-      "system": "biostats",
-      "topic": "Number Needed to Treat",
+      "id": "cardiology-complete-heart-block-if-the-pr-interval",
+      "system": "cardiology",
+      "topic": "Complete Heart Block",
       "correct": "A"
     },
     {
-      "id": "id-rocky-mountain-spotted-fever-don-t-confuse-rmsf",
-      "system": "id",
-      "topic": "Rocky Mountain Spotted Fever",
+      "id": "pharm-lithium-toxicity-and-nephrogenic-di-he-s-drinking-a-lo",
+      "system": "pharm",
+      "topic": "Lithium Toxicity and Nephrogenic DI",
       "correct": "A"
     },
     {
-      "id": "neuro-rabies-pathophysiology-a-patient-with-hyd",
-      "system": "neuro",
-      "topic": "Rabies Pathophysiology",
+      "id": "cardiology-cardiac-tamponade-this-patient-is-in",
+      "system": "cardiology",
+      "topic": "Cardiac Tamponade",
       "correct": "A"
     }
   ],

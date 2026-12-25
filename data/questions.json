@@ -22302,6 +22302,183 @@
         "date": "2026-12-25",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "resp",
+      "topic": "Asthma Inflammatory Signaling",
+      "difficulty": 2,
+      "hook": "The patient improves with β2-agonist, but you’re asked what cells drive the ongoing inflammation?",
+      "key_finding": "Eosinophils and IL-4/IL-5 dominance",
+      "vignette": "A 22-year-old woman with a history of seasonal allergies presents with wheezing and chest tightness for 2 days. She reports nocturnal symptoms and partial relief after an inhaled bronchodilator. Vitals: T 36.8 C, HR 104/min, RR 24/min, SpO2 92% on room air. Chest exam shows diffuse expiratory wheezes. Bronchoalveolar lavage performed during a flare shows increased eosinophils. She has thick mucus plugging and elevated fraction of exhaled nitric oxide. Which immune pathway best explains the inflammation driving her symptoms?",
+      "short_vignette": "Young woman with nocturnal wheeze and BAL eosinophilia asks which immune pathway drives asthma inflammation.",
+      "stem": "Which immune cell cytokine pattern best explains her asthma inflammation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Th2 cytokines with eosinophil activation by IL-5",
+          "correct": true,
+          "why": "Asthma inflammation is mediated by Th2 responses, particularly IL-5, which promotes eosinophil survival and recruitment. Eosinophils and increased exhaled nitric oxide support ongoing type 2 airway inflammation.",
+          "would_make_right": "Add bronchoalveolar fluid with increased IL-5 levels and eosinophil granule proteins (eg, major basic protein) during the flare."
+        },
+        {
+          "letter": "B",
+          "text": "Th1 cytokines causing neutrophil recruitment by IL-8",
+          "correct": false,
+          "why": "Th1/IL-8–dominant patterns are more typical of neutrophilic inflammatory processes, not the eosinophil-rich profile classically seen in asthma.",
+          "would_make_right": "Change BAL to show predominant neutrophils and elevated IL-8 with absent eosinophilia."
+        },
+        {
+          "letter": "C",
+          "text": "Th17 cytokines with neutrophilic inflammation via IL-17",
+          "correct": false,
+          "why": "Th17 responses drive neutrophil recruitment and are associated with other inflammatory airway conditions; they do not best explain eosinophil predominance in classic asthma.",
+          "would_make_right": "Replace the vignette’s eosinophil increase with neutrophil predominance and report elevated IL-17 in airway fluid."
+        },
+        {
+          "letter": "D",
+          "text": "IgE-independent mast-cell activation without eosinophils",
+          "correct": false,
+          "why": "Asthma is commonly associated with type I hypersensitivity involving IgE and mast cells, but ongoing inflammation involves eosinophils driven by Th2 cytokines—not a purely IgE-independent process without eosinophils.",
+          "would_make_right": "Specify BAL eosinophils are absent and allergy testing shows no sensitization while mast-cell markers are prominent."
+        },
+        {
+          "letter": "E",
+          "text": "Cytotoxic T-cell–mediated apoptosis of airway epithelium",
+          "correct": false,
+          "why": "This mechanism implies a destructive cytotoxic response typical of viral cytopathic injury rather than eosinophil-driven type 2 airway inflammation.",
+          "would_make_right": "Add biopsy evidence of apoptosis with cytotoxic T-cell (CD8+) infiltration and no eosinophil predominance."
+        }
+      ],
+      "rule": "Asthma is driven by type 2 (Th2) inflammation with eosinophil recruitment, commonly linked to IL-4/IL-5 and IgE-mediated allergy.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory Disorders (Asthma)",
+        "GINA (Global Initiative for Asthma) report - Type 2 inflammation overview"
+      ],
+      "id": "resp-asthma-inflammatory-signaling-the-patient-improv",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-25",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "obgyn",
+      "topic": "Cervical Cancer Screening and HPV",
+      "difficulty": 2,
+      "hook": "“Does abnormal cytology mean cervical cancer already, or can it still be caught early?”",
+      "key_finding": "Persistent high-risk HPV infection",
+      "vignette": "A 29-year-old woman is referred after an abnormal cervical cytology result. She reports no pelvic pain, abnormal bleeding, or discharge. Vitals are normal. Cervical testing shows positive high-risk HPV types. Her repeat testing at 12 months again shows persistent high-risk HPV infection, while cytology remains negative. What is the most appropriate next step in management?",
+      "short_vignette": "29-year-old, persistent high-risk HPV on repeat testing at 12 months; cytology remains negative. Next management?",
+      "stem": "In a woman with persistent high-risk HPV and negative cytology, what is the best next step?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Repeat cytology alone in 3 years",
+          "correct": false,
+          "why": "This assumes low immediate risk. Persistent high-risk HPV confers elevated risk even if cytology is negative.",
+          "would_make_right": "Add a vignette detail that HPV is not detected on the 12-month repeat test."
+        },
+        {
+          "letter": "B",
+          "text": "Proceed directly to hysterectomy",
+          "correct": false,
+          "why": "Hysterectomy is not indicated for persistent high-risk HPV without cytologic abnormalities or confirmed high-grade lesions.",
+          "would_make_right": "Replace the vignette with biopsy-confirmed high-grade disease (eg, CIN 3) and failed appropriate conservative management."
+        },
+        {
+          "letter": "C",
+          "text": "Colposcopy with directed biopsy",
+          "correct": true,
+          "why": "Persistent high-risk HPV warrants evaluation for occult high-grade lesions, even when cytology is negative.",
+          "would_make_right": "Change the vignette so that colposcopy findings are then used to guide treatment (eg, biopsy shows CIN 2/3)."
+        },
+        {
+          "letter": "D",
+          "text": "Start HPV vaccination now to eliminate the current infection",
+          "correct": false,
+          "why": "Vaccines prevent new HPV infections but do not treat existing HPV infection or replace the need for surveillance/diagnostic evaluation.",
+          "would_make_right": "Add a vignette detail that she is HPV-naive (HPV testing negative) and is seeking primary prevention."
+        },
+        {
+          "letter": "E",
+          "text": "Treat with topical antibiotics for presumed cervicitis",
+          "correct": false,
+          "why": "No symptoms or findings suggest infectious cervicitis, and persistent high-risk HPV is a viral oncogenic risk requiring cancer screening evaluation.",
+          "would_make_right": "Add purulent discharge and positive NAAT for cervicitis pathogens with HPV negative testing."
+        }
+      ],
+      "rule": "Persistent high-risk HPV infection increases risk of occult high-grade cervical disease and requires diagnostic evaluation.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Women’s Health (Cervical cancer screening and HPV)",
+        "USPSTF cervical cancer screening recommendations; ASCCP risk-based management (general principle)"
+      ],
+      "id": "obgyn-cervical-cancer-screening-and-hpv-does-abnormal-cyto",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-25",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "COPD and Oxidative Stress",
+      "difficulty": 2,
+      "hook": "He says, “Bronchodilators fix the problem by reversing airway inflammation,” but COPD is different—why?",
+      "key_finding": "Low DLCO and emphysematous changes",
+      "vignette": "A 62-year-old man with a 50-pack-year smoking history presents with progressive exertional dyspnea and a chronic productive cough for 8 years. He reports worsening shortness of breath during colder months. Vitals: T 36.8°C, HR 92/min, BP 132/78 mmHg, RR 22/min, SpO2 91% on room air. PFTs show FEV1/FVC 0.55 with incomplete reversibility after inhaled bronchodilator. DLCO is 45% predicted. Chest CT demonstrates emphysematous destruction of alveolar walls. Which mechanism best explains the chronic tissue damage in COPD?",
+      "short_vignette": "62-year-old smoker with COPD: low FEV1/FVC, poor bronchodilator response, DLCO 45%, emphysema on CT—what causes the damage?",
+      "stem": "Which mechanism best explains the chronic tissue damage in his COPD?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Neutrophil elastase destroys alveolar septa after oxidative inactivation of α1-antitrypsin",
+          "correct": true,
+          "why": "Emphysema in COPD is driven by protease-antiprotease imbalance, where oxidants inactivate antiproteases such as α1-antitrypsin. This permits unopposed elastase activity, damaging alveolar walls and reducing DLCO.",
+          "would_make_right": "Add a history of severely reduced α1-antitrypsin activity or family history of early emphysema, while keeping the same emphysema/PFT pattern."
+        },
+        {
+          "letter": "B",
+          "text": "Th2 cytokines cause eosinophil-mediated airway hyperresponsiveness",
+          "correct": false,
+          "why": "Th2/eosinophil pathways are central to asthma, not COPD. The vignette emphasizes emphysema with low DLCO and poor bronchodilator reversibility.",
+          "would_make_right": "Replace CT emphysema and low DLCO with normal DLCO and recurrent wheezing that is fully reversible, and add a history of atopy with eosinophilia."
+        },
+        {
+          "letter": "C",
+          "text": "IgE cross-linking on mast cells triggers histamine release during allergen exposure",
+          "correct": false,
+          "why": "IgE-mediated mast cell activation is an allergic mechanism typical of asthma. COPD pathology here includes emphysematous destruction with reduced gas exchange.",
+          "would_make_right": "Change the vignette to episodic symptoms linked to specific allergens with near-complete reversibility and normal DLCO."
+        },
+        {
+          "letter": "D",
+          "text": "Granulomatous inflammation leads to bronchial narrowing and mucus plugging",
+          "correct": false,
+          "why": "Granulomatous diseases can affect airways but do not specifically explain emphysematous alveolar wall destruction with low DLCO. The vignette supports emphysema-dominant COPD.",
+          "would_make_right": "Replace CT findings with endobronchial granulomas and add biopsy showing noncaseating granulomas, without emphysematous destruction."
+        },
+        {
+          "letter": "E",
+          "text": "Ciliary dysfunction impairs mucociliary clearance due to congenital absence of dynein arms",
+          "correct": false,
+          "why": "Congenital absence of dynein arms causes primary ciliary dyskinesia, a different disease from COPD. The vignette includes emphysema and reduced DLCO rather than only chronic productive cough from impaired clearance.",
+          "would_make_right": "Include lifelong childhood-onset wet cough/sinus disease and imaging showing situs abnormalities or absent dynein arms, and remove emphysema/lower DLCO."
+        }
+      ],
+      "rule": "In COPD emphysema, oxidant stress leads to protease-antiprotease imbalance, damaging alveolar walls and lowering DLCO.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - <section>",
+        "Global Initiative for Chronic Obstructive Lung Disease (GOLD)"
+      ],
+      "id": "resp-copd-and-oxidative-stress-he-says-bronchodil",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-25",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

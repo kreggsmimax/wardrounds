@@ -1,0 +1,76 @@
+1
+00:00:00,100 --> 00:00:02,383
+“If the PR interval
+gets longer, it
+
+2
+00:00:02,403 --> 00:00:04,803
+must be a first-degree
+block, right?”
+
+3
+00:00:05,512 --> 00:00:08,229
+ECG shows bradycardia
+with P waves
+
+4
+00:00:08,249 --> 00:00:11,544
+independent from QRS
+rate—AV dissociation.
+
+5
+00:00:11,778 --> 00:00:13,717
+What mechanism
+causes this rhythm?
+
+6
+00:00:14,407 --> 00:00:16,336
+Pause. Pick
+your answer.
+
+7
+00:00:19,912 --> 00:00:21,246
+The answer is A.
+
+8
+00:00:21,491 --> 00:00:23,287
+Failure of impulse
+conduction through the
+
+9
+00:00:23,307 --> 00:00:24,207
+AV node.
+
+10
+00:00:24,906 --> 00:00:27,136
+In complete heart
+block, atria and
+
+11
+00:00:27,156 --> 00:00:29,031
+ventricles beat
+independently due to
+
+12
+00:00:29,051 --> 00:00:31,149
+failure of AV
+conduction (AV
+
+13
+00:00:31,169 --> 00:00:32,174
+dissociation).
+
+14
+00:00:32,872 --> 00:00:35,168
+The full breakdown,
+with all four wrong
+
+15
+00:00:35,188 --> 00:00:36,760
+answers and what
+would have made each
+
+16
+00:00:36,780 --> 00:00:38,667
+one correct, is
+on the channel.

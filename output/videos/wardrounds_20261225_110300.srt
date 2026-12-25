@@ -1,0 +1,867 @@
+1
+00:00:00,100 --> 00:00:01,434
+This is Ward Rounds.
+
+2
+00:00:01,668 --> 00:00:03,713
+Step 1, question by question.
+
+3
+00:00:03,945 --> 00:00:05,845
+Today's set has 3 questions.
+
+4
+00:00:06,076 --> 00:00:08,201
+Pause whenever you need to, and commit to
+
+5
+00:00:08,221 --> 00:00:10,161
+an answer before the explanation.
+
+6
+00:00:11,417 --> 00:00:13,936
+“If the PR interval gets longer, it must
+
+7
+00:00:13,956 --> 00:00:16,897
+be a first-degree block, right?” This one is
+
+8
+00:00:16,917 --> 00:00:19,435
+cardiology. Question 1 of 3.
+
+9
+00:00:20,129 --> 00:00:23,043
+A 67-year-old man presents with dizziness and
+
+10
+00:00:23,063 --> 00:00:25,529
+near-syncope after feeling “weak all day.”
+
+11
+00:00:25,763 --> 00:00:30,809
+Vitals show blood pressure 126/68 mmHg, pulse
+
+12
+00:00:30,829 --> 00:00:32,794
+38/min and regular.
+
+13
+00:00:33,795 --> 00:00:36,354
+ECG demonstrates P waves at a rate of
+
+14
+00:00:36,374 --> 00:00:40,631
+60/min, but the QRS complexes occur at 38/min
+
+15
+00:00:40,651 --> 00:00:43,512
+with no consistent relationship between P waves
+
+16
+00:00:43,532 --> 00:00:48,777
+and QRS complexes. Labs show potassium 4.2 mEq/L
+
+17
+00:00:49,640 --> 00:00:52,067
+and creatinine 1.0 mg/dL.
+
+18
+00:00:52,087 --> 00:00:52,387
+He has no chest pain.
+
+19
+00:00:52,087 --> 00:00:52,637
+Which mechanism best explains his ECG pattern?
+
+20
+00:00:58,062 --> 00:00:59,830
+Here is the finding that decides it.
+
+21
+00:01:00,065 --> 00:01:02,451
+AV dissociation with bradycardia
+
+22
+00:01:03,149 --> 00:01:05,918
+What mechanism best explains the ECG pattern in
+
+23
+00:01:05,938 --> 00:01:06,733
+this patient?
+
+24
+00:01:07,446 --> 00:01:09,902
+Pause here. Commit to an answer before the
+
+25
+00:01:09,922 --> 00:01:10,849
+explanation.
+
+26
+00:01:15,413 --> 00:01:16,747
+The answer is A.
+
+27
+00:01:16,992 --> 00:01:19,169
+Failure of impulse conduction through the AV
+
+28
+00:01:19,189 --> 00:01:19,739
+node.
+
+29
+00:01:20,407 --> 00:01:23,269
+Option A. Failure of impulse conduction through
+
+30
+00:01:23,289 --> 00:01:26,574
+the AV node. In complete heart block, impulses
+
+31
+00:01:26,594 --> 00:01:29,941
+from atria cannot reliably traverse the AV node,
+
+32
+00:01:30,199 --> 00:01:32,692
+so atrial and ventricular rhythms become
+
+33
+00:01:32,712 --> 00:01:35,033
+independent (AV dissociation).
+
+34
+00:01:36,040 --> 00:01:39,507
+Option B. Prolonged PR interval from delayed AV
+
+35
+00:01:39,527 --> 00:01:42,125
+nodal conduction without complete separation.
+
+36
+00:01:42,359 --> 00:01:45,523
+First-degree AV block has all P waves followed
+
+37
+00:01:45,543 --> 00:01:48,957
+by QRS complexes with a uniformly prolonged PR
+
+38
+00:01:48,977 --> 00:01:51,720
+interval, not independent atrial and ventricular
+
+39
+00:01:51,740 --> 00:01:54,062
+rates. For B to be the answer, you
+
+40
+00:01:54,082 --> 00:01:56,865
+would need this: Alter the ECG finding so
+
+41
+00:01:56,885 --> 00:01:59,234
+every P wave is followed by a QRS
+
+42
+00:01:59,254 --> 00:02:01,706
+with a consistently prolonged PR interval.
+
+43
+00:02:02,974 --> 00:02:06,164
+Option C. Reentrant ventricular tachycardia
+
+44
+00:02:06,184 --> 00:02:09,242
+causing irregularly timed QRS complexes.
+
+45
+00:02:09,476 --> 00:02:12,272
+Ventricular tachycardia typically produces wide
+
+46
+00:02:12,292 --> 00:02:15,548
+QRS complexes with a rate driven by ventricular
+
+47
+00:02:15,568 --> 00:02:19,035
+reentry, not AV dissociation with independent P
+
+48
+00:02:19,055 --> 00:02:20,732
+waves at a different fixed rate.
+
+49
+00:02:20,963 --> 00:02:22,759
+For C to be the answer, you would
+
+50
+00:02:22,779 --> 00:02:25,641
+need this: Replace the ECG description with
+
+51
+00:02:25,661 --> 00:02:28,338
+sustained wide-complex tachycardia and no
+
+52
+00:02:28,358 --> 00:02:30,284
+discrete independent atrial rhythm.
+
+53
+00:02:31,274 --> 00:02:34,688
+Option D. Atrial fibrillation with variable AV
+
+54
+00:02:34,708 --> 00:02:36,687
+nodal conduction to the ventricles.
+
+55
+00:02:36,921 --> 00:02:39,480
+Atrial fibrillation produces no discrete P
+
+56
+00:02:39,500 --> 00:02:42,914
+waves; QRS timing varies due to irregular AV
+
+57
+00:02:42,934 --> 00:02:45,441
+nodal conduction, rather than clear AV
+
+58
+00:02:45,461 --> 00:02:48,018
+dissociation with organized P waves.
+
+59
+00:02:48,250 --> 00:02:49,954
+For D to be the answer, you would
+
+60
+00:02:49,974 --> 00:02:53,072
+need this: Modify the ECG to show absent
+
+61
+00:02:53,092 --> 00:02:56,217
+P waves and an irregularly irregular ventricular
+
+62
+00:02:56,237 --> 00:02:56,787
+rhythm.
+
+63
+00:02:57,774 --> 00:03:01,083
+Option E. Sinus bradycardia where each sinus
+
+64
+00:03:01,103 --> 00:03:03,529
+impulse conducts normally to the ventricles.
+
+65
+00:03:03,763 --> 00:03:07,676
+Sinus bradycardia preserves 1:1 AV conduction,
+
+66
+00:03:07,934 --> 00:03:11,111
+so P waves and QRS complexes remain linked;
+
+67
+00:03:11,329 --> 00:03:13,782
+it does not produce AV dissociation.
+
+68
+00:03:14,013 --> 00:03:15,691
+For E to be the answer, you would
+
+69
+00:03:15,711 --> 00:03:18,492
+need this: Change the ECG to show 1:1
+
+70
+00:03:18,947 --> 00:03:22,164
+relationship between P waves and QRS complexes
+
+71
+00:03:22,184 --> 00:03:23,479
+despite a slow rate.
+
+72
+00:03:24,674 --> 00:03:27,535
+In complete heart block, atria and ventricles
+
+73
+00:03:27,555 --> 00:03:29,851
+beat independently due to failure of AV
+
+74
+00:03:29,871 --> 00:03:31,942
+conduction (AV dissociation).
+
+75
+00:03:32,640 --> 00:03:35,646
+“He’s drinking a lot—so is this just dehydration
+
+76
+00:03:35,666 --> 00:03:38,555
+from low intake?” This one is pharmacology.
+
+77
+00:03:38,787 --> 00:03:40,082
+Question 2 of 3.
+
+78
+00:03:40,768 --> 00:03:43,761
+A 44-year-old man with bipolar disorder takes
+
+79
+00:03:43,781 --> 00:03:46,486
+lithium daily. He presents with confusion,
+
+80
+00:03:46,626 --> 00:03:48,816
+tremor, and marked thirst for 2 days.
+
+81
+00:03:48,836 --> 00:03:49,386
+Vitals: T 37.0°C, HR 98/min, BP 110/68 mmHg.
+
+82
+00:03:59,501 --> 00:04:06,086
+Labs show Na 147 mEq/L, creatinine 1.8 mg/dL
+
+83
+00:04:06,106 --> 00:04:06,406
+(baseline 1.0), and serum lithium 2.1 mEq/L.
+
+84
+00:04:06,106 --> 00:04:06,406
+Urinalysis shows urine specific gravity 1.002
+
+85
+00:04:06,106 --> 00:04:06,406
+with urine output 4.5 L/day.
+
+86
+00:04:06,106 --> 00:04:06,406
+He reports frequent urination despite adequate
+
+87
+00:04:06,106 --> 00:04:06,656
+water access.
+
+88
+00:04:24,534 --> 00:04:26,303
+Here is the finding that decides it.
+
+89
+00:04:26,537 --> 00:04:28,187
+Polyuria with dilute urine
+
+90
+00:04:28,878 --> 00:04:31,464
+Which mechanism best explains his polyuria with
+
+91
+00:04:31,484 --> 00:04:32,344
+dilute urine?
+
+92
+00:04:33,059 --> 00:04:35,516
+Pause here. Commit to an answer before the
+
+93
+00:04:35,536 --> 00:04:36,462
+explanation.
+
+94
+00:04:41,026 --> 00:04:42,361
+The answer is A.
+
+95
+00:04:42,500 --> 00:04:45,388
+Decreased collecting duct responsiveness to ADH
+
+96
+00:04:45,408 --> 00:04:47,887
+due to downregulated aquaporin-2.
+
+97
+00:04:48,547 --> 00:04:50,751
+Option A. Decreased collecting duct
+
+98
+00:04:50,771 --> 00:04:53,514
+responsiveness to ADH due to downregulated
+
+99
+00:04:53,534 --> 00:04:56,988
+aquaporin-2. Lithium enters principal cells and
+
+100
+00:04:57,008 --> 00:04:59,725
+interferes with ADH signaling, causing
+
+101
+00:04:59,745 --> 00:05:02,962
+nephrogenic diabetes insipidus. This produces
+
+102
+00:05:02,982 --> 00:05:05,330
+large-volume dilute urine and worsening
+
+103
+00:05:05,350 --> 00:05:06,500
+hypernatremia.
+
+104
+00:05:07,497 --> 00:05:10,451
+Option B. Increased aldosterone leading to
+
+105
+00:05:10,471 --> 00:05:13,068
+sodium retention and concentrated urine.
+
+106
+00:05:13,303 --> 00:05:16,717
+Aldosterone excess increases sodium reabsorption
+
+107
+00:05:16,737 --> 00:05:19,664
+and typically causes concentrated urine, not
+
+108
+00:05:19,684 --> 00:05:22,374
+polyuria with very low specific gravity.
+
+109
+00:05:22,605 --> 00:05:24,401
+For B to be the answer, you would
+
+110
+00:05:24,421 --> 00:05:27,348
+need this: Add hyperkalemia and metabolic
+
+111
+00:05:27,368 --> 00:05:29,598
+alkalosis with hypertension to suggest
+
+112
+00:05:29,618 --> 00:05:32,664
+mineralocorticoid excess; then polyuria with
+
+113
+00:05:32,684 --> 00:05:34,492
+dilute urine would be unlikely.
+
+114
+00:05:35,531 --> 00:05:38,840
+Option C. Glomerular injury causing protein loss
+
+115
+00:05:38,860 --> 00:05:40,457
+that pulls water into urine.
+
+116
+00:05:40,691 --> 00:05:43,395
+Protein-losing nephropathy can cause edema and
+
+117
+00:05:43,415 --> 00:05:46,434
+hypoalbuminemia, but it does not produce marked
+
+118
+00:05:46,454 --> 00:05:49,460
+dilute urine polyuria as the primary pattern.
+
+119
+00:05:49,691 --> 00:05:51,540
+For C to be the answer, you would
+
+120
+00:05:51,560 --> 00:05:54,579
+need this: Include nephrotic-range proteinuria
+
+121
+00:05:54,599 --> 00:05:56,829
+and edema while removing the dilute-urine
+
+122
+00:05:56,849 --> 00:05:59,487
+specific gravity finding; that would shift away
+
+123
+00:05:59,507 --> 00:06:00,973
+from nephrogenic DI.
+
+124
+00:06:02,031 --> 00:06:05,537
+Option D. Overproduction of ADH causing water
+
+125
+00:06:05,557 --> 00:06:08,737
+retention and hyponatremia. SIADH causes
+
+126
+00:06:08,757 --> 00:06:11,040
+concentrated urine with decreased serum
+
+127
+00:06:11,060 --> 00:06:14,619
+osmolality and usually hyponatremia, opposite of
+
+128
+00:06:14,639 --> 00:06:16,525
+dilute urine and high sodium.
+
+129
+00:06:16,757 --> 00:06:18,592
+For D to be the answer, you would
+
+130
+00:06:18,612 --> 00:06:22,579
+need this: Replace Na 147 with Na 122
+
+131
+00:06:22,599 --> 00:06:24,763
+and add low serum osmolality with
+
+132
+00:06:24,783 --> 00:06:27,263
+inappropriately concentrated urine (high
+
+133
+00:06:27,283 --> 00:06:28,446
+specific gravity).
+
+134
+00:06:29,531 --> 00:06:33,076
+Option E. Osmotic diuresis from filtered glucose
+
+135
+00:06:33,096 --> 00:06:36,829
+in uncontrolled diabetes. Osmotic diuresis often
+
+136
+00:06:36,849 --> 00:06:39,790
+features hyperglycemia with glucosuria and can
+
+137
+00:06:39,810 --> 00:06:42,579
+cause high urine output, but the vignette lacks
+
+138
+00:06:42,599 --> 00:06:45,645
+diabetes findings and the serum lithium toxicity
+
+139
+00:06:45,665 --> 00:06:48,012
+is central. For E to be the answer,
+
+140
+00:06:48,125 --> 00:06:50,816
+you would need this: Add marked hyperglycemia
+
+141
+00:06:50,836 --> 00:06:53,711
+with glucosuria and a normal lithium level; then
+
+142
+00:06:53,731 --> 00:06:55,948
+osmotic diuresis would become the best
+
+143
+00:06:55,968 --> 00:06:56,854
+explanation.
+
+144
+00:06:57,897 --> 00:07:01,075
+Lithium toxicity can cause nephrogenic diabetes
+
+145
+00:07:01,095 --> 00:07:04,219
+insipidus by blocking ADH action, leading to
+
+146
+00:07:04,239 --> 00:07:06,100
+polyuria with dilute urine.
+
+147
+00:07:06,792 --> 00:07:09,601
+This patient is in shock—don’t mistake tamponade
+
+148
+00:07:09,621 --> 00:07:11,942
+for acute coronary syndrome, okay?
+
+149
+00:07:12,177 --> 00:07:13,800
+This one is cardiology.
+
+150
+00:07:14,032 --> 00:07:15,392
+Question 3 of 3.
+
+151
+00:07:16,105 --> 00:07:18,954
+A 63-year-old man presents with progressive
+
+152
+00:07:18,974 --> 00:07:21,533
+dyspnea and chest discomfort after a recent
+
+153
+00:07:21,553 --> 00:07:24,667
+viral illness. He appears anxious and is sitting
+
+154
+00:07:24,687 --> 00:07:31,943
+upright. Vitals: BP 88/60 mmHg, HR 112/min, RR
+
+155
+00:07:31,963 --> 00:07:36,391
+26/min, SpO2 93% on room air, and he
+
+156
+00:07:36,411 --> 00:07:39,838
+is afebrile. Exam shows elevated jugular venous
+
+157
+00:07:39,858 --> 00:07:41,824
+pressure and muffled heart sounds.
+
+158
+00:07:43,089 --> 00:07:45,621
+Bedside cardiac ultrasound demonstrates
+
+159
+00:07:45,641 --> 00:07:48,477
+pericardial effusion with right-sided diastolic
+
+160
+00:07:48,497 --> 00:07:51,858
+collapse. On pulse oximetry, the systolic blood
+
+161
+00:07:51,878 --> 00:07:55,161
+pressure decreases by 18 mmHg during
+
+162
+00:07:55,181 --> 00:07:55,481
+inspiration. ECG shows low voltage without
+
+163
+00:07:55,181 --> 00:07:55,731
+ischemic changes; troponin is normal.
+
+164
+00:08:02,239 --> 00:08:04,007
+Here is the finding that decides it.
+
+165
+00:08:04,241 --> 00:08:05,773
+Pulsus paradoxus
+
+166
+00:08:06,490 --> 00:08:08,785
+Which physical exam finding most directly
+
+167
+00:08:08,805 --> 00:08:11,719
+supports the diagnosis of cardiac tamponade?
+
+168
+00:08:12,413 --> 00:08:14,869
+Pause here. Commit to an answer before the
+
+169
+00:08:14,889 --> 00:08:15,815
+explanation.
+
+170
+00:08:20,380 --> 00:08:21,819
+The answer is A.
+
+171
+00:08:22,051 --> 00:08:26,136
+Systolic blood pressure decreases >10 mmHg with
+
+172
+00:08:26,156 --> 00:08:26,706
+inspiration.
+
+173
+00:08:27,858 --> 00:08:33,022
+Option A. Systolic blood pressure decreases >10
+
+174
+00:08:33,042 --> 00:08:33,342
+mmHg with inspiration. In tamponade, increased
+
+175
+00:08:33,042 --> 00:08:33,342
+intrapericardial pressure accentuates impaired
+
+176
+00:08:33,042 --> 00:08:33,342
+right ventricular filling during inspiration,
+
+177
+00:08:33,042 --> 00:08:33,592
+causing pulsus paradoxus.
+
+178
+00:08:44,591 --> 00:08:47,850
+Option B. New systolic murmur that radiates to
+
+179
+00:08:47,870 --> 00:08:50,903
+the carotids. A carotid-radiating systolic
+
+180
+00:08:50,923 --> 00:08:53,692
+murmur suggests aortic stenosis rather than
+
+181
+00:08:53,712 --> 00:08:56,363
+pericardial effusion with impaired diastolic
+
+182
+00:08:56,383 --> 00:08:58,705
+filling. For B to be the answer, you
+
+183
+00:08:58,725 --> 00:09:01,179
+would need this: Replace the pericardial
+
+184
+00:09:01,199 --> 00:09:04,008
+effusion and diastolic collapse on ultrasound
+
+185
+00:09:04,028 --> 00:09:06,903
+with aortic valve calcification and a loud
+
+186
+00:09:06,923 --> 00:09:08,638
+crescendo-decrescendo murmur.
+
+187
+00:09:09,658 --> 00:09:13,085
+Option C. ST-segment elevations in contiguous
+
+188
+00:09:13,105 --> 00:09:14,860
+leads with elevated troponin.
+
+189
+00:09:15,095 --> 00:09:17,982
+ST-elevation and troponin elevation indicate
+
+190
+00:09:18,002 --> 00:09:20,837
+acute MI, not tamponade physiology.
+
+191
+00:09:21,068 --> 00:09:22,825
+For C to be the answer, you would
+
+192
+00:09:22,845 --> 00:09:25,877
+need this: Change the ECG to show ST
+
+193
+00:09:25,897 --> 00:09:28,298
+elevations and add elevated troponin while
+
+194
+00:09:28,318 --> 00:09:31,205
+removing echo evidence of pericardial effusion.
+
+195
+00:09:32,391 --> 00:09:35,160
+Option D. Bilateral wheezing with prolonged
+
+196
+00:09:35,180 --> 00:09:38,094
+expiration and normal jugular venous pressure.
+
+197
+00:09:38,328 --> 00:09:40,808
+Wheezing and a normal JVP point toward
+
+198
+00:09:40,828 --> 00:09:43,163
+obstructive lung disease rather than increased
+
+199
+00:09:43,183 --> 00:09:46,215
+pericardial pressure. For D to be the answer,
+
+200
+00:09:46,367 --> 00:09:49,058
+you would need this: Add diffuse wheezes, give
+
+201
+00:09:49,078 --> 00:09:52,387
+normal JVP, and remove the ultrasound finding of
+
+202
+00:09:52,407 --> 00:09:53,833
+pericardial effusion.
+
+203
+00:09:54,891 --> 00:09:57,713
+Option E. Focal neurologic deficits that
+
+204
+00:09:57,733 --> 00:09:59,673
+progress over hours with fever.
+
+205
+00:09:59,907 --> 00:10:02,492
+Progressive focal deficits with fever suggest a
+
+206
+00:10:02,512 --> 00:10:05,808
+neurologic infectious/inflammatory process
+
+207
+00:10:05,828 --> 00:10:08,715
+rather than a cardiopulmonary mechanical cause.
+
+208
+00:10:08,946 --> 00:10:10,597
+For E to be the answer, you would
+
+209
+00:10:10,617 --> 00:10:13,742
+need this: Replace cardiopulmonary findings with
+
+210
+00:10:13,762 --> 00:10:17,558
+neurologic signs (eg, weakness, aphasia) and
+
+211
+00:10:17,578 --> 00:10:19,938
+omit the echo/pressure changes.
+
+212
+00:10:20,991 --> 00:10:23,879
+Cardiac tamponade causes impaired ventricular
+
+213
+00:10:23,899 --> 00:10:26,497
+filling that produces pulsus paradoxus during
+
+214
+00:10:26,517 --> 00:10:27,325
+inspiration.
+
+215
+00:10:28,028 --> 00:10:32,366
+Next: Aortic stenosis. Same format, same honesty
+
+216
+00:10:32,386 --> 00:10:33,720
+about the wrong answers.
+
+217
+00:10:33,952 --> 00:10:35,760
+Subscribe so you don't miss it.

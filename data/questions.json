@@ -22007,6 +22007,301 @@
         "date": "2026-12-24",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Warfarin Mechanism and INR",
+      "difficulty": 2,
+      "hook": "The patient asks why warfarin works slower despite stopping the clot quickly—focus on vitamin K cycle timing.",
+      "key_finding": "INR increases after factor depletion",
+      "vignette": "A 62-year-old man with nonvalvular atrial fibrillation starts warfarin for stroke prevention. He also receives a bridging anticoagulant for several days. On day 2 he reports easy bruising; he has no chest pain or dyspnea. Vitals are stable: HR 86/min, BP 132/78 mm Hg, RR 16/min. Labs show baseline INR 1.0 before therapy and INR 1.1 on day 2. Hemoglobin is 13.8 g/dL and platelets are 250,000/mm3. The clinician wonders why INR is still near baseline despite ongoing anticoagulation.",
+      "short_vignette": "Warfarin day 2: INR barely changes (1.0→1.1) despite bridging, prompting question about delayed effect.",
+      "stem": "Which explanation best accounts for the minimal INR change by day 2?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Warfarin decreases hepatic synthesis of vitamin K–dependent factors with delayed effect",
+          "correct": true,
+          "why": "Warfarin inhibits vitamin K epoxide reductase, reducing synthesis of factors II, VII, IX, and X. INR rises only after existing circulating factor stores fall, so early INR change is limited.",
+          "would_make_right": "Add a baseline INR 1.0 and show INR rises gradually over days (eg, day 5 INR 2.3) while bridging continues initially."
+        },
+        {
+          "letter": "B",
+          "text": "Warfarin directly inhibits thrombin already present in circulation immediately",
+          "correct": false,
+          "why": "Warfarin is not a direct thrombin or factor II inhibitor like heparin. It does not rapidly inactivate existing clotting enzymes, so INR would not stay near baseline from this mechanism.",
+          "would_make_right": "Replace warfarin with an immediate-acting agent (eg, unfractionated heparin) and show rapid INR-independent anticoagulation."
+        },
+        {
+          "letter": "C",
+          "text": "Warfarin causes immediate depletion of factor VII only, so INR normalizes quickly",
+          "correct": false,
+          "why": "Factor VII has the shortest half-life, so INR typically increases earlier, not that INR normalizes quickly. A minimal INR change on day 2 does not fit rapid normalization.",
+          "would_make_right": "Include INR 1.1 on day 2 but then show INR returning to near 1.0 rapidly despite continued warfarin, which would suggest a different phenomenon."
+        },
+        {
+          "letter": "D",
+          "text": "Warfarin acts by increasing vitamin K levels at the liver to restore coagulation proteins",
+          "correct": false,
+          "why": "Warfarin inhibits vitamin K recycling, decreasing functional vitamin K–dependent clotting factors. It therefore cannot restore coagulation proteins by increasing vitamin K availability.",
+          "would_make_right": "Change the drug to vitamin K supplementation and show INR decreasing accordingly."
+        },
+        {
+          "letter": "E",
+          "text": "Warfarin’s effect is delayed because it reduces platelet count before clotting factors",
+          "correct": false,
+          "why": "Warfarin is primarily a procoagulant factor synthesis inhibitor, not a platelet-depleting drug. Platelet counts are typically not the driver of early INR changes.",
+          "would_make_right": "Make platelets drop markedly by day 2 (eg, 250,000→30,000) and introduce a different diagnosis such as immune thrombocytopenia."
+        }
+      ],
+      "rule": "Warfarin takes days to raise INR because it blocks vitamin K recycling and existing clotting factors must decay first.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Anticoagulants (Warfarin); Coagulation Pathways/INR",
+        "CHEST guideline (bridging concept: warfarin delayed onset; bridging during early initiation)"
+      ],
+      "id": "pharm-warfarin-mechanism-and-inr-the-patient-asks-w",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-25",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "peds",
+      "topic": "Newborn Respiratory Distress Syndrome",
+      "difficulty": 3,
+      "hook": "They confuse RDS with pneumonia despite no fever or infection markers—what mechanism is primary?",
+      "key_finding": "Diffuse ground-glass lungs; air bronchograms",
+      "vignette": "A 28-week, female newborn is brought to the NICU for progressive breathing difficulty within hours of birth. She was delivered after preterm premature rupture of membranes. Vitals: T 36.6°C, HR 162/min, RR 78/min, SpO2 84% on room air. Exam shows retractions and grunting. CXR shows low lung volumes with diffuse reticular, ground-glass opacities. ABG: PaO2 45 mmHg on room air, pH 7.28, PaCO2 55 mmHg. CBC: WBC 12,000/mm3. CRP is 1 mg/L.",
+      "short_vignette": "Preterm 28 weeks with early distress, afebrile, elevated CO2, and CXR ground-glass with air bronchograms; CRP low.",
+      "stem": "Which underlying deficiency best explains this newborn’s respiratory distress?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Decreased pulmonary surfactant production by type II pneumocytes",
+          "correct": true,
+          "why": "RDS of the newborn is primarily due to insufficient surfactant in preterm infants, causing alveolar collapse and impaired gas exchange. The low lung volumes and diffuse ground-glass appearance on CXR reflect this mechanism.",
+          "would_make_right": "Change gestational age to 24 weeks and specify surfactant deficiency as the primary cause; keep afebrile labs and the same CXR pattern."
+        },
+        {
+          "letter": "B",
+          "text": "Thickened alveolar septa from chronic maternal hypertension exposure",
+          "correct": false,
+          "why": "Maternal hypertension is associated with fetal growth issues and vascular problems, not the classic immediate surfactant-deficiency pattern of RDS. The vignette lacks features of chronic lung injury and includes early-onset distress typical of RDS.",
+          "would_make_right": "Add prolonged fetal growth restriction with signs of chronic hypoxia and change the CXR to focal scarring without ground-glass opacities; then this option could fit."
+        },
+        {
+          "letter": "C",
+          "text": "Neutrophil-predominant intra-alveolar infection causing alveolar consolidation",
+          "correct": false,
+          "why": "Neonatal pneumonia would more likely present with fever or elevated inflammatory markers and CXR focal consolidation rather than diffuse ground-glass with low lung volumes typical of RDS. WBC and CRP in the vignette argue against infection.",
+          "would_make_right": "Introduce maternal chorioamnionitis with fever and elevated CRP (e.g., CRP 40 mg/L) and change CXR to lobar consolidation; then this could become correct."
+        },
+        {
+          "letter": "D",
+          "text": "Surfactant inhibition due to aspiration of meconium",
+          "correct": false,
+          "why": "Meconium aspiration typically causes airway obstruction and air trapping, often with hyperinflation and evidence of thick meconium at delivery. The vignette emphasizes preterm immaturity and low lung volumes.",
+          "would_make_right": "Add a history of thick meconium-stained amniotic fluid and modify CXR to show hyperinflation with patchy atelectasis; keep infection markers normal."
+        },
+        {
+          "letter": "E",
+          "text": "Persistent fetal lung fluid leading to delayed lung expansion after birth",
+          "correct": false,
+          "why": "Transient tachypnea of the newborn is due to delayed clearance of lung fluid and is usually less common in very preterm infants. The vignette’s diffuse ground-glass pattern and severe gas exchange abnormality support surfactant deficiency instead.",
+          "would_make_right": "Change gestational age to term and state that symptoms start immediately after birth with CXR showing prominent lung markings/retained fluid; then fluid retention could be correct."
+        }
+      ],
+      "rule": "In preterm infants with early respiratory distress and diffuse low-volume ground-glass CXR, think surfactant deficiency causing alveolar collapse.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory Distress Syndrome",
+        "American Academy of Pediatrics / Neonatal Resuscitation guidance (context)"
+      ],
+      "id": "peds-newborn-respiratory-distress-syndrome-they-confuse-rds-w",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-25",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "peds",
+      "topic": "Bronchiolitis",
+      "difficulty": 2,
+      "hook": "Is it asthma or bronchiolitis? The key is noisy breathing with viral prodrome.",
+      "key_finding": "Diffuse end-expiratory wheeze/crackles",
+      "vignette": "An 8-month-old previously healthy infant is brought for 2 days of worsening cough and rhinorrhea followed by poor feeding. Parents report increased work of breathing and a low-grade fever. Exam shows tachypnea and mild retractions. On auscultation, there are diffuse end-expiratory wheezes and coarse crackles bilaterally. Vitals: T 38.1 C, HR 168/min, RR 46/min, SpO2 91% on room air. A chest radiograph shows mild hyperinflation without focal consolidation.",
+      "short_vignette": "8-month-old with viral URI, diffuse end-expiratory wheeze/crackles, mild hyperinflation, SpO2 91%. Question is diagnosis/management direction.",
+      "stem": "Which diagnosis best explains the infant’s presentation and airway findings?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Bronchiolitis due to viral small airway inflammation",
+          "correct": true,
+          "why": "Bronchiolitis typically occurs in infants after viral upper respiratory infection with diffuse wheezing and/or crackles from small airway obstruction.",
+          "would_make_right": "If the vignette included RSV-like prodrome and diffuse crackles/wheeze in a young infant, this diagnosis would remain correct."
+        },
+        {
+          "letter": "B",
+          "text": "Acute asthma exacerbation from bronchial smooth muscle spasm",
+          "correct": false,
+          "why": "Asthma is less common as a primary diagnosis in an 8-month-old and is driven by reversible bronchoconstriction rather than widespread small-airway inflammation.",
+          "would_make_right": "Changing the age to a school-aged child with a prior asthma history and response to bronchodilator would make asthma more correct."
+        },
+        {
+          "letter": "C",
+          "text": "Bacterial pneumonia causing focal lobar consolidation",
+          "correct": false,
+          "why": "Pneumonia usually presents with focal findings and radiographic consolidation rather than diffuse wheeze/crackles with mild hyperinflation.",
+          "would_make_right": "If the vignette showed focal decreased breath sounds and a radiograph with lobar consolidation, pneumonia would become correct."
+        },
+        {
+          "letter": "D",
+          "text": "Cystic fibrosis pulmonary exacerbation with thick mucus plugging",
+          "correct": false,
+          "why": "Cystic fibrosis exacerbations are typically recurrent and chronic, often with a history of failure to thrive and characteristic comorbidities, not an acute viral prodrome in isolation.",
+          "would_make_right": "Adding a history of recurrent greasy stools or known CF diagnosis with chronic symptoms would support cystic fibrosis."
+        },
+        {
+          "letter": "E",
+          "text": "Aspiration pneumonitis from a single witnessed choking episode",
+          "correct": false,
+          "why": "Aspiration pneumonitis typically follows a clear choking event and often causes more focal respiratory findings rather than diffuse end-expiratory wheeze/crackles.",
+          "would_make_right": "If the vignette began immediately after witnessed choking with focal breath sounds and unilateral infiltrate, aspiration would be correct."
+        }
+      ],
+      "rule": "In infants, diffuse wheeze and crackles after a viral URI point to bronchiolitis from small-airway inflammation.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory Infections/Children",
+        "AAP bronchiolitis clinical practice guideline"
+      ],
+      "id": "peds-bronchiolitis-is-it-asthma-or-br",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-25",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "peds",
+      "topic": "Down Syndrome",
+      "difficulty": 2,
+      "hook": "A mother assumes the problem is caused by a gene mutation, but what chromosome pattern causes it?",
+      "key_finding": "Trisomy 21 on karyotype",
+      "vignette": "A 2-month-old girl is brought to the clinic for poor feeding and developmental delay. Her parents report low muscle tone since birth and note a flat facial profile. Exam shows upslanting palpebral fissures and a single transverse palmar crease. Vitals: T 36.8 C (98.2 F), HR 132/min, RR 30/min. A peripheral blood karyotype is obtained. Laboratory results show normal metabolic function for age. What finding best explains her condition?",
+      "short_vignette": "Infant with hypotonia, upslanting eyes, single palmar crease; which chromosomal karyotype explains the disorder?",
+      "stem": "Which karyotype finding best explains this patient's condition?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "47, XX, +21",
+          "correct": true,
+          "why": "Down syndrome classically results from trisomy 21, most commonly due to nondisjunction. The decisive mechanism is an extra copy of chromosome 21.",
+          "would_make_right": "Change the karyotype result to explicitly show an extra chromosome 21 (47, XX, +21)."
+        },
+        {
+          "letter": "B",
+          "text": "46, XX with deletion of 5p",
+          "correct": false,
+          "why": "Deletion 5p causes Cri-du-chat syndrome with a characteristic high-pitched cry, not Down syndrome facial features and palmar crease.",
+          "would_make_right": "Replace the vignette’s facial and palmar findings with a high-pitched cry and severe microcephaly."
+        },
+        {
+          "letter": "C",
+          "text": "45, X",
+          "correct": false,
+          "why": "45, X causes Turner syndrome, which features short stature and ovarian failure, not trisomy-related developmental delay patterns.",
+          "would_make_right": "Change the patient to a phenotypic adolescent with primary amenorrhea and short stature."
+        },
+        {
+          "letter": "D",
+          "text": "47, XX, +18",
+          "correct": false,
+          "why": "Trisomy 18 (Edwards syndrome) is associated with clenched fists and severe congenital anomalies rather than typical Down syndrome features like single transverse palmar crease.",
+          "would_make_right": "Add findings such as clenched fists with overlapping fingers and severe growth restriction."
+        },
+        {
+          "letter": "E",
+          "text": "46, XY with deletion of CFTR",
+          "correct": false,
+          "why": "CFTR deletion leads to cystic fibrosis, which would present with recurrent respiratory infections and GI malabsorption, not characteristic Down syndrome dysmorphisms.",
+          "would_make_right": "Replace dysmorphic facial features and palmar crease with recurrent pneumonia and greasy stools."
+        }
+      ],
+      "rule": "Down syndrome results from an extra copy of chromosome 21 most often from meiotic nondisjunction.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pediatrics/Genetics",
+        "CDC chromosome abnormalities (trisomy 21 overview)"
+      ],
+      "id": "peds-down-syndrome-a-mother-assumes-t",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-25",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "heme",
+      "topic": "Heparin and Antithrombin III",
+      "difficulty": 2,
+      "hook": "They think heparin works without antithrombin—will it still prolong clotting tests?",
+      "key_finding": "Reduced antithrombin: minimal heparin effect",
+      "vignette": "A 64-year-old woman with a history of nephrotic syndrome presents with painful, swollen left leg. Venous duplex confirms deep vein thrombosis. She is started on unfractionated heparin. After 6 hours, her activated partial thromboplastin time (aPTT) remains unchanged from baseline. Lab tests show albumin 1.8 g/dL and an antithrombin III level of 45%. Platelet count is 240,000/mm3 and hemoglobin is stable. Which mechanism best explains why aPTT did not increase?",
+      "short_vignette": "Nephrotic syndrome patient on heparin has unchanged aPTT and low antithrombin III, suggesting impaired heparin mechanism.",
+      "stem": "Why did unfractionated heparin fail to prolong aPTT in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Heparin requires antithrombin III to inhibit thrombin and factor Xa",
+          "correct": true,
+          "why": "Unfractionated heparin works by potentiating antithrombin III, which inactivates thrombin (IIa) and factor Xa. Low antithrombin III prevents heparin from exerting its anticoagulant effect, so aPTT does not rise.",
+          "would_make_right": "Change vignette antithrombin III level from 45% to normal (eg, ~100%) while keeping aPTT unchanged; then aPTT should increase with heparin, making this option correct."
+        },
+        {
+          "letter": "B",
+          "text": "Heparin directly inhibits platelet aggregation regardless of plasma proteins",
+          "correct": false,
+          "why": "Platelet aggregation is mainly targeted by antiplatelet drugs (eg, aspirin, P2Y12 inhibitors), not heparin. The question centers on aPTT and coagulation factor inhibition.",
+          "would_make_right": "Add thrombocytopenia with active bleeding and make the key abnormality the platelet function test rather than aPTT; then a heparin platelet mechanism would be relevant."
+        },
+        {
+          "letter": "C",
+          "text": "Heparin decreases vitamin K recycling, reducing synthesis of all clotting factors",
+          "correct": false,
+          "why": "Vitamin K antagonists (eg, warfarin) impair clotting factor synthesis, but heparin’s anticoagulant action is immediate and depends on antithrombin III, not vitamin K recycling.",
+          "would_make_right": "Replace the drug with warfarin and show elevated INR over days; then impaired vitamin K recycling would explain delayed coagulation changes."
+        },
+        {
+          "letter": "D",
+          "text": "Heparin causes an increase in thrombin activity by activating fibrinogen",
+          "correct": false,
+          "why": "Heparin is anticoagulant; it reduces thrombin activity by promoting antithrombin-mediated inhibition. An increase in thrombin activity would shorten aPTT, not leave it unchanged.",
+          "would_make_right": "Change the expected direction by stating aPTT is decreased and thrombotic symptoms worsen after heparin; then a paradoxical procoagulant mechanism could be considered."
+        },
+        {
+          "letter": "E",
+          "text": "Heparin blocks the tissue factor pathway and does not affect aPTT",
+          "correct": false,
+          "why": "The tissue factor pathway is assessed more by PT/INR; heparin primarily affects thrombin generation and prolongs aPTT in most patients. The clinical observation contradicts a “does not affect aPTT” mechanism.",
+          "would_make_right": "Alter the monitoring strategy to PT/INR-only and describe unchanged PT with prolonged aPTT absent; then a pathway mismatch could make this choice more plausible."
+        }
+      ],
+      "rule": "Heparin works by potentiating antithrombin III to inhibit thrombin and factor Xa, so low antithrombin causes poor anticoagulant effect.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - <Anticoagulants (Heparin)>",
+        "USMLE Pharmacology/Anticoagulant mechanism notes"
+      ],
+      "id": "heme-heparin-and-antithrombin-iii-they-think-heparin",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-25",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

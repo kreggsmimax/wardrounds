@@ -22597,6 +22597,65 @@
         "date": "2026-12-25",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "obgyn",
+      "topic": "Cervical Cancer",
+      "difficulty": 2,
+      "hook": "They confuse HPV transmission with cervical cancer screening test interpretation—what finding actually supports malignancy?",
+      "key_finding": "Biopsy: malignant cervical epithelial cells",
+      "vignette": "A 34-year-old woman presents for evaluation after a screening Pap smear shows atypical squamous cells. She reports intermittent postcoital spotting but no pelvic pain. Pelvic exam reveals a small friable lesion on the cervix. Vitals are normal: BP 118/72 mmHg, HR 76/min, afebrile. Colposcopy with directed biopsy is performed. Biopsy demonstrates malignant squamous cells invading the cervical stroma. Serum HPV testing is positive for high-risk HPV types. What is the most appropriate next step based on confirming cervical cancer?",
+      "short_vignette": "Pap suggests malignancy; colposcopy-directed biopsy confirms invasive squamous cervical cancer. Next step: stage for treatment, not repeat cytology.",
+      "stem": "After biopsy-proven invasive cervical cancer, what should be done next?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Repeat Pap smear in 1 year",
+          "correct": false,
+          "why": "Repeat cytology is appropriate for certain low-grade screening abnormalities, not for biopsy-proven invasive cervical cancer.",
+          "would_make_right": "Change the vignette so biopsy shows only high-grade squamous intraepithelial lesion without invasion."
+        },
+        {
+          "letter": "B",
+          "text": "Treat with topical estrogen for presumed atrophic cervix",
+          "correct": false,
+          "why": "Atrophic changes can cause spotting, but biopsy-confirmed malignant invasion requires oncologic management.",
+          "would_make_right": "Change the vignette to a postmenopausal patient with negative biopsy for malignancy and cytology consistent with benign atrophy."
+        },
+        {
+          "letter": "C",
+          "text": "Perform imaging-based staging (eg, pelvic MRI and/or CT) to guide therapy",
+          "correct": true,
+          "why": "Invasive cervical cancer requires staging to determine extent of disease and select appropriate treatment.",
+          "would_make_right": "Keep the invasive malignant biopsy finding, and add that staging imaging is already ordered/planned to determine tumor size and parametrial involvement."
+        },
+        {
+          "letter": "D",
+          "text": "Start chemotherapy immediately without staging",
+          "correct": false,
+          "why": "Initial management relies on staging; chemotherapy alone without assessing local and nodal extent is not appropriate for first step after diagnosis.",
+          "would_make_right": "Change the vignette to include documented metastatic disease on staging workup already completed, making immediate systemic therapy reasonable."
+        },
+        {
+          "letter": "E",
+          "text": "Confer reassurance and no treatment because HPV positivity is reversible",
+          "correct": false,
+          "why": "High-risk HPV positivity increases risk but does not negate the need to treat when invasion is proven.",
+          "would_make_right": "Change the vignette so biopsy shows only HPV-associated dysplasia without invasion."
+        }
+      ],
+      "rule": "Biopsy-proven invasive cervical cancer requires staging to guide treatment, unlike repeat cytology or empiric benign therapy.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Ob/Gyn (Cervical Cancer and Screening)",
+        "USPSTF cervical cancer screening recommendations"
+      ],
+      "id": "obgyn-cervical-cancer-they-confuse-hpv-t",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-25",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

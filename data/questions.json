@@ -23010,6 +23010,183 @@
         "date": "2026-12-26",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Statins: Mechanism and Adverse Effects",
+      "difficulty": 3,
+      "hook": "“Muscle pain after starting a statin—does it mean the drug is blocking synthesis of heme?”",
+      "key_finding": "Elevated CK with muscle pain",
+      "vignette": "A 62-year-old man with hyperlipidemia started atorvastatin 3 weeks ago. He now reports symmetric aching in his thighs and shoulders without fever. Vitals are normal. Exam shows mild proximal muscle tenderness but no focal neurologic deficits. Labs: total bilirubin 1.4 mg/dL, AST 85 U/L, ALT 72 U/L, and creatine kinase (CK) 3200 U/L. He denies alcohol binge or recent strenuous exercise. Which pharmacologic mechanism explains both lowering LDL and his current adverse effect?",
+      "short_vignette": "After starting atorvastatin, symmetric proximal muscle pain and CK 3200 U/L suggest statin myopathy from disrupted mevalonate pathway.",
+      "stem": "Which statin mechanism best explains LDL lowering and this patient’s muscle toxicity?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Inhibiting HMG-CoA reductase, reducing mevalonate and downstream isoprenoids",
+          "correct": true,
+          "why": "Statins inhibit HMG-CoA reductase in the mevalonate pathway, lowering cholesterol synthesis and LDL. Myopathy is a known adverse effect linked to reduced downstream isoprenoid synthesis needed for normal muscle cell function.",
+          "would_make_right": "Add that his LDL decreased after starting the statin and that no hemolysis signs are present; option A would remain correct."
+        },
+        {
+          "letter": "B",
+          "text": "Activating LDL receptors to enhance hepatic uptake, causing rhabdomyolysis from receptor overexpression",
+          "correct": false,
+          "why": "Statins primarily reduce cholesterol synthesis via HMG-CoA reductase inhibition, not direct LDL receptor activation. Receptor overexpression would not specifically explain the mevalonate-related toxicity pattern.",
+          "would_make_right": "Change the LDL lowering agent to a drug that directly increases LDL receptor activity (e.g., PCSK9 inhibition) while keeping the rest the same; then receptor-specific toxicity would be plausible."
+        },
+        {
+          "letter": "C",
+          "text": "Blocking bile acid reabsorption, leading to fatty diarrhea and muscle symptoms",
+          "correct": false,
+          "why": "Bile acid sequestrants work by binding bile acids in the gut, not inhibiting cholesterol synthesis. They typically cause GI side effects like constipation or bloating, not marked CK elevation with proximal myalgia.",
+          "would_make_right": "Replace atorvastatin with a bile acid sequestrant and change the key lab abnormality to GI effects; then option C could become correct."
+        },
+        {
+          "letter": "D",
+          "text": "Inhibiting cholesterol ester transfer protein, decreasing HDL formation and causing CK elevation",
+          "correct": false,
+          "why": "CETP inhibition affects lipoprotein remodeling and HDL, but it does not explain statins’ LDL-lowering mechanism through HMG-CoA reductase. This patient’s presentation specifically points to statin-associated myopathy with CK rise.",
+          "would_make_right": "Change the medication to a CETP inhibitor and set the primary abnormality to low HDL with different muscle findings; option D would then match the vignette."
+        },
+        {
+          "letter": "E",
+          "text": "Increasing bile acid synthesis from cholesterol, which triggers vitamin B12 depletion and neuropathic pain",
+          "correct": false,
+          "why": "Vitamin B12 depletion causes megaloblastic anemia and neuropathy, not acute proximal muscle pain with very high CK. Also, this mechanism does not reflect statins’ primary action or toxicity pathway.",
+          "would_make_right": "Add macrocytosis and anemia with decreased B12 levels and neuropathy; remove CK elevation—then a B12-related mechanism could be correct."
+        }
+      ],
+      "rule": "Statins inhibit HMG-CoA reductase (mevalonate pathway): LDL decreases, and myopathy can occur with CK elevation.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiovascular Pharmacology (Statins)",
+        "First Aid for the USMLE Step 1 - Adverse Effects of Statins (Myopathy)"
+      ],
+      "id": "pharm-statins-mechanism-and-adverse-effects-muscle-pain-after-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-26",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "obgyn",
+      "topic": "Preeclampsia Mechanism",
+      "difficulty": 3,
+      "hook": "Her kidneys fail, so pick the cause based on decreased renal perfusion—what mechanism truly drives it?",
+      "key_finding": "Proteinuria plus hypertension after 20 weeks",
+      "vignette": "A 29-year-old G2P1 woman at 32 weeks gestation presents with severe headache and new swelling of her hands and face. Blood pressure is 172/108 mmHg. Urine dipstick shows 3+ protein. Serum creatinine is 1.4 mg/dL. She reports right upper quadrant pain, and platelets are 120,000/µL. Fetal growth is at the 10th percentile on ultrasound. She has no history of chronic kidney disease and no symptoms suggesting infection.",
+      "short_vignette": "32 weeks pregnant with BP 172/108, 3+ proteinuria, creatinine 1.4, platelets 120k—what mechanism explains this?",
+      "stem": "Which mechanism most directly explains her preeclampsia findings?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Uteroplacental endothelial dysfunction causing systemic vasoconstriction",
+          "correct": true,
+          "why": "Preeclampsia is driven by abnormal placental implantation leading to endothelial dysfunction and a systemic inflammatory/vasoconstrictive state. This promotes hypertension, proteinuria, and end-organ involvement.",
+          "would_make_right": "Change nothing except highlight that placental insufficiency causes endothelial dysfunction and that her BP/proteinuria are due to vasoconstriction."
+        },
+        {
+          "letter": "B",
+          "text": "Autoimmune destruction of pancreatic beta cells leading to hyperglycemia",
+          "correct": false,
+          "why": "Preeclampsia is not caused by autoimmune diabetes mechanisms. Her presentation centers on hypertension and proteinuria in late pregnancy, not diabetic symptoms or hyperglycemia-driven pathology.",
+          "would_make_right": "Add findings of type 1 diabetes (eg, elevated glucose with ketones) and remove pregnancy-related hypertension/proteinuria to shift away from preeclampsia."
+        },
+        {
+          "letter": "C",
+          "text": "Primary inability of the adrenal cortex to produce cortisol",
+          "correct": false,
+          "why": "Adrenal insufficiency causes hypotension and can cause electrolyte abnormalities; it does not cause hypertension with proteinuria after 20 weeks. The renal findings here fit preeclampsia.",
+          "would_make_right": "Replace her BP with hypotension (eg, 88/56) and add hyperkalemia/hyponatremia to make adrenal insufficiency plausible."
+        },
+        {
+          "letter": "D",
+          "text": "Thrombi in cerebral arterioles from ADAMTS13 deficiency",
+          "correct": false,
+          "why": "ADAMTS13 deficiency causes TTP, characterized by microangiopathic hemolytic anemia, severe thrombocytopenia, and neurologic symptoms. While she has thrombocytopenia, preeclampsia explains the hypertension and proteinuria in pregnancy.",
+          "would_make_right": "Add MAHA evidence (eg, schistocytes and low hemoglobin) and make platelets markedly lower while decoupling timing from pregnancy hypertension/proteinuria."
+        },
+        {
+          "letter": "E",
+          "text": "Renal injury from persistent low effective arterial blood volume",
+          "correct": false,
+          "why": "Low renal perfusion (prerenal azotemia) would typically produce a different clinical picture without the diagnostic triad of hypertension plus proteinuria in late pregnancy. Her systemic endothelial/placental disorder best explains the findings.",
+          "would_make_right": "Change the vignette to dehydration with low BP and no proteinuria, and remove gestational timing/hypertension to make prerenal physiology correct."
+        }
+      ],
+      "rule": "In preeclampsia, abnormal placentation leads to endothelial dysfunction that causes hypertension and proteinuria.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Obstetrics/Gynecology: Preeclampsia",
+        "ACOG Practice Bulletin: Gestational Hypertension and Preeclampsia"
+      ],
+      "id": "obgyn-preeclampsia-mechanism-her-kidneys-fail-s",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-26",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "obgyn",
+      "topic": "Contraception Counseling",
+      "difficulty": 2,
+      "hook": "She thinks breastfeeding makes combined pills safe—what is the correct counseling?",
+      "key_finding": "Breastfeeding <6 weeks: avoid estrogen",
+      "vignette": "A 26-year-old postpartum woman is breastfeeding and asks about contraception. She is 3 weeks after an uncomplicated vaginal delivery. She has no history of hypertension, smoking, clotting disorder, or migraine with aura. Vitals today are T 36.8 C, HR 84/min, BP 118/72 mmHg. She wants to start a method “the way it was before pregnancy.” What is the best next counseling step?",
+      "short_vignette": "3 weeks postpartum, breastfeeding; asking to start combined hormonal contraception—counsel against estrogen due to VTE risk.",
+      "stem": "Which counseling statement is best for initiating contraception now?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Avoid estrogen-containing contraception while breastfeeding at 3 weeks postpartum.",
+          "correct": true,
+          "why": "Early postpartum period plus breastfeeding increases risk of venous thromboembolism with estrogen-containing methods. Progestin-only or nonhormonal options are preferred during this time window.",
+          "would_make_right": "Change the method request to a combined estrogen-progestin pill and add that she is 3 weeks postpartum while breastfeeding."
+        },
+        {
+          "letter": "B",
+          "text": "Start combined hormonal contraception now because breastfeeding prevents clotting.",
+          "correct": false,
+          "why": "Breastfeeding does not eliminate postpartum hypercoagulability or estrogen-associated VTE risk. The key issue is postpartum timing, not breastfeeding as a protective factor.",
+          "would_make_right": "Replace the phrase “breastfeeding” with “not breastfeeding,” and change postpartum timing to beyond 6 weeks; then the rationale for avoiding estrogen would weaken."
+        },
+        {
+          "letter": "C",
+          "text": "Delay any hormonal contraception until at least 6 months postpartum.",
+          "correct": false,
+          "why": "This is overly restrictive. Progestin-only methods can be offered earlier postpartum depending on individual factors; waiting 6 months is not necessary as a blanket rule.",
+          "would_make_right": "Change the question to ask about a non-progestin-only method that is contraindicated early postpartum (e.g., combined estrogen) while keeping the same 3-week postpartum timing—making Option A correct rather than C."
+        },
+        {
+          "letter": "D",
+          "text": "Use a copper IUD only after confirming she has stopped lactating.",
+          "correct": false,
+          "why": "Copper IUDs are nonhormonal and do not require cessation of breastfeeding. Counseling to delay solely based on lactation is incorrect.",
+          "would_make_right": "Add a statement that she asks specifically about a nonhormonal copper IUD and clarify that breastfeeding status should not delay placement—then a copper IUD option would be correct."
+        },
+        {
+          "letter": "E",
+          "text": "Recommend a depot medroxyprogesterone shot because it always increases milk supply.",
+          "correct": false,
+          "why": "Depot medroxyprogesterone is generally acceptable postpartum, but counseling that it always increases milk supply is unsupported and makes an incorrect pharmacologic promise.",
+          "would_make_right": "Alter the counseling goal to focus on VTE risk avoidance with estrogen at 3 weeks postpartum; this would redirect correctness to the estrogen-avoidance counseling."
+        }
+      ],
+      "rule": "In the early postpartum period, counsel to avoid estrogen-containing contraception due to increased VTE risk.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Reproductive Endocrinology/Contraception",
+        "CDC U.S. Medical Eligibility Criteria for Contraceptive Use"
+      ],
+      "id": "obgyn-contraception-counseling-she-thinks-breastf",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-26",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

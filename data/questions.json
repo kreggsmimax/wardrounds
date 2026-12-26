@@ -22656,6 +22656,183 @@
         "date": "2026-12-25",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Opioid Receptors and Effects",
+      "difficulty": 2,
+      "hook": "“His pupils are pinpoints and he’s breathing slowly—what receptor is being stimulated?”",
+      "key_finding": "Miosis and respiratory depression",
+      "vignette": "A 32-year-old man is found unresponsive after using heroin. On arrival, his respiratory rate is 6/min, oxygen saturation is 89% on room air, and blood pressure is 102/64 mmHg. Exam shows pinpoint pupils and decreased bowel sounds. He is given naloxone and becomes more alert within minutes. Labs show arterial pH 7.28 and PaCO2 58 mmHg. Which receptor mechanism best explains his symptoms before reversal?",
+      "short_vignette": "Opioid intoxication with RR 6/min, pinpoint pupils, hypercapnia; naloxone reverses—identify the opioid receptor mediating effects.",
+      "stem": "Which opioid receptor is primarily responsible for his miosis and respiratory depression?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "μ (mu) receptor activation in the CNS",
+          "correct": true,
+          "why": "Opioids causing miosis and respiratory depression act primarily at μ receptors in the brainstem. Naloxone reversal supports an opioid receptor mechanism.",
+          "would_make_right": "Change the vignette so the drug is morphine/heroin and emphasize profound CNS respiratory depression and miosis; option A would remain correct."
+        },
+        {
+          "letter": "B",
+          "text": "κ (kappa) receptor activation causing hallucinations",
+          "correct": false,
+          "why": "Kappa receptor effects more classically relate to dysphoria and hallucinations rather than the hallmark triad of opioid overdose with marked respiratory depression and miosis.",
+          "would_make_right": "Modify the vignette to include severe dysphoria without respiratory depression or pinpoint pupils, making κ effects more fitting for the question."
+        },
+        {
+          "letter": "C",
+          "text": "δ (delta) receptor activation causing euphoria",
+          "correct": false,
+          "why": "Delta receptors are less emphasized clinically for typical opioid overdose signs. The vignette’s decisive features (miosis, bradypnea with hypercapnia) point to μ receptors.",
+          "would_make_right": "Alter the vignette to focus on selective δ-like behavioral effects with normal respiratory rate and no miosis."
+        },
+        {
+          "letter": "D",
+          "text": "Nicotinic acetylcholine receptor activation at the neuromuscular junction",
+          "correct": false,
+          "why": "Nicotine receptor stimulation causes neuromuscular effects and does not explain pinpoint pupils with opioid-responsive respiratory depression.",
+          "would_make_right": "Replace the overdose with muscle fasciculations/weakness and include no pupil findings; then nicotinic mechanisms could be plausible."
+        },
+        {
+          "letter": "E",
+          "text": "GABA-A receptor activation causing coma",
+          "correct": false,
+          "why": "GABA-A agonists cause sedation and coma, but they do not produce the characteristic opioid pattern of miosis with naloxone reversal.",
+          "would_make_right": "Change reversal to flumazenil (not naloxone) and include findings more consistent with benzodiazepine overdose."
+        }
+      ],
+      "rule": "Opioid overdose classically causes miosis and respiratory depression via μ receptor activation, reversible by naloxone.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Opioids",
+        "First Aid for the USMLE Step 1 - Pharmacology: Naloxone (opioid antagonists)"
+      ],
+      "id": "pharm-opioid-receptors-and-effects-his-pupils-are-pin",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-26",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Migraine Headache Mechanism",
+      "difficulty": 2,
+      "hook": "This headache feels like tension, but it actually involves trigeminal pathways and CGRP.",
+      "key_finding": "Unilateral pulsating pain with photophobia",
+      "vignette": "A 28-year-old woman has had 3 similar attacks of left-sided throbbing headache for 6 months. During the current episode, she reports photophobia and nausea. She denies fever, neck stiffness, or focal neurologic deficits. Vitals are T 36.8°C, HR 84/min, BP 116/72 mmHg, RR 14/min. During exam, no papilledema is seen. A neurologic exam is normal. CBC and basic metabolic panel are within normal limits. The headache peaks within 2 hours and improves after sleep.",
+      "short_vignette": "28F with recurrent unilateral throbbing headaches, photophobia, nausea, normal neuro exam between attacks; peaks within 2 hours.",
+      "stem": "Which mechanism best explains her symptoms during an acute migraine attack?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increased trigeminal nociceptor activation with CGRP-mediated neurogenic inflammation",
+          "correct": true,
+          "why": "Migraine pain is driven by activation of trigeminal pathways and release of CGRP, causing neurogenic inflammation and nociception. The vignette features classic migrainous features (unilateral, pulsating, photophobia, nausea) without red flags.",
+          "would_make_right": "Add an option about trigeminal-CGRP biology and ensure the stem specifies acute migraine features with photophobia and normal exam; keep no meningismus or papilledema."
+        },
+        {
+          "letter": "B",
+          "text": "Sustained cerebrovascular vasoconstriction from decreased nitric oxide availability",
+          "correct": false,
+          "why": "This describes vasoconstriction related physiology, not the predominant mechanism of migraine attacks. The vignette describes typical migraine symptoms, not a condition centered on generalized reduced nitric oxide.",
+          "would_make_right": "Replace the vignette with exertional syncope and imaging showing diffuse vasoconstriction pattern; then include options tied to nitric-oxide reduction."
+        },
+        {
+          "letter": "C",
+          "text": "NMDA receptor overstimulation causing cortical spreading depolarization in every attack",
+          "correct": false,
+          "why": "Cortical spreading depolarization is associated with migraine aura, not necessarily every migraine attack. The vignette does not mention aura phenomena (eg, visual scintillations, gradual focal deficits).",
+          "would_make_right": "Add an aura description (eg, 20-minute visual shimmering followed by headache) and ask about aura mechanism; then this option becomes correct."
+        },
+        {
+          "letter": "D",
+          "text": "Direct inflammation of meninges causing neck stiffness and papilledema",
+          "correct": false,
+          "why": "Meningitis-like mechanisms produce systemic illness with meningismus and often abnormal neurologic findings. The patient has normal vitals aside from stable signs and no neck stiffness or papilledema.",
+          "would_make_right": "Change the vignette to fever, neck stiffness, and abnormal fundoscopic exam; then the question would appropriately target meningitis physiology."
+        },
+        {
+          "letter": "E",
+          "text": "Cluster of autonomic symptoms due to hypothalamic dysfunction each day",
+          "correct": false,
+          "why": "That would better fit cluster headache, which is characterized by prominent ipsilateral autonomic symptoms and circadian regularity. This vignette highlights migrainous features without autonomic prominence.",
+          "would_make_right": "Modify the vignette to include severe unilateral orbital pain with tearing and rhinorrhea, occurring at the same time daily; then ask about hypothalamic/cluster mechanism."
+        }
+      ],
+      "rule": "Classic migraine is driven by trigeminal pathway activation and CGRP-mediated neurogenic inflammation, not meningitis or primarily vascular spasm.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurobiology / Headache",
+        "American Migraine Foundation / CGRP and trigeminovascular system overview"
+      ],
+      "id": "neuro-migraine-headache-mechanism-this-headache-feel",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-26",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Acute Asthma Bronchoconstriction Pathway",
+      "difficulty": 2,
+      "hook": "He wheezes after NSAIDs—don’t assume asthma is purely infection-driven; what mediator is central?",
+      "key_finding": "Bronchospasm after leukotriene surge",
+      "vignette": "A 22-year-old man with a history of seasonal allergies has 3 episodes of wheezing and chest tightness after taking ibuprofen for headaches. Tonight he develops shortness of breath and audible wheezing. Vitals: T 37.0 C, HR 118/min, RR 26/min, BP 122/74 mmHg, SpO2 90% on room air. He is speaking in short sentences. Lung exam shows diffuse expiratory wheezes bilaterally. No fever, sore throat, or cough is reported. Peak flow is 40% of predicted. After treatment with a leukotriene pathway blocker, his wheezing improves.",
+      "short_vignette": "Young man with wheeze after ibuprofen; diffuse expiratory wheeze, no infection signs; improved after leukotriene pathway blocker.",
+      "stem": "Which mediator increase most directly explains his bronchoconstriction?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Leukotriene C4 and D4 causing bronchoconstriction",
+          "correct": true,
+          "why": "Aspirin/NSAID-triggered asthma commonly involves increased leukotrienes from dysregulated arachidonic acid metabolism, leading to bronchospasm and airway edema.",
+          "would_make_right": "Add that he develops symptoms within 1 hour of ibuprofen and that his asthma worsens with NSAIDs more than with infections."
+        },
+        {
+          "letter": "B",
+          "text": "Histamine released from IgE on mast cells",
+          "correct": false,
+          "why": "IgE-mediated histamine release can cause bronchospasm, but the vignette specifically emphasizes NSAID-triggered attacks, pointing to the leukotriene pathway rather than classic immediate-type allergy.",
+          "would_make_right": "Change the trigger to clear allergen exposure (eg, cat dander) with concurrent urticaria and itching."
+        },
+        {
+          "letter": "C",
+          "text": "Acetylcholine from vagal parasympathetic activation",
+          "correct": false,
+          "why": "Cholinergic bronchoconstriction can contribute to asthma, but the NSAID timing and improvement with a leukotriene-pathway blocker makes leukotrienes the primary mediator tested here.",
+          "would_make_right": "Add that symptoms are provoked by cold air and rapidly improved primarily by antimuscarinic therapy, with no NSAID association."
+        },
+        {
+          "letter": "D",
+          "text": "Bradykinin causing cough and bronchospasm",
+          "correct": false,
+          "why": "Bradykinin-mediated symptoms are classically linked to ACE inhibitors and are not described by NSAID-triggered episodes or leukotriene-pathway response.",
+          "would_make_right": "Introduce an ACE inhibitor use and remove the ibuprofen trigger history."
+        },
+        {
+          "letter": "E",
+          "text": "Platelet-activating factor driving eosinophil recruitment",
+          "correct": false,
+          "why": "Platelet-activating factor is an inflammatory mediator, but the vignette’s key trigger-response pattern is best explained by leukotrienes (C4/D4/E4) in NSAID-exacerbated asthma.",
+          "would_make_right": "Replace the NSAID trigger with evidence of strong eosinophilic inflammation and specify that a platelet-activating factor–targeted therapy improved symptoms."
+        }
+      ],
+      "rule": "In asthma, identify the trigger that points to the dominant mediator pathway—NSAID triggers suggest leukotrienes.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory: Asthma",
+        "NHLBI Asthma Guideline (mechanism overview)"
+      ],
+      "id": "resp-acute-asthma-bronchoconstriction-pathway-he-wheezes-after-n",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-26",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

@@ -22892,6 +22892,124 @@
         "date": "2026-12-26",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Chemotherapy Toxicity",
+      "difficulty": 3,
+      "hook": "“His chest pain is from the chemo—choose the drug that causes delayed cardiomyopathy.”",
+      "key_finding": "New HFrEF after cumulative anthracycline",
+      "vignette": "A 54-year-old man completed his sixth cycle of chemotherapy 6 months ago for diffuse large B-cell lymphoma. He now reports progressive exertional dyspnea and orthopnea. Vitals: T 36.8°C, HR 98/min, BP 132/78 mmHg, RR 18/min, SpO2 96% on room air. Exam shows S3 and bibasilar crackles. ECG shows low voltage with nonspecific ST-T changes. Transthoracic echo reveals an ejection fraction of 28% with global hypokinesis. He has no fever, and troponin is normal. He received an anthracycline regimen with a large total cumulative exposure.",
+      "short_vignette": "6 months after high cumulative anthracycline: progressive HF symptoms; echo EF 28% global hypokinesis; troponin normal.",
+      "stem": "Which chemotherapy agent most likely caused his delayed cardiomyopathy?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Doxorubicin",
+          "correct": true,
+          "why": "Anthracyclines cause dose-dependent, delayed cardiomyopathy via free-radical injury and myocardial damage. Symptoms typically emerge months after cumulative exposure.",
+          "would_make_right": "State that he received doxorubicin as part of his regimen with high cumulative dosing."
+        },
+        {
+          "letter": "B",
+          "text": "Cisplatin",
+          "correct": false,
+          "why": "Cisplatin toxicity classically causes nephrotoxicity (and ototoxicity) rather than delayed global systolic heart failure. The vignette centers on cardiac dysfunction months after exposure.",
+          "would_make_right": "Change the key problem to worsening creatinine with bland urinalysis and electrolyte wasting."
+        },
+        {
+          "letter": "C",
+          "text": "Bleomycin",
+          "correct": false,
+          "why": "Bleomycin causes pulmonary toxicity (interstitial pneumonitis/fibrosis), not delayed cardiomyopathy. The vignette’s echo shows systolic dysfunction with crackles but no pulmonary-focused findings.",
+          "would_make_right": "Replace echo findings with progressive dyspnea plus diffuse interstitial infiltrates and reduced DLCO."
+        },
+        {
+          "letter": "D",
+          "text": "Methotrexate",
+          "correct": false,
+          "why": "Methotrexate can cause hepatotoxicity and mucositis; it is not a classic cause of delayed dose-dependent cardiomyopathy. The timing and echo pattern point away from this mechanism.",
+          "would_make_right": "Add elevated transaminases and oral ulcers with stable cardiac imaging."
+        },
+        {
+          "letter": "E",
+          "text": "Vincristine",
+          "correct": false,
+          "why": "Vincristine causes neurotoxicity and autonomic effects (constipation/ileus) rather than cumulative delayed cardiomyopathy. The vignette specifically documents HFrEF.",
+          "would_make_right": "Include neuropathic symptoms or ileus with absent signs of systolic dysfunction on echo."
+        }
+      ],
+      "rule": "For board-style chemo toxicity, match delayed dose-dependent organ injury to the specific drug’s hallmark pattern.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Antineoplastic Agents",
+        "ASCO/oncology supportive care summaries on anthracycline cardiotoxicity (general concept: dose-dependent delayed cardiomyopathy)"
+      ],
+      "id": "pharm-chemotherapy-toxicity-his-chest-pain-is-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-26",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "COPD Pathophysiology: Alpha-1 Antitrypsin Deficiency",
+      "difficulty": 3,
+      "hook": "This patient’s emphysema is from alpha-1 antitrypsin deficiency, not from smoking alone.",
+      "key_finding": "Basilar emphysema with low A1AT",
+      "vignette": "A 52-year-old man with lifelong shortness of breath is brought for worsening cough and exertional dyspnea. He never smoked. Exam shows diffuse expiratory wheezes and barrel-shaped chest. Oxygen saturation is 90% on room air, RR 22/min, HR 92/min, and BP 128/76 mmHg. Chest CT shows emphysematous destruction most prominent in the lower lobes. Serum alpha-1 antitrypsin is 52 mg/dL (reference 90–200). Which process best explains his lung destruction?",
+      "short_vignette": "52M, never smoker, lower-lobe emphysema; A1AT low. Question asks mechanism of protease injury.",
+      "stem": "Which process best explains his emphysematous lung destruction?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Unopposed neutrophil elastase activity damages alveoli",
+          "correct": true,
+          "why": "Alpha-1 antitrypsin normally inhibits proteases like neutrophil elastase. Low levels allow elastase-mediated degradation of alveolar tissue, causing emphysema.",
+          "would_make_right": "Keep low alpha-1 antitrypsin (52 mg/dL) and emphysema predominating in lower lobes; this option would remain correct."
+        },
+        {
+          "letter": "B",
+          "text": "Persistent eosinophil activation from IgE-mediated allergic inflammation",
+          "correct": false,
+          "why": "IgE/eosinophilic inflammation is characteristic of asthma, not COPD. This patient’s key clue is low alpha-1 antitrypsin with lower-lobe emphysema.",
+          "would_make_right": "Change CT to show reversible airway obstruction and add elevated eosinophils/IgE with a strong atopic history."
+        },
+        {
+          "letter": "C",
+          "text": "Bronchial smooth muscle hypertrophy causing fixed airway hyperreactivity",
+          "correct": false,
+          "why": "Fixed airflow limitation in COPD is due to small airway disease and emphysema, not primarily smooth muscle hypertrophy like in asthma.",
+          "would_make_right": "Replace emphysematous destruction with predominant thickening of small airways and remove the low alpha-1 antitrypsin finding."
+        },
+        {
+          "letter": "D",
+          "text": "Increased mucus gland secretions obstructing bronchioles",
+          "correct": false,
+          "why": "Excess mucus contributes to chronic bronchitis, but it does not explain emphysematous alveolar destruction with low alpha-1 antitrypsin.",
+          "would_make_right": "Make symptoms centered on daily productive cough with CT showing mucus plugging, and set alpha-1 antitrypsin to normal."
+        },
+        {
+          "letter": "E",
+          "text": "Autoantibody-mediated destruction of alveolar-capillary basement membrane",
+          "correct": false,
+          "why": "That mechanism fits certain autoimmune interstitial lung diseases, not classic COPD emphysema driven by protease-antiprotease imbalance.",
+          "would_make_right": "Add positive serologies (eg, anti–GBM) and CT findings consistent with diffuse alveolar damage rather than isolated emphysema."
+        }
+      ],
+      "rule": "In COPD emphysema, especially with low alpha-1 antitrypsin, protease-antiprotease imbalance leads to alveolar destruction.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - <Respiratory Disorders>",
+        "Global Initiative for Chronic Obstructive Lung Disease (GOLD) report"
+      ],
+      "id": "resp-copd-pathophysiology-alpha-1-antitrypsin-this-patient-s-emp",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-26",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

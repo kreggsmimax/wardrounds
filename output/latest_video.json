@@ -1,13 +1,13 @@
 {
   "brand": "WARD ROUNDS",
   "handle": "@wardrounds",
-  "timestamp": "20261225_110300",
-  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261225_110300.mp4",
-  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261225_110300_short.mp4",
-  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261225_110300.jpg",
-  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261225_110300.srt",
-  "title": "USMLE Step 1: “If the PR interval gets longer, it must be a… — 3 Questions",
-  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Complete Heart Block\n04:00  Q2 · Lithium Toxicity and Nephrogenic DI\n08:00  Q3 · Cardiac Tamponade\n\nSOURCES\n· First Aid for the USMLE Step 1 - Cardiology: Arrhythmias\n· ACLS / AHA ECG concepts: AV block and AV dissociation\n· First Aid for the USMLE Step 1 - Lithium and Anticonvulsant/Antipsychotic Adverse Effects\n· Standard nephrogenic diabetes insipidus mechanism (aquaporin-2/ADH resistance)\n· First Aid for the USMLE Step 1 - Cardiovascular Infections/Cardiac Tamponade and Pericardial Disease\n· American College of Cardiology/American Heart Association guidance on pericardial disease\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
+  "timestamp": "20261226_103454",
+  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261226_103454.mp4",
+  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261226_103454_short.mp4",
+  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261226_103454.jpg",
+  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261226_103454.srt",
+  "title": "USMLE Step 1: They confuse aura timing with a vascular occlusion… — 3 Questions",
+  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Migraine With Aura\n04:00  Q2 · Atrial Fibrillation\n08:00  Q3 · Malaria: Hemolysis and Thick Smear\n\nSOURCES\n· First Aid for the USMLE Step 1 - Neuroanatomy and Neurologic Disorders (Headache/Migraine section)\n· American Migraine Foundation (Migraine with aura clinical features)\n· First Aid for the USMLE Step 1 - Cardiac Arrhythmias\n· ACC/AHA/HRS guideline summaries (AF ECG characteristics)\n· First Aid for the USMLE Step 1 - Malaria\n· CDC Malaria Diagnosis Guidelines\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
   "tags": [
     "usmle",
     "usmle step 1",
@@ -17,51 +17,52 @@
     "question bank",
     "medical student",
     "vignette",
-    "complete heart block",
+    "migraine with aura",
+    "neurology",
+    "atrial fibrillation",
     "cardiology",
-    "lithium toxicity and nephrogenic di",
-    "pharmacology",
-    "cardiac tamponade"
+    "malaria: hemolysis and thick smear",
+    "infectious disease"
   ],
-  "hashtags": "#usmle #step1 #medschool #medicaleducation #cardiology",
-  "duration_seconds": 636.38,
-  "minutes": 10.61,
-  "render_minutes": 11.51,
+  "hashtags": "#usmle #step1 #medschool #medicaleducation #neuro",
+  "duration_seconds": 630.98,
+  "minutes": 10.52,
+  "render_minutes": 15.93,
   "scenes": [
     {
       "index": 0,
       "kind": "titlecard",
-      "seconds": 11.37,
+      "seconds": 11.1,
       "beat": "USMLE STEP 1"
     },
     {
       "index": 1,
       "kind": "titlecard",
-      "seconds": 8.66,
+      "seconds": 7.85,
       "beat": "QUESTION 1 OF 3"
     },
     {
       "index": 2,
       "kind": "prose",
-      "seconds": 13.67,
+      "seconds": 14.13,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 3,
       "kind": "prose",
-      "seconds": 24.27,
+      "seconds": 25.17,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 4,
       "kind": "keyfind",
-      "seconds": 5.09,
+      "seconds": 4.88,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 5,
       "kind": "prose",
-      "seconds": 4.3,
+      "seconds": 4.76,
       "beat": "THE QUESTION"
     },
     {
@@ -79,73 +80,73 @@
     {
       "index": 8,
       "kind": "reveal",
-      "seconds": 4.99,
+      "seconds": 5.55,
       "beat": "THE ANSWER"
     },
     {
       "index": 9,
       "kind": "elim",
-      "seconds": 15.63,
+      "seconds": 19.4,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 10,
       "kind": "elim",
-      "seconds": 26.93,
+      "seconds": 30.6,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 11,
       "kind": "elim",
-      "seconds": 28.3,
+      "seconds": 27.33,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 12,
       "kind": "elim",
-      "seconds": 26.5,
+      "seconds": 27.17,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 13,
       "kind": "elim",
-      "seconds": 26.9,
+      "seconds": 27.03,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 14,
       "kind": "prose",
-      "seconds": 7.97,
+      "seconds": 7.62,
       "beat": "THE RULE"
     },
     {
       "index": 15,
       "kind": "titlecard",
-      "seconds": 8.13,
+      "seconds": 8.69,
       "beat": "QUESTION 2 OF 3"
     },
     {
       "index": 16,
       "kind": "prose",
-      "seconds": 18.73,
+      "seconds": 24.37,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 17,
       "kind": "prose",
-      "seconds": 25.03,
+      "seconds": 27.3,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 18,
       "kind": "keyfind",
-      "seconds": 4.34,
+      "seconds": 5.78,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 19,
       "kind": "prose",
-      "seconds": 4.18,
+      "seconds": 4.58,
       "beat": "THE QUESTION"
     },
     {
@@ -163,73 +164,73 @@
     {
       "index": 22,
       "kind": "reveal",
-      "seconds": 7.57,
+      "seconds": 3.58,
       "beat": "THE ANSWER"
     },
     {
       "index": 23,
       "kind": "elim",
-      "seconds": 18.9,
+      "seconds": 11.5,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 24,
       "kind": "elim",
-      "seconds": 28.03,
+      "seconds": 25.63,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 25,
       "kind": "elim",
-      "seconds": 26.5,
+      "seconds": 20.13,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 26,
       "kind": "elim",
-      "seconds": 27.5,
+      "seconds": 23.4,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 27,
       "kind": "elim",
-      "seconds": 28.37,
+      "seconds": 26.87,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 28,
       "kind": "prose",
-      "seconds": 8.9,
+      "seconds": 7.9,
       "beat": "THE RULE"
     },
     {
       "index": 29,
       "kind": "titlecard",
-      "seconds": 9.31,
+      "seconds": 10.01,
       "beat": "QUESTION 3 OF 3"
     },
     {
       "index": 30,
       "kind": "prose",
-      "seconds": 27.03,
+      "seconds": 24.2,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 31,
       "kind": "prose",
-      "seconds": 19.1,
+      "seconds": 20.23,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 32,
       "kind": "keyfind",
-      "seconds": 4.25,
+      "seconds": 5.11,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 33,
       "kind": "prose",
-      "seconds": 5.92,
+      "seconds": 4.85,
       "beat": "THE QUESTION"
     },
     {
@@ -247,43 +248,43 @@
     {
       "index": 36,
       "kind": "reveal",
-      "seconds": 7.48,
+      "seconds": 3.46,
       "beat": "THE ANSWER"
     },
     {
       "index": 37,
       "kind": "elim",
-      "seconds": 16.73,
+      "seconds": 15.23,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 38,
       "kind": "elim",
-      "seconds": 25.07,
+      "seconds": 24.1,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 39,
       "kind": "elim",
-      "seconds": 22.73,
+      "seconds": 31.13,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 40,
       "kind": "elim",
-      "seconds": 22.5,
+      "seconds": 26.63,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 41,
       "kind": "elim",
-      "seconds": 26.1,
+      "seconds": 23.5,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 42,
       "kind": "prose",
-      "seconds": 7.04,
+      "seconds": 7.85,
       "beat": "THE RULE"
     },
     {
@@ -293,24 +294,24 @@
       "beat": "NEXT"
     }
   ],
-  "caption_cues": 217,
+  "caption_cues": 222,
   "questions": [
     {
-      "id": "cardiology-complete-heart-block-if-the-pr-interval",
-      "system": "cardiology",
-      "topic": "Complete Heart Block",
+      "id": "neuro-migraine-with-aura-they-confuse-aura-",
+      "system": "neuro",
+      "topic": "Migraine With Aura",
       "correct": "A"
     },
     {
-      "id": "pharm-lithium-toxicity-and-nephrogenic-di-he-s-drinking-a-lo",
-      "system": "pharm",
-      "topic": "Lithium Toxicity and Nephrogenic DI",
+      "id": "cardiology-atrial-fibrillation-is-this-patient-s-",
+      "system": "cardiology",
+      "topic": "Atrial Fibrillation",
       "correct": "A"
     },
     {
-      "id": "cardiology-cardiac-tamponade-this-patient-is-in",
-      "system": "cardiology",
-      "topic": "Cardiac Tamponade",
+      "id": "id-malaria-hemolysis-and-thick-smear-think-malaria-is-d",
+      "system": "id",
+      "topic": "Malaria: Hemolysis and Thick Smear",
       "correct": "A"
     }
   ],

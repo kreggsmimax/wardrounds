@@ -419,6 +419,21 @@
       "id": "cardiology-cardiac-tamponade-this-patient-is-in",
       "date": "2026-12-25",
       "topic": "Cardiac Tamponade"
+    },
+    {
+      "id": "neuro-migraine-with-aura-they-confuse-aura-",
+      "date": "2026-12-26",
+      "topic": "Migraine With Aura"
+    },
+    {
+      "id": "cardiology-atrial-fibrillation-is-this-patient-s-",
+      "date": "2026-12-26",
+      "topic": "Atrial Fibrillation"
+    },
+    {
+      "id": "id-malaria-hemolysis-and-thick-smear-think-malaria-is-d",
+      "date": "2026-12-26",
+      "topic": "Malaria: Hemolysis and Thick Smear"
     }
   ]
 }

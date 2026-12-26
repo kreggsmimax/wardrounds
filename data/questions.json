@@ -22833,6 +22833,65 @@
         "date": "2026-12-26",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "neuro",
+      "topic": "Mechanism of AEDs",
+      "difficulty": 3,
+      "hook": "This patient’s seizure control improves; don’t confuse sodium-channel blockade with GABA enhancement—what drug is it?",
+      "key_finding": "EEG shows focal onset seizures",
+      "vignette": "A 34-year-old man with focal-onset seizures is started on an antiepileptic medication. After several days, he reports improved seizure control and less frequent focal motor twitching. He has no medication adverse effects such as sedation or weight gain. During evaluation, repeat EEG shows reduced frequency of focal spikes. Vitals: T 36.8 C, HR 78/min, BP 128/76 mmHg, RR 14/min. Basic labs show sodium 139 mEq/L and creatinine 0.9 mg/dL. Which mechanism best explains this drug’s antiseizure effect?",
+      "short_vignette": "Focal seizures improve without sedation/weight gain; EEG shows fewer focal spikes. Which mechanism matches the drug?",
+      "stem": "Which mechanism best explains the antiseizure effect in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Block voltage-gated sodium channels in neurons",
+          "correct": true,
+          "why": "Many classic antiepileptics (eg, carbamazepine, phenytoin, lamotrigine) reduce repetitive firing by stabilizing inactivated sodium channels. The vignette emphasizes focal seizure improvement without prominent GABAergic adverse effects.",
+          "would_make_right": "Add a history that seizures are focal and describe “increased seizure threshold” rather than sedation, and specify the drug is sodium-channel blocking (e.g., carbamazepine)."
+        },
+        {
+          "letter": "B",
+          "text": "Increase synaptic GABA by inhibiting GABA transaminase",
+          "correct": false,
+          "why": "Raising GABA via transaminase inhibition is a different mechanism that typically produces more sedation and is classically associated with gamma-aminobutyric acid metabolism changes. The vignette does not suggest a GABA-enhancing side-effect pattern.",
+          "would_make_right": "Change the vignette to note prominent sedation and a drug name consistent with GABA transaminase inhibition (eg, vigabatrin)."
+        },
+        {
+          "letter": "C",
+          "text": "Block T-type calcium channels in thalamic neurons",
+          "correct": false,
+          "why": "T-type calcium channel blockers (eg, ethosuximide) are used for absence seizures, which present with brief staring spells and 3-Hz spike-and-wave patterns. The vignette centers on focal onset seizures and reduced focal spikes.",
+          "would_make_right": "Replace focal motor twitching with daily brief staring spells and add EEG showing 3-Hz spike-and-wave."
+        },
+        {
+          "letter": "D",
+          "text": "Activate GABA-A receptors by binding an allosteric site",
+          "correct": false,
+          "why": "Direct allosteric activation of GABA-A receptors is benzodiazepine-like and would be expected to cause more sedation. The question specifically tests a non-GABA mechanism given the lack of sedation/weight gain.",
+          "would_make_right": "Add that the patient was given a benzodiazepine-like medication and experiences notable sedation early in treatment."
+        },
+        {
+          "letter": "E",
+          "text": "Inhibit carbonic anhydrase in the CNS to reduce excitability",
+          "correct": false,
+          "why": "Carbonic anhydrase inhibition (eg, acetazolamide) is not a primary mechanism for focal seizure control and is not the standard high-yield AED mechanism tested here. The vignette’s focal EEG improvement suggests sodium-channel stabilization rather than metabolic enzyme inhibition.",
+          "would_make_right": "Add that the medication is acetazolamide and that the goal is absence-like or specific nonstandard seizure use; otherwise the vignette would need to clearly point to acetazolamide."
+        }
+      ],
+      "rule": "Mechanism-based: identify whether an AED primarily stabilizes sodium channels, increases GABA, blocks T-type Ca2+ for absence, or inhibits carbonic anhydrase.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurology: Seizure Disorders and Antiepileptic Drugs",
+        "UpToDate topic review: Antiseizure medications—Mechanisms of action"
+      ],
+      "id": "neuro-mechanism-of-aeds-this-patient-s-sei",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-26",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

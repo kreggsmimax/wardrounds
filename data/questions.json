@@ -23246,6 +23246,65 @@
         "date": "2026-12-27",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "cardiology",
+      "topic": "HFrEF Pathophysiology and Mortality Risk",
+      "difficulty": 3,
+      "hook": "He has dilated, failing left ventricle—so the expected maladaptive cycle starts with low cardiac output, right?",
+      "key_finding": "Low cardiac output triggers RAAS",
+      "vignette": "A 62-year-old man with known heart failure with reduced ejection fraction reports worsening dyspnea and leg swelling over 2 weeks. Vitals show BP 92/58 mm Hg, HR 112/min, RR 24/min, and oxygen saturation 91% on room air. Exam reveals elevated JVP and bibasilar crackles. Labs: serum creatinine 1.9 mg/dL, sodium 128 mEq/L. Bedside echocardiography shows LVEF 25% with left ventricular dilation. Right heart catheterization demonstrates a low cardiac index and elevated systemic vascular resistance.",
+      "short_vignette": "62M with LVEF 25%, hypotension, hyponatremia, and high SVR asks which response drives progression.",
+      "stem": "Which physiologic response most directly worsens survival in HFrEF here?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increased renin release leading to angiotensin II–mediated vasoconstriction",
+          "correct": true,
+          "why": "Low cardiac output activates baroreceptors, increasing renin release and angiotensin II, which raises afterload and promotes maladaptive remodeling. This neurohormonal activation increases morbidity and mortality in HFrEF.",
+          "would_make_right": "If the vignette added low cardiac output measurements (eg, low cardiac index) with elevated renin/angiotensin activity, angiotensin II would be the clearly driven response."
+        },
+        {
+          "letter": "B",
+          "text": "Decreased sympathetic tone causing reduced systemic vascular resistance",
+          "correct": false,
+          "why": "Sympathetic activity increases in HFrEF to support perfusion, not decreases. Reduced sympathetic tone would improve hemodynamics rather than worsen outcomes.",
+          "would_make_right": "If the patient had high cardiac output with low SVR and bradycardia, decreased sympathetic tone could plausibly be correct—but that contradicts the current hypotensive, high-SVR picture."
+        },
+        {
+          "letter": "C",
+          "text": "Primary volume expansion from excess atrial natriuretic peptide release",
+          "correct": false,
+          "why": "Atrial natriuretic peptide promotes natriuresis and vasodilation, counteracting fluid retention. In HFrEF, the overriding maladaptive pathways are RAAS and sympathetic activation.",
+          "would_make_right": "If the vignette showed markedly elevated natriuretic peptide effects with improving sodium and urine output despite low BP, then natriuresis/ANP would be favored—currently contradicted by hyponatremia and congestion."
+        },
+        {
+          "letter": "D",
+          "text": "Reduced aldosterone secretion leading to increased sodium wasting",
+          "correct": false,
+          "why": "Aldosterone is increased via angiotensin II signaling in HFrEF, leading to sodium and water retention. Reduced aldosterone would lessen congestion and would not match the expected physiology of HFrEF progression.",
+          "would_make_right": "If the vignette showed hyperkalemia and worsening renal function with low RAAS markers, then decreased aldosterone could be considered—but current sodium is low, supporting RAAS-driven retention."
+        },
+        {
+          "letter": "E",
+          "text": "Suppressed RAAS activation because low sodium directly inhibits renin",
+          "correct": false,
+          "why": "Low sodium typically accompanies effective arterial underfilling, which stimulates renin release via decreased perfusion and baroreceptor signaling. It does not directly suppress RAAS.",
+          "would_make_right": "If the patient had normal/high effective arterial volume (eg, severe hypertension with edema from fluid overload) and urinalysis suggesting volume expansion, RAAS suppression could be plausible—but the vignette shows hypotension and high SVR."
+        }
+      ],
+      "rule": "In HFrEF, low effective arterial volume triggers RAAS and sympathetic activation, increasing afterload and remodeling that worsen outcomes.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiovascular Pharmacology and Pathophysiology",
+        "ACC/AHA Heart Failure Guideline (conceptual neurohormonal activation in HFrEF)"
+      ],
+      "id": "cardiology-hfref-pathophysiology-and-mortality-risk-he-has-dilated-fai",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-27",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

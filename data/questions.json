@@ -23305,6 +23305,183 @@
         "date": "2026-12-27",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "cardiology",
+      "topic": "HFrEF Treatment Mechanism: RAAS Blockade",
+      "difficulty": 3,
+      "hook": "“Why does an ACE inhibitor help HFrEF more than stopping fluid with a diuretic?”",
+      "key_finding": "Ejection fraction 25%",
+      "vignette": "A 67-year-old man with 2 months of progressive dyspnea and orthopnea presents to the ED. Vitals are BP 92/60 mmHg, HR 102/min, RR 22/min, SpO2 93% on room air. Exam shows jugular venous distension, bilateral crackles, and pitting edema. ECG shows sinus tachycardia. Echocardiography reveals an ejection fraction of 25%. Labs: Na 133 mEq/L, K 4.6 mEq/L, creatinine 1.0 mg/dL. He improves transiently with IV furosemide but remains symptomatic; which medication provides outcome benefit by reducing harmful neurohormonal activation?",
+      "short_vignette": "67M with EF 25% improves with diuretics but remains symptomatic. Which drug improves outcomes by blocking harmful neurohormonal activation?",
+      "stem": "In this patient with HFrEF, which drug class improves outcomes by interrupting neurohormonal signaling?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "ACE inhibitor",
+          "correct": true,
+          "why": "ACE inhibitors reduce angiotensin II and increase bradykinin, decreasing afterload and attenuating RAAS-driven maladaptive remodeling in HFrEF. This leads to improved survival beyond symptom control.",
+          "would_make_right": "If the options included an ACE inhibitor and the vignette specified “start ACE inhibitor despite improvement with diuretics,” the correct choice would still be ACE inhibition for survival benefit."
+        },
+        {
+          "letter": "B",
+          "text": "Loop diuretic only",
+          "correct": false,
+          "why": "Loop diuretics primarily reduce preload and relieve congestion, but they do not interrupt RAAS-mediated remodeling that drives mortality in HFrEF. Symptom improvement without survival benefit is the key limitation.",
+          "would_make_right": "If the vignette said “question asks for best way to relieve fluid overload only,” then a loop diuretic could become correct; as written, the stem asks about outcome benefit via neurohormonal interruption."
+        },
+        {
+          "letter": "C",
+          "text": "Dihydropyridine calcium channel blocker",
+          "correct": false,
+          "why": "Dihydropyridine CCBs primarily cause vasodilation without evidence of mortality benefit in HFrEF. Some CCBs can worsen outcomes by promoting fluid retention or lacking neurohormonal blockade.",
+          "would_make_right": "If the vignette changed to “hypertension with angina, no HFrEF,” the CCB could be defensible; with EF 25% and HFrEF outcomes, it is wrong."
+        },
+        {
+          "letter": "D",
+          "text": "Nondihydropyridine calcium channel blocker",
+          "correct": false,
+          "why": "Non-dihydropyridine CCBs (eg, verapamil, diltiazem) have negative inotropic effects, which can worsen systolic dysfunction. They are not outcome-improving therapies for HFrEF.",
+          "would_make_right": "If the vignette’s heart failure were explicitly diastolic with preserved ejection fraction, negative inotropy might be less harmful; but here EF is severely reduced."
+        },
+        {
+          "letter": "E",
+          "text": "Direct renin inhibitor",
+          "correct": false,
+          "why": "Direct renin inhibitors do not provide a clearly established survival benefit compared with ACE inhibition for HFrEF and are not first-line outcome agents in this setting. The mechanism targeted is RAAS, but the test is standard RAAS interruption via ACE inhibition.",
+          "would_make_right": "If the vignette replaced the question focus to “mechanistically block formation of angiotensin II specifically by inhibiting conversion of angiotensin I,” then a direct renin inhibitor could be more plausible; as written, ACE inhibition is the expected best choice."
+        }
+      ],
+      "rule": "In HFrEF, therapies that reduce RAAS neurohormonal activation improve survival, whereas diuretics mainly relieve symptoms.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiovascular Pharmacology / Heart Failure",
+        "ACC/AHA Heart Failure guideline (general principle of mortality benefit with ACE inhibitors)"
+      ],
+      "id": "cardiology-hfref-treatment-mechanism-raas-blockade-why-does-an-ace-in",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-27",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Asthma Controller Therapy and Mechanism",
+      "difficulty": 2,
+      "hook": "They think giving a rescue bronchodilator ends the problem, but you must prevent airway inflammation.",
+      "key_finding": "Episodic wheeze with triggers",
+      "vignette": "A 24-year-old woman with a 2-year history of asthma reports waking with cough and wheezing 3 nights per week. She uses an albuterol inhaler “whenever she feels tight,” including twice today, with only temporary relief. Over the last month, symptoms have been triggered by spring pollen and cold air. Vitals: HR 102/min, RR 20/min, T 36.8°C, SpO2 95% on room air. Spirometry shows FEV1 68% predicted that improves after inhaled albuterol. Which medication best addresses the underlying problem given her persistent symptoms?",
+      "short_vignette": "Asthma symptoms 3 nights/week, frequent albuterol, FEV1 68% predicted improves with albuterol—what controller best prevents attacks?",
+      "stem": "Which medication is the best controller choice to reduce airway inflammation and future symptoms?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Inhaled corticosteroid",
+          "correct": true,
+          "why": "Asthma is driven by chronic airway inflammation; inhaled corticosteroids reduce this inflammation and decrease symptom frequency and exacerbations. They are appropriate controller therapy for persistent symptoms.",
+          "would_make_right": "Increase night symptoms to 3–4 per week or add recent exacerbation history while maintaining normal oxygenation on room air, still choosing the same option."
+        },
+        {
+          "letter": "B",
+          "text": "Short-acting beta2 agonist as needed only",
+          "correct": false,
+          "why": "A rescue beta2 agonist provides bronchodilation but does not treat airway inflammation, so it will not adequately reduce persistent symptoms. Relying on it too often indicates uncontrolled asthma.",
+          "would_make_right": "Change the vignette so symptoms occur less than 2 days per week with no night awakenings and normal control, making this the best answer."
+        },
+        {
+          "letter": "C",
+          "text": "Oral beta blocker",
+          "correct": false,
+          "why": "Nonselective beta blockers can precipitate bronchoconstriction by antagonizing beta2 receptors in the airway. This directly worsens asthma control.",
+          "would_make_right": "Change the vignette to a diagnosis of heart failure requiring beta-blocker and remove asthma symptoms, so the question no longer fits asthma controller choice."
+        },
+        {
+          "letter": "D",
+          "text": "Leukotriene receptor antagonist alone",
+          "correct": false,
+          "why": "Leukotriene receptor antagonists can help some patients, but they are generally less effective than inhaled corticosteroids for controlling persistent asthma. The vignette calls for the most appropriate controller to reduce inflammation.",
+          "would_make_right": "Add intolerance to inhaled corticosteroids or poor adherence to inhaler technique, and lower symptom burden to a level where this could be preferred."
+        },
+        {
+          "letter": "E",
+          "text": "Theophylline",
+          "correct": false,
+          "why": "Theophylline has a narrow therapeutic window and is not first-line controller therapy for typical persistent asthma. It does not target inflammation as effectively as inhaled corticosteroids.",
+          "would_make_right": "Create a vignette where the patient cannot use inhaled medications and has contraindications to other controllers, making this a more plausible choice."
+        }
+      ],
+      "rule": "Persistent asthma symptoms require anti-inflammatory controller therapy; rescue bronchodilators do not prevent future exacerbations.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory Disorders (Asthma)",
+        "GINA (Global Initiative for Asthma) guideline: Asthma management—controller vs reliever"
+      ],
+      "id": "resp-asthma-controller-therapy-and-mechanism-they-think-giving-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-27",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Vancomycin and Red Man Syndrome",
+      "difficulty": 2,
+      "hook": "Rapid vancomycin infusion causes flushing—this is not an IgE allergy, right?",
+      "key_finding": "Flushing during infusion, no wheeze",
+      "vignette": "A 52-year-old man with cellulitis is started on IV vancomycin. Five minutes into infusion, he develops sudden erythema and warmth over his face and neck with pruritus and mild hypotension. He denies shortness of breath, lip swelling, or hives elsewhere. Vitals: T 37.0°C, HR 112/min, BP 92/60 mmHg, RR 18/min, SpO2 99% on room air. The nurse notes that infusion was started rapidly. After slowing the infusion and giving an antihistamine, symptoms resolve within 30 minutes. Labs show normal serum creatinine.",
+      "short_vignette": "Vancomycin started rapidly; patient develops facial flushing and pruritus within minutes. Symptoms resolve when infusion is slowed.",
+      "stem": "Which management best addresses his reaction during vancomycin infusion?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Slow the infusion and premedicate with an antihistamine",
+          "correct": true,
+          "why": "Vancomycin infusion-related flushing (\"red man syndrome\") is due to non–IgE-mediated mast cell activation, classically occurring during rapid infusion. Symptoms improve by slowing the infusion and using antihistamines.",
+          "would_make_right": "State that infusion is currently running too fast and add that symptoms resolve after slowing it."
+        },
+        {
+          "letter": "B",
+          "text": "Give intramuscular epinephrine and discontinue vancomycin permanently",
+          "correct": false,
+          "why": "Epinephrine and permanent discontinuation are for anaphylaxis. This patient lacks features like bronchospasm, angioedema, or generalized urticaria and improves when infusion is slowed.",
+          "would_make_right": "Add wheezing/stridor or generalized urticaria with persistent hypotension despite supportive care."
+        },
+        {
+          "letter": "C",
+          "text": "Continue infusion at the same rate and treat with a corticosteroid only",
+          "correct": false,
+          "why": "Corticosteroids alone do not address the immediate infusion-rate trigger. The key intervention is slowing the infusion; symptoms resolve rapidly when this is done.",
+          "would_make_right": "Remove the rapid-time onset and include no improvement after slowing; then steroid-only could be considered."
+        },
+        {
+          "letter": "D",
+          "text": "Switch to linezolid because the reaction is vancomycin-specific toxicity",
+          "correct": false,
+          "why": "Red man syndrome is related to infusion and histamine release, not direct organ toxicity that mandates switching antibiotics immediately. Slowing infusion is sufficient when there is no true anaphylaxis.",
+          "would_make_right": "Include severe hypersensitivity signs (airway edema, bronchospasm) that recur even after slowing."
+        },
+        {
+          "letter": "E",
+          "text": "Start N-acetylcysteine because vancomycin causes oxidative liver injury",
+          "correct": false,
+          "why": "N-acetylcysteine targets acetaminophen toxicity. Vancomycin infusion reactions are not oxidative liver injury, and the timing during infusion supports histamine-mediated effects.",
+          "would_make_right": "Add elevated AST/ALT with concern for acetaminophen ingestion; keep reaction timing unrelated to infusion speed."
+        }
+      ],
+      "rule": "If symptoms occur during rapid vancomycin infusion with flushing and pruritus but no anaphylaxis features, manage as red man syndrome by slowing infusion and using antihistamines.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology (Antibiotics and Infusion Reactions)",
+        "Red Man Syndrome (Vancomycin infusion-related histamine release)"
+      ],
+      "id": "pharm-vancomycin-and-red-man-syndrome-rapid-vancomycin-i",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-27",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

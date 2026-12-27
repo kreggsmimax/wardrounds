@@ -1,13 +1,13 @@
 {
   "brand": "WARD ROUNDS",
   "handle": "@wardrounds",
-  "timestamp": "20261226_103454",
-  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261226_103454.mp4",
-  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261226_103454_short.mp4",
-  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261226_103454.jpg",
-  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261226_103454.srt",
-  "title": "USMLE Step 1: They confuse aura timing with a vascular occlusion… — 3 Questions",
-  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Migraine With Aura\n04:00  Q2 · Atrial Fibrillation\n08:00  Q3 · Malaria: Hemolysis and Thick Smear\n\nSOURCES\n· First Aid for the USMLE Step 1 - Neuroanatomy and Neurologic Disorders (Headache/Migraine section)\n· American Migraine Foundation (Migraine with aura clinical features)\n· First Aid for the USMLE Step 1 - Cardiac Arrhythmias\n· ACC/AHA/HRS guideline summaries (AF ECG characteristics)\n· First Aid for the USMLE Step 1 - Malaria\n· CDC Malaria Diagnosis Guidelines\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
+  "timestamp": "20261227_104329",
+  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261227_104329.mp4",
+  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261227_104329_short.mp4",
+  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261227_104329.jpg",
+  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261227_104329.srt",
+  "title": "USMLE Step 1: The trap is confusing tetanus’s muscle rigidity with a… — 3 Questions",
+  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Tetanus\n04:00  Q2 · Vancomycin Adverse Effects\n08:00  Q3 · Multiple Endocrine Neoplasia Type 2\n\nSOURCES\n· First Aid for the USMLE Step 1 - Neurotransmission and Toxins (Tetanus, Botulism)\n· CDC Tetanus clinical overview\n· First Aid for the USMLE Step 1 - Pharmacology: Antibiotics; Adverse effects\n· IDSA/vancomycin monitoring guidance (therapeutic trough target concepts)\n· First Aid for the USMLE Step 1 - Endocrine: Multiple Endocrine Neoplasia\n· GeneReviews: RET-related MEN2 (Conceptual summary)\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
   "tags": [
     "usmle",
     "usmle step 1",
@@ -17,17 +17,17 @@
     "question bank",
     "medical student",
     "vignette",
-    "migraine with aura",
+    "tetanus",
     "neurology",
-    "atrial fibrillation",
-    "cardiology",
-    "malaria: hemolysis and thick smear",
-    "infectious disease"
+    "vancomycin adverse effects",
+    "pharmacology",
+    "multiple endocrine neoplasia type 2",
+    "endocrine"
   ],
   "hashtags": "#usmle #step1 #medschool #medicaleducation #neuro",
-  "duration_seconds": 630.98,
-  "minutes": 10.52,
-  "render_minutes": 15.93,
+  "duration_seconds": 705.17,
+  "minutes": 11.75,
+  "render_minutes": 16.13,
   "scenes": [
     {
       "index": 0,
@@ -38,31 +38,31 @@
     {
       "index": 1,
       "kind": "titlecard",
-      "seconds": 7.85,
+      "seconds": 8.25,
       "beat": "QUESTION 1 OF 3"
     },
     {
       "index": 2,
       "kind": "prose",
-      "seconds": 14.13,
+      "seconds": 15.03,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 3,
       "kind": "prose",
-      "seconds": 25.17,
+      "seconds": 27.63,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 4,
       "kind": "keyfind",
-      "seconds": 4.88,
+      "seconds": 5.25,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 5,
       "kind": "prose",
-      "seconds": 4.76,
+      "seconds": 6.34,
       "beat": "THE QUESTION"
     },
     {
@@ -80,73 +80,73 @@
     {
       "index": 8,
       "kind": "reveal",
-      "seconds": 5.55,
+      "seconds": 6.67,
       "beat": "THE ANSWER"
     },
     {
       "index": 9,
       "kind": "elim",
-      "seconds": 19.4,
+      "seconds": 19.57,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 10,
       "kind": "elim",
-      "seconds": 30.6,
+      "seconds": 28.9,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 11,
       "kind": "elim",
-      "seconds": 27.33,
+      "seconds": 29.03,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 12,
       "kind": "elim",
-      "seconds": 27.17,
+      "seconds": 29.63,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 13,
       "kind": "elim",
-      "seconds": 27.03,
+      "seconds": 31.5,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 14,
       "kind": "prose",
-      "seconds": 7.62,
+      "seconds": 7.25,
       "beat": "THE RULE"
     },
     {
       "index": 15,
       "kind": "titlecard",
-      "seconds": 8.69,
+      "seconds": 11.0,
       "beat": "QUESTION 2 OF 3"
     },
     {
       "index": 16,
       "kind": "prose",
-      "seconds": 24.37,
+      "seconds": 23.47,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 17,
       "kind": "prose",
-      "seconds": 27.3,
+      "seconds": 21.1,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 18,
       "kind": "keyfind",
-      "seconds": 5.78,
+      "seconds": 4.85,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 19,
       "kind": "prose",
-      "seconds": 4.58,
+      "seconds": 4.81,
       "beat": "THE QUESTION"
     },
     {
@@ -164,73 +164,73 @@
     {
       "index": 22,
       "kind": "reveal",
-      "seconds": 3.58,
+      "seconds": 7.48,
       "beat": "THE ANSWER"
     },
     {
       "index": 23,
       "kind": "elim",
-      "seconds": 11.5,
-      "beat": "WHY A IS RIGHT"
+      "seconds": 20.83,
+      "beat": "WHY C IS RIGHT"
     },
     {
       "index": 24,
       "kind": "elim",
-      "seconds": 25.63,
-      "beat": "WHY B IS WRONG"
+      "seconds": 27.4,
+      "beat": "WHY A IS WRONG"
     },
     {
       "index": 25,
       "kind": "elim",
-      "seconds": 20.13,
-      "beat": "WHY C IS WRONG"
+      "seconds": 24.8,
+      "beat": "WHY B IS WRONG"
     },
     {
       "index": 26,
       "kind": "elim",
-      "seconds": 23.4,
+      "seconds": 23.47,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 27,
       "kind": "elim",
-      "seconds": 26.87,
+      "seconds": 28.17,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 28,
       "kind": "prose",
-      "seconds": 7.9,
+      "seconds": 8.8,
       "beat": "THE RULE"
     },
     {
       "index": 29,
       "kind": "titlecard",
-      "seconds": 10.01,
+      "seconds": 9.45,
       "beat": "QUESTION 3 OF 3"
     },
     {
       "index": 30,
       "kind": "prose",
-      "seconds": 24.2,
+      "seconds": 19.57,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 31,
       "kind": "prose",
-      "seconds": 20.23,
+      "seconds": 23.4,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 32,
       "kind": "keyfind",
-      "seconds": 5.11,
+      "seconds": 6.2,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 33,
       "kind": "prose",
-      "seconds": 4.85,
+      "seconds": 4.99,
       "beat": "THE QUESTION"
     },
     {
@@ -248,43 +248,43 @@
     {
       "index": 36,
       "kind": "reveal",
-      "seconds": 3.46,
+      "seconds": 6.32,
       "beat": "THE ANSWER"
     },
     {
       "index": 37,
       "kind": "elim",
-      "seconds": 15.23,
+      "seconds": 21.43,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 38,
       "kind": "elim",
-      "seconds": 24.1,
+      "seconds": 34.97,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 39,
       "kind": "elim",
-      "seconds": 31.13,
+      "seconds": 36.87,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 40,
       "kind": "elim",
-      "seconds": 26.63,
+      "seconds": 35.6,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 41,
       "kind": "elim",
-      "seconds": 23.5,
+      "seconds": 33.33,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 42,
       "kind": "prose",
-      "seconds": 7.85,
+      "seconds": 8.36,
       "beat": "THE RULE"
     },
     {
@@ -294,24 +294,24 @@
       "beat": "NEXT"
     }
   ],
-  "caption_cues": 222,
+  "caption_cues": 246,
   "questions": [
     {
-      "id": "neuro-migraine-with-aura-they-confuse-aura-",
+      "id": "neuro-tetanus-the-trap-is-confus",
       "system": "neuro",
-      "topic": "Migraine With Aura",
+      "topic": "Tetanus",
       "correct": "A"
     },
     {
-      "id": "cardiology-atrial-fibrillation-is-this-patient-s-",
-      "system": "cardiology",
-      "topic": "Atrial Fibrillation",
-      "correct": "A"
+      "id": "pharm-vancomycin-adverse-effects-this-patient-s-cre",
+      "system": "pharm",
+      "topic": "Vancomycin Adverse Effects",
+      "correct": "C"
     },
     {
-      "id": "id-malaria-hemolysis-and-thick-smear-think-malaria-is-d",
-      "system": "id",
-      "topic": "Malaria: Hemolysis and Thick Smear",
+      "id": "endocrine-multiple-endocrine-neoplasia-type-2-this-sounds-like-t",
+      "system": "endocrine",
+      "topic": "Multiple Endocrine Neoplasia Type 2",
       "correct": "A"
     }
   ],

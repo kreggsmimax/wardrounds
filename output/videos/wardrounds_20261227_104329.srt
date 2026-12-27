@@ -1,0 +1,983 @@
+1
+00:00:00,100 --> 00:00:01,434
+This is Ward Rounds.
+
+2
+00:00:01,668 --> 00:00:03,713
+Step 1, question by question.
+
+3
+00:00:03,945 --> 00:00:05,845
+Today's set has 3 questions.
+
+4
+00:00:06,076 --> 00:00:08,201
+Pause whenever you need to, and commit to
+
+5
+00:00:08,221 --> 00:00:10,161
+an answer before the explanation.
+
+6
+00:00:11,150 --> 00:00:14,012
+The trap is confusing tetanus’s muscle rigidity
+
+7
+00:00:14,032 --> 00:00:15,642
+with a flaccid neuropathy.
+
+8
+00:00:15,874 --> 00:00:17,274
+This one is neurology.
+
+9
+00:00:17,505 --> 00:00:18,734
+Question 1 of 3.
+
+10
+00:00:19,395 --> 00:00:22,362
+A 34-year-old man is brought to the emergency
+
+11
+00:00:22,382 --> 00:00:25,361
+department after stepping on a rusty nail 7
+
+12
+00:00:30,329 --> 00:00:30,629
+days ago. He reports worsening jaw tightness and
+
+13
+00:00:30,527 --> 00:00:30,827
+difficulty swallowing. Over the next day he
+
+14
+00:00:30,527 --> 00:00:31,077
+developed painful neck and back stiffness.
+
+15
+00:00:34,428 --> 00:00:38,447
+On exam, he is afebrile with HR 102/min,
+
+16
+00:00:38,652 --> 00:00:46,237
+BP 138/84 mmHg, RR 18/min, and SpO2 99%
+
+17
+00:00:46,257 --> 00:00:49,079
+on room air. He has frequent painful spasms
+
+18
+00:00:49,099 --> 00:00:50,855
+triggered by noise and touch.
+
+19
+00:00:51,086 --> 00:00:54,461
+Neurologic exam shows no sensory loss and normal
+
+20
+00:00:54,481 --> 00:00:58,039
+reflexes between spasms. No rash is present.
+
+21
+00:00:58,270 --> 00:01:01,105
+What diagnosis best explains his presentation?
+
+22
+00:01:02,112 --> 00:01:03,880
+Here is the finding that decides it.
+
+23
+00:01:04,114 --> 00:01:06,672
+Painful, sustained muscle contractions
+
+24
+00:01:07,311 --> 00:01:09,750
+Which mechanism best explains his painful,
+
+25
+00:01:09,863 --> 00:01:12,080
+stimulus-triggered muscle spasms after the
+
+26
+00:01:12,100 --> 00:01:13,000
+puncture wound?
+
+27
+00:01:13,701 --> 00:01:16,157
+Pause here. Commit to an answer before the
+
+28
+00:01:16,177 --> 00:01:17,103
+explanation.
+
+29
+00:01:21,618 --> 00:01:22,978
+The answer is A.
+
+30
+00:01:23,078 --> 00:01:25,585
+Tetanus toxin blocks presynaptic release of
+
+31
+00:01:25,605 --> 00:01:27,636
+inhibitory neurotransmitters.
+
+32
+00:01:28,334 --> 00:01:31,182
+Option A. Tetanus toxin blocks presynaptic
+
+33
+00:01:31,202 --> 00:01:33,694
+release of inhibitory neurotransmitters.
+
+34
+00:01:33,928 --> 00:01:36,777
+Tetanus toxin cleaves synaptobrevin, preventing
+
+35
+00:01:36,797 --> 00:01:39,382
+release of GABA and glycine from inhibitory
+
+36
+00:01:39,402 --> 00:01:42,198
+interneurons. The result is unchecked motor
+
+37
+00:01:42,218 --> 00:01:45,040
+neuron activity causing sustained rigidity and
+
+38
+00:01:45,060 --> 00:01:46,828
+stimulus-triggered spasms.
+
+39
+00:01:47,900 --> 00:01:51,315
+Option B. Botulism toxin causes acetylcholine
+
+40
+00:01:51,335 --> 00:01:54,050
+release from motor nerve terminals to increase.
+
+41
+00:01:54,285 --> 00:01:56,830
+Botulism causes flaccid paralysis due to
+
+42
+00:01:56,850 --> 00:01:59,422
+inhibition of acetylcholine release, not
+
+43
+00:01:59,442 --> 00:02:02,620
+increased release. Tetanus produces hypertonia
+
+44
+00:02:02,640 --> 00:02:04,711
+and spasms rather than weakness.
+
+45
+00:02:04,942 --> 00:02:06,620
+For B to be the answer, you would
+
+46
+00:02:06,640 --> 00:02:08,830
+need this: Change the presentation to
+
+47
+00:02:08,850 --> 00:02:11,172
+progressive symmetric descending weakness with
+
+48
+00:02:11,192 --> 00:02:14,488
+absent gag reflex and no painful spasms (and
+
+49
+00:02:14,508 --> 00:02:15,658
+remove rigidity).
+
+50
+00:02:16,750 --> 00:02:19,322
+Option C. Guillain-Barré syndrome leads to
+
+51
+00:02:19,342 --> 00:02:22,086
+demyelination of peripheral nerves and loss of
+
+52
+00:02:22,106 --> 00:02:24,836
+reflexes. Guillain-Barré typically causes
+
+53
+00:02:24,856 --> 00:02:27,388
+ascending weakness with areflexia and sensory
+
+54
+00:02:27,408 --> 00:02:30,533
+symptoms. It is not characterized by localized
+
+55
+00:02:30,553 --> 00:02:33,401
+jaw stiffness or painful spasms triggered by
+
+56
+00:02:33,421 --> 00:02:36,020
+stimuli. For C to be the answer, you
+
+57
+00:02:36,040 --> 00:02:38,572
+would need this: Replace jaw stiffness with
+
+58
+00:02:38,592 --> 00:02:41,428
+progressive limb weakness and document areflexia
+
+59
+00:02:41,448 --> 00:02:44,217
+with sensory changes; remove the puncture-wound
+
+60
+00:02:44,237 --> 00:02:44,787
+timing.
+
+61
+00:02:45,834 --> 00:02:49,169
+Option D. Myasthenia gravis causes decreased
+
+62
+00:02:49,189 --> 00:02:51,695
+postsynaptic nicotinic receptors at the
+
+63
+00:02:51,715 --> 00:02:55,172
+neuromuscular junction. Myasthenia gravis causes
+
+64
+00:02:55,192 --> 00:02:57,685
+fatigable weakness, typically with normal
+
+65
+00:02:57,705 --> 00:03:00,487
+strength between episodes, and does not cause
+
+66
+00:03:00,507 --> 00:03:03,461
+painful rigidity or tonic spasms triggered by
+
+67
+00:03:03,481 --> 00:03:05,724
+sound or touch. For D to be the
+
+68
+00:03:05,744 --> 00:03:08,382
+answer, you would need this: Add worsening
+
+69
+00:03:08,402 --> 00:03:11,066
+ptosis and diplopia with exertion that improves
+
+70
+00:03:11,086 --> 00:03:14,407
+with rest; remove painful spasms and rigidity.
+
+71
+00:03:15,467 --> 00:03:18,750
+Option E. Strychnine poisoning blocks inhibitory
+
+72
+00:03:18,770 --> 00:03:20,972
+glycine receptors in the spinal cord.
+
+73
+00:03:21,206 --> 00:03:23,765
+Strychnine causes intermittent muscle spasms
+
+74
+00:03:23,785 --> 00:03:26,147
+with heightened reflexes, but there is no
+
+75
+00:03:26,167 --> 00:03:29,029
+history of puncture wound incubation for tetanus
+
+76
+00:03:29,049 --> 00:03:30,935
+or progressive jaw stiffness.
+
+77
+00:03:31,167 --> 00:03:34,213
+The stem emphasizes toxin-mediated tetanus after
+
+78
+00:03:34,233 --> 00:03:36,830
+wound exposure. For E to be the answer,
+
+79
+00:03:36,983 --> 00:03:39,397
+you would need this: Add history of ingestion
+
+80
+00:03:39,417 --> 00:03:42,555
+of rodenticide/strychnine and remove puncture
+
+81
+00:03:42,575 --> 00:03:45,358
+wound timing; present without incubation after
+
+82
+00:03:45,378 --> 00:03:45,928
+injury.
+
+83
+00:03:46,917 --> 00:03:49,818
+Stimulus-triggered painful spasms after a wound
+
+84
+00:03:49,838 --> 00:03:51,884
+point to tetanus from impaired inhibitory
+
+85
+00:03:51,904 --> 00:03:53,501
+neurotransmitter release.
+
+86
+00:03:54,163 --> 00:03:56,209
+This patient’s creatinine rose after
+
+87
+00:03:56,229 --> 00:03:59,551
+vancomycin—don’t confuse its nephrotoxicity with
+
+88
+00:03:59,571 --> 00:04:02,537
+allergic rash. This one is pharmacology.
+
+89
+00:04:02,768 --> 00:04:04,063
+Question 2 of 3.
+
+90
+00:04:05,163 --> 00:04:08,064
+A 67-year-old man is hospitalized with a
+
+91
+00:04:08,084 --> 00:04:10,959
+hospital-acquired pneumonia and is started on IV
+
+92
+00:04:10,979 --> 00:04:14,130
+vancomycin. On day 4, he develops worsening
+
+93
+00:04:14,150 --> 00:04:16,234
+fatigue and decreased urine output.
+
+94
+00:04:16,466 --> 00:04:21,879
+Vitals are stable: T 37.2 C (99.0 F),
+
+95
+00:04:22,137 --> 00:04:27,576
+HR 90/min, BP 128/76 mm Hg.
+
+96
+00:04:28,680 --> 00:04:32,304
+Labs show creatinine rising from 1.0 mg/dL to
+
+97
+00:04:32,324 --> 00:04:32,624
+2.3 mg/dL. Urinalysis demonstrates muddy brown
+
+98
+00:04:32,324 --> 00:04:32,624
+granular casts. He has no rash or eosinophilia,
+
+99
+00:04:32,324 --> 00:04:32,624
+and vancomycin trough level is above the usual
+
+100
+00:04:32,324 --> 00:04:32,624
+therapeutic target. What is the most likely
+
+101
+00:04:32,324 --> 00:04:32,874
+mechanism of the kidney injury?
+
+102
+00:04:49,780 --> 00:04:51,548
+Here is the finding that decides it.
+
+103
+00:04:51,782 --> 00:04:53,919
+Rising creatinine during therapy
+
+104
+00:04:54,584 --> 00:04:56,353
+Which mechanism best explains his
+
+105
+00:04:56,373 --> 00:04:58,734
+vancomycin-associated kidney injury?
+
+106
+00:04:59,442 --> 00:05:01,898
+Pause here. Commit to an answer before the
+
+107
+00:05:01,918 --> 00:05:02,844
+explanation.
+
+108
+00:05:07,409 --> 00:05:08,769
+The answer is C.
+
+109
+00:05:08,856 --> 00:05:11,718
+Accumulation in proximal tubular cells causing
+
+110
+00:05:11,738 --> 00:05:14,203
+oxidative stress and tubular damage.
+
+111
+00:05:14,887 --> 00:05:18,275
+Option C. Accumulation in proximal tubular cells
+
+112
+00:05:18,295 --> 00:05:21,300
+causing oxidative stress and tubular damage.
+
+113
+00:05:21,534 --> 00:05:24,803
+Vancomycin nephrotoxicity is classically dose-
+
+114
+00:05:24,876 --> 00:05:27,461
+and trough-dependent, causing direct tubular
+
+115
+00:05:27,481 --> 00:05:30,672
+toxicity (proximal tubular injury) and can lead
+
+116
+00:05:30,692 --> 00:05:33,488
+to acute tubular necrosis patterns like muddy
+
+117
+00:05:33,508 --> 00:05:34,539
+brown casts.
+
+118
+00:05:35,670 --> 00:05:38,413
+Option A. Allergic interstitial nephritis from
+
+119
+00:05:38,433 --> 00:05:41,308
+vancomycin. Allergic interstitial nephritis
+
+120
+00:05:41,328 --> 00:05:43,741
+typically presents with fever, rash,
+
+121
+00:05:43,920 --> 00:05:46,741
+eosinophilia, and WBC casts.
+
+122
+00:05:46,973 --> 00:05:49,663
+The vignette emphasizes no allergic findings and
+
+123
+00:05:49,683 --> 00:05:52,517
+shows tubular injury (muddy brown casts).
+
+124
+00:05:52,749 --> 00:05:54,505
+For A to be the answer, you would
+
+125
+00:05:54,525 --> 00:05:58,162
+need this: Add new pruritic rash, eosinophilia,
+
+126
+00:05:58,302 --> 00:06:01,413
+and urine WBC casts while keeping creatinine
+
+127
+00:06:01,433 --> 00:06:02,031
+rising.
+
+128
+00:06:03,120 --> 00:06:06,126
+Option B. Inhibition of bacterial cell wall
+
+129
+00:06:06,146 --> 00:06:08,967
+synthesis by blocking transglycosylation.
+
+130
+00:06:09,202 --> 00:06:11,405
+That mechanism explains vancomycin’s
+
+131
+00:06:11,425 --> 00:06:14,181
+antibacterial effect, not kidney injury.
+
+132
+00:06:14,412 --> 00:06:16,590
+The question asks about his renal damage
+
+133
+00:06:16,610 --> 00:06:19,168
+mechanism. For B to be the answer, you
+
+134
+00:06:19,188 --> 00:06:21,511
+would need this: Change the question stem to
+
+135
+00:06:21,531 --> 00:06:24,668
+ask about vancomycin’s antibacterial mechanism
+
+136
+00:06:24,688 --> 00:06:26,786
+against gram-positive bacteria.
+
+137
+00:06:27,920 --> 00:06:30,861
+Option D. Cholestatic liver injury from uptake
+
+138
+00:06:30,881 --> 00:06:33,715
+by hepatocytes via bile acid transporters.
+
+139
+00:06:33,949 --> 00:06:36,153
+Cholestatic liver injury would present with
+
+140
+00:06:36,173 --> 00:06:39,442
+elevated bilirubin and cholestatic enzymes, not
+
+141
+00:06:39,462 --> 00:06:42,231
+rising creatinine or muddy brown casts.
+
+142
+00:06:42,462 --> 00:06:44,140
+For D to be the answer, you would
+
+143
+00:06:44,160 --> 00:06:47,008
+need this: Add jaundice and elevated alkaline
+
+144
+00:06:47,028 --> 00:06:49,482
+phosphatase and total bilirubin with normal
+
+145
+00:06:49,502 --> 00:06:50,388
+creatinine.
+
+146
+00:06:51,337 --> 00:06:54,883
+Option E. Hemodynamic renal hypoperfusion due to
+
+147
+00:06:54,903 --> 00:06:57,908
+NSAID-mediated afferent arteriolar constriction.
+
+148
+00:06:58,139 --> 00:07:01,448
+NSAID nephrotoxicity causes prerenal azotemia
+
+149
+00:07:01,468 --> 00:07:04,133
+with bland urinalysis (often no muddy brown
+
+150
+00:07:04,153 --> 00:07:07,277
+casts). The vignette supports intrinsic tubular
+
+151
+00:07:07,297 --> 00:07:09,580
+injury. For E to be the answer, you
+
+152
+00:07:09,600 --> 00:07:12,343
+would need this: Include a recent NSAID use
+
+153
+00:07:12,363 --> 00:07:15,501
+and urinalysis showing no granular casts, with
+
+154
+00:07:15,521 --> 00:07:18,526
+creatinine improving after fluid resuscitation.
+
+155
+00:07:19,503 --> 00:07:22,101
+Vancomycin nephrotoxicity is dose/level
+
+156
+00:07:22,793 --> 00:07:25,811
+dependent and causes proximal tubular injury,
+
+157
+00:07:26,030 --> 00:07:27,667
+not an allergic rash picture.
+
+158
+00:07:28,355 --> 00:07:30,914
+This sounds like thyroid cancer, but which MEN
+
+159
+00:07:30,934 --> 00:07:33,913
+2 gene causes it before medullary symptoms?
+
+160
+00:07:34,147 --> 00:07:35,508
+This one is endocrine.
+
+161
+00:07:35,740 --> 00:07:37,100
+Question 3 of 3.
+
+162
+00:07:37,807 --> 00:07:40,603
+A 34-year-old man reports 6 months of
+
+163
+00:07:40,623 --> 00:07:42,865
+intermittent headaches and palpitations.
+
+164
+00:07:43,099 --> 00:07:45,816
+He has episodic hypertension: blood pressure
+
+165
+00:07:45,836 --> 00:07:52,369
+168/102 mmHg, improving to 132/84 mmHg between
+
+166
+00:07:52,389 --> 00:07:55,053
+attacks. He also notes a neck lump with
+
+167
+00:07:55,073 --> 00:07:56,368
+intermittent dysphagia.
+
+168
+00:07:57,374 --> 00:08:02,683
+Labs show serum calcitonin 420 pg/mL and mildly
+
+169
+00:08:02,703 --> 00:08:05,659
+elevated plasma metanephrines. Thyroid
+
+170
+00:08:05,679 --> 00:08:08,685
+ultrasound reveals bilateral thyroid nodules.
+
+171
+00:08:08,916 --> 00:08:12,329
+Family history: his mother had “thyroid cancer”
+
+172
+00:08:12,442 --> 00:08:14,448
+and her sister had adrenal tumors.
+
+173
+00:08:14,679 --> 00:08:16,883
+Genetic testing is being considered due to
+
+174
+00:08:16,903 --> 00:08:19,724
+suspected hereditary endocrine disease.
+
+175
+00:08:20,774 --> 00:08:22,542
+Here is the finding that decides it.
+
+176
+00:08:22,777 --> 00:08:24,822
+Medullary thyroid carcinoma with
+
+177
+00:08:24,842 --> 00:08:26,269
+pheochromocytoma
+
+178
+00:08:26,975 --> 00:08:29,258
+Which mutation best explains this patient’s
+
+179
+00:08:29,278 --> 00:08:31,270
+likely MEN 2 inheritance pattern?
+
+180
+00:08:31,969 --> 00:08:34,425
+Pause here. Commit to an answer before the
+
+181
+00:08:34,445 --> 00:08:35,372
+explanation.
+
+182
+00:08:39,886 --> 00:08:41,154
+The answer is A.
+
+183
+00:08:41,399 --> 00:08:44,050
+Activating RET mutation causing medullary
+
+184
+00:08:44,070 --> 00:08:45,536
+thyroid carcinoma.
+
+185
+00:08:46,253 --> 00:08:49,470
+Option A. Activating RET mutation causing
+
+186
+00:08:49,490 --> 00:08:53,038
+medullary thyroid carcinoma. MEN 2 is caused by
+
+187
+00:08:53,058 --> 00:08:56,103
+activating mutations in the RET proto-oncogene,
+
+188
+00:08:56,335 --> 00:08:59,157
+leading to medullary thyroid carcinoma and often
+
+189
+00:08:59,177 --> 00:09:02,025
+pheochromocytoma. The vignette’s markedly
+
+190
+00:09:02,045 --> 00:09:05,012
+elevated calcitonin and pheochromocytoma
+
+191
+00:09:05,032 --> 00:09:06,656
+symptoms fit this pathway.
+
+192
+00:09:07,636 --> 00:09:10,919
+Option B. Activating K-RAS mutation causing
+
+193
+00:09:10,939 --> 00:09:13,866
+insulin-producing pancreatic tumors. K-RAS
+
+194
+00:09:13,886 --> 00:09:16,972
+mutations are associated with pancreatic cancers
+
+195
+00:09:16,992 --> 00:09:19,327
+and do not explain MEN 2’s characteristic
+
+196
+00:09:19,347 --> 00:09:21,406
+medullary thyroid carcinoma with
+
+197
+00:09:21,426 --> 00:09:24,537
+pheochromocytoma. The endocrine targets differ
+
+198
+00:09:24,557 --> 00:09:26,958
+from the vignette’s calcitonin and metanephrine
+
+199
+00:09:26,978 --> 00:09:29,327
+pattern. For B to be the answer, you
+
+200
+00:09:29,347 --> 00:09:31,353
+would need this: Change the vignette to
+
+201
+00:09:31,373 --> 00:09:34,537
+recurrent hypoglycemia with low glucose and high
+
+202
+00:09:34,557 --> 00:09:38,458
+insulin/C-peptide, and remove thyroid calcitonin
+
+203
+00:09:38,478 --> 00:09:40,853
+elevation; then K-RAS would become less
+
+204
+00:09:40,873 --> 00:09:41,615
+mismatched.
+
+205
+00:09:42,603 --> 00:09:46,083
+Option C. Loss-of-function VHL mutation causing
+
+206
+00:09:46,103 --> 00:09:49,715
+hemangioblastomas. VHL mutations cause von
+
+207
+00:09:49,735 --> 00:09:53,767
+Hippel-Lindau disease (hemangioblastomas, RCC,
+
+208
+00:09:53,787 --> 00:09:56,649
+pheochromocytoma), but the defining thyroid
+
+209
+00:09:56,669 --> 00:09:59,965
+finding in MEN 2 is medullary thyroid carcinoma
+
+210
+00:09:59,985 --> 00:10:02,820
+with high calcitonin. The vignette explicitly
+
+211
+00:10:02,840 --> 00:10:05,582
+points to thyroid neuroendocrine malignancy.
+
+212
+00:10:05,814 --> 00:10:07,504
+For C to be the answer, you would
+
+213
+00:10:07,524 --> 00:10:09,872
+need this: Add retina or cerebellar
+
+214
+00:10:09,892 --> 00:10:13,412
+cyst/hemangioblastoma symptoms on imaging and
+
+215
+00:10:13,432 --> 00:10:16,991
+eliminate thyroid nodules/calcitonin; that would
+
+216
+00:10:17,011 --> 00:10:18,279
+shift toward VHL.
+
+217
+00:10:19,520 --> 00:10:22,973
+Option D. Loss-of-function MEN1 mutation causing
+
+218
+00:10:22,993 --> 00:10:25,972
+parathyroid adenomas and pituitary tumors.
+
+219
+00:10:26,207 --> 00:10:28,450
+MEN 1 is due to MEN1 gene mutations
+
+220
+00:10:28,470 --> 00:10:31,712
+and classically causes parathyroid hyperplasia,
+
+221
+00:10:31,733 --> 00:10:34,252
+pituitary adenomas, and pancreatic
+
+222
+00:10:34,272 --> 00:10:37,213
+neuroendocrine tumors. It does not produce MEN
+
+223
+00:10:37,233 --> 00:10:40,279
+2–typical medullary thyroid carcinoma with
+
+224
+00:10:40,299 --> 00:10:43,080
+pheochromocytoma as the central combination.
+
+225
+00:10:43,312 --> 00:10:45,121
+For D to be the answer, you would
+
+226
+00:10:45,141 --> 00:10:48,055
+need this: Replace calcitonin elevation with
+
+227
+00:10:48,075 --> 00:10:51,200
+hypercalcemia symptoms and document pituitary
+
+228
+00:10:51,220 --> 00:10:54,107
+hormone excess; then MEN 1 would better match.
+
+229
+00:10:55,120 --> 00:10:58,337
+Option E. Activating GNAS mutation causing
+
+230
+00:10:58,357 --> 00:11:01,520
+pituitary hypersecretion and hypercortisolism.
+
+231
+00:11:01,754 --> 00:11:04,865
+Activating GNAS mutations cause McCune-Albright
+
+232
+00:11:04,885 --> 00:11:07,208
+syndrome and many pituitary hormone
+
+233
+00:11:07,228 --> 00:11:09,733
+dysregulation states, not MEN 2.
+
+234
+00:11:09,964 --> 00:11:12,339
+The clinical signature here is calcitonin
+
+235
+00:11:12,359 --> 00:11:15,326
+elevation from medullary thyroid carcinoma with
+
+236
+00:11:15,346 --> 00:11:18,273
+pheochromocytoma symptoms. For E to be the
+
+237
+00:11:18,293 --> 00:11:21,142
+answer, you would need this: Add café-au-lait
+
+238
+00:11:21,162 --> 00:11:23,787
+spots and fibrous dysplasia with pituitary
+
+239
+00:11:23,807 --> 00:11:26,563
+hormone findings; that would align GNAS rather
+
+240
+00:11:26,583 --> 00:11:27,470
+than MEN 2.
+
+241
+00:11:28,403 --> 00:11:31,382
+Activating RET mutations cause MEN 2,
+
+242
+00:11:31,495 --> 00:11:33,738
+classically producing medullary thyroid
+
+243
+00:11:33,758 --> 00:11:36,092
+carcinoma and pheochromocytoma.
+
+244
+00:11:36,814 --> 00:11:41,152
+Next: Aortic stenosis. Same format, same honesty
+
+245
+00:11:41,172 --> 00:11:42,506
+about the wrong answers.
+
+246
+00:11:42,738 --> 00:11:44,546
+Subscribe so you don't miss it.

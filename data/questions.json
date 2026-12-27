@@ -23187,6 +23187,65 @@
         "date": "2026-12-26",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "heme",
+      "topic": "Heparin Mechanism and Anticoagulation Monitoring",
+      "difficulty": 2,
+      "hook": "Heparin works by increasing antithrombin, but what lab should you monitor?",
+      "key_finding": "Prolonged aPTT to monitor",
+      "vignette": "A 62-year-old man with a new proximal DVT is started on intravenous unfractionated heparin. Initial vitals are T 37.0°C, HR 96/min, BP 132/78 mmHg, RR 16/min, and SpO2 98% on room air. Labs show hemoglobin 13.2 g/dL, platelets 245,000/µL, creatinine 1.0 mg/dL. After 6 hours of therapy, which test should be used to assess whether heparin anticoagulation is therapeutic?",
+      "short_vignette": "UFH is started for DVT; which lab best reflects therapeutic anticoagulation?",
+      "stem": "Which laboratory test should be monitored to assess therapeutic unfractionated heparin effect?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Activated partial thromboplastin time (aPTT)",
+          "correct": true,
+          "why": "Unfractionated heparin potentiates antithrombin, inhibiting thrombin and factor Xa, and this prolongs the intrinsic pathway. aPTT is the standard monitoring test for UFH in clinical practice.",
+          "would_make_right": "Keep the patient on intravenous unfractionated heparin and change the question to ask which test reflects heparin effect; option A remains correct."
+        },
+        {
+          "letter": "B",
+          "text": "Prothrombin time (PT) / INR",
+          "correct": false,
+          "why": "PT/INR primarily reflects the extrinsic/common pathways (vitamin K antagonists). UFH monitoring is better captured by aPTT because UFH affects intrinsic pathway coagulation factors.",
+          "would_make_right": "Change the anticoagulant in the vignette from unfractionated heparin to warfarin; then PT/INR would be the appropriate monitor."
+        },
+        {
+          "letter": "C",
+          "text": "Bleeding time",
+          "correct": false,
+          "why": "Bleeding time assesses platelet function and vascular hemostasis, not the anticoagulant effect of heparin. It is not used to titrate UFH therapy.",
+          "would_make_right": "Replace the indication with suspected platelet function disorder and ask about monitoring platelet-mediated bleeding; then bleeding time could be relevant."
+        },
+        {
+          "letter": "D",
+          "text": "D-dimer level",
+          "correct": false,
+          "why": "D-dimer reflects fibrin degradation and is useful for ruling out venous thromboembolism in low-risk patients. It is not used to monitor anticoagulation intensity once treatment has started.",
+          "would_make_right": "Modify the vignette to an initial diagnostic workup where D-dimer is used to decide on imaging; then D-dimer would be appropriate."
+        },
+        {
+          "letter": "E",
+          "text": "Platelet count alone",
+          "correct": false,
+          "why": "Platelet count monitoring is important for detecting heparin-induced thrombocytopenia, but it does not ensure therapeutic anticoagulation. A lab reflecting heparin effect is required.",
+          "would_make_right": "Change the question to which test should be used to monitor for heparin-induced thrombocytopenia; then platelet count becomes the best answer."
+        }
+      ],
+      "rule": "Unfractionated heparin is monitored with aPTT because it potentiates antithrombin to inhibit thrombin and factor Xa.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Anticoagulants (Heparin) and Monitoring",
+        "CHEST guideline: Antithrombotic therapy monitoring principles for unfractionated heparin"
+      ],
+      "id": "heme-heparin-mechanism-and-anticoagulation-mo-heparin-works-by-i",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-27",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

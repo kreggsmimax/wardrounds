@@ -1,13 +1,13 @@
 {
   "brand": "WARD ROUNDS",
   "handle": "@wardrounds",
-  "timestamp": "20261227_104329",
-  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261227_104329.mp4",
-  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261227_104329_short.mp4",
-  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261227_104329.jpg",
-  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261227_104329.srt",
-  "title": "USMLE Step 1: The trap is confusing tetanus’s muscle rigidity with a… — 3 Questions",
-  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Tetanus\n04:00  Q2 · Vancomycin Adverse Effects\n08:00  Q3 · Multiple Endocrine Neoplasia Type 2\n\nSOURCES\n· First Aid for the USMLE Step 1 - Neurotransmission and Toxins (Tetanus, Botulism)\n· CDC Tetanus clinical overview\n· First Aid for the USMLE Step 1 - Pharmacology: Antibiotics; Adverse effects\n· IDSA/vancomycin monitoring guidance (therapeutic trough target concepts)\n· First Aid for the USMLE Step 1 - Endocrine: Multiple Endocrine Neoplasia\n· GeneReviews: RET-related MEN2 (Conceptual summary)\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
+  "timestamp": "20261228_121134",
+  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261228_121134.mp4",
+  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261228_121134_short.mp4",
+  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261228_121134.jpg",
+  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261228_121134.srt",
+  "title": "USMLE Step 1: He says, “My kidneys will be fine again once I stop the… — 3 Questions",
+  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Prerenal Azotemia Versus ATN\n04:00  Q2 · Small Bowel Obstruction\n08:00  Q3 · Metabolic Alkalosis\n\nSOURCES\n· First Aid for the USMLE Step 1 - Renal Physiology\n· FENa interpretation (prerenal vs ATN) and urine concentration/casts\n· First Aid for the USMLE Step 1 - GI: Small Bowel Obstruction\n· Review of small bowel obstruction vs ileus clinical findings\n· First Aid for the USMLE Step 1 - Renal Physiology: Acid-Base Disorders\n· Kidney/acid-base review: urine chloride differentiates chloride-responsive vs chloride-resistant metabolic alkalosis\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
   "tags": [
     "usmle",
     "usmle step 1",
@@ -17,52 +17,51 @@
     "question bank",
     "medical student",
     "vignette",
-    "tetanus",
-    "neurology",
-    "vancomycin adverse effects",
-    "pharmacology",
-    "multiple endocrine neoplasia type 2",
-    "endocrine"
+    "prerenal azotemia versus atn",
+    "nephrology",
+    "small bowel obstruction",
+    "gastroenterology",
+    "metabolic alkalosis"
   ],
-  "hashtags": "#usmle #step1 #medschool #medicaleducation #neuro",
-  "duration_seconds": 705.17,
-  "minutes": 11.75,
-  "render_minutes": 16.13,
+  "hashtags": "#usmle #step1 #medschool #medicaleducation #renal",
+  "duration_seconds": 744.18,
+  "minutes": 12.4,
+  "render_minutes": 19.19,
   "scenes": [
     {
       "index": 0,
       "kind": "titlecard",
-      "seconds": 11.1,
+      "seconds": 11.17,
       "beat": "USMLE STEP 1"
     },
     {
       "index": 1,
       "kind": "titlecard",
-      "seconds": 8.25,
+      "seconds": 9.22,
       "beat": "QUESTION 1 OF 3"
     },
     {
       "index": 2,
       "kind": "prose",
-      "seconds": 15.03,
+      "seconds": 22.5,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 3,
       "kind": "prose",
-      "seconds": 27.63,
+      "seconds": 24.97,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 4,
       "kind": "keyfind",
-      "seconds": 5.25,
+      "seconds": 5.04,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 5,
       "kind": "prose",
-      "seconds": 6.34,
+      "seconds": 4.02,
       "beat": "THE QUESTION"
     },
     {
@@ -80,73 +79,73 @@
     {
       "index": 8,
       "kind": "reveal",
-      "seconds": 6.67,
+      "seconds": 5.11,
       "beat": "THE ANSWER"
     },
     {
       "index": 9,
       "kind": "elim",
-      "seconds": 19.57,
+      "seconds": 15.97,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 10,
       "kind": "elim",
-      "seconds": 28.9,
+      "seconds": 35.6,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 11,
       "kind": "elim",
-      "seconds": 29.03,
+      "seconds": 28.37,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 12,
       "kind": "elim",
-      "seconds": 29.63,
+      "seconds": 29.73,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 13,
       "kind": "elim",
-      "seconds": 31.5,
+      "seconds": 35.67,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 14,
       "kind": "prose",
-      "seconds": 7.25,
+      "seconds": 8.38,
       "beat": "THE RULE"
     },
     {
       "index": 15,
       "kind": "titlecard",
-      "seconds": 11.0,
+      "seconds": 9.45,
       "beat": "QUESTION 2 OF 3"
     },
     {
       "index": 16,
       "kind": "prose",
-      "seconds": 23.47,
+      "seconds": 27.37,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 17,
       "kind": "prose",
-      "seconds": 21.1,
+      "seconds": 28.33,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 18,
       "kind": "keyfind",
-      "seconds": 4.85,
+      "seconds": 4.76,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 19,
       "kind": "prose",
-      "seconds": 4.81,
+      "seconds": 6.29,
       "beat": "THE QUESTION"
     },
     {
@@ -164,73 +163,73 @@
     {
       "index": 22,
       "kind": "reveal",
-      "seconds": 7.48,
+      "seconds": 5.97,
       "beat": "THE ANSWER"
     },
     {
       "index": 23,
       "kind": "elim",
-      "seconds": 20.83,
+      "seconds": 17.23,
       "beat": "WHY C IS RIGHT"
     },
     {
       "index": 24,
       "kind": "elim",
-      "seconds": 27.4,
+      "seconds": 29.73,
       "beat": "WHY A IS WRONG"
     },
     {
       "index": 25,
       "kind": "elim",
-      "seconds": 24.8,
+      "seconds": 30.27,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 26,
       "kind": "elim",
-      "seconds": 23.47,
+      "seconds": 30.8,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 27,
       "kind": "elim",
-      "seconds": 28.17,
+      "seconds": 30.0,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 28,
       "kind": "prose",
-      "seconds": 8.8,
+      "seconds": 11.73,
       "beat": "THE RULE"
     },
     {
       "index": 29,
       "kind": "titlecard",
-      "seconds": 9.45,
+      "seconds": 9.36,
       "beat": "QUESTION 3 OF 3"
     },
     {
       "index": 30,
       "kind": "prose",
-      "seconds": 19.57,
+      "seconds": 19.1,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 31,
       "kind": "prose",
-      "seconds": 23.4,
+      "seconds": 28.53,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 32,
       "kind": "keyfind",
-      "seconds": 6.2,
+      "seconds": 5.34,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 33,
       "kind": "prose",
-      "seconds": 4.99,
+      "seconds": 5.2,
       "beat": "THE QUESTION"
     },
     {
@@ -248,43 +247,43 @@
     {
       "index": 36,
       "kind": "reveal",
-      "seconds": 6.32,
+      "seconds": 6.04,
       "beat": "THE ANSWER"
     },
     {
       "index": 37,
       "kind": "elim",
-      "seconds": 21.43,
+      "seconds": 22.43,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 38,
       "kind": "elim",
-      "seconds": 34.97,
+      "seconds": 35.73,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 39,
       "kind": "elim",
-      "seconds": 36.87,
+      "seconds": 32.77,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 40,
       "kind": "elim",
-      "seconds": 35.6,
+      "seconds": 35.87,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 41,
       "kind": "elim",
-      "seconds": 33.33,
+      "seconds": 32.43,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 42,
       "kind": "prose",
-      "seconds": 8.36,
+      "seconds": 11.33,
       "beat": "THE RULE"
     },
     {
@@ -294,24 +293,24 @@
       "beat": "NEXT"
     }
   ],
-  "caption_cues": 246,
+  "caption_cues": 245,
   "questions": [
     {
-      "id": "neuro-tetanus-the-trap-is-confus",
-      "system": "neuro",
-      "topic": "Tetanus",
+      "id": "renal-prerenal-azotemia-versus-atn-he-says-my-kidneys",
+      "system": "renal",
+      "topic": "Prerenal Azotemia Versus ATN",
       "correct": "A"
     },
     {
-      "id": "pharm-vancomycin-adverse-effects-this-patient-s-cre",
-      "system": "pharm",
-      "topic": "Vancomycin Adverse Effects",
+      "id": "gi-small-bowel-obstruction-a-patient-with-pri",
+      "system": "gi",
+      "topic": "Small Bowel Obstruction",
       "correct": "C"
     },
     {
-      "id": "endocrine-multiple-endocrine-neoplasia-type-2-this-sounds-like-t",
-      "system": "endocrine",
-      "topic": "Multiple Endocrine Neoplasia Type 2",
+      "id": "renal-metabolic-alkalosis-low-chloride-urine",
+      "system": "renal",
+      "topic": "Metabolic Alkalosis",
       "correct": "A"
     }
   ],

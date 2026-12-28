@@ -23659,6 +23659,124 @@
         "date": "2026-12-28",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "obgyn",
+      "topic": "Preeclampsia And Magnesium Sulfate",
+      "difficulty": 3,
+      "hook": "You think BP alone is enough; the key issue is preventing eclampsia seizures with magnesium.",
+      "key_finding": "New-onset seizures during pregnancy",
+      "vignette": "A 32-year-old G2P1 at 34 weeks gestation is brought to the labor triage after a witnessed generalized seizure. Prior to delivery planning, she had elevated blood pressures. Today she is postictal, with a BP of 165/110 mmHg and 3+ protein on urine dipstick. Labs show platelets 180,000/µL and AST 52 U/L; creatinine is 0.9 mg/dL. After stabilization, what medication is administered to prevent recurrent eclamptic seizures?",
+      "short_vignette": "34-week pregnant patient with seizures, BP 165/110, proteinuria 3+. Which drug prevents recurrent eclamptic seizures?",
+      "stem": "Which treatment most directly prevents recurrent seizures in this patient with suspected preeclampsia-eclampsia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Magnesium sulfate",
+          "correct": true,
+          "why": "In preeclampsia with eclampsia, magnesium sulfate is the drug of choice to prevent recurrent seizures. It reduces neuronal excitability and stabilizes the risk of further convulsions.",
+          "would_make_right": "Keep the vignette with witnessed generalized seizure, BP 165/110, and 3+ proteinuria, then ask for the anticonvulsant choice to prevent recurrence."
+        },
+        {
+          "letter": "B",
+          "text": "Low-dose aspirin started now",
+          "correct": false,
+          "why": "Aspirin is used for prevention of preeclampsia in high-risk patients, not for acute seizure prophylaxis after eclampsia. Starting now would not address immediate seizure prevention.",
+          "would_make_right": "Change the vignette to a patient with only new-onset hypertension and no seizures, then ask what preventive medication reduces preeclampsia risk."
+        },
+        {
+          "letter": "C",
+          "text": "Phenytoin as primary seizure prophylaxis",
+          "correct": false,
+          "why": "Phenytoin is not preferred for preventing recurrent eclamptic seizures. In eclampsia, magnesium sulfate provides superior seizure prophylaxis.",
+          "would_make_right": "Modify the question to explicitly state that magnesium is contraindicated (eg, severe myasthenia gravis or dangerous hypermagnesemia) and ask for the next-best anticonvulsant."
+        },
+        {
+          "letter": "D",
+          "text": "Corticosteroids to improve fetal lung maturity",
+          "correct": false,
+          "why": "Corticosteroids may be used for fetal lung maturity when delivery is anticipated, but they do not prevent recurrent eclamptic seizures. The question targets maternal seizure control.",
+          "would_make_right": "Remove the seizure from the vignette and add that delivery is planned at 34 weeks for severe preeclampsia, then ask about fetal lung maturity management."
+        },
+        {
+          "letter": "E",
+          "text": "Heparin for thrombosis prophylaxis",
+          "correct": false,
+          "why": "Heparin is not a treatment for eclampsia or seizure prophylaxis in preeclampsia. The mechanism of eclampsia prevention is anticonvulsant management, not anticoagulation.",
+          "would_make_right": "Add a clear indication such as prior venous thromboembolism and pose a question about anticoagulation safety in pregnancy, while removing the seizure presentation."
+        }
+      ],
+      "rule": "In preeclampsia with eclampsia, use magnesium sulfate to prevent recurrent seizures, not antihypertensives alone.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - <section>",
+        "ACOG Practice Bulletin: Gestational Hypertension and Preeclampsia"
+      ],
+      "id": "obgyn-preeclampsia-and-magnesium-sulfate-you-think-bp-alone",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-28",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Cyclosporine Toxicity",
+      "difficulty": 3,
+      "hook": "This patient has rising creatinine—don’t confuse cyclosporine nephrotoxicity with ATN.",
+      "key_finding": "Rising creatinine with high BUN/Cr",
+      "vignette": "A 45-year-old man who received a kidney transplant 2 months ago presents with decreased urine output. He has been taking cyclosporine for immunosuppression. Vitals are T 37.1°C, HR 88/min, BP 150/92 mmHg. Serum creatinine increased from 1.1 mg/dL (baseline) to 2.4 mg/dL. BUN is 58 mg/dL. Urinalysis shows no granular casts; microscopy shows mild proteinuria. He is afebrile and denies flank pain. What medication effect best explains his renal dysfunction?",
+      "short_vignette": "Post-transplant on cyclosporine: creatinine rises, BUN/Cr high, no granular casts—suggests vasoconstrictive nephrotoxicity.",
+      "stem": "Cyclosporine-associated kidney injury is most likely due to what mechanism?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Afferent arteriolar vasoconstriction causing decreased renal perfusion",
+          "correct": true,
+          "why": "Cyclosporine causes dose-dependent nephrotoxicity via vasoconstriction of the afferent arteriole, leading to functional reduction in GFR. This presents as prerenal-appearing azotemia without typical ATN microscopy.",
+          "would_make_right": "If the vignette added low fractional excretion of sodium and showed no granular casts, this option would still be correct."
+        },
+        {
+          "letter": "B",
+          "text": "Direct tubular epithelial necrosis producing ATN with granular casts",
+          "correct": false,
+          "why": "ATN typically presents with muddy brown granular casts and a more intrinsic pattern of injury. The vignette explicitly shows no granular casts.",
+          "would_make_right": "If the vignette reported granular (muddy brown) casts and a more mixed urinalysis consistent with ATN, option B would become correct."
+        },
+        {
+          "letter": "C",
+          "text": "Crystallization of medication in renal tubules leading to obstruction",
+          "correct": false,
+          "why": "Drug-induced obstruction typically causes flank pain/hematuria and imaging or urinalysis clues, which are not present. Cyclosporine nephrotoxicity is primarily hemodynamic.",
+          "would_make_right": "If the vignette added colicky flank pain and urinalysis showing crystals or ultrasound evidence of hydronephrosis, option C would become correct."
+        },
+        {
+          "letter": "D",
+          "text": "Autoimmune interstitial nephritis with eosinophils and hematuria",
+          "correct": false,
+          "why": "Interstitial nephritis is characterized by WBC casts/eosinophils and systemic hypersensitivity findings. The vignette lacks these features.",
+          "would_make_right": "If the vignette included eosinophiluria, WBC casts, rash, or fever, option D would become correct."
+        },
+        {
+          "letter": "E",
+          "text": "Glomerular basement membrane injury causing nephrotic syndrome",
+          "correct": false,
+          "why": "Nephrotic syndrome features heavy proteinuria, lipiduria, and edema due to glomerular injury. The vignette describes mild proteinuria without nephrotic findings.",
+          "would_make_right": "If the vignette added edema and heavy proteinuria (eg, urine protein-to-creatinine ratio markedly elevated), option E would become correct."
+        }
+      ],
+      "rule": "Cyclosporine nephrotoxicity is primarily a hemodynamic afferent arteriole vasoconstriction, not tubular necrosis.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology (Immunosuppressants)",
+        "KDIGO Kidney Injury guidelines (conceptual classification of AKI patterns)"
+      ],
+      "id": "pharm-cyclosporine-toxicity-this-patient-has-r",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-28",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

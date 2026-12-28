@@ -23482,6 +23482,183 @@
         "date": "2026-12-27",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Vancomycin Ototoxicity",
+      "difficulty": 2,
+      "hook": "The patient develops hearing loss—don’t blame aminoglycosides; vancomycin itself can do that, right?",
+      "key_finding": "High-frequency sensorineural hearing loss",
+      "vignette": "A 58-year-old man is hospitalized with fever and soft-tissue infection; cultures grew methicillin-resistant Staphylococcus aureus. He began IV vancomycin 10 days ago. Today he reports ringing in both ears and difficulty hearing conversations. Vitals are T 38.1 C, HR 96/min, BP 128/76 mmHg. Creatinine is 0.9 mg/dL. Audiology shows new high-frequency sensorineural hearing loss. Which mechanism best explains this adverse effect?",
+      "short_vignette": "After 10 days of IV vancomycin for MRSA, he develops tinnitus and high-frequency sensorineural hearing loss. Mechanism?",
+      "stem": "What mechanism best explains vancomycin-associated tinnitus and hearing loss in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hair cell injury in the cochlea via oxidative stress",
+          "correct": true,
+          "why": "Vancomycin can cause ototoxicity by damaging cochlear hair cells, classically presenting as tinnitus and sensorineural hearing loss.",
+          "would_make_right": "Add tinnitus and audiology-confirmed sensorineural hearing loss after vancomycin exposure (already present) without requiring renal failure."
+        },
+        {
+          "letter": "B",
+          "text": "Inhibition of platelet aggregation via reduced COX-1 activity",
+          "correct": false,
+          "why": "This would cause bleeding risk, not tinnitus or sensorineural hearing loss.",
+          "would_make_right": "Change the vignette to show mucosal bleeding/bruising and melena without hearing symptoms."
+        },
+        {
+          "letter": "C",
+          "text": "Myelin sheath damage in peripheral nerves due to impaired lipid synthesis",
+          "correct": false,
+          "why": "Myelin injury causes neuropathy (eg, numbness, weakness), not acute tinnitus with audiology changes.",
+          "would_make_right": "Replace hearing complaints with progressive distal numbness and electromyography consistent with demyelination."
+        },
+        {
+          "letter": "D",
+          "text": "Cochlear ischemia from vasospasm due to histamine release",
+          "correct": false,
+          "why": "Histamine-mediated vasospasm would suggest an allergic/urticarial reaction pattern, not isolated sensorineural hearing loss.",
+          "would_make_right": "Add pruritus, urticaria, wheezing, and sudden onset after an infusion while removing audiology-confirmed cochlear findings."
+        },
+        {
+          "letter": "E",
+          "text": "Bone marrow suppression causing anemia-related fatigue and dizziness",
+          "correct": false,
+          "why": "Anemia causes systemic symptoms (fatigue, pallor), not tinnitus or sensorineural hearing loss.",
+          "would_make_right": "Add pancytopenia or low hemoglobin with no tinnitus and normal audiology."
+        }
+      ],
+      "rule": "Vancomycin can be ototoxic, causing tinnitus and sensorineural hearing loss due to cochlear hair cell injury.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Antimicrobials (Glycopeptides) / Adverse effects",
+        "UpToDate: Vancomycin adverse effects (ototoxicity)"
+      ],
+      "id": "pharm-vancomycin-ototoxicity-the-patient-develo",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-28",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Carbamazepine Mechanism",
+      "difficulty": 2,
+      "hook": "A patient on carbamazepine asks what it does to sodium channels during firing—don’t confuse it with GABA.",
+      "key_finding": "Blocks voltage-gated Na+ channels",
+      "vignette": "A 32-year-old man with frequent focal seizures has improved after starting carbamazepine. Today he reports dizziness and blurred vision. Vitals are T 37.0 C, HR 76/min, BP 118/72 mmHg, RR 14/min. Neuro exam shows mild nystagmus but no focal weakness. A basic metabolic panel shows normal sodium (138 mEq/L) and creatinine (0.9 mg/dL). His seizures began as unilateral jerking with impaired awareness, consistent with focal epilepsy. What is the mechanism of carbamazepine most responsible for preventing seizure propagation?",
+      "short_vignette": "Adult with focal seizures improved on carbamazepine; which action prevents seizure propagation?",
+      "stem": "What is the mechanism of carbamazepine most responsible for preventing seizure propagation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Blocks voltage-gated sodium channels in neurons",
+          "correct": true,
+          "why": "Carbamazepine stabilizes the inactive state of voltage-gated sodium channels, limiting repetitive neuronal firing. This reduces seizure propagation along neural circuits.",
+          "would_make_right": "Add a new sentence: “EEG shows reduced spike frequency after carbamazepine,” while keeping the question centered on sodium channel blockade."
+        },
+        {
+          "letter": "B",
+          "text": "Enhances GABA-A–mediated chloride influx",
+          "correct": false,
+          "why": "Enhancing GABA-A–mediated chloride influx is the mechanism of benzodiazepines and barbiturates. The vignette asks about carbamazepine’s mechanism, not GABAergic agents.",
+          "would_make_right": "Change the medication to “lorazepam” and keep focal seizures; then enhancement of GABA-A would be correct."
+        },
+        {
+          "letter": "C",
+          "text": "Increases synaptic glutamate by blocking NMDA receptors",
+          "correct": false,
+          "why": "Blocking NMDA receptors would decrease glutamatergic excitation, not increase it. This distractor tests confusion about NMDA receptor antagonism direction of effect.",
+          "would_make_right": "Replace carbamazepine with “ketamine” (or another NMDA antagonist) and ask about NMDA receptor blockade effects."
+        },
+        {
+          "letter": "D",
+          "text": "Inhibits T-type calcium channels in thalamic neurons",
+          "correct": false,
+          "why": "Inhibiting T-type calcium channels is characteristic of ethosuximide used for absence seizures. The vignette describes focal epilepsy with impaired awareness, not absence.",
+          "would_make_right": "Change the seizure description to “staring spells with 3-Hz  EEG” and ask about T-type calcium channels."
+        },
+        {
+          "letter": "E",
+          "text": "Prevents GABA breakdown by inhibiting GABA transaminase",
+          "correct": false,
+          "why": "Inhibiting GABA transaminase is the mechanism of vigabatrin. Carbamazepine does not work by altering GABA catabolism.",
+          "would_make_right": "Change the medication to “vigabatrin” and the stem to ask about increasing brain GABA levels via catabolism inhibition."
+        }
+      ],
+      "rule": "For antiepileptics, link the drug to its primary ion channel or neurotransmitter target to predict seizure-prevention mechanism.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurology/Seizures & Antiepileptic Drugs",
+        "UPDATES in Pharmacology: Antiepileptic Mechanisms (ion channel modulation)"
+      ],
+      "id": "neuro-carbamazepine-mechanism-a-patient-on-carba",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-28",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Chronic Obstructive Pulmonary Disease",
+      "difficulty": 3,
+      "hook": "He asks if worsening oxygenation always means pneumonia instead of COPD.",
+      "key_finding": "Low DLCO with hyperinflation",
+      "vignette": "A 64-year-old man with a 40 pack-year smoking history presents with 2 months of progressive exertional dyspnea and a chronic productive cough. He has wheezes and uses his rescue inhaler daily. Vitals: T 37.0 C, HR 96/min, RR 22/min, BP 132/78 mmHg, SpO2 91% on room air. Chest X-ray shows hyperinflated lungs without focal consolidation. Pulmonary function testing shows obstructive airflow limitation with reduced DLCO. CBC shows no leukocytosis. He is stable and afebrile.",
+      "short_vignette": "64M smoker with chronic cough and progressive dyspnea; afebrile; hyperinflation and reduced DLCO.",
+      "stem": "Which finding best supports COPD rather than an infectious process?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Reduced DLCO with hyperinflation",
+          "correct": true,
+          "why": "A reduced DLCO reflects loss of alveolar-capillary surface area, commonly seen in emphysema, a COPD phenotype. Hyperinflation with obstructive physiology further supports chronic airflow limitation rather than infection.",
+          "would_make_right": "Include spirometry showing persistent obstruction (low FEV1/FVC) and CXR hyperinflation without focal infiltrate."
+        },
+        {
+          "letter": "B",
+          "text": "New focal consolidation on chest X-ray",
+          "correct": false,
+          "why": "Focal consolidation suggests pneumonia and should correlate with fever and leukocytosis more than stable chronic symptoms. COPD exacerbations do not require focal consolidation to diagnose COPD.",
+          "would_make_right": "Change the vignette to acute fever and leukocytosis with focal lobar consolidation and short duration of symptoms."
+        },
+        {
+          "letter": "C",
+          "text": "Elevated eosinophils in peripheral blood",
+          "correct": false,
+          "why": "Peripheral eosinophilia supports an asthma or eosinophilic airway inflammation pattern, not classic COPD pathophysiology. COPD is driven primarily by chronic inflammation from smoking with neutrophil-predominant changes.",
+          "would_make_right": "Add recurrent episodes of reversible airflow limitation and a history of atopy with normal DLCO."
+        },
+        {
+          "letter": "D",
+          "text": "Normal diffusion capacity with restrictive spirometry",
+          "correct": false,
+          "why": "Normal DLCO with restrictive spirometry points away from emphysema and away from COPD. COPD is an obstructive pattern, often accompanied by increased lung volumes and possible low DLCO in emphysema.",
+          "would_make_right": "Replace spirometry with restrictive values (e.g., low FVC with normal/high FEV1/FVC) and describe fibrotic imaging instead of hyperinflation."
+        },
+        {
+          "letter": "E",
+          "text": "Bilateral crackles beginning suddenly over 24 hours",
+          "correct": false,
+          "why": "Sudden onset crackles over a day suggests acute infection, pulmonary edema, or another acute process rather than chronic obstructive physiology. The vignette emphasizes a chronic course with hyperinflation.",
+          "would_make_right": "Change symptom duration to 1 day, add acute fever/tachycardia, and show diffuse interstitial opacities consistent with acute disease."
+        }
+      ],
+      "rule": "In COPD, chronic obstructive physiology with hyperinflation and often low DLCO supports emphysema rather than infection.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pulmonary Function Tests and COPD/Emphysema sections",
+        "GOLD (Global Initiative for Chronic Obstructive Lung Disease): assessment and diagnostic features"
+      ],
+      "id": "resp-chronic-obstructive-pulmonary-disease-he-asks-if-worseni",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-28",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

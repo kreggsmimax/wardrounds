@@ -23777,6 +23777,65 @@
         "date": "2026-12-28",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "neuro",
+      "topic": "Migraine Pathophysiology: CGRP and Triptans",
+      "difficulty": 2,
+      "hook": "This sounds like migraine, but the correct therapy targets CGRP-mediated neurogenic inflammation—do not mis-predict.",
+      "key_finding": "Throbbing unilateral headache; photophobia",
+      "vignette": "A 26-year-old woman has a 3-year history of similar attacks. She develops unilateral, throbbing headaches lasting 6-10 hours. During attacks she is nauseated and avoids light. Today, her blood pressure is 118/72 mmHg, pulse 86/min, respiratory rate 16/min, and temperature 36.9°C. Neuro exam is normal between attacks. During this episode she reports worsening pain with movement and increased sensitivity to sound. She asks what medication is most appropriate because her prior triptan helped early in the attack.",
+      "short_vignette": "26F recurrent unilateral throbbing headache with photophobia and nausea; normal neuro exam between attacks. What mechanism explains her improvement with an acute triptan?",
+      "stem": "Which action by a triptan best explains its acute benefit in her migraine?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Agonizes 5-HT1B/1D receptors to inhibit trigeminal neurotransmitter release",
+          "correct": true,
+          "why": "Triptans are 5-HT1B/1D agonists that reduce release of proinflammatory neuropeptides from trigeminal afferents (including CGRP), decreasing neurogenic inflammation and pain signaling.",
+          "would_make_right": "Add that her attacks involve spreading sensory symptoms or that her pain improves when taken early; keep normal neuro exam and recurrent migraine features."
+        },
+        {
+          "letter": "B",
+          "text": "Directly blocks dopamine D2 receptors in the basal ganglia",
+          "correct": false,
+          "why": "D2 blockade treats disorders like schizophrenia or Parkinson-related conditions. It would not specifically target trigeminal nociceptive pathways or migraine neurogenic inflammation.",
+          "would_make_right": "Replace the vignette with akathisia or dystonia triggered by antipsychotic use; remove migraine features like photophobia and recurrent pattern."
+        },
+        {
+          "letter": "C",
+          "text": "Increases cAMP in vascular smooth muscle to promote vasodilation",
+          "correct": false,
+          "why": "Migraine is not managed by promoting vasodilation via cAMP. Triptans help via serotonergic modulation of trigeminal signaling, not broad vasodilation mechanisms.",
+          "would_make_right": "Change the question to treat angina with nitroglycerin-like therapy; provide exertional chest pain and ischemic ECG findings instead of migraine symptoms."
+        },
+        {
+          "letter": "D",
+          "text": "Nonselectively inhibits COX enzymes to reduce prostaglandin-mediated inflammation",
+          "correct": false,
+          "why": "NSAIDs can help some migraine patients, but the asked mechanism for her acute benefit with a triptan is 5-HT1B/1D receptor activation, not COX inhibition.",
+          "would_make_right": "Swap the drug being discussed to an NSAID (eg, ibuprofen) and ask its mechanism; then COX inhibition would become correct."
+        },
+        {
+          "letter": "E",
+          "text": "Antagonizes NMDA receptors to stop cortical spreading depression",
+          "correct": false,
+          "why": "NMDA antagonism is not the primary mechanism of triptans and does not explain migraine relief in the way 5-HT1B/1D receptor activation does.",
+          "would_make_right": "Modify the vignette to describe an ongoing episode of status epilepticus-like activity and ask about NMDA receptor blockade; remove classic migraine features."
+        }
+      ],
+      "rule": "For acute migraine, remember triptans work by activating 5-HT1B/1D receptors to suppress trigeminal neurogenic inflammation.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - <Neuropharmacology/Headache and Migraine and Pharmacology>",
+        "American Academy of Neurology (AAN) guideline updates on migraine (mechanism-focused review)"
+      ],
+      "id": "neuro-migraine-pathophysiology-cgrp-and-tripta-this-sounds-like-m",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-28",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

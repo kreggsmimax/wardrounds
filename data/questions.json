@@ -23954,6 +23954,65 @@
         "date": "2026-12-29",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "resp",
+      "topic": "Asthma Inflammation and Treatment",
+      "difficulty": 2,
+      "hook": "Which finding reflects the key inflammatory mechanism, not just smooth-muscle spasm?",
+      "key_finding": "Eosinophils in sputum",
+      "vignette": "A 24-year-old woman with a 2-year history of asthma reports worsening nocturnal cough and wheezing for 2 weeks after a viral illness. She uses an albuterol inhaler with partial relief but symptoms recur. Vitals: T 37.1°C, HR 98/min, RR 22/min, SpO2 93% on room air. She has diffuse expiratory wheezes. CBC shows WBC 10,800/mm3 with 8% eosinophils. Induced sputum microscopy demonstrates many eosinophils. Peak flow is reduced at 58% of her personal best after bronchodilator therapy.",
+      "short_vignette": "Asthma worsens after URI; albuterol helps then symptoms recur; induced sputum shows many eosinophils.",
+      "stem": "Which inflammatory finding best explains her recurrent bronchospasm despite bronchodilator response?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Many eosinophils on induced sputum microscopy",
+          "correct": true,
+          "why": "Asthma is driven by type 2 (IL-4/IL-5/IL-13) inflammation with eosinophil recruitment, which sustains airway hyperresponsiveness and symptoms.",
+          "would_make_right": "Replace the induced sputum result with abundant eosinophils (with Charcot-Leyden crystals) and note symptoms recur between bronchodilator uses."
+        },
+        {
+          "letter": "B",
+          "text": "Neutrophil-predominant sputum without eosinophils",
+          "correct": false,
+          "why": "A neutrophil-predominant pattern suggests infection or neutrophilic airway inflammation, not classic type 2 asthma physiology.",
+          "would_make_right": "Change the sputum microscopy to predominantly neutrophils and add systemic signs of bacterial pneumonia (eg, fever, focal consolidation)."
+        },
+        {
+          "letter": "C",
+          "text": "Absence of mucus plugging on bronchoscopy",
+          "correct": false,
+          "why": "Mucus plugging is common in asthma due to goblet cell hyperplasia and mucus overproduction, contributing to airflow obstruction.",
+          "would_make_right": "Add bronchoscopic findings of scant mucus with no goblet cell hyperplasia and instead emphasize lack of airway secretions."
+        },
+        {
+          "letter": "D",
+          "text": "Obliterative concentric fibrosis of small airways",
+          "correct": false,
+          "why": "Concentric fibrosis with small-airway obliteration indicates bronchiolitis obliterans, which is not the mechanism of asthma.",
+          "would_make_right": "Add histology showing obliterative concentric fibrosis of bronchioles and describe fixed, nonreversible obstruction."
+        },
+        {
+          "letter": "E",
+          "text": "Reversible obstruction only during exercise, with no eosinophilia",
+          "correct": false,
+          "why": "Exercise-induced bronchoconstriction is typically bronchospasm without the sustained eosinophil-driven type 2 inflammation seen in asthma exacerbations.",
+          "would_make_right": "Modify the vignette to describe symptoms exclusively with exercise and provide induced sputum showing no eosinophils or type 2 markers."
+        }
+      ],
+      "rule": "Asthma symptoms persist because type 2 airway inflammation recruits eosinophils and sustains airway hyperresponsiveness beyond bronchodilator relief.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory",
+        "GINA (Global Initiative for Asthma): Airway inflammation and eosinophils"
+      ],
+      "id": "resp-asthma-inflammation-and-treatment-which-finding-refl",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-29",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

@@ -1,0 +1,915 @@
+1
+00:00:00,100 --> 00:00:01,434
+This is Ward Rounds.
+
+2
+00:00:01,668 --> 00:00:03,713
+Step 1, question by question.
+
+3
+00:00:03,945 --> 00:00:05,845
+Today's set has 3 questions.
+
+4
+00:00:06,076 --> 00:00:08,201
+Pause whenever you need to, and commit to
+
+5
+00:00:08,221 --> 00:00:10,161
+an answer before the explanation.
+
+6
+00:00:11,400 --> 00:00:14,406
+This headache is sudden—don’t confuse meningitis
+
+7
+00:00:14,426 --> 00:00:16,935
+with subarachnoid hemorrhage. This one is
+
+8
+00:00:16,955 --> 00:00:19,224
+neurology. Question 1 of 3.
+
+9
+00:00:19,873 --> 00:00:22,511
+A 52-year-old woman is brought to the ED
+
+10
+00:00:22,531 --> 00:00:25,024
+for a sudden, worst-thought headache that began
+
+11
+00:00:25,044 --> 00:00:26,944
+30 minutes ago while standing.
+
+12
+00:00:27,176 --> 00:00:30,299
+She reports brief nausea but no focal weakness.
+
+13
+00:00:30,531 --> 00:00:32,444
+Exam shows nuchal rigidity.
+
+14
+00:00:33,640 --> 00:00:41,316
+T 38.1 C, BP 168/96 mmHg, HR 102/min,
+
+15
+00:00:41,613 --> 00:00:46,408
+RR 18/min, SpO2 99% on room air.
+
+16
+00:00:46,640 --> 00:00:49,317
+Noncontrast head CT done immediately is
+
+17
+00:00:49,337 --> 00:00:52,501
+negative. Lumbar puncture shows opening pressure
+
+18
+00:00:52,521 --> 00:00:53,738
+26 cm H2O; CSF has 15,000 RBCs/mm3 and
+
+19
+00:00:53,758 --> 00:00:54,058
+xanthochromia. Gram stain and cultures are
+
+20
+00:00:53,758 --> 00:00:54,308
+negative.
+
+21
+00:01:03,573 --> 00:01:05,341
+Here is the finding that decides it.
+
+22
+00:01:05,573 --> 00:01:08,434
+CSF: RBCs with xanthochromia
+
+23
+00:01:09,151 --> 00:01:12,157
+Which CSF result best supports the diagnosis
+
+24
+00:01:12,177 --> 00:01:14,419
+despite a negative initial CT?
+
+25
+00:01:15,120 --> 00:01:17,576
+Pause here. Commit to an answer before the
+
+26
+00:01:17,596 --> 00:01:18,523
+explanation.
+
+27
+00:01:23,037 --> 00:01:24,358
+The answer is A.
+
+28
+00:01:24,537 --> 00:01:27,042
+Xanthochromia with numerous RBCs.
+
+29
+00:01:27,706 --> 00:01:31,290
+Option A. Xanthochromia with numerous RBCs.
+
+30
+00:01:31,495 --> 00:01:33,975
+Ruptured cerebral aneurysm causes blood in the
+
+31
+00:01:33,995 --> 00:01:37,778
+subarachnoid space; CSF becomes xanthochromic as
+
+32
+00:01:37,798 --> 00:01:40,923
+hemoglobin degrades. High RBC counts with
+
+33
+00:01:40,943 --> 00:01:43,686
+xanthochromia support subarachnoid hemorrhage
+
+34
+00:01:43,706 --> 00:01:45,882
+even when early CT is negative.
+
+35
+00:01:46,839 --> 00:01:50,253
+Option B. Low RBCs with normal appearance.
+
+36
+00:01:50,484 --> 00:01:53,925
+Normal-appearing CSF without RBCs argues against
+
+37
+00:01:53,945 --> 00:01:56,608
+acute bleeding into the subarachnoid space.
+
+38
+00:01:56,839 --> 00:01:58,938
+Subarachnoid hemorrhage should leave blood
+
+39
+00:01:58,958 --> 00:02:01,385
+products in CSF. For B to be the
+
+40
+00:02:01,405 --> 00:02:04,306
+answer, you would need this: Replace CSF
+
+41
+00:02:04,326 --> 00:02:06,819
+findings with near-zero RBCs and no
+
+42
+00:02:06,839 --> 00:02:09,556
+xanthochromia; then subarachnoid hemorrhage
+
+43
+00:02:09,576 --> 00:02:10,555
+would be unlikely.
+
+44
+00:02:11,706 --> 00:02:14,725
+Option C. Markedly elevated neutrophils with
+
+45
+00:02:14,745 --> 00:02:18,462
+negative organisms. Neutrophil-predominant CSF
+
+46
+00:02:18,482 --> 00:02:21,015
+with negative cultures suggests bacterial
+
+47
+00:02:21,035 --> 00:02:24,172
+meningitis or early partially treated infection.
+
+48
+00:02:24,403 --> 00:02:26,462
+It does not specifically indicate blood
+
+49
+00:02:26,482 --> 00:02:29,448
+breakdown products. For C to be the answer,
+
+50
+00:02:29,535 --> 00:02:32,028
+you would need this: Change CSF to clear
+
+51
+00:02:32,048 --> 00:02:36,002
+neutrophilic pleocytosis with low/normal RBCs
+
+52
+00:02:36,022 --> 00:02:38,870
+and no xanthochromia; then meningitis would fit
+
+53
+00:02:38,890 --> 00:02:39,440
+better.
+
+54
+00:02:40,556 --> 00:02:43,733
+Option D. High lymphocytes with normal glucose
+
+55
+00:02:43,753 --> 00:02:46,328
+and protein. This pattern suggests viral
+
+56
+00:02:46,348 --> 00:02:49,341
+meningitis or other inflammatory causes, not
+
+57
+00:02:49,361 --> 00:02:52,460
+subarachnoid hemorrhage. Subarachnoid hemorrhage
+
+58
+00:02:52,480 --> 00:02:54,697
+produces xanthochromia from hemoglobin
+
+59
+00:02:54,717 --> 00:02:57,275
+breakdown. For D to be the answer, you
+
+60
+00:02:57,295 --> 00:03:00,223
+would need this: Modify CSF to lymphocyte
+
+61
+00:03:00,243 --> 00:03:03,644
+predominance with normal glucose/protein and no
+
+62
+00:03:03,664 --> 00:03:06,827
+xanthochromia; make presentation more subacute.
+
+63
+00:03:08,023 --> 00:03:10,687
+Option E. Elevated opening pressure with
+
+64
+00:03:10,707 --> 00:03:13,252
+elevated protein but no RBCs.
+
+65
+00:03:13,536 --> 00:03:16,240
+Elevated protein without RBCs indicates a
+
+66
+00:03:16,260 --> 00:03:18,937
+non-hemorrhagic process and does not confirm
+
+67
+00:03:18,957 --> 00:03:20,581
+bleeding into the CSF.
+
+68
+00:03:20,815 --> 00:03:23,532
+For subarachnoid hemorrhage, RBCs and
+
+69
+00:03:23,552 --> 00:03:26,268
+xanthochromia are expected. For E to be the
+
+70
+00:03:26,288 --> 00:03:29,150
+answer, you would need this: Alter CSF to
+
+71
+00:03:29,170 --> 00:03:32,071
+exclude RBCs and xanthochromia while keeping
+
+72
+00:03:32,091 --> 00:03:35,478
+protein elevated; SAH confirmation would fail.
+
+73
+00:03:36,489 --> 00:03:39,588
+In suspected subarachnoid hemorrhage, CSF
+
+74
+00:03:39,608 --> 00:03:42,811
+xanthochromia with many RBCs confirms blood
+
+75
+00:03:42,831 --> 00:03:46,139
+breakdown products even if early CT is negative.
+
+76
+00:03:47,406 --> 00:03:50,110
+A patient’s troponins rise—what mechanism
+
+77
+00:03:50,130 --> 00:03:51,845
+explains MI risk right now?
+
+78
+00:03:52,077 --> 00:03:53,701
+This one is cardiology.
+
+79
+00:03:53,932 --> 00:03:55,227
+Question 2 of 3.
+
+80
+00:03:55,883 --> 00:03:59,363
+A 62-year-old man presents with 45 minutes of
+
+81
+00:03:59,383 --> 00:04:01,981
+substernal chest pressure radiating to his left
+
+82
+00:04:02,001 --> 00:04:04,995
+arm. He has diabetes and a prior history
+
+83
+00:04:05,015 --> 00:04:12,362
+of smoking. Vitals: BP 148/92 mmHg, HR 104/min,
+
+84
+00:04:12,620 --> 00:04:17,059
+RR 18/min, SpO2 97% on room air.
+
+85
+00:04:18,083 --> 00:04:21,352
+ECG shows new horizontal ST-segment depression
+
+86
+00:04:21,372 --> 00:04:25,458
+in leads V4–V6. High-sensitivity troponin I is
+
+87
+00:04:25,478 --> 00:04:31,088
+0.8 ng/mL (reference <0.04).
+
+88
+00:04:31,320 --> 00:04:33,378
+He reports the pain began at rest.
+
+89
+00:04:33,609 --> 00:04:35,852
+Which immediate coronary event most likely
+
+90
+00:04:35,872 --> 00:04:37,483
+triggered plaque instability?
+
+91
+00:04:38,550 --> 00:04:40,318
+Here is the finding that decides it.
+
+92
+00:04:40,550 --> 00:04:42,318
+New ST-segment depression
+
+93
+00:04:42,963 --> 00:04:45,180
+Which immediate event most likely triggered
+
+94
+00:04:45,200 --> 00:04:47,403
+plaque instability in this acute coronary
+
+95
+00:04:47,423 --> 00:04:48,073
+syndrome?
+
+96
+00:04:48,773 --> 00:04:51,229
+Pause here. Commit to an answer before the
+
+97
+00:04:51,249 --> 00:04:52,175
+explanation.
+
+98
+00:04:56,740 --> 00:04:57,995
+The answer is A.
+
+99
+00:04:58,266 --> 00:05:00,930
+Rupture of a vulnerable atherosclerotic plaque
+
+100
+00:05:00,950 --> 00:05:03,534
+with superimposed platelet-rich thrombus.
+
+101
+00:05:04,168 --> 00:05:06,477
+Option A. Rupture of a vulnerable
+
+102
+00:05:06,497 --> 00:05:08,858
+atherosclerotic plaque with superimposed
+
+103
+00:05:08,878 --> 00:05:12,740
+platelet-rich thrombus. In ACS, myocardial
+
+104
+00:05:12,760 --> 00:05:15,345
+ischemia is commonly initiated by plaque
+
+105
+00:05:15,365 --> 00:05:18,357
+disruption, exposing thrombogenic material.
+
+106
+00:05:18,589 --> 00:05:20,581
+This leads to platelet activation/aggregation
+
+107
+00:05:21,944 --> 00:05:24,082
+and an occlusive thrombus that decreases
+
+108
+00:05:24,102 --> 00:05:25,462
+coronary blood flow.
+
+109
+00:05:26,434 --> 00:05:29,388
+Option B. Progressive calcific valve leaflet
+
+110
+00:05:29,408 --> 00:05:31,874
+thickening leading to fixed outflow obstruction.
+
+111
+00:05:32,105 --> 00:05:34,980
+This describes aortic stenosis, which causes
+
+112
+00:05:35,000 --> 00:05:37,993
+chronic left ventricular outflow limitation and
+
+113
+00:05:38,013 --> 00:05:41,875
+exertional syncope/angina rather than acute ECG
+
+114
+00:05:41,895 --> 00:05:43,637
+changes with troponin rise.
+
+115
+00:05:43,869 --> 00:05:45,599
+For B to be the answer, you would
+
+116
+00:05:45,619 --> 00:05:48,875
+need this: Replace ECG with systolic murmur
+
+117
+00:05:48,895 --> 00:05:51,453
+findings and remove troponin elevation.
+
+118
+00:05:52,518 --> 00:05:55,485
+Option C. Chronic pressure overload causing
+
+119
+00:05:55,505 --> 00:05:58,603
+ventricular hypertrophy without acute coronary
+
+120
+00:05:58,623 --> 00:06:02,263
+thrombosis. Chronic hypertrophic cardiomyopathy
+
+121
+00:06:02,283 --> 00:06:05,382
+can cause ischemia, but ACS in this vignette
+
+122
+00:06:05,402 --> 00:06:08,790
+is characterized by acute ECG ischemic changes
+
+123
+00:06:08,810 --> 00:06:10,790
+and troponin elevation from coronary
+
+124
+00:06:10,810 --> 00:06:13,487
+flow-limiting thrombosis. For C to be the
+
+125
+00:06:13,507 --> 00:06:16,040
+answer, you would need this: Change vignette to
+
+126
+00:06:16,060 --> 00:06:19,027
+longstanding exertional symptoms with no new ST
+
+127
+00:06:19,047 --> 00:06:20,894
+changes and normal troponin.
+
+128
+00:06:22,118 --> 00:06:25,177
+Option D. Embolization of septic material to
+
+129
+00:06:25,197 --> 00:06:28,333
+coronary arteries from left-sided endocarditis.
+
+130
+00:06:28,568 --> 00:06:31,113
+Infective endocarditis can cause coronary
+
+131
+00:06:31,133 --> 00:06:34,298
+emboli, but ACS here is presented with classic
+
+132
+00:06:34,318 --> 00:06:37,653
+ischemic ECG changes and no systemic infectious
+
+133
+00:06:37,673 --> 00:06:40,218
+symptoms or endocarditis context.
+
+134
+00:06:40,449 --> 00:06:42,271
+For D to be the answer, you would
+
+135
+00:06:42,291 --> 00:06:45,665
+need this: Add fever, positive blood cultures,
+
+136
+00:06:45,739 --> 00:06:48,007
+and a new murmur with splinter hemorrhages.
+
+137
+00:06:49,134 --> 00:06:52,128
+Option E. Primary failure of the myocardium to
+
+138
+00:06:52,148 --> 00:06:55,245
+relax, causing pulmonary venous congestion.
+
+139
+00:06:55,476 --> 00:06:58,126
+Impaired relaxation is a heart failure/diastolic
+
+140
+00:06:59,226 --> 00:07:01,878
+dysfunction concept and does not specifically
+
+141
+00:07:01,898 --> 00:07:04,417
+explain plaque instability with thrombus that
+
+142
+00:07:04,437 --> 00:07:07,153
+produces ACS with troponin elevation.
+
+143
+00:07:07,384 --> 00:07:09,114
+For E to be the answer, you would
+
+144
+00:07:09,134 --> 00:07:12,220
+need this: Add orthopnea with rales and change
+
+145
+00:07:12,240 --> 00:07:15,404
+ECG/troponin to show heart failure without
+
+146
+00:07:15,424 --> 00:07:16,482
+ischemic pattern.
+
+147
+00:07:17,501 --> 00:07:20,113
+Acute coronary syndromes usually result from
+
+148
+00:07:20,133 --> 00:07:22,836
+disrupted atherosclerotic plaque with thrombus
+
+149
+00:07:22,856 --> 00:07:25,284
+formation causing abrupt coronary flow
+
+150
+00:07:25,304 --> 00:07:25,993
+reduction.
+
+151
+00:07:26,701 --> 00:07:29,220
+A cyanotic infant—don't mistake it for a
+
+152
+00:07:29,240 --> 00:07:31,828
+left-sided obstructive lesion. This one is
+
+153
+00:07:31,848 --> 00:07:34,498
+cardiology. Question 3 of 3.
+
+154
+00:07:35,151 --> 00:07:37,776
+A 2-month-old infant is brought for progressive
+
+155
+00:07:37,796 --> 00:07:40,670
+cyanosis during feeding. The mother reports
+
+156
+00:07:40,690 --> 00:07:43,064
+episodes of sudden worsening after crying.
+
+157
+00:07:43,296 --> 00:07:51,605
+Vitals: T 37.0°C, HR 160/min, RR 42/min, BP
+
+158
+00:07:51,625 --> 00:07:54,262
+72/40 mmHg, SpO2 78% on room air.
+
+159
+00:07:58,384 --> 00:08:01,391
+Physical exam shows a systolic ejection murmur
+
+160
+00:08:01,411 --> 00:08:03,850
+best heard at the left upper sternal border
+
+161
+00:08:03,884 --> 00:08:06,113
+and delayed femoral pulses are absent.
+
+162
+00:08:06,345 --> 00:08:08,614
+Chest radiograph shows an enlarged right
+
+163
+00:08:08,634 --> 00:08:11,416
+ventricle with a boot-shaped cardiac silhouette.
+
+164
+00:08:11,648 --> 00:08:14,496
+Echocardiography demonstrates right ventricular
+
+165
+00:08:14,516 --> 00:08:17,312
+hypertrophy and an overriding aorta with a
+
+166
+00:08:17,332 --> 00:08:19,179
+ventricular septal defect.
+
+167
+00:08:20,184 --> 00:08:21,953
+Here is the finding that decides it.
+
+168
+00:08:22,184 --> 00:08:24,913
+Boot-shaped heart; systolic ejection murmur
+
+169
+00:08:25,572 --> 00:08:28,013
+Which embryologic defect best explains this
+
+170
+00:08:28,033 --> 00:08:29,828
+infant’s tetralogy of Fallot?
+
+171
+00:08:30,523 --> 00:08:32,980
+Pause here. Commit to an answer before the
+
+172
+00:08:33,000 --> 00:08:33,926
+explanation.
+
+173
+00:08:38,440 --> 00:08:39,748
+The answer is A.
+
+174
+00:08:39,993 --> 00:08:42,170
+Failure of neural crest cell migration to the
+
+175
+00:08:42,190 --> 00:08:43,288
+outflow tract.
+
+176
+00:08:43,945 --> 00:08:47,031
+Option A. Failure of neural crest cell migration
+
+177
+00:08:47,051 --> 00:08:48,424
+to the outflow tract.
+
+178
+00:08:48,656 --> 00:08:51,254
+Tetralogy of Fallot results from abnormal
+
+179
+00:08:51,274 --> 00:08:53,268
+development of the outflow tract due to
+
+180
+00:08:53,288 --> 00:08:56,136
+disrupted neural crest contributions, leading to
+
+181
+00:08:56,156 --> 00:08:58,622
+malalignment and the classic defects.
+
+182
+00:08:59,729 --> 00:09:02,985
+Option B. Incomplete fusion of the septum primum
+
+183
+00:09:03,005 --> 00:09:05,168
+causing an atrial septal defect.
+
+184
+00:09:05,402 --> 00:09:08,198
+An atrial septal defect causes increased
+
+185
+00:09:08,218 --> 00:09:10,501
+right-to-left or left-to-right shunting at the
+
+186
+00:09:10,521 --> 00:09:13,225
+atrial level, not right ventricular outflow
+
+187
+00:09:13,245 --> 00:09:15,342
+obstruction with overriding aorta.
+
+188
+00:09:15,573 --> 00:09:17,264
+For B to be the answer, you would
+
+189
+00:09:17,284 --> 00:09:19,830
+need this: Replace the echo findings with a
+
+190
+00:09:19,850 --> 00:09:22,935
+secundum atrial septal defect and normal outflow
+
+191
+00:09:22,955 --> 00:09:23,960
+tract anatomy.
+
+192
+00:09:24,995 --> 00:09:28,528
+Option C. Failure of ductus arteriosus closure
+
+193
+00:09:28,548 --> 00:09:31,053
+leading to persistent pulmonary hypertension.
+
+194
+00:09:31,288 --> 00:09:34,070
+A patent ductus arteriosus can contribute to
+
+195
+00:09:34,090 --> 00:09:37,320
+pulmonary overcirculation and heart failure, but
+
+196
+00:09:37,340 --> 00:09:39,768
+it does not produce the boot-shaped heart or
+
+197
+00:09:39,788 --> 00:09:42,964
+overriding aorta with ventricular septal defect.
+
+198
+00:09:43,195 --> 00:09:44,912
+For C to be the answer, you would
+
+199
+00:09:44,932 --> 00:09:48,031
+need this: Include echocardiography showing a
+
+200
+00:09:48,051 --> 00:09:50,557
+persistent ductus arteriosus connecting the
+
+201
+00:09:50,577 --> 00:09:53,031
+pulmonary artery to the aorta without a
+
+202
+00:09:53,051 --> 00:09:54,885
+ventricular septal defect.
+
+203
+00:09:56,029 --> 00:09:59,206
+Option D. Abnormal development of endocardial
+
+204
+00:09:59,226 --> 00:10:01,667
+cushions causing atrioventricular septal
+
+205
+00:10:01,687 --> 00:10:05,314
+defects. Endocardial cushion defects primarily
+
+206
+00:10:05,334 --> 00:10:08,367
+affect atrioventricular septation (often with
+
+207
+00:10:08,387 --> 00:10:11,840
+mitral/tricuspid valve abnormalities), not the
+
+208
+00:10:11,860 --> 00:10:15,367
+combination of VSD, pulmonary stenosis, and
+
+209
+00:10:15,387 --> 00:10:18,287
+overriding aorta. For D to be the answer,
+
+210
+00:10:18,387 --> 00:10:20,564
+you would need this: Change exam to show
+
+211
+00:10:20,584 --> 00:10:23,801
+complete atrioventricular canal features (common
+
+212
+00:10:23,821 --> 00:10:26,656
+AV valve) and remove pulmonary outflow
+
+213
+00:10:26,676 --> 00:10:27,984
+obstruction findings.
+
+214
+00:10:29,195 --> 00:10:31,965
+Option E. Failure of left ventricular
+
+215
+00:10:31,985 --> 00:10:34,662
+hypertrophy regression causing coarctation
+
+216
+00:10:34,682 --> 00:10:37,981
+physiology. Coarctation of the aorta involves
+
+217
+00:10:38,001 --> 00:10:40,191
+abnormal aortic development leading to
+
+218
+00:10:40,211 --> 00:10:42,665
+diminished lower-extremity perfusion, not
+
+219
+00:10:42,685 --> 00:10:45,257
+right-sided outflow obstruction and overriding
+
+220
+00:10:45,277 --> 00:10:47,718
+aorta. For E to be the answer, you
+
+221
+00:10:47,738 --> 00:10:50,125
+would need this: Add physical findings of
+
+222
+00:10:50,145 --> 00:10:52,744
+differential upper versus lower extremity blood
+
+223
+00:10:52,764 --> 00:10:55,414
+pressures and imaging showing aortic narrowing.
+
+224
+00:10:56,445 --> 00:10:59,465
+Tetralogy of Fallot is a malformation of outflow
+
+225
+00:10:59,485 --> 00:11:02,478
+tract alignment—classically tied to neural crest
+
+226
+00:11:02,498 --> 00:11:03,227
+dysfunction.
+
+227
+00:11:03,927 --> 00:11:08,265
+Next: Aortic stenosis. Same format, same honesty
+
+228
+00:11:08,285 --> 00:11:09,619
+about the wrong answers.
+
+229
+00:11:09,851 --> 00:11:11,659
+Subscribe so you don't miss it.

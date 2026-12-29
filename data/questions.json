@@ -23836,6 +23836,124 @@
         "date": "2026-12-28",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Warfarin Mechanism Of Action",
+      "difficulty": 2,
+      "hook": "He thinks vitamin K directly activates clotting factors, so he asks why warfarin needs a few days.",
+      "key_finding": "Decreased factors II, VII, IX, X",
+      "vignette": "A 68-year-old man with atrial fibrillation is started on warfarin. Four days later, he reports easy bruising. Vitals are T 37.0 C, BP 128/76 mmHg, HR 78/min, RR 14/min. Labs show INR 4.2 (baseline INR 1.0) and PT is markedly prolonged. His diet is unchanged. He begins taking warfarin without heparin bridging. Which mechanism best explains why warfarin takes several days to fully affect coagulation?",
+      "short_vignette": "Warfarin started 4 days ago; INR rises but full effect lags. Question asks mechanism behind delayed anticoagulation.",
+      "stem": "Warfarin takes several days to fully anticoagulate; what mechanism explains this delayed effect?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Inhibits vitamin K epoxide reductase, preventing vitamin K recycling",
+          "correct": true,
+          "why": "Warfarin inhibits vitamin K epoxide reductase, reducing activation (gamma-carboxylation) of factors II, VII, IX, and X. Existing clotting factors must decay, so full effect is delayed.",
+          "would_make_right": "Add baseline “active” factor levels being normal on day 0, with a delayed drop over several days."
+        },
+        {
+          "letter": "B",
+          "text": "Directly blocks thrombin by binding its active site",
+          "correct": false,
+          "why": "This would cause immediate anticoagulation and does not explain the need for several days. Warfarin’s target is vitamin K recycling, not thrombin.",
+          "would_make_right": "Change the medication to a direct thrombin inhibitor (eg, start on day 0 with immediate INR change)."
+        },
+        {
+          "letter": "C",
+          "text": "Inhibits factor Xa by forming a complex with antithrombin",
+          "correct": false,
+          "why": "Blocking factor Xa would also produce a faster anticoagulant effect than warfarin and does not account for INR increase over days via vitamin K–dependent factor activation.",
+          "would_make_right": "Replace warfarin with an anticoagulant that inhibits factor Xa and present with rapid onset anticoagulation."
+        },
+        {
+          "letter": "D",
+          "text": "Enhances protein C activity to inactivate factors Va and VIIIa immediately",
+          "correct": false,
+          "why": "Protein C activation leads to anticoagulation, but warfarin does not primarily work by directly enhancing protein C at initiation. The delayed effect is due to existing vitamin K–dependent factors.",
+          "would_make_right": "Add a medication change to a protein C pathway agent with immediate suppression of Va and VIIIa activity."
+        },
+        {
+          "letter": "E",
+          "text": "Increases heparan sulfate-mediated inhibition of thrombin and factor Xa",
+          "correct": false,
+          "why": "This mechanism is characteristic of heparin/LMWH, which act quickly. Warfarin’s mechanism depends on vitamin K recycling and turnover of clotting factors.",
+          "would_make_right": "Change the drug to heparin with immediate anticoagulant effect rather than warfarin."
+        }
+      ],
+      "rule": "Warfarin causes delayed anticoagulation because it reduces activation of vitamin K–dependent clotting factors, which must turn over.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Anticoagulants",
+        "First Aid for the USMLE Step 1 - Vitamin K Antagonists (Warfarin)"
+      ],
+      "id": "pharm-warfarin-mechanism-of-action-he-thinks-vitamin-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-29",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Opioid Pharmacology and Withdrawal",
+      "difficulty": 2,
+      "hook": "He asks, “Why isn’t naloxone reversing the symptoms—did we give the wrong drug?”",
+      "key_finding": "Withdrawal occurs after naloxone",
+      "vignette": "A 34-year-old man with opioid use disorder presents with agitation, rhinorrhea, mydriasis, and abdominal cramping. He reports that he used heroin and then received naloxone at the emergency department. His vitals are T 37.1°C, HR 112/min, BP 148/86 mmHg, RR 22/min, and O2 sat 98% on room air. Labs show Na 138 mEq/L and glucose 102 mg/dL. Symptoms begin within minutes of naloxone administration and include diaphoresis and tachycardia.",
+      "short_vignette": "After naloxone, he develops agitation, rhinorrhea, abdominal cramping, diaphoresis, and mydriasis—consistent with precipitated opioid withdrawal.",
+      "stem": "Which medication action best explains why his symptoms worsened after receiving naloxone?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Naloxone displaces opioids from the mu receptor",
+          "correct": true,
+          "why": "Naloxone is a competitive mu-opioid receptor antagonist. If mu receptors are already occupied by opioids, antagonism rapidly removes opioid effects, precipitating withdrawal.",
+          "would_make_right": "Change the vignette to state he is actively dependent with ongoing opioid effects at the time naloxone is given."
+        },
+        {
+          "letter": "B",
+          "text": "Naloxone increases endogenous opioid production via beta-endorphin release",
+          "correct": false,
+          "why": "Naloxone does not stimulate beta-endorphin production or increase endogenous opioids. It blocks opioid receptors, so it would not worsen symptoms via increased opioid signaling.",
+          "would_make_right": "Add a statement that he has central beta-endorphin deficiency treated with naloxone—this would not be consistent with the known pharmacology."
+        },
+        {
+          "letter": "C",
+          "text": "Naloxone activates kappa receptors to counteract withdrawal",
+          "correct": false,
+          "why": "Naloxone primarily acts as a mu-opioid receptor antagonist rather than as a kappa receptor agonist. Therefore it would not promote counter-withdrawal effects through kappa activation.",
+          "would_make_right": "Replace naloxone with a drug that is a true kappa agonist in the vignette."
+        },
+        {
+          "letter": "D",
+          "text": "Naloxone delays mu receptor blockade until hours later",
+          "correct": false,
+          "why": "Naloxone has a rapid onset, so precipitated withdrawal typically begins quickly after administration. A delayed blockade would not match the near-immediate symptom onset described.",
+          "would_make_right": "Change the vignette so symptoms begin several hours after naloxone, not within minutes."
+        },
+        {
+          "letter": "E",
+          "text": "Naloxone inhibits hepatic glucuronidation of opioids, prolonging their effect",
+          "correct": false,
+          "why": "Naloxone does not meaningfully inhibit opioid metabolism to prolong opioid effects. If anything, it antagonizes receptors, so ongoing opioid action would be blocked rather than prolonged.",
+          "would_make_right": "Include a vignette statement that naloxone prevents opioid metabolism and then shows continued opioid effects without receptor blockade."
+        }
+      ],
+      "rule": "Competitive mu-opioid antagonists can precipitate withdrawal if mu receptors are already occupied by opioids.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Opioids and Opioid Antagonists",
+        "USPSTF clinical pharmacology summaries (competitive antagonism concept)"
+      ],
+      "id": "pharm-opioid-pharmacology-and-withdrawal-he-asks-why-isn-t-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-29",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

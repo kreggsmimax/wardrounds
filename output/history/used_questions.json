@@ -464,6 +464,21 @@
       "id": "renal-metabolic-alkalosis-low-chloride-urine",
       "date": "2026-12-28",
       "topic": "Metabolic Alkalosis"
+    },
+    {
+      "id": "neuro-subarachnoid-hemorrhage-this-headache-is-s",
+      "date": "2026-12-29",
+      "topic": "Subarachnoid Hemorrhage"
+    },
+    {
+      "id": "cardiology-acute-coronary-syndrome-pathophysiology-a-patient-s-tropon",
+      "date": "2026-12-29",
+      "topic": "Acute Coronary Syndrome Pathophysiology"
+    },
+    {
+      "id": "cardiology-tetralogy-of-fallot-a-cyanotic-infant-",
+      "date": "2026-12-29",
+      "topic": "Tetralogy Of Fallot"
     }
   ]
 }

@@ -24013,6 +24013,65 @@
         "date": "2026-12-29",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "neuro",
+      "topic": "Mechanism of Enzyme Induction",
+      "difficulty": 3,
+      "hook": "He thinks his seizure drug also treats depression by increasing serotonin release.",
+      "key_finding": "Carbamazepine induces hepatic CYP",
+      "vignette": "A 38-year-old man with temporal lobe seizures has been taking carbamazepine for 6 months. He reports worsening depression after starting an antidepressant prescribed by his psychiatrist. He denies missed doses and has no new neurologic symptoms. Vitals are normal. Serum chemistry shows mild hyponatremia: Na+ 132 mEq/L. The psychiatrist switches him from an SSRI to another agent, but depressive symptoms persist. Which mechanism best explains why the antidepressant’s effect is reduced?",
+      "short_vignette": "Carbamazepine reduces antidepressant effect due to CYP induction, lowering drug levels despite adherence.",
+      "stem": "Which mechanism best explains reduced antidepressant effect on carbamazepine?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Induction of hepatic CYP enzymes increases antidepressant metabolism",
+          "correct": true,
+          "why": "Carbamazepine is an enzyme inducer (CYP) that increases metabolism of many drugs, lowering their effective plasma concentrations. This can blunt the clinical effect of concurrently used medications.",
+          "would_make_right": "Add that the antidepressant is started at standard dosing and has low measured serum level while taking carbamazepine."
+        },
+        {
+          "letter": "B",
+          "text": "Increased GABA release directly produces antidepressant effects",
+          "correct": false,
+          "why": "Increasing GABA release is not the primary reason carbamazepine reduces antidepressant efficacy. The clinical issue here is drug interaction and lowered exposure, not enhanced neurotransmission as an antidepressant mechanism.",
+          "would_make_right": "Replace carbamazepine with a medication that primarily increases GABA release and add concurrent improvement in depression."
+        },
+        {
+          "letter": "C",
+          "text": "Blocking NMDA receptors prevents depressive symptoms by reducing excitotoxicity",
+          "correct": false,
+          "why": "NMDA receptor blockade is associated with different pharmacologic agents (and does not describe carbamazepine’s interaction mechanism). The vignette emphasizes reduced antidepressant effect, not prevention of excitotoxicity.",
+          "would_make_right": "Change the antiepileptic to an NMDA-blocking drug and describe excitotoxic brain injury symptoms."
+        },
+        {
+          "letter": "D",
+          "text": "Inhibition of serotonin reuptake at the synapse by carbamazepine",
+          "correct": false,
+          "why": "Carbamazepine does not function as a serotonin reuptake inhibitor. The question is about why another antidepressant’s effect is reduced, consistent with induction rather than adding serotonergic activity.",
+          "would_make_right": "Change the antiepileptic to one that directly inhibits serotonin reuptake and remove the interaction context."
+        },
+        {
+          "letter": "E",
+          "text": "Chelation of antidepressant molecules reduces gastrointestinal absorption",
+          "correct": false,
+          "why": "The interaction described by carbamazepine is predominantly metabolic (CYP induction), not chelation that prevents absorption. The vignette does not suggest malabsorption or GI obstruction.",
+          "would_make_right": "Add a history of new GI symptoms and imaging/biomarkers consistent with malabsorption temporally linked to the drug change."
+        }
+      ],
+      "rule": "When an antiepileptic causes drug–drug interactions, identify whether it induces or inhibits hepatic metabolism.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology (Antiepileptic Drugs and Drug Interactions)",
+        "FDA/labeling information for carbamazepine metabolism and CYP induction"
+      ],
+      "id": "neuro-mechanism-of-enzyme-induction-he-thinks-his-seiz",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-29",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

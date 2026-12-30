@@ -24072,6 +24072,65 @@
         "date": "2026-12-29",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "renal",
+      "topic": "Hyperkalemia Evaluation",
+      "difficulty": 3,
+      "hook": "A clinician blames hemolysis for high potassium, but which test confirms true hyperkalemia?",
+      "key_finding": "Serum potassium persistently elevated",
+      "vignette": "A 62-year-old man is brought to the ED after a syncopal episode. He takes an ACE inhibitor for hypertension. Vitals are T 36.9°C, HR 92/min, BP 132/78 mmHg, RR 16/min, SpO2 99% on room air. ECG shows peaked T waves. Initial labs show potassium 6.2 mEq/L. Because the sample looked pink, a repeat potassium is sent using a new specimen with minimal tourniquet time. Repeat labs 20 minutes later show potassium 6.0 mEq/L. Creatinine is 1.1 mg/dL, and BUN is 14 mg/dL.",
+      "short_vignette": "ACE inhibitor user with peaked T waves; repeat potassium remains ~6. Persistent elevation confirms true hyperkalemia.",
+      "stem": "Which next action best confirms that the patient has true hyperkalemia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Repeat potassium measurement with a new non-hemolyzed sample",
+          "correct": true,
+          "why": "Persistent hyperkalemia on a properly collected specimen confirms that the elevated value is not due to specimen hemolysis. The ECG changes support clinically significant true hyperkalemia.",
+          "would_make_right": "Keep the ECG peaked T waves and show repeat potassium stays ~6.0 on a new non-hemolyzed sample."
+        },
+        {
+          "letter": "B",
+          "text": "Assume hemolysis and discharge without treatment",
+          "correct": false,
+          "why": "Specimen hemolysis can falsely elevate potassium, but the repeat value remains elevated, and the ECG is abnormal. Discharging would miss ongoing, clinically significant hyperkalemia.",
+          "would_make_right": "Change repeat potassium to normal (<5.0 mEq/L) after a new non-hemolyzed sample and remove ECG changes."
+        },
+        {
+          "letter": "C",
+          "text": "Treat as metabolic acidosis solely based on potassium level",
+          "correct": false,
+          "why": "Hyperkalemia requires identifying the cause, but potassium level alone does not establish metabolic acidosis. The vignette provides normal renal function and no evidence of acidemia.",
+          "would_make_right": "Add arterial blood gas showing pH 7.25 with low bicarbonate to support acidosis-driven hyperkalemia."
+        },
+        {
+          "letter": "D",
+          "text": "Use urine anion gap to determine if the potassium elevation is from renal tubular acidosis",
+          "correct": false,
+          "why": "Urine anion gap helps evaluate distal or proximal renal tubular acidosis, but the key issue here is confirming whether hyperkalemia is real versus artifactual. The question tests repeat sampling, not RTA classification.",
+          "would_make_right": "Include metabolic acidosis on blood gas and hypothetically dysrenal acidification findings; then urine anion gap would be relevant."
+        },
+        {
+          "letter": "E",
+          "text": "Order a potassium level using plasma water content correction",
+          "correct": false,
+          "why": "There is no standard clinical approach for 'plasma water correction' to resolve suspected hemolysis-artifact hyperkalemia. The validated step is repeat testing with proper specimen handling.",
+          "would_make_right": "Replace the current scenario with a mention of a known reference laboratory correction method; otherwise this remains unsupported."
+        }
+      ],
+      "rule": "When potassium seems falsely elevated, repeat it from a properly handled specimen before concluding it is artifact.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Renal Physiology/Hyperkalemia evaluation section",
+        "Clinical diagnostic approach to pseudohyperkalemia due to hemolysis"
+      ],
+      "id": "renal-hyperkalemia-evaluation-a-clinician-blames",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-30",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

@@ -24308,6 +24308,65 @@
         "date": "2026-12-30",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "renal",
+      "topic": "Hyperkalemia Causes",
+      "difficulty": 3,
+      "hook": "“Is this hyperkalemia from adrenal failure?”",
+      "key_finding": "ECG: peaked T waves, widened QRS",
+      "vignette": "A 62-year-old man is brought to the ED for palpitations and weakness after taking an over-the-counter potassium supplement. He has hypertension treated with lisinopril. Vitals are: BP 148/86 mmHg, HR 58/min, RR 16/min, T 37.0°C. Exam shows no hypotension and no hyperpigmentation. ECG demonstrates peaked T waves followed by widening of the QRS complex. Labs: serum potassium 6.4 mEq/L, sodium 140 mEq/L, bicarbonate 22 mEq/L, creatinine 1.0 mg/dL. Glucose is normal.",
+      "short_vignette": "Man on lisinopril takes potassium supplement; K 6.4, creatinine normal, ECG peaked T waves with QRS widening.",
+      "stem": "Which management step best targets the mechanism causing this patient’s hyperkalemia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Stop lisinopril and treat with IV insulin plus glucose",
+          "correct": true,
+          "why": "ACE inhibitor blockade reduces aldosterone, decreasing renal potassium excretion. Insulin (with glucose to prevent hypoglycemia) drives potassium into cells, rapidly lowering serum potassium while addressing the immediate risk.",
+          "would_make_right": "Replace the supplement with a recent increase in lisinopril dose and keep creatinine normal; the best answer would still be stopping the ACE inhibitor and giving insulin plus glucose."
+        },
+        {
+          "letter": "B",
+          "text": "Give IV hydrocortisone for presumed primary adrenal insufficiency",
+          "correct": false,
+          "why": "Primary adrenal insufficiency causes hyperkalemia via low aldosterone, but this patient has normal creatinine, no hypotension, and no hyperpigmentation. The vignette points to medication/supplement-related potassium excess rather than aldosterone deficiency.",
+          "would_make_right": "Add hypotension (eg, BP 86/55 mmHg), diffuse hyperpigmentation, and low cortisol/ACTH findings; hydrocortisone would then be best."
+        },
+        {
+          "letter": "C",
+          "text": "Administer an opioid antagonist",
+          "correct": false,
+          "why": "Opioid antagonists reverse opioid-induced respiratory depression and do not lower serum potassium or correct impaired potassium handling.",
+          "would_make_right": "Change presentation to opioid overdose with bradypnea and normal potassium; then opioid antagonist would be relevant."
+        },
+        {
+          "letter": "D",
+          "text": "Treat with oral sodium polystyrene sulfonate as first-line",
+          "correct": false,
+          "why": "Sodium polystyrene can increase colonic potassium excretion, but this patient has ECG changes indicating urgent hyperkalemia requiring immediate membrane stabilization and intracellular shift.",
+          "would_make_right": "Remove ECG abnormalities and symptoms, and add stable mild hyperkalemia (eg, K 5.6) without ECG changes; then a potassium-binding strategy could be first-line."
+        },
+        {
+          "letter": "E",
+          "text": "Start high-dose loop diuretics to increase renal potassium loss",
+          "correct": false,
+          "why": "Loop diuretics can promote potassium excretion, but with normal creatinine and an acute ECG-threatening situation, the fastest life-saving mechanism is intracellular shifting and stabilization, not relying on diuresis.",
+          "would_make_right": "Add severe volume overload with decreased urine output and persistent hyperkalemia after initial intracellular shift; then adding a loop diuretic would be justified."
+        }
+      ],
+      "rule": "Life-threatening hyperkalemia with ECG changes requires immediate stabilization and rapid potassium shift into cells.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Renal Physiology and Electrolytes (Hyperkalemia)",
+        "ACC/AHA or ATLS guidance on hyperkalemia management (ECG-guided urgency)"
+      ],
+      "id": "renal-hyperkalemia-causes-is-this-hyperkalem",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-30",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

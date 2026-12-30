@@ -1,13 +1,13 @@
 {
   "brand": "WARD ROUNDS",
   "handle": "@wardrounds",
-  "timestamp": "20261229_113649",
-  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261229_113649.mp4",
-  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261229_113649_short.mp4",
-  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261229_113649.jpg",
-  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261229_113649.srt",
-  "title": "USMLE Step 1: This headache is sudden—don’t confuse meningitis with… — 3 Questions",
-  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Subarachnoid Hemorrhage\n04:00  Q2 · Acute Coronary Syndrome Pathophysiology\n08:00  Q3 · Tetralogy Of Fallot\n\nSOURCES\n· First Aid for the USMLE Step 1 - Neurology: Subarachnoid Hemorrhage\n· ACEP Clinical Policy: Aneurysmal Subarachnoid Hemorrhage evaluation\n· First Aid for the USMLE Step 1 - Cardiology: Acute Coronary Syndromes\n· ACC/AHA Guideline for the Management of Patients With Non–ST-Elevation Acute Coronary Syndromes\n· First Aid for the USMLE Step 1 - Cardiovascular Pathology (Congenital Heart Disease)\n· Goljan/robust congenital heart disease embryology summaries (neural crest and outflow tract development)\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
+  "timestamp": "20261230_110918",
+  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261230_110918.mp4",
+  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261230_110918_short.mp4",
+  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261230_110918.jpg",
+  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261230_110918.srt",
+  "title": "USMLE Step 1: Don’t confuse monoclonal plasma cell protein with iron… — 3 Questions",
+  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Multiple Myeloma\n04:00  Q2 · Rabies Pathogenesis and CNS Invasion\n08:00  Q3 · Metformin Pharmacology in Type 2 Diabetes\n\nSOURCES\n· First Aid for the USMLE Step 1 - Hematology/Oncology: Multiple Myeloma\n· IM/hematology review: Plasma cell dyscrasias (electrophoresis, light-chain disease, end-organ damage)\n· First Aid for the USMLE Step 1 - Neurology: Rabies\n· CDC Rabies Postexposure Prophylaxis and Transmission\n· First Aid for the USMLE Step 1 - Endocrinology: Diabetes Mellitus\n· ADA Standards of Care (pharmacologic therapy overview)\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
   "tags": [
     "usmle",
     "usmle step 1",
@@ -17,21 +17,22 @@
     "question bank",
     "medical student",
     "vignette",
-    "subarachnoid hemorrhage",
+    "multiple myeloma",
+    "hematology",
+    "rabies pathogenesis and cns invasion",
     "neurology",
-    "acute coronary syndrome pathophysiology",
-    "cardiology",
-    "tetralogy of fallot"
+    "metformin pharmacology in type 2 diabetes",
+    "endocrine"
   ],
-  "hashtags": "#usmle #step1 #medschool #medicaleducation #neuro",
-  "duration_seconds": 672.28,
-  "minutes": 11.2,
-  "render_minutes": 18.39,
+  "hashtags": "#usmle #step1 #medschool #medicaleducation #heme",
+  "duration_seconds": 689.74,
+  "minutes": 11.5,
+  "render_minutes": 15.71,
   "scenes": [
     {
       "index": 0,
       "kind": "titlecard",
-      "seconds": 11.3,
+      "seconds": 11.17,
       "beat": "USMLE STEP 1"
     },
     {
@@ -43,25 +44,25 @@
     {
       "index": 2,
       "kind": "prose",
-      "seconds": 13.77,
+      "seconds": 33.73,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 3,
       "kind": "prose",
-      "seconds": 29.93,
+      "seconds": 19.53,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 4,
       "kind": "keyfind",
-      "seconds": 5.53,
+      "seconds": 4.92,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 5,
       "kind": "prose",
-      "seconds": 5.97,
+      "seconds": 5.2,
       "beat": "THE QUESTION"
     },
     {
@@ -79,73 +80,73 @@
     {
       "index": 8,
       "kind": "reveal",
-      "seconds": 4.67,
+      "seconds": 7.55,
       "beat": "THE ANSWER"
     },
     {
       "index": 9,
       "kind": "elim",
-      "seconds": 19.13,
+      "seconds": 15.77,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 10,
       "kind": "elim",
-      "seconds": 24.87,
+      "seconds": 27.5,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 11,
       "kind": "elim",
-      "seconds": 28.8,
+      "seconds": 25.83,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 12,
       "kind": "elim",
-      "seconds": 27.47,
+      "seconds": 33.13,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 13,
       "kind": "elim",
-      "seconds": 28.47,
+      "seconds": 29.7,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 14,
       "kind": "prose",
-      "seconds": 10.97,
+      "seconds": 7.85,
       "beat": "THE RULE"
     },
     {
       "index": 15,
       "kind": "titlecard",
-      "seconds": 8.48,
+      "seconds": 9.41,
       "beat": "QUESTION 2 OF 3"
     },
     {
       "index": 16,
       "kind": "prose",
-      "seconds": 22.2,
+      "seconds": 20.8,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 17,
       "kind": "prose",
-      "seconds": 20.47,
+      "seconds": 22.2,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 18,
       "kind": "keyfind",
-      "seconds": 4.41,
+      "seconds": 4.85,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 19,
       "kind": "prose",
-      "seconds": 5.76,
+      "seconds": 5.88,
       "beat": "THE QUESTION"
     },
     {
@@ -163,73 +164,73 @@
     {
       "index": 22,
       "kind": "reveal",
-      "seconds": 7.48,
+      "seconds": 6.53,
       "beat": "THE ANSWER"
     },
     {
       "index": 23,
       "kind": "elim",
-      "seconds": 22.27,
+      "seconds": 18.13,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 24,
       "kind": "elim",
-      "seconds": 26.03,
+      "seconds": 27.4,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 25,
       "kind": "elim",
-      "seconds": 29.6,
+      "seconds": 28.9,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 26,
       "kind": "elim",
-      "seconds": 27.07,
+      "seconds": 29.93,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 27,
       "kind": "elim",
-      "seconds": 28.37,
+      "seconds": 26.0,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 28,
       "kind": "prose",
-      "seconds": 9.15,
+      "seconds": 7.39,
       "beat": "THE RULE"
     },
     {
       "index": 29,
       "kind": "titlecard",
-      "seconds": 8.5,
+      "seconds": 9.75,
       "beat": "QUESTION 3 OF 3"
     },
     {
       "index": 30,
       "kind": "prose",
-      "seconds": 23.23,
+      "seconds": 21.47,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 31,
       "kind": "prose",
-      "seconds": 21.8,
+      "seconds": 20.43,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 32,
       "kind": "keyfind",
-      "seconds": 5.39,
+      "seconds": 5.71,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 33,
       "kind": "prose",
-      "seconds": 4.9,
+      "seconds": 6.6,
       "beat": "THE QUESTION"
     },
     {
@@ -247,43 +248,43 @@
     {
       "index": 36,
       "kind": "reveal",
-      "seconds": 5.51,
+      "seconds": 6.25,
       "beat": "THE ANSWER"
     },
     {
       "index": 37,
       "kind": "elim",
-      "seconds": 15.73,
+      "seconds": 19.17,
       "beat": "WHY A IS RIGHT"
     },
     {
       "index": 38,
       "kind": "elim",
-      "seconds": 25.27,
+      "seconds": 28.53,
       "beat": "WHY B IS WRONG"
     },
     {
       "index": 39,
       "kind": "elim",
-      "seconds": 31.03,
+      "seconds": 28.53,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 40,
       "kind": "elim",
-      "seconds": 33.17,
+      "seconds": 31.0,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 41,
       "kind": "elim",
-      "seconds": 27.3,
+      "seconds": 33.8,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 42,
       "kind": "prose",
-      "seconds": 7.43,
+      "seconds": 8.31,
       "beat": "THE RULE"
     },
     {
@@ -293,24 +294,24 @@
       "beat": "NEXT"
     }
   ],
-  "caption_cues": 229,
+  "caption_cues": 235,
   "questions": [
     {
-      "id": "neuro-subarachnoid-hemorrhage-this-headache-is-s",
+      "id": "heme-multiple-myeloma-don-t-confuse-mono",
+      "system": "heme",
+      "topic": "Multiple Myeloma",
+      "correct": "A"
+    },
+    {
+      "id": "neuro-rabies-pathogenesis-and-cns-invasion-this-sounds-like-i",
       "system": "neuro",
-      "topic": "Subarachnoid Hemorrhage",
+      "topic": "Rabies Pathogenesis and CNS Invasion",
       "correct": "A"
     },
     {
-      "id": "cardiology-acute-coronary-syndrome-pathophysiology-a-patient-s-tropon",
-      "system": "cardiology",
-      "topic": "Acute Coronary Syndrome Pathophysiology",
-      "correct": "A"
-    },
-    {
-      "id": "cardiology-tetralogy-of-fallot-a-cyanotic-infant-",
-      "system": "cardiology",
-      "topic": "Tetralogy Of Fallot",
+      "id": "endocrine-metformin-pharmacology-in-type-2-diabete-someone-suggests-m",
+      "system": "endocrine",
+      "topic": "Metformin Pharmacology in Type 2 Diabetes",
       "correct": "A"
     }
   ],

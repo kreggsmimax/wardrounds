@@ -24131,6 +24131,183 @@
         "date": "2026-12-30",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Statin Mechanism: HMG-CoA Reductase Inhibition",
+      "difficulty": 2,
+      "hook": "Hearing “cholesterol drops with statins” — students mix up what statins actually inhibit, right?",
+      "key_finding": "↓ LDL via ↓ hepatic cholesterol",
+      "vignette": "A 58-year-old man with hyperlipidemia is started on therapy and asks what the medication changes inside the liver. Two months later, his LDL-C decreased from 190 mg/dL to 110 mg/dL. He has no muscle symptoms. Labs show normal AST/ALT and normal fasting glucose. Which intracellular process is most directly inhibited by this drug in hepatocytes?",
+      "short_vignette": "58M started statin; LDL 190→110. Normal liver enzymes. Which hepatocyte process is inhibited?",
+      "stem": "Which intracellular enzyme is statins most directly inhibiting in hepatocytes to lower LDL-C?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "HMG-CoA reductase in the mevalonate pathway",
+          "correct": true,
+          "why": "Statins competitively inhibit HMG-CoA reductase, decreasing hepatic cholesterol synthesis. Lower intracellular cholesterol increases LDL receptor expression, raising LDL clearance.",
+          "would_make_right": "Change the vignette wording to include “mechanism in hepatocytes” and keep the LDL drop and normal AST/ALT."
+        },
+        {
+          "letter": "B",
+          "text": "Acetyl-CoA carboxylase, reducing fatty acid synthesis",
+          "correct": false,
+          "why": "Acetyl-CoA carboxylase inhibition would reduce fatty acid synthesis but is not the primary mechanism used to lower LDL-C clinically. It also does not directly explain LDL receptor upregulation.",
+          "would_make_right": "Replace the question focus with triglyceride lowering and hepatic fatty acid synthesis, and remove the LDL-specific improvement."
+        },
+        {
+          "letter": "C",
+          "text": "Niemann-Pick C1–like 1 (NPC1L1) transporter in the intestine",
+          "correct": false,
+          "why": "NPC1L1 inhibition decreases intestinal cholesterol absorption, primarily affecting absorption rather than hepatic cholesterol synthesis and LDL receptor regulation. The classic statin mechanism is different.",
+          "would_make_right": "Change the therapy to “intestinal cholesterol absorption blocker” and add clues suggesting fat-soluble cholesterol malabsorption."
+        },
+        {
+          "letter": "D",
+          "text": "Cholesterol 7α-hydroxylase, increasing bile acid synthesis",
+          "correct": false,
+          "why": "Increasing bile acid synthesis is characteristic of bile acid–targeting strategies, which can indirectly lower cholesterol. Statins do not directly activate cholesterol 7α-hydroxylase.",
+          "would_make_right": "Alter the vignette to mention bile acid sequestration or bile acid–specific therapy, then ask about bile acid synthesis."
+        },
+        {
+          "letter": "E",
+          "text": "Hepatic LDL receptor degradation via PCSK9 activation",
+          "correct": false,
+          "why": "Activating PCSK9 would reduce LDL receptor availability and tend to increase LDL-C. Statins generally lower LDL-C by increasing LDL receptor expression.",
+          "would_make_right": "Change the therapy to a drug that increases PCSK9 activity and expect LDL-C to rise rather than fall."
+        }
+      ],
+      "rule": "Statins lower LDL-C by inhibiting HMG-CoA reductase, decreasing hepatic cholesterol synthesis and increasing LDL receptor expression.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Drugs Used to Treat Hyperlipidemias",
+        "ACC/AHA guideline overview (statin mechanism and LDL receptor upregulation concept)"
+      ],
+      "id": "pharm-statin-mechanism-hmg-coa-reductase-inhib-hearing-cholestero",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-30",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Pharmacokinetics of Antiepileptic Drugs",
+      "difficulty": 2,
+      "hook": "He asks if valproate works like carbamazepine—ignoring which antiepileptics alter hepatic metabolism.",
+      "key_finding": "New rash after starting enzyme-inducer",
+      "vignette": "A 29-year-old man with focal seizures has been taking carbamazepine for 2 months. He is also prescribed warfarin for a recent venous thromboembolism, and his INR has stabilized at 2.3. One week after starting phenobarbital for breakthrough seizures, he returns with bruising and an INR of 1.1. Vitals are BP 118/72 mmHg and HR 86/min. Liver transaminases are normal. Which medication interaction best explains the INR drop?",
+      "short_vignette": "After adding phenobarbital to stable warfarin on carbamazepine, INR drops (2.3 to 1.1), suggesting enzyme induction.",
+      "stem": "Which mechanism best explains the drop in INR after adding phenobarbital?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Phenobarbital induces hepatic CYP enzymes, increasing warfarin clearance",
+          "correct": true,
+          "why": "Phenobarbital is an enzyme inducer that increases metabolism of many drugs, including warfarin, lowering INR. Enzyme induction lowers drug levels and anticoagulant effect.",
+          "would_make_right": "Change phenobarbital to a known enzyme inducer (keep INR drop) and specify warfarin is metabolized by CYP pathways."
+        },
+        {
+          "letter": "B",
+          "text": "Phenobarbital inhibits hepatic CYP enzymes, decreasing warfarin clearance",
+          "correct": false,
+          "why": "Inhibition would increase warfarin levels and raise INR, causing more bleeding. The vignette shows the opposite (INR falls).",
+          "would_make_right": "Make the INR rise instead (e.g., 2.3 to 4.6) and keep phenobarbital as the only new medication."
+        },
+        {
+          "letter": "C",
+          "text": "Carbamazepine reduces warfarin absorption in the intestine",
+          "correct": false,
+          "why": "The key time relationship is after starting phenobarbital, not carbamazepine, and there is no evidence of malabsorption. Absorption changes would not be described as stable then suddenly drop specifically with a new hepatic inducer.",
+          "would_make_right": "Add a vignette detail like diarrhea/malabsorption after carbamazepine and remove phenobarbital."
+        },
+        {
+          "letter": "D",
+          "text": "Phenobarbital displaces warfarin from albumin, increasing free warfarin",
+          "correct": false,
+          "why": "Displacement increases anticoagulant effect and would raise INR. The patient’s INR decreased, arguing for reduced effect rather than increased free drug.",
+          "would_make_right": "Change INR to increase after phenobarbital initiation while keeping warfarin constant."
+        },
+        {
+          "letter": "E",
+          "text": "Phenobarbital causes warfarin–vitamin K antagonism via irreversible binding",
+          "correct": false,
+          "why": "Warfarin’s mechanism is vitamin K epoxide reductase inhibition. Phenobarbital does not directly change the vitamin K target through irreversible binding; the pattern is consistent with increased clearance.",
+          "would_make_right": "Replace warfarin with a drug acting on a different target and remove the INR-clearing pattern."
+        }
+      ],
+      "rule": "Enzyme-inducing antiepileptics decrease levels of concurrently used drugs metabolized by hepatic CYPs, lowering their effects.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Antiepileptic Drugs",
+        "Enzyme-inducing vs enzyme-inhibiting drug interactions (USMLE pharmacology principles)"
+      ],
+      "id": "neuro-pharmacokinetics-of-antiepileptic-drugs-he-asks-if-valproa",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-30",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Asthma Bronchoconstriction Mediators",
+      "difficulty": 2,
+      "hook": "He thinks asthma is fixed by antihistamines, but symptoms are driven by leukotrienes instead—what’s the best target?",
+      "key_finding": "Wheezing after allergen exposure",
+      "vignette": "A 19-year-old man has recurrent episodes of shortness of breath, wheezing, and nonproductive cough after playing soccer outdoors. He reports symptoms worsen at night and improve with an inhaled beta-agonist. Vitals are T 36.8°C, HR 108/min, RR 24/min, BP 118/72 mmHg, SpO2 95% on room air. Lung exam shows diffuse expiratory wheezes. Spirometry later shows reversible airflow obstruction. Which mediator pathway best explains his bronchoconstriction during this acute episode?",
+      "short_vignette": "Teen with episodic nocturnal wheeze after outdoor exposure; reversible obstruction. Which mediator best explains bronchoconstriction in asthma?",
+      "stem": "During acute asthma symptoms, which mediator pathway primarily causes bronchoconstriction?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Mast cell histamine binding H1 receptors",
+          "correct": false,
+          "why": "Asthma bronchoconstriction is more strongly linked to cysteinyl leukotrienes causing prolonged airway smooth muscle constriction. Histamine can contribute to allergy symptoms but is not the primary driver of asthma bronchospasm.",
+          "would_make_right": "Change the vignette to describe prominent urticaria and itching without wheezing, with no reversible airflow obstruction, after a known histamine-mediated reaction."
+        },
+        {
+          "letter": "B",
+          "text": "Mast cell leukotrienes binding CysLT1 receptors",
+          "correct": true,
+          "why": "Cysteinyl leukotrienes (LTC4, LTD4, LTE4) produced during allergic inflammation cause sustained bronchoconstriction and airway edema, worsening wheeze and airflow obstruction.",
+          "would_make_right": "Add that his symptoms rapidly worsen with allergen exposure and that an anti-leukotriene (e.g., CysLT1 antagonist) would be expected to improve wheezing and airflow."
+        },
+        {
+          "letter": "C",
+          "text": "Neutrophil proteases damaging alveolar epithelium",
+          "correct": false,
+          "why": "Neutrophil protease injury is characteristic of certain inflammatory lung diseases but not the mediator-driven bronchoconstriction pattern of asthma. The vignette specifically suggests reversible obstruction.",
+          "would_make_right": "Change the vignette to severe diffuse parenchymal infiltrates with hypoxemia and a lack of reversible obstruction, suggesting alveolar injury rather than bronchospasm."
+        },
+        {
+          "letter": "D",
+          "text": "Parasympathetic acetylcholine binding muscarinic M3 receptors",
+          "correct": false,
+          "why": "Acetylcholine contributes to bronchial smooth muscle contraction, but in asthma the hallmark inflammatory mediator driving acute bronchoconstriction is the cysteinyl leukotriene pathway during allergic episodes.",
+          "would_make_right": "Change the vignette to isolated cholinergic bronchospasm after a clear muscarinic agonist or anticholinesterase exposure, without evidence of allergic inflammation."
+        },
+        {
+          "letter": "E",
+          "text": "Increased airway macrophage nitric oxide production",
+          "correct": false,
+          "why": "Macrophage-derived nitric oxide is not the primary mediator responsible for acute asthma bronchoconstriction and reversible wheeze described in the vignette.",
+          "would_make_right": "Replace the scenario with a disease explicitly characterized by macrophage-driven nitric oxide overproduction causing bronchospasm, with supportive findings."
+        }
+      ],
+      "rule": "In acute allergic asthma, cysteinyl leukotrienes drive sustained bronchoconstriction and airway edema.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory Infections/Respiratory Pharmacology section (Asthma)",
+        "GINA guideline (asthma pathophysiology overview)"
+      ],
+      "id": "resp-asthma-bronchoconstriction-mediators-he-thinks-asthma-i",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-30",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

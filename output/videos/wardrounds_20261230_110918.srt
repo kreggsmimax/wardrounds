@@ -1,0 +1,939 @@
+1
+00:00:00,100 --> 00:00:01,434
+This is Ward Rounds.
+
+2
+00:00:01,668 --> 00:00:03,713
+Step 1, question by question.
+
+3
+00:00:03,945 --> 00:00:05,845
+Today's set has 3 questions.
+
+4
+00:00:06,076 --> 00:00:08,201
+Pause whenever you need to, and commit to
+
+5
+00:00:08,221 --> 00:00:10,161
+an answer before the explanation.
+
+6
+00:00:11,267 --> 00:00:13,931
+Don’t confuse monoclonal plasma cell protein
+
+7
+00:00:13,951 --> 00:00:15,798
+with iron deficiency anemia.
+
+8
+00:00:16,032 --> 00:00:17,630
+This one is hematology.
+
+9
+00:00:17,861 --> 00:00:19,090
+Question 1 of 3.
+
+10
+00:00:19,790 --> 00:00:22,691
+A 62-year-old man presents with 3 months of
+
+11
+00:00:22,711 --> 00:00:24,650
+worsening back pain and fatigue.
+
+12
+00:00:24,884 --> 00:00:27,614
+He reports recurrent infections and increasing
+
+13
+00:00:27,634 --> 00:00:32,021
+thirst and urination. Vitals are T 37.4 C,
+
+14
+00:00:32,134 --> 00:00:39,258
+HR 96/min, BP 118/72 mm Hg, RR 16/min,
+
+15
+00:00:39,529 --> 00:00:42,140
+SpO2 99% on room air.
+
+16
+00:00:42,371 --> 00:00:49,088
+Labs show hemoglobin 9.1 g/dL, creatinine 2.0
+
+17
+00:00:49,108 --> 00:00:49,658
+mg/dL, calcium 10.9 mg/dL.
+
+18
+00:00:53,523 --> 00:00:55,450
+Peripheral smear demonstrates rouleaux
+
+19
+00:00:55,470 --> 00:01:00,427
+formation. Serum total protein is 9.8 g/dL with
+
+20
+00:01:00,447 --> 00:01:05,400
+albumin 3.1 g/dL; serum electrophoresis reveals
+
+21
+00:01:05,420 --> 00:01:07,676
+a narrow-based spike in the gamma region.
+
+22
+00:01:07,907 --> 00:01:10,519
+Urinalysis shows protein consistent with a
+
+23
+00:01:10,539 --> 00:01:12,031
+monoclonal light chain.
+
+24
+00:01:13,056 --> 00:01:14,825
+Here is the finding that decides it.
+
+25
+00:01:15,059 --> 00:01:17,275
+Serum protein gap and rouleaux
+
+26
+00:01:17,930 --> 00:01:20,463
+Which diagnosis best explains his findings of
+
+27
+00:01:20,483 --> 00:01:22,488
+rouleaux and monoclonal spike?
+
+28
+00:01:23,183 --> 00:01:25,640
+Pause here. Commit to an answer before the
+
+29
+00:01:25,660 --> 00:01:26,586
+explanation.
+
+30
+00:01:31,100 --> 00:01:32,448
+The answer is A.
+
+31
+00:01:32,508 --> 00:01:35,291
+Multiple myeloma due to monoclonal plasma cell
+
+32
+00:01:35,311 --> 00:01:37,974
+proliferation producing immunoglobulins.
+
+33
+00:01:38,698 --> 00:01:41,705
+Option A. Multiple myeloma due to monoclonal
+
+34
+00:01:41,725 --> 00:01:43,810
+plasma cell proliferation producing
+
+35
+00:01:43,830 --> 00:01:46,457
+immunoglobulins. Rouleaux and a narrow
+
+36
+00:01:46,477 --> 00:01:48,905
+monoclonal spike with light-chain proteinuria
+
+37
+00:01:48,925 --> 00:01:51,681
+indicate an excess of a single immunoglobulin
+
+38
+00:01:51,701 --> 00:01:53,417
+produced by plasma cells.
+
+39
+00:01:54,465 --> 00:01:57,511
+Option B. Iron deficiency anemia causing
+
+40
+00:01:57,531 --> 00:02:00,286
+microcytosis from impaired heme synthesis.
+
+41
+00:02:00,520 --> 00:02:03,987
+The vignette lacks microcytosis/iron studies
+
+42
+00:02:04,007 --> 00:02:07,342
+findings and instead shows hypercalcemia, renal
+
+43
+00:02:07,362 --> 00:02:10,066
+dysfunction, rouleaux, and a monoclonal
+
+44
+00:02:10,086 --> 00:02:13,302
+electrophoresis spike. For B to be the answer,
+
+45
+00:02:13,441 --> 00:02:15,961
+you would need this: Change peripheral smear to
+
+46
+00:02:15,981 --> 00:02:19,342
+marked microcytosis with low ferritin and remove
+
+47
+00:02:19,362 --> 00:02:20,749
+the monoclonal spike.
+
+48
+00:02:21,965 --> 00:02:25,195
+Option C. Chronic lymphocytic leukemia causing
+
+49
+00:02:25,215 --> 00:02:29,250
+lymphadenopathy and hypogammaglobulinemia. CLL
+
+50
+00:02:29,270 --> 00:02:31,869
+is associated with small mature lymphocytes and
+
+51
+00:02:31,889 --> 00:02:34,632
+often low immunoglobulins, not a monoclonal
+
+52
+00:02:34,652 --> 00:02:36,908
+spike with rouleaux. For C to be the
+
+53
+00:02:36,928 --> 00:02:39,356
+answer, you would need this: Replace the
+
+54
+00:02:39,376 --> 00:02:41,724
+electrophoresis monoclonal spike with
+
+55
+00:02:41,744 --> 00:02:44,106
+hypogammaglobulinemia and add diffuse
+
+56
+00:02:44,126 --> 00:02:46,710
+lymphadenopathy with lymphocytosis.
+
+57
+00:02:47,798 --> 00:02:51,318
+Option D. Macroglobulinemia due to polyclonal
+
+58
+00:02:51,338 --> 00:02:53,897
+immune activation and broad-based protein
+
+59
+00:02:53,917 --> 00:02:56,926
+elevation. Waldenström macroglobulinemia
+
+60
+00:02:56,946 --> 00:03:00,741
+produces IgM and can cause hyperviscosity, but
+
+61
+00:03:00,761 --> 00:03:03,044
+the vignette centers on light-chain proteinuria
+
+62
+00:03:03,064 --> 00:03:05,860
+with typical myeloma complications (lytic bone
+
+63
+00:03:05,880 --> 00:03:09,425
+pain, hypercalcemia). For D to be the answer,
+
+64
+00:03:09,590 --> 00:03:12,689
+you would need this: Specify IgM monoclonal
+
+65
+00:03:12,709 --> 00:03:15,964
+gammopathy with hyperviscosity symptoms (eg,
+
+66
+00:03:16,143 --> 00:03:19,136
+visual changes) and no hypercalcemia or lytic
+
+67
+00:03:19,156 --> 00:03:19,872
+lesions.
+
+68
+00:03:20,932 --> 00:03:24,070
+Option E. Anemia of chronic inflammation driven
+
+69
+00:03:24,090 --> 00:03:26,726
+by elevated hepcidin and low serum iron.
+
+70
+00:03:26,961 --> 00:03:29,848
+Anemia of chronic inflammation is characterized
+
+71
+00:03:29,868 --> 00:03:33,375
+by low serum iron with normal/high ferritin and
+
+72
+00:03:33,395 --> 00:03:35,901
+does not cause a narrow monoclonal spike or
+
+73
+00:03:35,921 --> 00:03:38,519
+rouleaux from monoclonal immunoglobulins.
+
+74
+00:03:38,750 --> 00:03:40,480
+For E to be the answer, you would
+
+75
+00:03:40,500 --> 00:03:43,664
+need this: Add chronic inflammatory disease labs
+
+76
+00:03:43,684 --> 00:03:46,730
+showing low serum iron and high ferritin, with
+
+77
+00:03:46,750 --> 00:03:49,584
+electrophoresis showing no monoclonal spike.
+
+78
+00:03:50,632 --> 00:03:52,783
+A narrow monoclonal spike on serum
+
+79
+00:03:52,803 --> 00:03:55,375
+electrophoresis plus rouleaux and end-organ
+
+80
+00:03:55,395 --> 00:03:57,782
+damage points to plasma cell dyscrasia.
+
+81
+00:03:58,432 --> 00:04:00,635
+This sounds like it spread through blood, but
+
+82
+00:04:00,655 --> 00:04:03,254
+rabies travels via nerves instead—choose the
+
+83
+00:04:03,274 --> 00:04:05,647
+mechanism. This one is neurology.
+
+84
+00:04:05,879 --> 00:04:07,174
+Question 2 of 3.
+
+85
+00:04:07,888 --> 00:04:10,591
+A 32-year-old man is brought to the ED
+
+86
+00:04:10,611 --> 00:04:12,473
+after a dog bite to his right hand
+
+87
+00:04:12,493 --> 00:04:15,304
+6 weeks ago. He initially washed the wound
+
+88
+00:04:15,324 --> 00:04:18,198
+but did not receive postexposure vaccination.
+
+89
+00:04:18,430 --> 00:04:19,383
+Over 2 days, he develops tingling at the
+
+90
+00:04:19,403 --> 00:04:19,703
+bite site that ascends up his forearm, followed
+
+91
+00:04:19,403 --> 00:04:19,703
+by difficulty swallowing and episodes of painful
+
+92
+00:04:19,403 --> 00:04:19,953
+muscle spasms.
+
+93
+00:04:28,638 --> 00:04:35,630
+Vitals are T 38.1°C, HR 112/min, BP 128/76
+
+94
+00:04:36,769 --> 00:04:41,289
+mmHg, RR 18/min. No respiratory pathogen
+
+95
+00:04:41,309 --> 00:04:44,473
+exposure is reported. CSF shows a mild
+
+96
+00:04:44,493 --> 00:04:47,657
+lymphocytic pleocytosis. What mechanism best
+
+97
+00:04:47,677 --> 00:04:49,840
+explains the progression of his symptoms?
+
+98
+00:04:50,888 --> 00:04:52,656
+Here is the finding that decides it.
+
+99
+00:04:52,890 --> 00:04:55,040
+Ascending paresthesias after bite
+
+100
+00:04:55,742 --> 00:04:57,945
+Which mechanism best explains this patient's
+
+101
+00:04:57,965 --> 00:05:00,905
+ascending neurologic symptoms after a dog bite?
+
+102
+00:05:01,618 --> 00:05:04,074
+Pause here. Commit to an answer before the
+
+103
+00:05:04,094 --> 00:05:05,020
+explanation.
+
+104
+00:05:09,535 --> 00:05:10,816
+The answer is A.
+
+105
+00:05:11,193 --> 00:05:13,923
+Retrograde transport of virus along peripheral
+
+106
+00:05:13,943 --> 00:05:15,422
+nerves to the CNS.
+
+107
+00:05:16,061 --> 00:05:19,383
+Option A. Retrograde transport of virus along
+
+108
+00:05:19,403 --> 00:05:21,461
+peripheral nerves to the CNS.
+
+109
+00:05:21,692 --> 00:05:24,133
+Rabies typically enters peripheral tissue and
+
+110
+00:05:24,153 --> 00:05:26,475
+travels retrograde through peripheral nerves to
+
+111
+00:05:26,495 --> 00:05:28,198
+the brain and spinal cord.
+
+112
+00:05:28,429 --> 00:05:30,870
+Clinical progression often starts near the bite
+
+113
+00:05:30,890 --> 00:05:33,224
+site with ascending neurologic symptoms.
+
+114
+00:05:34,244 --> 00:05:37,250
+Option B. Hematogenous spread of virus causing
+
+115
+00:05:37,270 --> 00:05:40,158
+primary CNS infection immediately after
+
+116
+00:05:40,178 --> 00:05:43,635
+exposure. Rabies incubation is usually prolonged
+
+117
+00:05:43,655 --> 00:05:46,200
+and symptoms begin near the bite, reflecting
+
+118
+00:05:46,220 --> 00:05:48,056
+peripheral nerve involvement rather than
+
+119
+00:05:48,076 --> 00:05:50,278
+immediate blood-borne CNS seeding.
+
+120
+00:05:50,510 --> 00:05:52,227
+For B to be the answer, you would
+
+121
+00:05:52,247 --> 00:05:55,411
+need this: Make symptoms start within 24 hours
+
+122
+00:05:55,431 --> 00:05:55,731
+of the bite and add evidence of systemic
+
+123
+00:05:55,431 --> 00:05:55,981
+viremia with diffuse abrupt neurologic decline.
+
+124
+00:06:01,644 --> 00:06:05,295
+Option C. Reactivation of latent viral DNA in
+
+125
+00:06:05,315 --> 00:06:07,412
+dorsal root ganglia years later.
+
+126
+00:06:07,647 --> 00:06:10,890
+This describes latency/reactivation patterns
+
+127
+00:06:10,910 --> 00:06:13,612
+typical of herpesviruses, not rabies.
+
+128
+00:06:13,844 --> 00:06:16,087
+Rabies incubation commonly follows a
+
+129
+00:06:16,107 --> 00:06:18,521
+bite-to-nerve trajectory without long-standing
+
+130
+00:06:18,541 --> 00:06:21,021
+latency. For C to be the answer, you
+
+131
+00:06:21,041 --> 00:06:23,166
+would need this: State he had a remote
+
+132
+00:06:23,186 --> 00:06:25,442
+exposure many years ago with complete
+
+133
+00:06:25,462 --> 00:06:27,877
+symptom-free interval and prior serologic
+
+134
+00:06:27,897 --> 00:06:29,481
+evidence of latent infection.
+
+135
+00:06:30,494 --> 00:06:33,619
+Option D. Demyelination of peripheral nerves
+
+136
+00:06:33,639 --> 00:06:36,144
+mediated by autoimmune antibodies.
+
+137
+00:06:36,376 --> 00:06:38,645
+Autoimmune demyelination would suggest a
+
+138
+00:06:38,665 --> 00:06:41,356
+different clinical pattern (eg, symmetric
+
+139
+00:06:41,376 --> 00:06:44,737
+weakness, areflexia) rather than classic rabies
+
+140
+00:06:44,757 --> 00:06:48,066
+features like hydrophobia/dysphagia with painful
+
+141
+00:06:48,086 --> 00:06:50,711
+spasms. For D to be the answer, you
+
+142
+00:06:50,731 --> 00:06:53,671
+would need this: Replace spasms and dysphagia
+
+143
+00:06:53,691 --> 00:06:56,316
+with progressive flaccid weakness and include
+
+144
+00:06:56,336 --> 00:06:59,460
+albuminocytologic dissociation in CSF.
+
+145
+00:07:00,477 --> 00:07:03,194
+Option E. Direct viral destruction of upper
+
+146
+00:07:03,214 --> 00:07:05,865
+motor neurons via intraparenchymal entry at the
+
+147
+00:07:05,885 --> 00:07:09,263
+brainstem. Rabies CNS involvement is secondary
+
+148
+00:07:09,283 --> 00:07:11,788
+to neural transport from the peripheral site,
+
+149
+00:07:11,993 --> 00:07:14,631
+not primary intraparenchymal inoculation at the
+
+150
+00:07:14,651 --> 00:07:17,144
+brainstem. For E to be the answer, you
+
+151
+00:07:17,164 --> 00:07:19,986
+would need this: Specify an inoculation event
+
+152
+00:07:20,006 --> 00:07:23,525
+into brain tissue (eg, neurosurgical exposure)
+
+153
+00:07:23,664 --> 00:07:25,485
+with no peripheral bite history.
+
+154
+00:07:26,477 --> 00:07:29,128
+Rabies classically progresses from the bite site
+
+155
+00:07:29,148 --> 00:07:31,655
+by retrograde peripheral nerve transport to the
+
+156
+00:07:31,675 --> 00:07:33,167
+CNS over weeks.
+
+157
+00:07:33,862 --> 00:07:36,500
+Someone suggests metformin lowers glucose by
+
+158
+00:07:36,520 --> 00:07:38,961
+increasing insulin secretion—what’s the key
+
+159
+00:07:38,981 --> 00:07:41,304
+mechanism? This one is endocrine.
+
+160
+00:07:41,536 --> 00:07:42,897
+Question 3 of 3.
+
+161
+00:07:43,616 --> 00:07:46,610
+A 52-year-old man with obesity and worsening
+
+162
+00:07:46,630 --> 00:07:49,648
+fatigue is diagnosed with type 2 diabetes.
+
+163
+00:07:49,882 --> 00:07:52,902
+Vitals are normal. Labs show fasting plasma
+
+164
+00:07:52,922 --> 00:07:56,257
+glucose 168 mg/dL and HbA1c 8.6%.
+
+165
+00:07:56,277 --> 00:07:56,577
+He has no history of pancreatitis and has
+
+166
+00:07:56,277 --> 00:07:56,827
+not used glucocorticoids.
+
+167
+00:08:05,083 --> 00:08:09,497
+Renal function shows creatinine 0.9 mg/dL and
+
+168
+00:08:09,517 --> 00:08:09,817
+eGFR 92 mL/min/1.73m². His physician considers
+
+169
+00:08:09,517 --> 00:08:09,817
+starting pharmacotherapy and asks which
+
+170
+00:08:09,517 --> 00:08:09,817
+mechanism is primarily responsible for
+
+171
+00:08:09,517 --> 00:08:10,067
+metformin’s glucose-lowering effect.
+
+172
+00:08:25,516 --> 00:08:27,285
+Here is the finding that decides it.
+
+173
+00:08:27,519 --> 00:08:30,524
+Elevated HbA1c despite obesity
+
+174
+00:08:31,230 --> 00:08:33,474
+Which mechanism best explains metformin’s
+
+175
+00:08:33,494 --> 00:08:36,105
+primary glucose-lowering effect in type 2
+
+176
+00:08:36,125 --> 00:08:37,117
+diabetes?
+
+177
+00:08:37,826 --> 00:08:40,283
+Pause here. Commit to an answer before the
+
+178
+00:08:40,303 --> 00:08:41,229
+explanation.
+
+179
+00:08:45,793 --> 00:08:47,035
+The answer is A.
+
+180
+00:08:47,267 --> 00:08:50,405
+Decreased hepatic gluconeogenesis via AMPK
+
+181
+00:08:50,425 --> 00:08:51,325
+activation.
+
+182
+00:08:51,991 --> 00:08:55,563
+Option A. Decreased hepatic gluconeogenesis via
+
+183
+00:08:55,583 --> 00:08:58,919
+AMPK activation. Metformin primarily lowers
+
+184
+00:08:58,939 --> 00:09:01,103
+blood glucose by reducing hepatic
+
+185
+00:09:01,123 --> 00:09:03,892
+gluconeogenesis, largely through AMPK
+
+186
+00:09:03,912 --> 00:09:07,366
+activation. This improves fasting plasma glucose
+
+187
+00:09:07,386 --> 00:09:10,128
+without directly increasing insulin secretion.
+
+188
+00:09:11,208 --> 00:09:14,662
+Option B. Increased pancreatic insulin secretion
+
+189
+00:09:14,682 --> 00:09:16,779
+by closing KATP channels.
+
+190
+00:09:17,013 --> 00:09:19,730
+Closing KATP channels is the mechanism of
+
+191
+00:09:19,750 --> 00:09:22,743
+sulfonylureas and meglitinides. Those drugs
+
+192
+00:09:22,763 --> 00:09:25,020
+increase insulin release and can cause
+
+193
+00:09:25,040 --> 00:09:28,058
+hypoglycemia by stimulating the pancreas.
+
+194
+00:09:28,290 --> 00:09:30,033
+For B to be the answer, you would
+
+195
+00:09:30,053 --> 00:09:32,414
+need this: Change the drug discussed from
+
+196
+00:09:32,434 --> 00:09:36,190
+metformin to a sulfonylurea (eg, glyburide)
+
+197
+00:09:36,500 --> 00:09:38,703
+while keeping the rest of the stem identical.
+
+198
+00:09:39,741 --> 00:09:42,695
+Option C. Increased intestinal glucose
+
+199
+00:09:42,715 --> 00:09:45,326
+absorption by inhibiting disaccharidases.
+
+200
+00:09:45,560 --> 00:09:48,303
+Disaccharidase inhibition is characteristic of
+
+201
+00:09:48,323 --> 00:09:51,342
+acarbose. Metformin does not act in the gut
+
+202
+00:09:51,362 --> 00:09:53,407
+to block carbohydrate breakdown/absorption.
+
+203
+00:09:54,639 --> 00:09:56,356
+For C to be the answer, you would
+
+204
+00:09:56,376 --> 00:09:59,579
+need this: Specify the medication is acarbose
+
+205
+00:09:59,599 --> 00:10:01,776
+and include postprandial symptoms/food-related
+
+206
+00:10:02,731 --> 00:10:05,329
+spikes; then intestinal carbohydrate
+
+207
+00:10:05,349 --> 00:10:07,210
+malabsorption becomes relevant.
+
+208
+00:10:08,225 --> 00:10:11,718
+Option D. Reduced renal glucose reabsorption by
+
+209
+00:10:11,738 --> 00:10:14,862
+blocking SGLT2 in proximal tubules.
+
+210
+00:10:15,093 --> 00:10:18,613
+Blocking SGLT2 causes glucosuria and lowers
+
+211
+00:10:18,633 --> 00:10:20,730
+glucose through renal mechanisms.
+
+212
+00:10:20,962 --> 00:10:24,481
+That is the primary action of SGLT2 inhibitors,
+
+213
+00:10:24,501 --> 00:10:27,164
+not metformin. For D to be the answer,
+
+214
+00:10:27,317 --> 00:10:29,770
+you would need this: Replace metformin with an
+
+215
+00:10:29,790 --> 00:10:32,981
+SGLT2 inhibitor in the vignette and ask about
+
+216
+00:10:33,001 --> 00:10:35,770
+glucosuria mechanism; the correct answer would
+
+217
+00:10:35,790 --> 00:10:38,204
+shift to SGLT2 blockade.
+
+218
+00:10:39,275 --> 00:10:42,544
+Option E. Decreased hepatic glucose output by
+
+219
+00:10:42,564 --> 00:10:44,740
+increasing insulin receptor signaling.
+
+220
+00:10:44,975 --> 00:10:47,731
+Directly increasing insulin receptor signaling
+
+221
+00:10:47,751 --> 00:10:50,190
+is not metformin’s primary mechanism.
+
+222
+00:10:50,422 --> 00:10:53,178
+While insulin sensitivity can improve, the key
+
+223
+00:10:53,198 --> 00:10:55,442
+described mechanism for metformin is
+
+224
+00:10:55,462 --> 00:10:58,848
+AMPK-mediated suppression of gluconeogenesis.
+
+225
+00:10:59,080 --> 00:11:00,784
+For E to be the answer, you would
+
+226
+00:11:00,804 --> 00:11:02,652
+need this: Change the question to
+
+227
+00:11:02,672 --> 00:11:06,297
+thiazolidinediones (eg, pioglitazone) and add
+
+228
+00:11:06,317 --> 00:11:08,849
+peripheral insulin resistance findings; then
+
+229
+00:11:08,869 --> 00:11:12,019
+increased transcription via PPAR-γ would fit.
+
+230
+00:11:13,075 --> 00:11:15,607
+For type 2 diabetes, match the drug to
+
+231
+00:11:15,627 --> 00:11:18,489
+its primary glucose-lowering mechanism rather
+
+232
+00:11:18,509 --> 00:11:20,685
+than effects on insulin levels alone.
+
+233
+00:11:21,389 --> 00:11:25,727
+Next: Aortic stenosis. Same format, same honesty
+
+234
+00:11:25,747 --> 00:11:27,081
+about the wrong answers.
+
+235
+00:11:27,312 --> 00:11:29,120
+Subscribe so you don't miss it.

@@ -24367,6 +24367,124 @@
         "date": "2026-12-30",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "obgyn",
+      "topic": "Preeclampsia",
+      "difficulty": 3,
+      "hook": "A patient with hypertension is asked why the brain is affected, but the trap is eclampsia’s timing.",
+      "key_finding": "Severe-range BP with proteinuria",
+      "vignette": "A 29-year-old woman at 36 weeks’ gestation presents with new-onset headache and visual spots for 2 hours. Her blood pressure is 168/112 mmHg. Urine dipstick shows 3+ protein, and serum creatinine is 1.2 mg/dL. She has hyperreflexia and mild right upper quadrant tenderness. Fundoscopic exam reveals retinal vessel constriction. She is not in labor. What physiologic process best explains how preeclampsia causes maternal symptoms?",
+      "short_vignette": "At 36 weeks: BP 168/112 with 3+ protein, creatinine 1.2, headache, visual spots. Mechanism of maternal symptoms?",
+      "stem": "Which maternal process most directly causes the neurologic symptoms in preeclampsia?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Endothelial dysfunction leading to vasoconstriction",
+          "correct": true,
+          "why": "Preeclampsia is characterized by generalized endothelial dysfunction and increased vascular tone, producing hypertension and end-organ symptoms. This includes cerebral effects like headache and visual changes.",
+          "would_make_right": "Add cerebral edema symptoms (e.g., worsening headache with elevated BP) while maintaining severe-range BP and proteinuria."
+        },
+        {
+          "letter": "B",
+          "text": "Decreased renin causing low systemic vascular resistance",
+          "correct": false,
+          "why": "Preeclampsia causes increased systemic vascular resistance from vasoconstriction, not decreased resistance. Low vascular tone would not produce severe-range hypertension.",
+          "would_make_right": "Change the vignette to hypotension with low blood pressure and absent proteinuria."
+        },
+        {
+          "letter": "C",
+          "text": "Pregnancy-related physiologic hypervolemia without endothelial injury",
+          "correct": false,
+          "why": "Physiologic pregnancy changes alone do not cause proteinuria and severe-range hypertension. The vignette includes end-organ risk signs consistent with preeclampsia.",
+          "would_make_right": "Remove proteinuria and set BP to <140/90 with normal labs to make physiologic changes plausible."
+        },
+        {
+          "letter": "D",
+          "text": "Venous thromboembolism from inherited thrombophilia",
+          "correct": false,
+          "why": "VTE would be suggested by unilateral leg swelling, pleuritic chest pain, or hypoxia, not by hypertension with proteinuria. Preeclampsia is primarily a vasculopathy/endothelial disorder.",
+          "would_make_right": "Replace headache/visual spots with focal neurologic deficits plus leg swelling and add imaging evidence of thrombosis."
+        },
+        {
+          "letter": "E",
+          "text": "Renal tubular damage causing oliguric acute tubular necrosis",
+          "correct": false,
+          "why": "Acute tubular necrosis typically follows ischemic injury and is not the core mechanism of preeclampsia-related hypertension and cerebral symptoms. The key process is endothelial dysfunction producing vasoconstriction.",
+          "would_make_right": "Add a scenario showing nephrotoxic exposure or prolonged hypotension with rising creatinine and muddy brown casts."
+        }
+      ],
+      "rule": "In preeclampsia, endothelial dysfunction drives vasoconstriction and hypertension, leading to end-organ symptoms.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Ob/Gyn: Preeclampsia/eclampsia",
+        "ACOG Practice Bulletin: Gestational Hypertension and Preeclampsia"
+      ],
+      "id": "obgyn-preeclampsia-a-patient-with-hyp",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-30",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "cardiology",
+      "topic": "HFrEF Treatment: ARB",
+      "difficulty": 2,
+      "hook": "His ejection fraction is low—so you might start an ACE inhibitor, right?",
+      "key_finding": "LVEF 25% with elevated BNP",
+      "vignette": "A 62-year-old man with progressive dyspnea and orthopnea is evaluated in clinic. Vitals are BP 118/74 mmHg, HR 92/min, RR 18/min, SpO2 94% on room air. Echocardiography shows left ventricular ejection fraction of 25%. BNP is 780 pg/mL. He has no history of angioedema but reports a persistent, dry cough for 6 months since starting lisinopril. Basic metabolic panel shows creatinine 1.0 mg/dL and potassium 4.2 mEq/L. Which medication class should be substituted to improve outcomes while avoiding ACE-inhibitor cough?",
+      "short_vignette": "62M with HFrEF (LVEF 25%, BNP 780) developed chronic ACE-inhibitor cough on lisinopril. Normal K/Cr. What replace ACE with?",
+      "stem": "In this patient with HFrEF who developed ACE-inhibitor cough, what class should replace lisinopril to improve outcomes?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Angiotensin receptor blocker (ARB)",
+          "correct": true,
+          "why": "ARBs block the angiotensin II type 1 receptor without increasing bradykinin, so they do not cause the classic ACE-inhibitor cough. In HFrEF, ACE inhibitors and ARBs both reduce mortality and morbidity by interrupting RAAS signaling.",
+          "would_make_right": "Replace lisinopril with an ARB in the vignette after the chronic dry cough, keeping LVEF 25% and normal K/Cr."
+        },
+        {
+          "letter": "B",
+          "text": "Direct renin inhibitor",
+          "correct": false,
+          "why": "Direct renin inhibitors reduce renin activity but are not preferred for HFrEF outcome improvement in place of ACE inhibitors/ARBs. The testable distinction here is ACE-related bradykinin cough rather than renin blockade.",
+          "would_make_right": "Change the scenario to intolerance of both ACE inhibitor and ARB with a specific guideline-driven reason; otherwise ARB remains the intended substitution."
+        },
+        {
+          "letter": "C",
+          "text": "Mineralocorticoid receptor antagonist (MRA)",
+          "correct": false,
+          "why": "MRAs improve outcomes in HFrEF but they do not specifically address ACE-inhibitor cough, which is driven by increased bradykinin. This option tests an incorrect mechanism for symptom cause.",
+          "would_make_right": "Add a contraindication to RAAS blockade (e.g., cannot take ACEI/ARB) and explicitly ask about next-step mortality reduction; remove the emphasis on cough."
+        },
+        {
+          "letter": "D",
+          "text": "Beta-1 selective blocker",
+          "correct": false,
+          "why": "Beta blockers are essential in HFrEF, but they do not replace RAAS interruption after ACE-inhibitor cough. The vignette asks for what substitutes for lisinopril specifically to avoid cough while maintaining RAAS benefit.",
+          "would_make_right": "Ask instead for long-term mortality reduction therapy initiation and remove the question about avoiding ACE-inhibitor cough."
+        },
+        {
+          "letter": "E",
+          "text": "Hydralazine plus isosorbide dinitrate",
+          "correct": false,
+          "why": "This combination can improve outcomes in select HFrEF patients (classically those who cannot tolerate ACEI/ARB), but it does not directly solve the bradykinin-mediated ACE-inhibitor cough problem as the intended substitution. The stem specifically targets replacing lisinopril.",
+          "would_make_right": "State he is intolerant to both ACE inhibitor and ARB (eg, angioedema) and remove lisinopril cough as the sole issue."
+        }
+      ],
+      "rule": "In HFrEF, ACE-inhibitor cough is bradykinin-mediated; substitute an ARB to keep RAAS blockade without bradykinin effects.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - <section>",
+        "ACC/AHA Heart Failure guideline"
+      ],
+      "id": "cardiology-hfref-treatment-arb-his-ejection-fract",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-30",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

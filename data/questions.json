@@ -24898,6 +24898,183 @@
         "date": "2026-12-31",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "cardiology",
+      "topic": "HFrEF Treatment Target: ACE Inhibitors",
+      "difficulty": 3,
+      "hook": "He asks if we should block beta receptors instead of the renin-angiotensin system—would that help?",
+      "key_finding": "Echo: EF 25%",
+      "vignette": "A 63-year-old man with worsening exertional dyspnea and bilateral leg swelling reports early satiety and fatigue. Vitals are T 36.8°C, BP 108/64 mmHg, HR 96/min, RR 20/min, and SpO2 93% on room air. Exam shows elevated JVP, an S3 gallop, and 2+ pitting edema. Labs show Na+ 132 mEq/L and creatinine 1.1 mg/dL. Transthoracic echocardiography demonstrates an ejection fraction of 25% with global hypokinesis. He is currently not on ACE inhibitors or ARBs. Which medication class most directly improves long-term mortality in this condition?",
+      "short_vignette": "63M with dyspnea/edema, S3, EF 25%—asks which drug class best improves mortality.",
+      "stem": "Which medication class most directly improves long-term mortality in this condition?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "ACE inhibitors",
+          "correct": true,
+          "why": "HFrEF is characterized by maladaptive activation of the renin-angiotensin-aldosterone system, which drives vasoconstriction and remodeling. ACE inhibition reduces angiotensin II and slows progression, improving survival.",
+          "would_make_right": "Add that his hypotension is mild and stable (e.g., SBP around 105–115) without contraindications like bilateral renal artery stenosis."
+        },
+        {
+          "letter": "B",
+          "text": "Loop diuretics as first-line long-term therapy",
+          "correct": false,
+          "why": "Loop diuretics relieve congestion by increasing natriuresis but do not improve long-term mortality. They are mainly for symptom control.",
+          "would_make_right": "Change the question to ask which drug class provides rapid symptom relief of volume overload, not mortality improvement."
+        },
+        {
+          "letter": "C",
+          "text": "Beta-1 selective agonists to increase contractility",
+          "correct": false,
+          "why": "Inotropes that increase adrenergic signaling can worsen arrhythmias and do not provide the survival benefit seen with guideline-directed medical therapy in chronic HFrEF.",
+          "would_make_right": "Replace the chronic HFrEF context with an acute, short-term low-output shock scenario explicitly requiring inotropic support."
+        },
+        {
+          "letter": "D",
+          "text": "Verapamil for rate control and symptom improvement",
+          "correct": false,
+          "why": "Non-dihydropyridine calcium channel blockers (e.g., verapamil) have negative inotropic effects and can worsen HFrEF. Rate control is not the primary survival strategy here.",
+          "would_make_right": "Add atrial fibrillation with specific rapid ventricular response and ask about a safe long-term rate-control strategy in HFrEF."
+        },
+        {
+          "letter": "E",
+          "text": "Hydralazine–isosorbide dinitrate instead of ACE inhibitors",
+          "correct": false,
+          "why": "Hydralazine–isosorbide dinitrate can improve outcomes, but the most direct choice tested for HFrEF mortality benefit is RAAS blockade with ACE inhibitors/ARBs (or ARNI). The vignette does not indicate ACE-inhibitor intolerance.",
+          "would_make_right": "State he has a prior ACE-inhibitor–related angioedema or cannot tolerate ACE inhibitors/ARBs due to renal artery stenosis or severe hyperkalemia."
+        }
+      ],
+      "rule": "In HFrEF, improve survival by blocking maladaptive RAAS signaling rather than only relieving congestion.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiovascular System: Heart Failure",
+        "ACC/AHA Guideline for the Management of Heart Failure"
+      ],
+      "id": "cardiology-hfref-treatment-target-ace-inhibitors-he-asks-if-we-shou",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-31",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "neuro",
+      "topic": "Migraine Prophylaxis Mechanism",
+      "difficulty": 3,
+      "hook": "They think a migraine is treated like epilepsy—choice focuses on blocking sodium channels rather than CGRP pathways.",
+      "key_finding": "Unilateral throbbing headache with photophobia",
+      "vignette": "A 32-year-old woman has 3 migraine attacks per month for 6 months. Each episode is unilateral and throbbing, worsened by light and movement, and is accompanied by nausea. Her neurologic exam is normal between attacks. Today her headache began gradually and reached maximal severity over 1 hour; vital signs are T 37.0°C, HR 86/min, BP 118/72 mmHg. She reports no fever, neck stiffness, or focal deficits. She asks about prevention because acute treatments do not fully help.",
+      "short_vignette": "32F with recurrent unilateral throbbing headaches, photophobia, nausea; normal neuro exam; asks about prevention.",
+      "stem": "Which preventive mechanism is most appropriate for reducing future migraine frequency?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Block CGRP receptors",
+          "correct": true,
+          "why": "CGRP receptor antagonists reduce migraine frequency by interrupting CGRP-mediated vasodilation and neurogenic inflammation. This targets the migraine-specific pathway rather than general excitability.",
+          "would_make_right": "Add: She is considering a CGRP receptor antagonist for prevention of recurrent migraines."
+        },
+        {
+          "letter": "B",
+          "text": "Inhibit carbonic anhydrase",
+          "correct": false,
+          "why": "Carbonic anhydrase inhibitors can cause paresthesias and metabolic acidosis, but they are not the key migraine-prevention mechanism tested here. This reflects a misunderstanding of migraine-specific preventive pathways.",
+          "would_make_right": "Change the question to ask about preventing altitude sickness rather than migraine."
+        },
+        {
+          "letter": "C",
+          "text": "Increase inhibitory GABA by enhancing GABA-A activity",
+          "correct": false,
+          "why": "Enhancing GABA-A activity is relevant to seizure control, not the primary evidence-based preventive mechanism for migraine frequency in this stem. Students are confusing seizure mechanisms with migraine prevention.",
+          "would_make_right": "Include recurrent seizures requiring seizure prophylaxis instead of migraine frequency prevention."
+        },
+        {
+          "letter": "D",
+          "text": "Block NMDA receptors to reduce excitatory glutamate signaling",
+          "correct": false,
+          "why": "NMDA receptor blockade is not the mechanism of standard migraine prophylaxis tested at Step 1. The misconception is assuming migraine prevention uses the same strategy as acute neuroprotection.",
+          "would_make_right": "Add: She has persistent status-like neurologic symptoms requiring NMDA blockade for acute neuroprotection."
+        },
+        {
+          "letter": "E",
+          "text": "Antagonize muscarinic receptors to reduce headache pain",
+          "correct": false,
+          "why": "Muscarinic antagonism is not a mechanism for migraine prophylaxis and does not specifically target the CGRP-related migraine cascade. This distractor tests confusion with nonspecific symptomatic anticholinergic effects.",
+          "would_make_right": "Add: She has acute anticholinergic toxicity signs and the question asks about reversing symptoms."
+        }
+      ],
+      "rule": "Migraine prevention targets migraine-specific pathways like CGRP, not generalized seizure or neurotransmitter blockade.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Neurologic Disorders (Headache; Migraine)",
+        "American Headache Society guideline summaries (CGRP pathway)"
+      ],
+      "id": "neuro-migraine-prophylaxis-mechanism-they-think-a-migra",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-31",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Vancomycin Pharmacology",
+      "difficulty": 3,
+      "hook": "He’s not allergic—so you should still choose vancomycin, right?",
+      "key_finding": "Red-man syndrome: flushing and hypotension",
+      "vignette": "A 64-year-old man with fever and suspected MRSA osteomyelitis is started on vancomycin. Ten minutes after completing the first infusion, he reports warmth in his neck and itching; he develops flushing and becomes hypotensive to 86/52 mmHg. HR is 112/min, RR 20/min, and oxygen saturation is 98% on room air. No wheezing or angioedema is seen. Labs show WBC 18,000/µL and creatinine 1.0 mg/dL. Which management best addresses the reaction while maintaining therapy?",
+      "short_vignette": "After vancomycin infusion, patient develops flushing and hypotension within 10 minutes, no wheeze or angioedema—what’s best next?",
+      "stem": "What is the best immediate management to continue vancomycin?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Slow the vancomycin infusion rate and premedicate with an H1 antihistamine before future doses",
+          "correct": true,
+          "why": "The rapid onset flushing, pruritus, and hypotension after infusion without respiratory compromise fits vancomycin infusion–related histamine release (red-man syndrome). Slowing the infusion and using antihistamine prophylaxis allow continuation.",
+          "would_make_right": "Change vignette to: reaction occurs during infusion without angioedema/wheezing, and then specify you slow the rate next time and give an H1 blocker."
+        },
+        {
+          "letter": "B",
+          "text": "Stop vancomycin permanently and switch to linezolid immediately",
+          "correct": false,
+          "why": "This reaction is not a true IgE-mediated anaphylaxis; there is no bronchospasm, urticaria, or angioedema described. Permanently stopping is unnecessary based on the vignette.",
+          "would_make_right": "Modify vignette to show wheezing, stridor, hives, and severe anaphylaxis after multiple exposures—then permanent discontinuation would be expected."
+        },
+        {
+          "letter": "C",
+          "text": "Give intramuscular epinephrine now for presumed anaphylaxis",
+          "correct": false,
+          "why": "Epinephrine is used for anaphylaxis, but the vignette lacks hallmark features such as wheezing/angioedema and describes infusion-associated flushing consistent with histamine release rather than IgE-mediated collapse.",
+          "would_make_right": "Add wheezing/angioedema and cardiovascular collapse despite stopping infusion to make epinephrine clearly indicated."
+        },
+        {
+          "letter": "D",
+          "text": "Administer corticosteroids and resume the same infusion rate after symptom resolution",
+          "correct": false,
+          "why": "Steroids do not address the immediate histamine-mediated mechanism, and resuming at the same rate risks recurrence. The key intervention is slowing the infusion plus antihistamine prophylaxis.",
+          "would_make_right": "Change vignette to recurrent infusion reactions despite stopping and slowing—then dosing corticosteroids may be considered as adjunct, but the primary step would still be slowing."
+        },
+        {
+          "letter": "E",
+          "text": "Use vancomycin only after confirming therapeutic trough levels on the next day",
+          "correct": false,
+          "why": "The issue is acute infusion reaction management, not confirming serum concentrations. Trough monitoring is important for efficacy/toxicity but does not treat flushing and hypotension occurring during infusion.",
+          "would_make_right": "Replace the vignette problem with rising creatinine during therapy and discuss trough targets—then trough-guided adjustment would become the answer."
+        }
+      ],
+      "rule": "Vancomycin infusion–related reactions cause rapid flushing and hypotension from histamine release; slow the infusion and premedicate with an H1 blocker.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Antimicrobials (Glycopeptides)",
+        "Infectious Diseases / antimicrobial adverse reactions (vancomycin infusion reaction)"
+      ],
+      "id": "pharm-vancomycin-pharmacology-he-s-not-allergic-",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-31",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

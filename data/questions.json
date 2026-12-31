@@ -24603,6 +24603,183 @@
         "date": "2026-12-31",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "SSRIs and Serotonin Syndrome",
+      "difficulty": 2,
+      "hook": "The trap is mixing an SSRI with another serotonergic drug, causing serotonin syndrome.",
+      "key_finding": "Hyperreflexia, clonus, agitation",
+      "vignette": "A 32-year-old woman presents with sudden agitation and tremors 2 hours after taking an SSRI and an over-the-counter supplement she recently started. Her temperature is 39.2°C (102.6°F), heart rate 124/min, and blood pressure 140/86 mmHg. Exam shows profuse sweating and inducible ankle clonus. She has hyperactive bowel sounds and 3-beat clonus with brisk reflexes. Labs show no alternative explanation; electrolytes are within normal limits.",
+      "short_vignette": "Agitation, fever, sweating, hyperreflexia, and clonus shortly after SSRI plus serotonergic supplement suggests serotonin syndrome.",
+      "stem": "Which medication change best addresses the most likely cause of her symptoms?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Stop the SSRI immediately and avoid other serotonergic agents",
+          "correct": true,
+          "why": "Her hyperthermia, clonus, and hyperreflexia after combining serotonergic exposures are diagnostic for serotonin syndrome. The priority is removing serotonergic triggers and preventing further serotonin accumulation.",
+          "would_make_right": "Keep the same vignette but specify that she took an SSRI plus a second serotonergic agent; the answer remains stopping the SSRI and avoiding additional serotonergic drugs."
+        },
+        {
+          "letter": "B",
+          "text": "Start flumazenil to reverse benzodiazepine effects",
+          "correct": false,
+          "why": "Flumazenil targets benzodiazepine-induced CNS depression. Her findings (clonus, hyperreflexia, hyperthermia) indicate serotonin excess rather than benzodiazepine toxicity.",
+          "would_make_right": "Change the vignette to show respiratory depression and pinpoint pupils after benzodiazepine ingestion; then a benzodiazepine antagonist would be relevant."
+        },
+        {
+          "letter": "C",
+          "text": "Give an H2 blocker instead of changing the SSRI",
+          "correct": false,
+          "why": "H2 blockers reduce gastric acid and do not address the neuromuscular hyperactivity and autonomic instability seen in serotonin syndrome.",
+          "would_make_right": "Alter the vignette to primarily feature dyspepsia without fever, clonus, or hyperreflexia; then H2 blockade could be considered."
+        },
+        {
+          "letter": "D",
+          "text": "Treat with dopamine agonist therapy",
+          "correct": false,
+          "why": "Dopamine agonists are used for Parkinson disease and related disorders. Serotonin syndrome features serotonergic toxicity with clonus and hyperthermia, not dopaminergic deficiency.",
+          "would_make_right": "Replace symptoms with bradykinesia and rigidity responsive to dopaminergic therapy; remove the serotonergic timing and clonus."
+        },
+        {
+          "letter": "E",
+          "text": "Administer a neuromuscular blocker to stop tremor",
+          "correct": false,
+          "why": "Neuromuscular blockade may control muscle activity, but it does not remove the underlying serotonergic excess driving hyperthermia and autonomic instability. The key immediate step is stopping serotonergic agents.",
+          "would_make_right": "Include respiratory failure requiring paralysis support but still require discontinuation of serotonergic medications as the definitive cause-directed action."
+        }
+      ],
+      "rule": "Serotonin syndrome presents with rapid onset, hyperthermia, autonomic instability, and neuromuscular hyperactivity after serotonergic combinations.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Psychopharmacology / Toxicity (SSRIs and Serotonin Syndrome)",
+        "N/A"
+      ],
+      "id": "pharm-ssris-and-serotonin-syndrome-the-trap-is-mixing",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-31",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "gi",
+      "topic": "Crohn Disease and Skip Lesions",
+      "difficulty": 2,
+      "hook": "They think Crohn behaves like ulcerative colitis, with continuous inflammation.",
+      "key_finding": "Skip lesions: discontinuous transmural disease",
+      "vignette": "A 26-year-old man has 8 months of crampy abdominal pain and nonbloody diarrhea. He reports weight loss and occasional fevers. Vitals are T 38.1 C (100.6 F), HR 104/min, BP 118/74 mmHg, RR 16/min. Labs show WBC 13,200/mm3 and albumin 2.9 g/dL. Colonoscopy reveals patchy erythema and ulceration from the terminal ileum into the colon with normal-appearing mucosa between diseased segments. Biopsy shows transmural inflammation with noncaseating granulomas. What histologic pattern is most consistent with this diagnosis?",
+      "short_vignette": "Patchy GI symptoms; colonoscopy shows discontinuous diseased areas. Biopsy shows granulomas and transmural inflammation—what pattern is expected?",
+      "stem": "Which endoscopic pattern best confirms Crohn disease in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Continuous inflammation starting at the rectum and extending proximally",
+          "correct": false,
+          "why": "This describes ulcerative colitis. Crohn disease classically shows discontinuous segments rather than continuous spread from the rectum.",
+          "would_make_right": "Change the vignette to show continuous colonic inflammation beginning at the rectum, with no normal mucosa between inflamed regions."
+        },
+        {
+          "letter": "B",
+          "text": "Skip lesions with discontinuous areas of ulceration separated by normal mucosa",
+          "correct": true,
+          "why": "Crohn disease commonly involves skip lesions. Discontinuous involvement on endoscopy strongly supports Crohn over ulcerative colitis.",
+          "would_make_right": "Replace any mention of continuous disease with explicit description of alternating diseased and normal mucosal segments."
+        },
+        {
+          "letter": "C",
+          "text": "Diffuse gastric-only ulceration with crater formation",
+          "correct": false,
+          "why": "Crohn disease is not limited to the stomach, and crater-forming gastric ulcers are not characteristic of Crohn’s classic endoscopic pattern.",
+          "would_make_right": "Change the vignette to involve exclusively stomach pathology; then Crohn would no longer fit the described location and pattern."
+        },
+        {
+          "letter": "D",
+          "text": "Cobblestoning confined to the rectosigmoid with sparing of the remainder",
+          "correct": false,
+          "why": "Cobblestoning can be seen in Crohn, but Crohn is not typically confined to the rectosigmoid. The vignette already suggests small bowel and patchy, discontinuous involvement.",
+          "would_make_right": "Modify the vignette to describe disease only in rectosigmoid with otherwise normal bowel to shift away from Crohn’s typical distribution."
+        },
+        {
+          "letter": "E",
+          "text": "Pseudopolyps with continuous mucosal bleeding throughout the colon",
+          "correct": false,
+          "why": "Pseudopolyps and continuous bleeding are more typical of ulcerative colitis. Crohn disease tends to have transmural, patchy involvement rather than continuous mucosal disease.",
+          "would_make_right": "Alter the vignette to show continuous colonic mucosal inflammation and bleeding, without intervening normal mucosa."
+        }
+      ],
+      "rule": "Crohn disease shows transmural, discontinuous inflammation with skip lesions; ulcerative colitis is continuous and begins at the rectum.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Gastrointestinal Tract: Inflammatory Bowel Disease (Crohn disease vs ulcerative colitis)",
+        "ACG/AGA inflammatory bowel disease diagnostic teaching points"
+      ],
+      "id": "gi-crohn-disease-and-skip-lesions-they-think-crohn-b",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-31",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Warfarin Antidote Mechanism",
+      "difficulty": 3,
+      "hook": "They start vitamin K, but INR drops slowly—test the difference between reversing and correcting production.",
+      "key_finding": "Factor II, VII, IX, X decline",
+      "vignette": "A 68-year-old man with a mechanical mitral valve is hospitalized for supratherapeutic anticoagulation after starting warfarin. He develops gum bleeding and a large knee hematoma. Vitals are T 37.1°C, HR 96/min, BP 132/78 mmHg, RR 16/min. Labs: PT 52 seconds, INR 4.8, platelets 210,000/mm3, creatinine 1.0 mg/dL. He has no active infection. The team gives vitamin K and asks which immediate therapy best restores functional clotting factors while warfarin continues.",
+      "short_vignette": "Mechanical valve with INR 4.8 and bleeding. Vitamin K is given; what immediately restores functional clotting factors?",
+      "stem": "Which immediate treatment best restores functional clotting factors during warfarin reversal?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Oral vitamin K",
+          "correct": false,
+          "why": "Vitamin K allows hepatic synthesis of vitamin K–dependent factors, which takes time. It is not the immediate reversal needed for active bleeding with high INR.",
+          "would_make_right": "Change the vignette to a patient with elevated INR but no bleeding and stable anticoagulation risk."
+        },
+        {
+          "letter": "B",
+          "text": "Four-factor prothrombin complex concentrate (PCC)",
+          "correct": true,
+          "why": "PCC provides preformed vitamin K–dependent clotting factors (including II, VII, IX, X), rapidly correcting coagulation even while warfarin effect persists.",
+          "would_make_right": "Change nothing else; keep active bleeding and INR 4.8 while asking for the fastest functional correction."
+        },
+        {
+          "letter": "C",
+          "text": "Unfractionated heparin",
+          "correct": false,
+          "why": "Heparin acts by enhancing antithrombin to inhibit thrombin and factor Xa, not by replenishing the depleted vitamin K–dependent factors. It does not directly reverse warfarin-related factor deficiency.",
+          "would_make_right": "Change the vignette to an acute VTE where the question asks for immediate anticoagulation rather than reversal."
+        },
+        {
+          "letter": "D",
+          "text": "Aspirin",
+          "correct": false,
+          "why": "Aspirin inhibits platelet function and does not reverse impaired coagulation factor production from warfarin. It would worsen bleeding risk.",
+          "would_make_right": "Change the vignette to a patient needing secondary prevention without active bleeding and without an elevated INR."
+        },
+        {
+          "letter": "E",
+          "text": "Protamine sulfate",
+          "correct": false,
+          "why": "Protamine reverses heparin, not warfarin. Warfarin causes decreased synthesis of vitamin K–dependent factors, which protamine cannot restore.",
+          "would_make_right": "Change the vignette to heparin-associated bleeding with elevated aPTT and recent heparin infusion."
+        }
+      ],
+      "rule": "For warfarin-related bleeding, vitamin K corrects factor synthesis over time, but PCC rapidly replaces functional clotting factors.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Anticoagulants and Antidotes (Warfarin reversal)",
+        "ACCP/CHEST guidance on reversal of vitamin K antagonist therapy"
+      ],
+      "id": "pharm-warfarin-antidote-mechanism-they-start-vitamin",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-31",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

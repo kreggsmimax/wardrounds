@@ -1,0 +1,319 @@
+{
+  "brand": "WARD ROUNDS",
+  "handle": "@wardrounds",
+  "timestamp": "20261231_113242",
+  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261231_113242.mp4",
+  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261231_113242_short.mp4",
+  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261231_113242.jpg",
+  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261231_113242.srt",
+  "title": "USMLE Step 1: Don’t assume epigastric pain always means a perforated… — 3 Questions",
+  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Acute Gastritis\n04:00  Q2 · Aminoglycoside Nephrotoxicity\n08:00  Q3 · Osteoporosis: Estrogen Deficiency and Bone Loss\n\nSOURCES\n· First Aid for the USMLE Step 1 - Gastrointestinal Disorders (Gastritis/Peptic Ulcer Disease)\n· UpToDate: Evaluation of dyspepsia and acute gastritis (conceptual)\n· First Aid for the USMLE Step 1 - Pharmacology (Antibiotics: Aminoglycosides)\n· First Aid for the USMLE Step 1 - Renal Physiology/Urinalysis (ATN)\n· First Aid for the USMLE Step 1 - Endocrinology: Calcium, Bone, and Mineral Metabolism\n· Endocrine Society/AACE overview on postmenopausal osteoporosis pathophysiology\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
+  "tags": [
+    "usmle",
+    "usmle step 1",
+    "step 1",
+    "medical education",
+    "med school",
+    "question bank",
+    "medical student",
+    "vignette",
+    "acute gastritis",
+    "gastroenterology",
+    "aminoglycoside nephrotoxicity",
+    "pharmacology",
+    "osteoporosis: estrogen deficiency and bone loss",
+    "endocrine"
+  ],
+  "hashtags": "#usmle #step1 #medschool #medicaleducation #gi",
+  "duration_seconds": 670.9,
+  "minutes": 11.18,
+  "render_minutes": 14.55,
+  "scenes": [
+    {
+      "index": 0,
+      "kind": "titlecard",
+      "seconds": 11.1,
+      "beat": "USMLE STEP 1"
+    },
+    {
+      "index": 1,
+      "kind": "titlecard",
+      "seconds": 11.77,
+      "beat": "QUESTION 1 OF 3"
+    },
+    {
+      "index": 2,
+      "kind": "prose",
+      "seconds": 13.5,
+      "beat": "THE VIGNETTE 1/2"
+    },
+    {
+      "index": 3,
+      "kind": "prose",
+      "seconds": 35.03,
+      "beat": "THE VIGNETTE 2/2"
+    },
+    {
+      "index": 4,
+      "kind": "keyfind",
+      "seconds": 5.81,
+      "beat": "THE FINDING THAT DECIDES IT"
+    },
+    {
+      "index": 5,
+      "kind": "prose",
+      "seconds": 5.81,
+      "beat": "THE QUESTION"
+    },
+    {
+      "index": 6,
+      "kind": "options",
+      "seconds": 4.11,
+      "beat": "PICK YOUR ANSWER"
+    },
+    {
+      "index": 7,
+      "kind": "pause",
+      "seconds": 3.86,
+      "beat": ""
+    },
+    {
+      "index": 8,
+      "kind": "reveal",
+      "seconds": 4.51,
+      "beat": "THE ANSWER"
+    },
+    {
+      "index": 9,
+      "kind": "elim",
+      "seconds": 13.9,
+      "beat": "WHY D IS RIGHT"
+    },
+    {
+      "index": 10,
+      "kind": "elim",
+      "seconds": 19.7,
+      "beat": "WHY A IS WRONG"
+    },
+    {
+      "index": 11,
+      "kind": "elim",
+      "seconds": 18.93,
+      "beat": "WHY B IS WRONG"
+    },
+    {
+      "index": 12,
+      "kind": "elim",
+      "seconds": 21.77,
+      "beat": "WHY C IS WRONG"
+    },
+    {
+      "index": 13,
+      "kind": "elim",
+      "seconds": 19.87,
+      "beat": "WHY E IS WRONG"
+    },
+    {
+      "index": 14,
+      "kind": "prose",
+      "seconds": 10.97,
+      "beat": "THE RULE"
+    },
+    {
+      "index": 15,
+      "kind": "titlecard",
+      "seconds": 10.01,
+      "beat": "QUESTION 2 OF 3"
+    },
+    {
+      "index": 16,
+      "kind": "prose",
+      "seconds": 18.67,
+      "beat": "THE VIGNETTE 1/2"
+    },
+    {
+      "index": 17,
+      "kind": "prose",
+      "seconds": 18.53,
+      "beat": "THE VIGNETTE 2/2"
+    },
+    {
+      "index": 18,
+      "kind": "keyfind",
+      "seconds": 5.46,
+      "beat": "THE FINDING THAT DECIDES IT"
+    },
+    {
+      "index": 19,
+      "kind": "prose",
+      "seconds": 5.27,
+      "beat": "THE QUESTION"
+    },
+    {
+      "index": 20,
+      "kind": "options",
+      "seconds": 4.11,
+      "beat": "PICK YOUR ANSWER"
+    },
+    {
+      "index": 21,
+      "kind": "pause",
+      "seconds": 3.86,
+      "beat": ""
+    },
+    {
+      "index": 22,
+      "kind": "reveal",
+      "seconds": 7.08,
+      "beat": "THE ANSWER"
+    },
+    {
+      "index": 23,
+      "kind": "elim",
+      "seconds": 21.5,
+      "beat": "WHY A IS RIGHT"
+    },
+    {
+      "index": 24,
+      "kind": "elim",
+      "seconds": 31.53,
+      "beat": "WHY B IS WRONG"
+    },
+    {
+      "index": 25,
+      "kind": "elim",
+      "seconds": 31.93,
+      "beat": "WHY C IS WRONG"
+    },
+    {
+      "index": 26,
+      "kind": "elim",
+      "seconds": 26.8,
+      "beat": "WHY D IS WRONG"
+    },
+    {
+      "index": 27,
+      "kind": "elim",
+      "seconds": 31.8,
+      "beat": "WHY E IS WRONG"
+    },
+    {
+      "index": 28,
+      "kind": "prose",
+      "seconds": 8.69,
+      "beat": "THE RULE"
+    },
+    {
+      "index": 29,
+      "kind": "titlecard",
+      "seconds": 9.27,
+      "beat": "QUESTION 3 OF 3"
+    },
+    {
+      "index": 30,
+      "kind": "prose",
+      "seconds": 22.3,
+      "beat": "THE VIGNETTE 1/2"
+    },
+    {
+      "index": 31,
+      "kind": "prose",
+      "seconds": 25.23,
+      "beat": "THE VIGNETTE 2/2"
+    },
+    {
+      "index": 32,
+      "kind": "keyfind",
+      "seconds": 5.69,
+      "beat": "THE FINDING THAT DECIDES IT"
+    },
+    {
+      "index": 33,
+      "kind": "prose",
+      "seconds": 5.02,
+      "beat": "THE QUESTION"
+    },
+    {
+      "index": 34,
+      "kind": "options",
+      "seconds": 4.11,
+      "beat": "PICK YOUR ANSWER"
+    },
+    {
+      "index": 35,
+      "kind": "pause",
+      "seconds": 3.86,
+      "beat": ""
+    },
+    {
+      "index": 36,
+      "kind": "reveal",
+      "seconds": 7.27,
+      "beat": "THE ANSWER"
+    },
+    {
+      "index": 37,
+      "kind": "elim",
+      "seconds": 20.27,
+      "beat": "WHY B IS RIGHT"
+    },
+    {
+      "index": 38,
+      "kind": "elim",
+      "seconds": 30.53,
+      "beat": "WHY A IS WRONG"
+    },
+    {
+      "index": 39,
+      "kind": "elim",
+      "seconds": 30.87,
+      "beat": "WHY C IS WRONG"
+    },
+    {
+      "index": 40,
+      "kind": "elim",
+      "seconds": 27.63,
+      "beat": "WHY D IS WRONG"
+    },
+    {
+      "index": 41,
+      "kind": "elim",
+      "seconds": 34.93,
+      "beat": "WHY E IS WRONG"
+    },
+    {
+      "index": 42,
+      "kind": "prose",
+      "seconds": 9.61,
+      "beat": "THE RULE"
+    },
+    {
+      "index": 43,
+      "kind": "outro",
+      "seconds": 8.43,
+      "beat": "NEXT"
+    }
+  ],
+  "caption_cues": 224,
+  "questions": [
+    {
+      "id": "gi-acute-gastritis-don-t-assume-epiga",
+      "system": "gi",
+      "topic": "Acute Gastritis",
+      "correct": "D"
+    },
+    {
+      "id": "pharm-aminoglycoside-nephrotoxicity-this-patient-s-kid",
+      "system": "pharm",
+      "topic": "Aminoglycoside Nephrotoxicity",
+      "correct": "A"
+    },
+    {
+      "id": "endocrine-osteoporosis-estrogen-deficiency-and-bon-you-might-think-os",
+      "system": "endocrine",
+      "topic": "Osteoporosis: Estrogen Deficiency and Bone Loss",
+      "correct": "B"
+    }
+  ],
+  "privacy": "public"
+}

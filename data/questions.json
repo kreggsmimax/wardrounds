@@ -24780,6 +24780,124 @@
         "date": "2026-12-31",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "cardiology",
+      "topic": "HFrEF Pharmacology: ACE Inhibitors",
+      "difficulty": 2,
+      "hook": "Which therapy improves survival in HFrEF by blocking the maladaptive RAAS?",
+      "key_finding": "Reduced EF with elevated BNP",
+      "vignette": "A 58-year-old man with progressive dyspnea for 3 months reports orthopnea and leg swelling. Vitals: BP 96/62 mmHg, HR 98/min, RR 22/min, SpO2 93% on room air. Exam shows elevated JVP, bibasilar crackles, and pitting edema. Echocardiography reveals LVEF 28%. BNP is 980 pg/mL. Serum creatinine is 1.1 mg/dL and potassium is 4.4 mEq/L. He is euvolemic after diuretics, and you must choose a long-term medication to reduce mortality.",
+      "short_vignette": "58M with orthopnea/edema, LVEF 28%, BNP 980, euvolemic after diuretics. Which drug reduces mortality by modifying RAAS?",
+      "stem": "Which medication would most directly improve long-term survival in this patient with HFrEF?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Start an ACE inhibitor",
+          "correct": true,
+          "why": "In HFrEF, RAAS activation contributes to vasoconstriction, sodium retention, and adverse remodeling. ACE inhibition lowers angiotensin II effects and improves survival.",
+          "would_make_right": "If the vignette added cough as an adverse effect, the patient could still remain on ACE inhibitor or switch later; the survival benefit would remain tied to RAAS blockade."
+        },
+        {
+          "letter": "B",
+          "text": "Start amlodipine to decrease afterload",
+          "correct": false,
+          "why": "Dihydropyridine calcium channel blockers can reduce afterload but have not shown mortality benefit in HFrEF and do not directly inhibit the maladaptive RAAS-driven remodeling pathway.",
+          "would_make_right": "If the vignette changed to heart failure with preserved ejection fraction, amlodipine would still not have a clear survival role; survival benefit would not become RAAS-specific."
+        },
+        {
+          "letter": "C",
+          "text": "Start hydrochlorothiazide as long-term therapy",
+          "correct": false,
+          "why": "Thiazides help with symptom control via natriuresis but do not improve survival in HFrEF. The key mortality benefit comes from therapies that blunt RAAS/adrenergic remodeling.",
+          "would_make_right": "If the vignette specified refractory fluid overload requiring chronic thiazide augmentation, it would still be symptom-focused, not a mortality-reducing RAAS strategy."
+        },
+        {
+          "letter": "D",
+          "text": "Start digoxin to improve exercise tolerance",
+          "correct": false,
+          "why": "Digoxin can reduce symptoms and hospitalizations by increasing contractility and improving neurohormonal tone, but it does not provide a mortality benefit and is not the direct RAAS survival-modifying intervention.",
+          "would_make_right": "If the vignette asked about reducing hospitalizations rather than long-term survival, digoxin could become the best answer; as written, survival benefit is the target."
+        },
+        {
+          "letter": "E",
+          "text": "Start beta-2 agonist to increase contractility",
+          "correct": false,
+          "why": "Beta-agonists increase inotropy but can worsen outcomes in chronic HFrEF by increasing arrhythmia risk and not addressing the underlying RAAS-mediated adverse remodeling.",
+          "would_make_right": "If the vignette were changed to acute decompensated shock needing short-term inotropy, a beta-agonist might be considered; as written, the question targets chronic mortality reduction."
+        }
+      ],
+      "rule": "In HFrEF, therapies that block neurohormonal activation (especially RAAS) improve mortality.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiovascular System",
+        "ACC/AHA Heart Failure guideline (neurohormonal blockade in HFrEF)"
+      ],
+      "id": "cardiology-hfref-pharmacology-ace-inhibitors-which-therapy-impr",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-31",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Vancomycin Mechanism And Trough Monitoring",
+      "difficulty": 3,
+      "hook": "You hear, “Vancomycin toxicity is prevented by lowering the peak level,” which is the trap, right?",
+      "key_finding": "Rising creatinine with high trough",
+      "vignette": "A 62-year-old man with MRSA pneumonia is started on vancomycin. On day 5, he feels well but labs show worsening kidney function: serum creatinine rises from 0.9 mg/dL to 1.6 mg/dL. His vancomycin trough level is 26 mcg/mL. Vitals are stable: T 38.1 C, HR 98/min, BP 132/78 mmHg, RR 18/min, SpO2 96% on room air. Urinalysis shows no casts or hematuria. Which patient-specific pharmacokinetic parameter should be used to guide vancomycin dosing adjustments to reduce nephrotoxicity?",
+      "short_vignette": "Day 5 MRSA pneumonia: creatinine rises and vancomycin trough is 26 mcg/mL. Which monitoring value guides dose adjustment?",
+      "stem": "Which vancomycin value should be used to guide dosing adjustments to reduce nephrotoxicity?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Peak concentration",
+          "correct": false,
+          "why": "Nephrotoxicity risk correlates more strongly with elevated trough concentrations for vancomycin. Peak targets are not the primary driver for dose-related kidney injury.",
+          "would_make_right": "Change the trough to 10 mcg/mL and raise the peak substantially (with creatinine staying stable), making peak correlate with harm."
+        },
+        {
+          "letter": "B",
+          "text": "Trough concentration",
+          "correct": true,
+          "why": "Vancomycin nephrotoxicity is associated with high trough levels, so dosing is adjusted using trough monitoring to reach safer exposure.",
+          "would_make_right": "Lower the trough level target in the vignette (e.g., trough falls toward a safer range) while creatinine improves."
+        },
+        {
+          "letter": "C",
+          "text": "24-hour urine vancomycin excretion rate",
+          "correct": false,
+          "why": "Routine clinical dosing adjustments for vancomycin nephrotoxicity are based on serum trough concentrations, not urine excretion rate.",
+          "would_make_right": "Add serial urine excretion values showing a direct mismatch with serum trough and nephrotoxicity, then ask to adjust using urine data."
+        },
+        {
+          "letter": "D",
+          "text": "Area under the concentration-time curve (AUC) using first-dose sampling",
+          "correct": false,
+          "why": "AUC-guided strategies exist, but the vignette asks for the single best parameter in the classic testing framing: trough monitoring. Also, first-dose sampling is not the scenario presented.",
+          "would_make_right": "Provide AUC calculation inputs (multiple timed serum levels) and ask for AUC-guided adjustment specifically."
+        },
+        {
+          "letter": "E",
+          "text": "C-reactive protein trend",
+          "correct": false,
+          "why": "CRP is a marker of inflammation, not vancomycin exposure or nephrotoxicity risk. It cannot guide dosing to prevent toxicity.",
+          "would_make_right": "Replace the vancomycin level data with only CRP values and show that CRP decreases despite rising kidney injury, prompting serum monitoring."
+        }
+      ],
+      "rule": "For vancomycin, adjust dosing primarily using serum trough levels to reduce nephrotoxicity risk.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology (Antibiotics: Glycopeptides)",
+        "Therapeutic Drug Monitoring (Trough-Based Exposure) guideline concepts"
+      ],
+      "id": "pharm-vancomycin-mechanism-and-trough-monitori-you-hear-vancomyci",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-31",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

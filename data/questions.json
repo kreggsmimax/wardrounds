@@ -24485,6 +24485,124 @@
         "date": "2026-12-30",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Vancomycin Pharmacokinetics",
+      "difficulty": 2,
+      "hook": "This patient’s renal function is off—what vancomycin effect pattern should you expect?",
+      "key_finding": "Reduced renal clearance: higher AUC",
+      "vignette": "A 68-year-old man is admitted with fever and suspected gram-positive bacteremia. He is started on vancomycin. Two days later, he reports worsening chills but his infection markers have not yet improved. Vitals: T 38.5 C, HR 105/min, BP 118/70 mmHg, RR 18/min. Labs show creatinine has risen from 1.0 mg/dL to 2.2 mg/dL. Current vancomycin monitoring shows a trough of 22 mg/L. Which pharmacokinetic change best explains the unexpectedly high trough?",
+      "short_vignette": "Vancomycin trough is unexpectedly high after creatinine rises from 1.0 to 2.2 mg/dL. What PK change explains it?",
+      "stem": "Which vancomycin pharmacokinetic change best explains the high trough in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Decreased renal clearance increases drug exposure",
+          "correct": true,
+          "why": "Vancomycin is primarily eliminated by the kidneys. Reduced clearance from acute kidney injury increases AUC and can raise trough concentrations.",
+          "would_make_right": "Increase creatinine further (eg, 1.0 to 3.0 mg/dL) to show even greater trough rise with the same dosing."
+        },
+        {
+          "letter": "B",
+          "text": "Enhanced hepatic metabolism lowers vancomycin concentrations",
+          "correct": false,
+          "why": "Vancomycin is not primarily cleared by hepatic metabolism. The vignette shows worsening kidney function, which would not be explained by increased hepatic clearance.",
+          "would_make_right": "Change vignette to include stable renal function but acute severe liver failure, then ask about hepatic clearance."
+        },
+        {
+          "letter": "C",
+          "text": "Increased volume of distribution reduces trough levels",
+          "correct": false,
+          "why": "A larger volume of distribution tends to lower peak concentrations initially, not produce a higher trough in the setting of impaired elimination.",
+          "would_make_right": "Add marked fluid overload with normal creatinine and ask about lower peaks/less accumulation despite dosing."
+        },
+        {
+          "letter": "D",
+          "text": "Reduced protein binding increases total, not free, levels",
+          "correct": false,
+          "why": "Vancomycin protein binding is relatively low and changes would not primarily explain a markedly high measured trough. The dominant determinant in the vignette is renal elimination.",
+          "would_make_right": "Specify that trough is free (unbound) drug and add a condition causing major changes in binding with stable renal function."
+        },
+        {
+          "letter": "E",
+          "text": "Autoinduction of metabolism decreases vancomycin exposure",
+          "correct": false,
+          "why": "Vancomycin does not induce its own metabolism. The temporal association with rising creatinine indicates impaired clearance rather than induction.",
+          "would_make_right": "Include evidence of an unrelated drug interaction causing CYP induction while creatinine remains normal."
+        }
+      ],
+      "rule": "For renally cleared drugs, worsening creatinine clearance increases exposure and monitoring concentrations.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology",
+        "KDIGO Acute Kidney Injury guideline (for renal function interpretation)"
+      ],
+      "id": "pharm-vancomycin-pharmacokinetics-this-patient-s-ren",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-31",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "Opioid Effects on Respiratory Drive",
+      "difficulty": 2,
+      "hook": "He looks sleepy but his oxygen is okay—does opioid toxicity spare breathing?",
+      "key_finding": "RR 6/min with pinpoint pupils",
+      "vignette": "A 24-year-old man is found difficult to arouse after ingesting an unknown opioid from a friend. On arrival, he is somnolent and has pinpoint pupils. Vitals: BP 118/72 mmHg, HR 92/min, RR 6/min, SpO2 96% on room air, T 36.8°C. ABG shows pH 7.27, PaCO2 58 mmHg, PaO2 84 mmHg. Labs include a normal anion gap. Which pharmacologic mechanism would reverse his life-threatening respiratory depression most directly?",
+      "short_vignette": "Somnolent, pinpoint pupils, RR 6/min. ABG: pH 7.27, PaCO2 58. Ask mechanism that reverses opioid respiratory depression.",
+      "stem": "Which mechanism would reverse his opioid-related respiratory depression most directly?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Competitive μ-opioid receptor antagonism",
+          "correct": true,
+          "why": "Opioids cause respiratory depression via μ-receptor activation in the brainstem. A competitive antagonist displaces opioids from these receptors, restoring ventilatory drive.",
+          "would_make_right": "Change the stem to explicitly state he took an opioid agonist and ask for the single agent mechanism that displaces it from μ receptors."
+        },
+        {
+          "letter": "B",
+          "text": "Open GABA-A chloride channels to enhance inhibition",
+          "correct": false,
+          "why": "GABA-A activation would further depress the CNS and can worsen respiratory drive, not restore it.",
+          "would_make_right": "Add a vignette stating he is depressed from a primary benzodiazepine overdose and includes no opioid exposure; then this mechanism would be defensible."
+        },
+        {
+          "letter": "C",
+          "text": "Stimulate central chemoreceptors to increase PaCO2 sensing",
+          "correct": false,
+          "why": "Opioid respiratory depression is not primarily corrected by directly boosting chemoreceptor sensitivity; it is corrected by reversing μ-receptor effects.",
+          "would_make_right": "Replace opioid exposure with carbon monoxide poisoning and hypoxic respiratory failure, then a chemoreceptor-stimulation concept could be relevant."
+        },
+        {
+          "letter": "D",
+          "text": "Inhibit NMDA receptors to reduce excitatory neurotransmission",
+          "correct": false,
+          "why": "NMDA inhibition would reduce excitatory signaling and likely worsen sedation and respiratory depression rather than reverse opioid effects.",
+          "would_make_right": "Change the vignette to an NMDA-antagonist overdose causing confusion without opioid exposure; then NMDA inhibition might be the relevant reversal concept."
+        },
+        {
+          "letter": "E",
+          "text": "Increase serotonin signaling in the medulla to drive ventilation",
+          "correct": false,
+          "why": "While respiratory drive can be influenced by monoamines, the most direct reversal of opioid toxicity is via μ-receptor antagonism, not serotonergic stimulation.",
+          "would_make_right": "Rewrite the vignette as opioid-naïve patient with opioid-irrelevant serotonergic deficiency or poisoning, focusing on serotonergic control of respiration."
+        }
+      ],
+      "rule": "Opioids depress respiration through μ-receptor activation; reversal requires a μ-antagonist that displaces the agonist.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Opioids (Mechanism and Antidote)",
+        "USMLE Pharmacology principles"
+      ],
+      "id": "pharm-opioid-effects-on-respiratory-drive-he-looks-sleepy-bu",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2026-12-31",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

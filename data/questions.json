@@ -25311,6 +25311,65 @@
         "date": "2027-01-01",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "SSRI Mechanism and Time Course",
+      "difficulty": 3,
+      "hook": "The patient says, 'My mood should improve immediately—why isn't it working yet?'",
+      "key_finding": "Delayed onset after receptor adaptation",
+      "vignette": "A 28-year-old woman with major depressive disorder begins an SSRI. She has severe insomnia and low energy but no suicidal plan. Two days later, she reports no improvement and asks whether the medication is broken. Vitals are T 36.8°C, HR 82/min, BP 118/72 mm Hg. CBC, CMP, and TSH are normal. She also notes she has not had any adverse effects beyond mild nausea. Her clinician explains the expected timeline for symptom relief. What medication mechanism explains this delayed therapeutic response?",
+      "short_vignette": "After 2 days on an SSRI, no mood improvement. Labs normal. Ask mechanism of delayed therapeutic effect despite receptor binding.",
+      "stem": "Which SSRI mechanism best explains the delayed onset of therapeutic benefit?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Functional downregulation of presynaptic autoreceptors after chronic exposure",
+          "correct": true,
+          "why": "SSRIs increase synaptic serotonin acutely but initially stimulate presynaptic 5-HT1A autoreceptors, reducing serotonin release. With continued use, these autoreceptors downregulate, allowing increased serotonergic signaling that correlates with symptom improvement.",
+          "would_make_right": "Change the timeline in the vignette to 3–4 weeks and specify the patient now reports improving mood and sleep, consistent with chronic receptor adaptation."
+        },
+        {
+          "letter": "B",
+          "text": "Rapid blocking of serotonin degradation by MAO inhibition",
+          "correct": false,
+          "why": "MAO inhibitors increase monoamines by preventing breakdown, producing effects that would not match SSRI-specific delayed onset. The vignette focuses on SSRI response timeline, not serotonin metabolism inhibition.",
+          "would_make_right": "Replace the drug with a specified MAO inhibitor and adjust the vignette to ask about why effects may begin sooner from MAO blockade."
+        },
+        {
+          "letter": "C",
+          "text": "Direct antagonism of dopamine D2 receptors in the mesolimbic pathway",
+          "correct": false,
+          "why": "D2 antagonism is associated with antipsychotic mechanisms, not first-line antidepressant delayed onset. The question targets SSRI pharmacodynamics rather than dopamine receptor blockade.",
+          "would_make_right": "Change the medication to an antipsychotic and ask about why psychotic symptoms improve, not depressive symptoms."
+        },
+        {
+          "letter": "D",
+          "text": "Immediate replacement of cortical norepinephrine stores",
+          "correct": false,
+          "why": "SSRIs do not directly replace norepinephrine stores. The delayed response is due to synaptic adaptation in serotonergic circuits, not neurotransmitter replenishment.",
+          "would_make_right": "Change the medication to a norepinephrine precursor and ask about the expected speed of symptom change tied to replenishment."
+        },
+        {
+          "letter": "E",
+          "text": "Rapid GABA-B receptor activation causing immediate anxiolysis",
+          "correct": false,
+          "why": "GABA-B activation is not the mechanism of SSRIs. Immediate anxiolysis would suggest a different drug class with fast-acting inhibitory effects.",
+          "would_make_right": "Replace the SSRI with a GABA-B–acting anxiolytic and reframe the question toward immediate anxiety relief."
+        }
+      ],
+      "rule": "SSRIs bind quickly, but antidepressant benefit typically lags because circuit adaptation (eg, autoreceptor downregulation) takes time.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Antidepressants (SSRIs) / Pharmacology",
+        "Mechanism-based antidepressant onset and 5-HT autoreceptor adaptation"
+      ],
+      "id": "pharm-ssri-mechanism-and-time-course-the-patient-says-m",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2027-01-01",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

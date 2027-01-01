@@ -25193,6 +25193,124 @@
         "date": "2027-01-01",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "cardiology",
+      "topic": "Heart Failure With Reduced Ejection Fraction",
+      "difficulty": 3,
+      "hook": "This patient has HFrEF; don’t confuse treatment goals with symptom relief alone.",
+      "key_finding": "Low EF with elevated BNP",
+      "vignette": "A 62-year-old man with 3 months of worsening exertional dyspnea and orthopnea reports waking at night short of breath. He has no fever or chest pain. Vitals: BP 108/70 mmHg, HR 104/min, RR 22/min, SpO2 94% on room air. Exam shows bibasilar crackles and an S3 gallop. Transthoracic echocardiography shows left ventricular ejection fraction of 28%. Labs show BNP 820 pg/mL. He asks what medication class improves survival in HFrEF by reducing afterload and neurohormonal activation. Which class is best?",
+      "short_vignette": "62M with dyspnea, S3, EF 28%, BNP 820 pg/mL. Which medication class improves survival in HFrEF?",
+      "stem": "Which medication class best improves survival in this patient with HFrEF?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "ACE inhibitors",
+          "correct": true,
+          "why": "ACE inhibitors reduce angiotensin II and bradykinin degradation, decreasing afterload and neurohormonal activation, which improves survival in HFrEF. This matches the stated goal of survival benefit.",
+          "would_make_right": "Change the vignette to explicitly request the class that reduces mortality in HFrEF; ACE inhibitors would remain correct."
+        },
+        {
+          "letter": "B",
+          "text": "Oral nitrates",
+          "correct": false,
+          "why": "Nitrates can relieve congestion and angina symptoms by venodilation, but they do not provide the same mortality benefit as ACE inhibitors in HFrEF. The vignette asks specifically for survival improvement.",
+          "would_make_right": "Add that the patient primarily needs rapid symptom relief for angina without specifying survival; nitrates could then be more appropriate."
+        },
+        {
+          "letter": "C",
+          "text": "Digoxin",
+          "correct": false,
+          "why": "Digoxin may improve symptoms and decrease hospitalizations in some patients with HFrEF, but it does not clearly improve survival. The question targets survival benefit.",
+          "would_make_right": "Change the vignette to ask about improving symptoms and reducing need for hospitalization in a patient with persistent symptoms despite standard therapy; digoxin could become best."
+        },
+        {
+          "letter": "D",
+          "text": "Beta-blockers with intrinsic sympathomimetic activity",
+          "correct": false,
+          "why": "Not all beta-blockers are beneficial in HFrEF; those with intrinsic sympathomimetic activity are generally not preferred and can be harmful. The vignette asks for a survival-improving class, not any beta-blocker.",
+          "would_make_right": "Specify use of a survival-proven beta-blocker instead (eg, carvedilol, metoprolol succinate, or bisoprolol) and the option would become correct."
+        },
+        {
+          "letter": "E",
+          "text": "Thiazolidinediones",
+          "correct": false,
+          "why": "Thiazolidinediones (PPAR-γ agonists) can cause fluid retention and worsen heart failure, so they would not improve survival in HFrEF. This contradicts the desired outcome.",
+          "would_make_right": "Change the vignette to ask about glucose-lowering choice in a patient with newly diagnosed type 2 diabetes and stable heart failure; then thiazolidinediones would still be contraindicated, keeping this option wrong."
+        }
+      ],
+      "rule": "In HFrEF, medications that block neurohormonal activation and reduce afterload improve survival—not just symptoms.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Cardiovascular Pharmacology and Heart Failure",
+        "ACC/AHA Heart Failure guideline recommendations (for neurohormonal blockade and survival benefit)"
+      ],
+      "id": "cardiology-heart-failure-with-reduced-ejection-frac-this-patient-has-h",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2027-01-01",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Asthma Inflammatory Mediators",
+      "difficulty": 2,
+      "hook": "He asks if a leukotriene blocker would help most because it directly prevents histamine release—right?",
+      "key_finding": "Eosinophil-rich airway inflammation",
+      "vignette": "A 22-year-old woman with intermittent seasonal allergies has recurrent episodes of wheezing and chest tightness after grass exposure. She is afebrile. On exam during symptoms, her respiratory rate is 26/min, HR 98/min, BP 118/72 mmHg, and SpO2 is 92% on room air. Auscultation reveals diffuse expiratory wheezes. Pulmonary function testing shows an obstructive pattern with reversibility after a bronchodilator. Induced sputum reveals many eosinophils and elevated eosinophil-derived granule proteins. She asks which mediator-targeted therapy would most logically address this inflammatory driver.",
+      "short_vignette": "Grass-triggered wheezing; reversible obstruction; sputum eosinophils. Which mediator-targeted therapy best matches eosinophilic inflammation?",
+      "stem": "Which therapy best targets the key mediator driving her eosinophil-rich airway inflammation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Inhaled corticosteroid",
+          "correct": true,
+          "why": "In asthma, airway inflammation with eosinophils is promoted by type 2 immune responses. Inhaled corticosteroids reduce transcription of multiple inflammatory genes and decrease eosinophil recruitment/activation.",
+          "would_make_right": "Keep eosinophil-rich induced sputum and add that symptoms persist between attacks, then inhaled corticosteroid remains best."
+        },
+        {
+          "letter": "B",
+          "text": "Oral antihistamine blocker",
+          "correct": false,
+          "why": "Histamine can contribute to bronchoconstriction, but typical asthma pathophysiology emphasizes eosinophilic, cytokine-driven airway inflammation rather than isolated histamine release.",
+          "would_make_right": "Change sputum to show mast-cell dominance without eosinophils and remove evidence of chronic eosinophilic inflammation."
+        },
+        {
+          "letter": "C",
+          "text": "Inhaled anticholinergic (e.g., ipratropium)",
+          "correct": false,
+          "why": "Anticholinergics reduce vagally mediated bronchoconstriction, helping airflow during an acute episode, but they do not address eosinophil-rich inflammatory processes.",
+          "would_make_right": "Modify the vignette to focus on acute bronchospasm with minimal sputum eosinophilia and no airway inflammation evidence."
+        },
+        {
+          "letter": "D",
+          "text": "Leukotriene receptor antagonist",
+          "correct": false,
+          "why": "Leukotrienes contribute to bronchoconstriction and mucus, but the vignette specifically highlights eosinophil-rich inflammation, for which corticosteroids are the most direct anti-inflammatory controller.",
+          "would_make_right": "Replace eosinophil-rich sputum with predominant bronchoconstriction and mucus plugging without eosinophil predominance."
+        },
+        {
+          "letter": "E",
+          "text": "Epinephrine for maintenance therapy",
+          "correct": false,
+          "why": "Epinephrine is not a maintenance controller for asthma. It is not targeted to the inflammatory driver and can cause inappropriate systemic effects.",
+          "would_make_right": "Make the presentation anaphylaxis with urticaria and hypotension; then epinephrine would be the immediate correct therapy."
+        }
+      ],
+      "rule": "In asthma, therapy that reduces airway inflammation (especially eosinophil-driven) provides better long-term control than therapies aimed only at immediate bronchoconstriction.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory",
+        "NHLBI Asthma Management Guidelines"
+      ],
+      "id": "resp-asthma-inflammatory-mediators-he-asks-if-a-leuko",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2027-01-01",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

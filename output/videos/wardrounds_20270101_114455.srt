@@ -1,0 +1,903 @@
+1
+00:00:00,100 --> 00:00:01,434
+This is Ward Rounds.
+
+2
+00:00:01,668 --> 00:00:03,713
+Step 1, question by question.
+
+3
+00:00:03,945 --> 00:00:05,845
+Today's set has 3 questions.
+
+4
+00:00:06,076 --> 00:00:08,201
+Pause whenever you need to, and commit to
+
+5
+00:00:08,221 --> 00:00:10,161
+an answer before the explanation.
+
+6
+00:00:11,200 --> 00:00:14,272
+Don’t confuse thyroid storm–like hyperthyroidism
+
+7
+00:00:14,292 --> 00:00:17,114
+with thyroiditis causing low TSH receptor
+
+8
+00:00:17,134 --> 00:00:19,576
+stimulation. This one is endocrine.
+
+9
+00:00:19,808 --> 00:00:21,037
+Question 1 of 3.
+
+10
+00:00:22,300 --> 00:00:24,938
+A 28-year-old woman presents with 3 months of
+
+11
+00:00:24,958 --> 00:00:27,977
+progressive heat intolerance, palpitations, and
+
+12
+00:00:27,997 --> 00:00:30,625
+unintentional weight loss. She reports new
+
+13
+00:00:30,645 --> 00:00:32,558
+tremor and frequent loose stools.
+
+14
+00:00:32,789 --> 00:00:35,966
+Exam shows a fine hand tremor, diffuse goiter,
+
+15
+00:00:36,092 --> 00:00:37,571
+and mild exophthalmos.
+
+16
+00:00:38,600 --> 00:00:46,316
+Vital signs: HR 118/min, BP 126/72 mm Hg,
+
+17
+00:00:46,561 --> 00:00:50,289
+RR 16/min, T 37.0 C.
+
+18
+00:00:50,666 --> 00:00:57,609
+Labs: TSH 0.01 uIU/mL (low), free T4 3.2
+
+19
+00:00:57,629 --> 00:01:04,016
+ng/dL (high), and total T3 290 ng/dL (high).
+
+20
+00:01:04,247 --> 00:01:06,754
+Thyroid uptake scan shows diffuse increased
+
+21
+00:01:06,774 --> 00:01:09,346
+uptake. Serum testing later reveals
+
+22
+00:01:09,366 --> 00:01:11,700
+thyroid-stimulating immunoglobulins.
+
+23
+00:01:12,733 --> 00:01:14,502
+Here is the finding that decides it.
+
+24
+00:01:14,736 --> 00:01:17,794
+TSH receptor–stimulating antibodies
+
+25
+00:01:18,493 --> 00:01:20,710
+Which mechanism best explains her thyroid
+
+26
+00:01:20,730 --> 00:01:21,906
+hormone excess?
+
+27
+00:01:22,628 --> 00:01:25,085
+Pause here. Commit to an answer before the
+
+28
+00:01:25,105 --> 00:01:26,031
+explanation.
+
+29
+00:01:30,595 --> 00:01:31,877
+The answer is A.
+
+30
+00:01:32,122 --> 00:01:35,745
+IgG autoantibodies activate the TSH receptor.
+
+31
+00:01:36,398 --> 00:01:40,418
+Option A. IgG autoantibodies activate the TSH
+
+32
+00:01:40,438 --> 00:01:42,892
+receptor. Graves disease is driven by
+
+33
+00:01:42,912 --> 00:01:46,352
+thyroid-stimulating immunoglobulins (TSI) that
+
+34
+00:01:46,372 --> 00:01:48,969
+chronically activate the TSH receptor,
+
+35
+00:01:49,214 --> 00:01:51,628
+increasing thyroid hormone synthesis and
+
+36
+00:01:51,648 --> 00:01:52,364
+release.
+
+37
+00:01:53,565 --> 00:01:56,545
+Option B. Immune destruction causes release of
+
+38
+00:01:56,565 --> 00:01:59,690
+preformed hormone. Thyroiditis releases stored
+
+39
+00:01:59,710 --> 00:02:03,269
+hormone, often with a low or absent radioactive
+
+40
+00:02:03,289 --> 00:02:05,913
+iodine uptake pattern, rather than diffuse
+
+41
+00:02:05,933 --> 00:02:08,452
+increased uptake from ongoing synthesis.
+
+42
+00:02:08,683 --> 00:02:10,361
+For B to be the answer, you would
+
+43
+00:02:10,381 --> 00:02:13,058
+need this: Change the uptake scan to “low
+
+44
+00:02:13,078 --> 00:02:16,282
+uptake” after a preceding viral illness, and add
+
+45
+00:02:16,302 --> 00:02:17,005
+neck pain.
+
+46
+00:02:18,015 --> 00:02:21,416
+Option C. Maternal hCG stimulates thyroid
+
+47
+00:02:21,436 --> 00:02:25,248
+hormone synthesis. hCG-related hyperthyroidism
+
+48
+00:02:25,268 --> 00:02:27,932
+occurs in pregnancy and is transient; the
+
+49
+00:02:27,952 --> 00:02:30,550
+vignette lacks pregnancy and Graves-specific
+
+50
+00:02:30,570 --> 00:02:33,549
+autoimmune findings. For C to be the answer,
+
+51
+00:02:33,689 --> 00:02:35,774
+you would need this: Add “she is 10
+
+52
+00:02:35,794 --> 00:02:39,103
+weeks pregnant” and remove exophthalmos and TSI
+
+53
+00:02:39,123 --> 00:02:39,826
+testing.
+
+54
+00:02:41,015 --> 00:02:45,034
+Option D. TSH receptor blockade reduces hormone
+
+55
+00:02:45,054 --> 00:02:48,353
+synthesis. Blockade would lower thyroid hormone
+
+56
+00:02:48,373 --> 00:02:51,958
+levels, causing high TSH rather than low TSH
+
+57
+00:02:51,978 --> 00:02:55,156
+with high T4/T3. For D to be the
+
+58
+00:02:55,176 --> 00:02:58,169
+answer, you would need this: Change TSH to
+
+59
+00:02:58,189 --> 00:03:01,761
+high and free T4/free T3 to low, with
+
+60
+00:03:01,781 --> 00:03:04,563
+a thyroiditis-like or autoimmune hypothyroid
+
+61
+00:03:04,583 --> 00:03:05,194
+pattern.
+
+62
+00:03:06,265 --> 00:03:09,548
+Option E. Thyroid hormones are produced but not
+
+63
+00:03:09,568 --> 00:03:12,561
+transported in blood. A transport problem would
+
+64
+00:03:12,581 --> 00:03:15,166
+typically affect measured free hormone levels
+
+65
+00:03:15,186 --> 00:03:17,982
+differently and does not explain diffuse goiter
+
+66
+00:03:18,002 --> 00:03:20,350
+with autoimmune stimulation and increased
+
+67
+00:03:20,370 --> 00:03:22,863
+uptake. For E to be the answer, you
+
+68
+00:03:22,883 --> 00:03:25,587
+would need this: Add a specific binding-protein
+
+69
+00:03:25,607 --> 00:03:29,692
+disorder (eg, absent TBG) while removing diffuse
+
+70
+00:03:29,712 --> 00:03:32,218
+increased uptake and Graves eye findings.
+
+71
+00:03:33,415 --> 00:03:37,711
+In Graves disease, TSH receptor–stimulating IgG
+
+72
+00:03:37,731 --> 00:03:40,619
+chronically activates the thyroid, causing low
+
+73
+00:03:40,639 --> 00:03:45,382
+TSH, high T4/T3, diffuse goiter, and high
+
+74
+00:03:45,402 --> 00:03:45,999
+uptake.
+
+75
+00:03:46,998 --> 00:03:50,123
+“Head CT was normal—so his stroke symptoms must
+
+76
+00:03:50,143 --> 00:03:52,714
+be from something other than ischemia, right?”
+
+77
+00:03:52,946 --> 00:03:54,346
+This one is neurology.
+
+78
+00:03:54,577 --> 00:03:55,872
+Question 2 of 3.
+
+79
+00:03:56,570 --> 00:03:59,537
+A 68-year-old man arrives 90 minutes after
+
+80
+00:03:59,557 --> 00:04:02,141
+sudden right arm weakness and slurred speech.
+
+81
+00:04:02,376 --> 00:04:08,303
+He is afebrile. Vitals: BP 168/92 mmHg, HR
+
+82
+00:04:08,323 --> 00:04:13,461
+86/min, RR 16/min, O2 sat 98% on room
+
+83
+00:04:13,481 --> 00:04:17,012
+air. Noncontrast head CT shows no hemorrhage.
+
+84
+00:04:17,244 --> 00:04:21,777
+Labs show normal platelets and glucose 102
+
+85
+00:04:21,797 --> 00:04:22,347
+mg/dL.
+
+86
+00:04:23,037 --> 00:04:25,805
+Neurologic exam shows right facial droop,
+
+87
+00:04:25,958 --> 00:04:28,517
+pronator drift, and decreased sensation on the
+
+88
+00:04:28,537 --> 00:04:31,493
+right. Diffusion-weighted MRI demonstrates
+
+89
+00:04:31,513 --> 00:04:33,599
+restricted diffusion in the left internal
+
+90
+00:04:33,619 --> 00:04:37,020
+capsule. He has no headache, neck stiffness, or
+
+91
+00:04:37,040 --> 00:04:38,163
+seizure activity.
+
+92
+00:04:39,204 --> 00:04:40,972
+Here is the finding that decides it.
+
+93
+00:04:41,206 --> 00:04:43,817
+Diffusion MRI shows acute restriction
+
+94
+00:04:44,523 --> 00:04:46,542
+Which imaging finding best confirms this
+
+95
+00:04:46,562 --> 00:04:49,107
+patient’s symptoms are due to ischemic stroke?
+
+96
+00:04:49,795 --> 00:04:52,251
+Pause here. Commit to an answer before the
+
+97
+00:04:52,271 --> 00:04:53,197
+explanation.
+
+98
+00:04:57,762 --> 00:04:59,083
+The answer is C.
+
+99
+00:04:59,288 --> 00:05:01,820
+Restricted diffusion on diffusion-weighted MRI.
+
+100
+00:05:02,474 --> 00:05:04,677
+Option C. Restricted diffusion on
+
+101
+00:05:04,697 --> 00:05:07,546
+diffusion-weighted MRI. Restricted diffusion on
+
+102
+00:05:07,566 --> 00:05:10,256
+diffusion-weighted MRI is sensitive for acute
+
+103
+00:05:10,276 --> 00:05:13,348
+ischemic stroke, detecting cytotoxic edema
+
+104
+00:05:13,368 --> 00:05:14,861
+within minutes to hours.
+
+105
+00:05:15,990 --> 00:05:19,026
+Option A. No abnormality on diffusion-weighted
+
+106
+00:05:19,046 --> 00:05:22,657
+MRI. In ischemic stroke, diffusion-weighted MRI
+
+107
+00:05:22,677 --> 00:05:25,315
+typically shows restricted diffusion soon after
+
+108
+00:05:25,335 --> 00:05:28,223
+symptom onset. A normal study would argue
+
+109
+00:05:28,243 --> 00:05:31,090
+against acute ischemia explaining the deficits.
+
+110
+00:05:31,322 --> 00:05:32,920
+For A to be the answer, you would
+
+111
+00:05:32,940 --> 00:05:35,210
+need this: Change the vignette to report
+
+112
+00:05:35,230 --> 00:05:37,723
+diffusion-weighted MRI shows no restricted
+
+113
+00:05:37,743 --> 00:05:38,393
+diffusion.
+
+114
+00:05:39,557 --> 00:05:42,432
+Option B. Increased signal on diffusion-weighted
+
+115
+00:05:42,452 --> 00:05:46,158
+MRI. Ischemia causes restricted diffusion, which
+
+116
+00:05:46,178 --> 00:05:47,803
+appears as increased signal on
+
+117
+00:05:47,823 --> 00:05:50,526
+diffusion-weighted imaging. However, the key
+
+118
+00:05:50,546 --> 00:05:52,382
+distinction is that the finding should be
+
+119
+00:05:52,402 --> 00:05:55,013
+described as restricted diffusion, not just
+
+120
+00:05:55,033 --> 00:05:57,487
+generic increased signal. For B to be the
+
+121
+00:05:57,507 --> 00:06:00,184
+answer, you would need this: Change the vignette
+
+122
+00:06:00,204 --> 00:06:03,448
+to specify 'restricted diffusion' versus merely
+
+123
+00:06:03,468 --> 00:06:06,750
+'increased signal'—or include an ADC description
+
+124
+00:06:06,770 --> 00:06:08,315
+consistent with restriction.
+
+125
+00:06:09,324 --> 00:06:12,804
+Option D. Increased signal limited to CSF spaces
+
+126
+00:06:12,824 --> 00:06:17,080
+on CT. CT evaluation of CSF spaces suggests
+
+127
+00:06:17,100 --> 00:06:20,567
+subarachnoid processes, not cytotoxic edema from
+
+128
+00:06:20,587 --> 00:06:23,398
+ischemia. This would not localize an acute
+
+129
+00:06:23,418 --> 00:06:25,739
+infarct to a vascular territory.
+
+130
+00:06:25,971 --> 00:06:27,675
+For D to be the answer, you would
+
+131
+00:06:27,695 --> 00:06:30,767
+need this: Modify the vignette so imaging shows
+
+132
+00:06:30,787 --> 00:06:34,148
+isolated CSF-space abnormalities without focal
+
+133
+00:06:34,168 --> 00:06:35,989
+parenchymal restricted diffusion.
+
+134
+00:06:36,974 --> 00:06:39,848
+Option E. Peripheral ring enhancement on MRI
+
+135
+00:06:39,868 --> 00:06:42,441
+with surrounding edema. Ring enhancement with
+
+136
+00:06:42,461 --> 00:06:45,112
+edema suggests a lesion such as an abscess
+
+137
+00:06:45,132 --> 00:06:48,058
+or tumor rather than an acute vascular infarct.
+
+138
+00:06:48,289 --> 00:06:50,783
+Enhancement patterns are not the defining early
+
+139
+00:06:50,803 --> 00:06:52,847
+confirmation for ischemic stroke.
+
+140
+00:06:53,079 --> 00:06:54,730
+For E to be the answer, you would
+
+141
+00:06:54,750 --> 00:06:57,651
+need this: Change the vignette to include fever
+
+142
+00:06:57,671 --> 00:06:59,993
+and MRI showing ring-enhancing lesion with
+
+143
+00:07:00,013 --> 00:07:02,691
+abscess features, not restricted diffusion in a
+
+144
+00:07:02,711 --> 00:07:04,137
+vascular territory.
+
+145
+00:07:05,190 --> 00:07:08,197
+In acute ischemic stroke, diffusion-weighted MRI
+
+146
+00:07:08,217 --> 00:07:10,749
+detects early cytotoxic edema even when
+
+147
+00:07:10,769 --> 00:07:12,880
+noncontrast CT is normal.
+
+148
+00:07:13,597 --> 00:07:16,196
+Someone claims this patient’s memory loss is due
+
+149
+00:07:16,216 --> 00:07:19,050
+to normal aging, not Alzheimer pathology—what’s
+
+150
+00:07:19,426 --> 00:07:21,960
+the key finding? This one is neurology.
+
+151
+00:07:22,192 --> 00:07:23,553
+Question 3 of 3.
+
+152
+00:07:24,864 --> 00:07:27,305
+A 78-year-old woman is brought in for
+
+153
+00:07:27,325 --> 00:07:29,568
+progressive forgetfulness over 3 years.
+
+154
+00:07:29,588 --> 00:07:29,888
+Family reports she misplaces items, then forgets
+
+155
+00:07:29,588 --> 00:07:29,888
+entire conversations and mismanages bills.
+
+156
+00:07:29,588 --> 00:07:29,888
+She has no fever, headache, or focal neurologic
+
+157
+00:07:29,588 --> 00:07:30,138
+deficits.
+
+158
+00:07:41,347 --> 00:07:46,117
+Vitals are T 36.8 C (98.2 F), HR
+
+159
+00:07:46,137 --> 00:07:53,313
+76/min, BP 132/78 mm Hg, RR 14/min.
+
+160
+00:07:53,624 --> 00:07:55,682
+Mini-Cog score is 1/5.
+
+161
+00:07:55,913 --> 00:07:58,933
+Labs show normal TSH and normal serum vitamin
+
+162
+00:07:58,953 --> 00:08:02,262
+B12. MRI shows mild generalized cortical
+
+163
+00:08:02,282 --> 00:08:06,313
+atrophy. Lumbar puncture shows elevated CSF tau
+
+164
+00:08:06,334 --> 00:08:09,168
+and decreased CSF beta-amyloid 42.
+
+165
+00:08:10,297 --> 00:08:12,066
+Here is the finding that decides it.
+
+166
+00:08:12,300 --> 00:08:15,384
+Neurofibrillary tangles and amyloid plaques
+
+167
+00:08:16,030 --> 00:08:18,313
+Which pathologic feature best explains her
+
+168
+00:08:18,333 --> 00:08:19,536
+cognitive decline?
+
+169
+00:08:20,238 --> 00:08:22,695
+Pause here. Commit to an answer before the
+
+170
+00:08:22,715 --> 00:08:23,641
+explanation.
+
+171
+00:08:28,205 --> 00:08:29,540
+The answer is A.
+
+172
+00:08:29,837 --> 00:08:32,159
+Amyloid-beta plaques with neurofibrillary
+
+173
+00:08:32,179 --> 00:08:32,974
+tangles.
+
+174
+00:08:33,686 --> 00:08:36,193
+Option A. Amyloid-beta plaques with
+
+175
+00:08:36,213 --> 00:08:39,156
+neurofibrillary tangles. Alzheimer disease
+
+176
+00:08:39,176 --> 00:08:42,669
+features extracellular amyloid-beta (Aβ) plaques
+
+177
+00:08:42,689 --> 00:08:45,130
+and intracellular hyperphosphorylated tau
+
+178
+00:08:45,150 --> 00:08:48,156
+neurofibrillary tangles. Together they disrupt
+
+179
+00:08:48,176 --> 00:08:50,181
+synapses and neuronal function.
+
+180
+00:08:51,286 --> 00:08:54,201
+Option B. Lewy bodies in the brainstem and
+
+181
+00:08:54,221 --> 00:08:57,651
+cortex. Lewy body dementia (Parkinson disease
+
+182
+00:08:57,671 --> 00:09:00,335
+dementia) more classically includes prominent
+
+183
+00:09:00,355 --> 00:09:03,124
+visual hallucinations and fluctuating cognition
+
+184
+00:09:03,144 --> 00:09:05,795
+with parkinsonism. This vignette lacks those
+
+185
+00:09:05,815 --> 00:09:08,676
+clinical features. For B to be the answer,
+
+186
+00:09:08,815 --> 00:09:11,453
+you would need this: Add visual hallucinations
+
+187
+00:09:11,473 --> 00:09:14,137
+with fluctuating attention and develop resting
+
+188
+00:09:14,157 --> 00:09:15,597
+tremor or rigidity.
+
+189
+00:09:16,686 --> 00:09:20,101
+Option C. Pick bodies causing focal frontal and
+
+190
+00:09:20,121 --> 00:09:22,681
+temporal degeneration. Pick disease
+
+191
+00:09:22,715 --> 00:09:25,419
+(frontotemporal dementia) presents earlier and
+
+192
+00:09:25,439 --> 00:09:28,380
+often with personality/behavior changes or
+
+193
+00:09:28,400 --> 00:09:30,695
+language impairment rather than progressive
+
+194
+00:09:30,715 --> 00:09:33,235
+amnestic decline predominant in Alzheimer
+
+195
+00:09:33,255 --> 00:09:35,748
+disease. For C to be the answer, you
+
+196
+00:09:35,768 --> 00:09:38,380
+would need this: Change the history to prominent
+
+197
+00:09:38,400 --> 00:09:41,130
+early personality change and disinhibition with
+
+198
+00:09:41,150 --> 00:09:43,564
+language difficulties, with less prominent
+
+199
+00:09:43,584 --> 00:09:44,602
+memory loss.
+
+200
+00:09:45,620 --> 00:09:48,602
+Option D. A ring-enhancing mass consistent with
+
+201
+00:09:48,622 --> 00:09:52,010
+toxoplasmosis. A toxoplasmosis mass would
+
+202
+00:09:52,030 --> 00:09:54,510
+suggest immunocompromise and cause focal
+
+203
+00:09:54,530 --> 00:09:57,010
+neurologic deficits or headaches with imaging
+
+204
+00:09:57,030 --> 00:09:59,760
+showing focal lesions. This patient has no
+
+205
+00:09:59,780 --> 00:10:02,404
+systemic symptoms or focal deficits.
+
+206
+00:10:02,635 --> 00:10:04,418
+For D to be the answer, you would
+
+207
+00:10:04,438 --> 00:10:08,655
+need this: Add HIV/AIDS with CD4 <100 and
+
+208
+00:10:08,675 --> 00:10:11,509
+MRI showing multiple ring-enhancing lesions.
+
+209
+00:10:12,636 --> 00:10:15,169
+Option E. Demyelinating plaques causing
+
+210
+00:10:15,189 --> 00:10:17,853
+conduction slowing. Multiple sclerosis would
+
+211
+00:10:17,873 --> 00:10:20,722
+show relapsing neurologic deficits and MRI
+
+212
+00:10:20,742 --> 00:10:22,761
+demyelinating lesions (typically
+
+213
+00:10:22,781 --> 00:10:25,603
+periventricular) rather than an Alzheimer-type
+
+214
+00:10:25,623 --> 00:10:28,314
+gradual progressive isolated memory syndrome
+
+215
+00:10:28,334 --> 00:10:30,813
+with the described CSF biomarkers.
+
+216
+00:10:31,044 --> 00:10:32,722
+For E to be the answer, you would
+
+217
+00:10:32,742 --> 00:10:35,393
+need this: Replace the course with stepwise
+
+218
+00:10:35,413 --> 00:10:38,681
+neurologic relapses (e.g., optic neuritis,
+
+219
+00:10:38,755 --> 00:10:41,261
+sensory deficits) and include MRI
+
+220
+00:10:41,281 --> 00:10:43,786
+periventricular demyelinating lesions.
+
+221
+00:10:44,820 --> 00:10:47,760
+In Alzheimer disease, progressive memory decline
+
+222
+00:10:47,780 --> 00:10:49,721
+is linked to amyloid-beta plaques and
+
+223
+00:10:49,741 --> 00:10:52,983
+hyperphosphorylated tau neurofibrillary tangles.
+
+224
+00:10:53,691 --> 00:10:58,029
+Next: Aortic stenosis. Same format, same honesty
+
+225
+00:10:58,049 --> 00:10:59,383
+about the wrong answers.
+
+226
+00:10:59,614 --> 00:11:01,422
+Subscribe so you don't miss it.

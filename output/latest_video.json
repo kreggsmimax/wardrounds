@@ -1,13 +1,13 @@
 {
   "brand": "WARD ROUNDS",
   "handle": "@wardrounds",
-  "timestamp": "20261231_113242",
-  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261231_113242.mp4",
-  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261231_113242_short.mp4",
-  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261231_113242.jpg",
-  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20261231_113242.srt",
-  "title": "USMLE Step 1: Don’t assume epigastric pain always means a perforated… — 3 Questions",
-  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Acute Gastritis\n04:00  Q2 · Aminoglycoside Nephrotoxicity\n08:00  Q3 · Osteoporosis: Estrogen Deficiency and Bone Loss\n\nSOURCES\n· First Aid for the USMLE Step 1 - Gastrointestinal Disorders (Gastritis/Peptic Ulcer Disease)\n· UpToDate: Evaluation of dyspepsia and acute gastritis (conceptual)\n· First Aid for the USMLE Step 1 - Pharmacology (Antibiotics: Aminoglycosides)\n· First Aid for the USMLE Step 1 - Renal Physiology/Urinalysis (ATN)\n· First Aid for the USMLE Step 1 - Endocrinology: Calcium, Bone, and Mineral Metabolism\n· Endocrine Society/AACE overview on postmenopausal osteoporosis pathophysiology\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
+  "timestamp": "20270101_114455",
+  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20270101_114455.mp4",
+  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20270101_114455_short.mp4",
+  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20270101_114455.jpg",
+  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20270101_114455.srt",
+  "title": "USMLE Step 1: Don’t confuse thyroid storm–like hyperthyroidism with… — 3 Questions",
+  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Graves Disease Pathophysiology\n04:00  Q2 · Ischemic Stroke\n08:00  Q3 · Alzheimer Disease\n\nSOURCES\n· First Aid for the USMLE Step 1 - Endocrine Disorders: Hyperthyroidism\n· ATA Guidelines for the Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis\n· First Aid for the USMLE Step 1 - Neuroanatomy/Stroke & Imaging\n· ACR Appropriateness Criteria: Suspected Acute Stroke (MRI DWI vs CT)\n· First Aid for the USMLE Step 1 - Neurodegeneration/Dementia (Alzheimer disease)\n· National Institute on Aging–Alzheimer’s Association diagnostic criteria (biomarkers)\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
   "tags": [
     "usmle",
     "usmle step 1",
@@ -17,17 +17,16 @@
     "question bank",
     "medical student",
     "vignette",
-    "acute gastritis",
-    "gastroenterology",
-    "aminoglycoside nephrotoxicity",
-    "pharmacology",
-    "osteoporosis: estrogen deficiency and bone loss",
-    "endocrine"
+    "graves disease pathophysiology",
+    "endocrine",
+    "ischemic stroke",
+    "neurology",
+    "alzheimer disease"
   ],
-  "hashtags": "#usmle #step1 #medschool #medicaleducation #gi",
-  "duration_seconds": 670.9,
-  "minutes": 11.18,
-  "render_minutes": 14.55,
+  "hashtags": "#usmle #step1 #medschool #medicaleducation #endocrine",
+  "duration_seconds": 662.04,
+  "minutes": 11.03,
+  "render_minutes": 14.77,
   "scenes": [
     {
       "index": 0,
@@ -38,31 +37,31 @@
     {
       "index": 1,
       "kind": "titlecard",
-      "seconds": 11.77,
+      "seconds": 11.1,
       "beat": "QUESTION 1 OF 3"
     },
     {
       "index": 2,
       "kind": "prose",
-      "seconds": 13.5,
+      "seconds": 16.3,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 3,
       "kind": "prose",
-      "seconds": 35.03,
+      "seconds": 34.13,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 4,
       "kind": "keyfind",
-      "seconds": 5.81,
+      "seconds": 5.76,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 5,
       "kind": "prose",
-      "seconds": 5.81,
+      "seconds": 4.14,
       "beat": "THE QUESTION"
     },
     {
@@ -80,67 +79,67 @@
     {
       "index": 8,
       "kind": "reveal",
-      "seconds": 4.51,
+      "seconds": 5.85,
       "beat": "THE ANSWER"
     },
     {
       "index": 9,
       "kind": "elim",
-      "seconds": 13.9,
-      "beat": "WHY D IS RIGHT"
+      "seconds": 17.17,
+      "beat": "WHY A IS RIGHT"
     },
     {
       "index": 10,
       "kind": "elim",
-      "seconds": 19.7,
-      "beat": "WHY A IS WRONG"
+      "seconds": 24.4,
+      "beat": "WHY B IS WRONG"
     },
     {
       "index": 11,
       "kind": "elim",
-      "seconds": 18.93,
-      "beat": "WHY B IS WRONG"
+      "seconds": 23.0,
+      "beat": "WHY C IS WRONG"
     },
     {
       "index": 12,
       "kind": "elim",
-      "seconds": 21.77,
-      "beat": "WHY C IS WRONG"
+      "seconds": 25.3,
+      "beat": "WHY D IS WRONG"
     },
     {
       "index": 13,
       "kind": "elim",
-      "seconds": 19.87,
+      "seconds": 27.1,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 14,
       "kind": "prose",
-      "seconds": 10.97,
+      "seconds": 13.63,
       "beat": "THE RULE"
     },
     {
       "index": 15,
       "kind": "titlecard",
-      "seconds": 10.01,
+      "seconds": 9.52,
       "beat": "QUESTION 2 OF 3"
     },
     {
       "index": 16,
       "kind": "prose",
-      "seconds": 18.67,
+      "seconds": 26.47,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 17,
       "kind": "prose",
-      "seconds": 18.53,
+      "seconds": 16.17,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 18,
       "kind": "keyfind",
-      "seconds": 5.46,
+      "seconds": 5.32,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
@@ -164,73 +163,73 @@
     {
       "index": 22,
       "kind": "reveal",
-      "seconds": 7.08,
+      "seconds": 4.76,
       "beat": "THE ANSWER"
     },
     {
       "index": 23,
       "kind": "elim",
-      "seconds": 21.5,
-      "beat": "WHY A IS RIGHT"
+      "seconds": 13.47,
+      "beat": "WHY C IS RIGHT"
     },
     {
       "index": 24,
       "kind": "elim",
-      "seconds": 31.53,
-      "beat": "WHY B IS WRONG"
+      "seconds": 23.57,
+      "beat": "WHY A IS WRONG"
     },
     {
       "index": 25,
       "kind": "elim",
-      "seconds": 31.93,
-      "beat": "WHY C IS WRONG"
+      "seconds": 29.77,
+      "beat": "WHY B IS WRONG"
     },
     {
       "index": 26,
       "kind": "elim",
-      "seconds": 26.8,
+      "seconds": 27.7,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 27,
       "kind": "elim",
-      "seconds": 31.8,
+      "seconds": 28.17,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 28,
       "kind": "prose",
-      "seconds": 8.69,
+      "seconds": 8.41,
       "beat": "THE RULE"
     },
     {
       "index": 29,
       "kind": "titlecard",
-      "seconds": 9.27,
+      "seconds": 11.27,
       "beat": "QUESTION 3 OF 3"
     },
     {
       "index": 30,
       "kind": "prose",
-      "seconds": 22.3,
+      "seconds": 16.53,
       "beat": "THE VIGNETTE 1/2"
     },
     {
       "index": 31,
       "kind": "prose",
-      "seconds": 25.23,
+      "seconds": 28.9,
       "beat": "THE VIGNETTE 2/2"
     },
     {
       "index": 32,
       "kind": "keyfind",
-      "seconds": 5.69,
+      "seconds": 5.78,
       "beat": "THE FINDING THAT DECIDES IT"
     },
     {
       "index": 33,
       "kind": "prose",
-      "seconds": 5.02,
+      "seconds": 4.16,
       "beat": "THE QUESTION"
     },
     {
@@ -248,43 +247,43 @@
     {
       "index": 36,
       "kind": "reveal",
-      "seconds": 7.27,
+      "seconds": 5.48,
       "beat": "THE ANSWER"
     },
     {
       "index": 37,
       "kind": "elim",
-      "seconds": 20.27,
-      "beat": "WHY B IS RIGHT"
+      "seconds": 17.6,
+      "beat": "WHY A IS RIGHT"
     },
     {
       "index": 38,
       "kind": "elim",
-      "seconds": 30.53,
-      "beat": "WHY A IS WRONG"
+      "seconds": 25.4,
+      "beat": "WHY B IS WRONG"
     },
     {
       "index": 39,
       "kind": "elim",
-      "seconds": 30.87,
+      "seconds": 28.93,
       "beat": "WHY C IS WRONG"
     },
     {
       "index": 40,
       "kind": "elim",
-      "seconds": 27.63,
+      "seconds": 27.07,
       "beat": "WHY D IS WRONG"
     },
     {
       "index": 41,
       "kind": "elim",
-      "seconds": 34.93,
+      "seconds": 32.13,
       "beat": "WHY E IS WRONG"
     },
     {
       "index": 42,
       "kind": "prose",
-      "seconds": 9.61,
+      "seconds": 8.87,
       "beat": "THE RULE"
     },
     {
@@ -294,25 +293,25 @@
       "beat": "NEXT"
     }
   ],
-  "caption_cues": 224,
+  "caption_cues": 226,
   "questions": [
     {
-      "id": "gi-acute-gastritis-don-t-assume-epiga",
-      "system": "gi",
-      "topic": "Acute Gastritis",
-      "correct": "D"
-    },
-    {
-      "id": "pharm-aminoglycoside-nephrotoxicity-this-patient-s-kid",
-      "system": "pharm",
-      "topic": "Aminoglycoside Nephrotoxicity",
+      "id": "endocrine-graves-disease-pathophysiology-don-t-confuse-thyr",
+      "system": "endocrine",
+      "topic": "Graves Disease Pathophysiology",
       "correct": "A"
     },
     {
-      "id": "endocrine-osteoporosis-estrogen-deficiency-and-bon-you-might-think-os",
-      "system": "endocrine",
-      "topic": "Osteoporosis: Estrogen Deficiency and Bone Loss",
-      "correct": "B"
+      "id": "neuro-ischemic-stroke-head-ct-was-normal",
+      "system": "neuro",
+      "topic": "Ischemic Stroke",
+      "correct": "C"
+    },
+    {
+      "id": "neuro-alzheimer-disease-someone-claims-thi",
+      "system": "neuro",
+      "topic": "Alzheimer Disease",
+      "correct": "A"
     }
   ],
   "privacy": "public"

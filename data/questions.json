@@ -25075,6 +25075,124 @@
         "date": "2026-12-31",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "gi",
+      "topic": "Crohn Disease Histology",
+      "difficulty": 2,
+      "hook": "This isn’t ulcerative colitis—what histologic feature distinguishes Crohn disease?",
+      "key_finding": "Transmural inflammation with skip lesions",
+      "vignette": "A 22-year-old man has 3 months of crampy abdominal pain and nonbloody diarrhea. He reports fevers and 6-kg unintentional weight loss. Exam shows mild diffuse abdominal tenderness. Vitals are T 38.3 C, HR 104/min, BP 114/72 mmHg, RR 16/min. Colonoscopy shows patchy erythematous areas separated by normal mucosa. Biopsies reveal transmural inflammation with lymphoid aggregates. Labs show WBC 12,800/µL and CRP 6.2 mg/dL.",
+      "short_vignette": "22M with fever, weight loss, diarrhea. Colonoscopy shows patchy lesions with normal intervening mucosa; biopsy shows transmural inflammation.",
+      "stem": "Which histologic finding best distinguishes Crohn disease from ulcerative colitis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Transmural inflammation with skip lesions",
+          "correct": true,
+          "why": "Crohn disease classically involves transmural inflammation and can show discontinuous “skip” areas of affected bowel.",
+          "would_make_right": "No change: keep colonoscopy with patchy lesions separated by normal mucosa and biopsy showing transmural inflammation."
+        },
+        {
+          "letter": "B",
+          "text": "Continuous lesions confined to the mucosa only",
+          "correct": false,
+          "why": "Ulcerative colitis typically presents with continuous disease limited to the mucosa and superficial submucosa.",
+          "would_make_right": "Change colonoscopy to continuous inflammation starting at the rectum and revise biopsy to mucosa-only involvement."
+        },
+        {
+          "letter": "C",
+          "text": "Granulomas with caseating necrosis",
+          "correct": false,
+          "why": "Noncaseating granulomas can be seen in Crohn disease, but caseating necrosis suggests an infectious or alternative granulomatous process.",
+          "would_make_right": "Replace the biopsy description with noncaseating granulomas and remove mention of caseating necrosis."
+        },
+        {
+          "letter": "D",
+          "text": "Goblet cell depletion without lymphoid aggregates",
+          "correct": false,
+          "why": "Goblet cell loss can occur in ulcerative colitis, but the vignette emphasizes transmural inflammation and lymphoid aggregates typical of Crohn.",
+          "would_make_right": "Remove transmural description and lymphoid aggregates, and specify changes limited to mucosa with goblet cell depletion."
+        },
+        {
+          "letter": "E",
+          "text": "Subepithelial blistering with eosinophils",
+          "correct": false,
+          "why": "Subepithelial blistering with eosinophils is not characteristic of Crohn disease pathology.",
+          "would_make_right": "Change biopsy to show subepithelial blistering and eosinophil-predominant inflammation rather than transmural inflammation."
+        }
+      ],
+      "rule": "Crohn disease causes transmural, patchy inflammation; ulcerative colitis causes continuous mucosal inflammation starting at the rectum.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Gastrointestinal Infections and Inflammatory Bowel Disease (Crohn disease vs ulcerative colitis)",
+        "USMLE Content Outline"
+      ],
+      "id": "gi-crohn-disease-histology-this-isn-t-ulcerat",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2027-01-01",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "cardiology",
+      "topic": "HFrEF and Biventricular Effects",
+      "difficulty": 3,
+      "hook": "He worsens after fluids—don’t confuse HFrEF with isolated volume overload alone.",
+      "key_finding": "BNP elevated; EF 25%",
+      "vignette": "A 62-year-old man with known heart failure presents with progressive dyspnea and orthopnea for 3 days. He reports abdominal bloating and reduced exercise tolerance. Vitals are T 36.8°C, BP 92/58 mmHg, HR 118/min, RR 26/min, and SpO2 91% on room air. Lung exam shows bilateral crackles. BNP is 980 pg/mL. Echocardiography reveals left ventricular ejection fraction of 25% with global hypokinesis. Despite a 1-L normal saline bolus, his respiratory distress worsens and his jugular venous pressure increases.",
+      "short_vignette": "62M with dyspnea/orthopnea, BNP high, EF 25%; fluids worsen JVP and breathing. Which next step best targets HFrEF physiology?",
+      "stem": "Which immediate management best addresses hemodynamics in this patient with HFrEF?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Administer intravenous loop diuretics",
+          "correct": true,
+          "why": "In HFrEF with volume-dependent congestion, loop diuretics reduce preload and pulmonary/systemic congestion, improving dyspnea and lowering JVP. The worsening after saline supports that congestion—not isolated intravascular depletion—is driving symptoms.",
+          "would_make_right": "Change the vignette to include pulmonary edema on chest X-ray and persistent elevated JVP after fluids, while keeping EF 25%."
+        },
+        {
+          "letter": "B",
+          "text": "Give intravenous isotonic saline again to restore preload",
+          "correct": false,
+          "why": "Saline would further increase preload and worsen pulmonary congestion in HFrEF when symptoms already deteriorate after a bolus. The vignette demonstrates that fluids increase JVP and respiratory distress.",
+          "would_make_right": "Change the vignette to show hypotension with low BNP (e.g., 80 pg/mL) and clear evidence of intravascular depletion (e.g., recent significant bleeding) while EF remains reduced."
+        },
+        {
+          "letter": "C",
+          "text": "Start dabigatran for stroke prevention",
+          "correct": false,
+          "why": "Anticoagulation is indicated for specific atrial fibrillation or thromboembolic indications, not as immediate treatment for acute HFrEF congestion. The vignette provides no atrial fibrillation or thromboembolic history.",
+          "would_make_right": "Add atrial fibrillation with CHA2DS2-VASc indication and omit the focus on fluid-related congestion while maintaining EF 25%."
+        },
+        {
+          "letter": "D",
+          "text": "Administer IV glucocorticoids for presumed myocarditis",
+          "correct": false,
+          "why": "The presentation and data support chronic decompensated HFrEF with volume overload rather than inflammatory myocarditis. There are no features such as recent viral prodrome, arrhythmias, or troponin pattern suggesting myocarditis.",
+          "would_make_right": "Add preceding flu-like illness, elevated troponin with ECG changes, and cardiac MRI findings consistent with myocarditis while EF is reduced."
+        },
+        {
+          "letter": "E",
+          "text": "Perform urgent pericardiocentesis",
+          "correct": false,
+          "why": "Pericardiocentesis targets cardiac tamponade physiology (e.g., pulsus paradoxus, elevated JVP with muffled heart sounds, hypotension). The vignette centers on reduced EF and congestion without tamponade clues.",
+          "would_make_right": "Include pulsus paradoxus, low-voltage ECG, and echocardiography showing pericardial effusion with diastolic collapse."
+        }
+      ],
+      "rule": "In HFrEF decompensation with worsening after fluids, treat congestion first with therapies that lower preload rather than giving more volume.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - <section>",
+        "ACC/AHA Heart Failure Guideline (acute management principles)"
+      ],
+      "id": "cardiology-hfref-and-biventricular-effects-he-worsens-after-f",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2027-01-01",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

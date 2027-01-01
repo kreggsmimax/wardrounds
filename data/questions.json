@@ -25370,6 +25370,65 @@
         "date": "2027-01-01",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Aminoglycosides Ototoxicity",
+      "difficulty": 3,
+      "hook": "A patient gets aminoglycosides and asks why tinnitus starts—think drug enters hair cells.",
+      "key_finding": "Ototoxicity via irreversible hair cell injury",
+      "vignette": "A 62-year-old man with complicated Gram-negative pneumonia receives IV gentamicin for 10 days. He now reports new bilateral tinnitus and difficulty hearing high-pitched sounds. Vitals are T 37.1 C, HR 96/min, BP 124/70 mmHg, RR 18/min, SpO2 98% on room air. Labs show creatinine 1.9 mg/dL, up from 1.0 mg/dL. Audiology screening demonstrates reduced high-frequency hearing. No vestibular symptoms are present. Which mechanism best explains his symptoms?",
+      "short_vignette": "After 10 days of gentamicin, he develops tinnitus and high-frequency hearing loss with rising creatinine.",
+      "stem": "Which mechanism best explains aminoglycoside-induced tinnitus and high-frequency hearing loss?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Accumulation in inner ear hair cells causing irreversible injury",
+          "correct": true,
+          "why": "Aminoglycosides can accumulate in cochlear hair cells, producing dose- and duration-related, often irreversible ototoxicity. Risk rises with renal impairment because clearance decreases.",
+          "would_make_right": "Add a note that gentamicin levels were elevated due to worsening renal function, with symptom onset after prolonged exposure."
+        },
+        {
+          "letter": "B",
+          "text": "Blockade of folate-dependent thymidylate synthase in cochlear neurons",
+          "correct": false,
+          "why": "Thymidylate synthase inhibition causes impaired DNA synthesis, which is not a known mechanism of aminoglycoside ototoxicity. It would be expected with antimetabolites, not aminoglycosides.",
+          "would_make_right": "Change the antibiotic to trimethoprim and describe macrocytosis or megaloblastic marrow changes."
+        },
+        {
+          "letter": "C",
+          "text": "Inhibition of acetylcholinesterase leading to cholinergic overstimulation",
+          "correct": false,
+          "why": "Cholinergic overstimulation would cause salivation, lacrimation, diarrhea, bronchorrhea, and bradycardia, not isolated tinnitus with high-frequency hearing loss.",
+          "would_make_right": "Include muscarinic symptoms (eg, bradycardia, wheezing, diarrhea) and switch the drug to an acetylcholinesterase inhibitor."
+        },
+        {
+          "letter": "D",
+          "text": "Chelation of iron preventing oxygen radical formation in the cochlea",
+          "correct": false,
+          "why": "Aminoglycosides do not act by iron chelation to prevent oxidative damage; the classic effect is hair-cell toxicity rather than protection.",
+          "would_make_right": "Replace gentamicin with an iron-chelating agent and describe improvement of oxidative injury markers."
+        },
+        {
+          "letter": "E",
+          "text": "Activation of complement causing inflammatory destruction of the auditory nerve",
+          "correct": false,
+          "why": "Complement-mediated neuritis is not the mechanism for aminoglycoside ototoxicity. The vignette points to direct hair-cell accumulation and irreversible injury.",
+          "would_make_right": "Add findings of systemic immune complex disease (eg, low complement, rash with new inflammatory markers) and choose a drug known for serum-sickness-like reactions."
+        }
+      ],
+      "rule": "Aminoglycosides can irreversibly damage inner ear hair cells, especially with prolonged therapy or renal impairment.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Antimicrobials",
+        "Pharmacology: Ototoxicity and nephrotoxicity (aminoglycosides)"
+      ],
+      "id": "pharm-aminoglycosides-ototoxicity-a-patient-gets-ami",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2027-01-01",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

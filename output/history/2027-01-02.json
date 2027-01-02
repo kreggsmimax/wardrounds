@@ -1,0 +1,319 @@
+{
+  "brand": "WARD ROUNDS",
+  "handle": "@wardrounds",
+  "timestamp": "20270102_104809",
+  "video_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20270102_104809.mp4",
+  "short_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20270102_104809_short.mp4",
+  "thumbnail_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20270102_104809.jpg",
+  "srt_path": "/home/runner/work/wardrounds/wardrounds/output/videos/wardrounds_20270102_104809.srt",
+  "title": "USMLE Step 1: This patient’s nephrotic syndrome is not due to anti-GBM… — 3 Questions",
+  "description": "3 Step 1 questions, full elimination. Every distractor explained, plus the exact vignette change that would have made it correct.\n\nEducational content only. Not medical advice. Always follow your institution's protocols and current guidelines.\n\nCHAPTERS\n00:00  Q1 · Membranous Nephropathy\n04:00  Q2 · Horner Syndrome\n08:00  Q3 · Aminoglycoside Mechanism\n\nSOURCES\n· First Aid for the USMLE Step 1 - Renal (Glomerular diseases)\n· KDIGO glomerular diseases review (membranous nephropathy overview)\n· First Aid for the USMLE Step 1 - Neuroanatomy: Cranial Nerves and Autonomic Pathways / Horner syndrome\n· American Academy of Neurology practice parameters (general localization principles)\n· First Aid for the USMLE Step 1 - Pharmacology (Antibiotics: Aminoglycosides)\n· Nephrotoxicity mechanism (textbook pharmacology notes)\n\nAlso relevant for: FMGE, NEET-PG, INI-CET, PLAB.\n\nWARD ROUNDS · @wardrounds\nRead the stem. Beat the test.",
+  "tags": [
+    "usmle",
+    "usmle step 1",
+    "step 1",
+    "medical education",
+    "med school",
+    "question bank",
+    "medical student",
+    "vignette",
+    "membranous nephropathy",
+    "nephrology",
+    "horner syndrome",
+    "neurology",
+    "aminoglycoside mechanism",
+    "pharmacology"
+  ],
+  "hashtags": "#usmle #step1 #medschool #medicaleducation #renal",
+  "duration_seconds": 700.79,
+  "minutes": 11.68,
+  "render_minutes": 16.85,
+  "scenes": [
+    {
+      "index": 0,
+      "kind": "titlecard",
+      "seconds": 11.17,
+      "beat": "USMLE STEP 1"
+    },
+    {
+      "index": 1,
+      "kind": "titlecard",
+      "seconds": 11.47,
+      "beat": "QUESTION 1 OF 3"
+    },
+    {
+      "index": 2,
+      "kind": "prose",
+      "seconds": 25.57,
+      "beat": "THE VIGNETTE 1/2"
+    },
+    {
+      "index": 3,
+      "kind": "prose",
+      "seconds": 21.53,
+      "beat": "THE VIGNETTE 2/2"
+    },
+    {
+      "index": 4,
+      "kind": "keyfind",
+      "seconds": 5.57,
+      "beat": "THE FINDING THAT DECIDES IT"
+    },
+    {
+      "index": 5,
+      "kind": "prose",
+      "seconds": 5.67,
+      "beat": "THE QUESTION"
+    },
+    {
+      "index": 6,
+      "kind": "options",
+      "seconds": 4.11,
+      "beat": "PICK YOUR ANSWER"
+    },
+    {
+      "index": 7,
+      "kind": "pause",
+      "seconds": 3.86,
+      "beat": ""
+    },
+    {
+      "index": 8,
+      "kind": "reveal",
+      "seconds": 8.15,
+      "beat": "THE ANSWER"
+    },
+    {
+      "index": 9,
+      "kind": "elim",
+      "seconds": 22.9,
+      "beat": "WHY A IS RIGHT"
+    },
+    {
+      "index": 10,
+      "kind": "elim",
+      "seconds": 33.03,
+      "beat": "WHY B IS WRONG"
+    },
+    {
+      "index": 11,
+      "kind": "elim",
+      "seconds": 33.5,
+      "beat": "WHY C IS WRONG"
+    },
+    {
+      "index": 12,
+      "kind": "elim",
+      "seconds": 30.17,
+      "beat": "WHY D IS WRONG"
+    },
+    {
+      "index": 13,
+      "kind": "elim",
+      "seconds": 33.03,
+      "beat": "WHY E IS WRONG"
+    },
+    {
+      "index": 14,
+      "kind": "prose",
+      "seconds": 9.48,
+      "beat": "THE RULE"
+    },
+    {
+      "index": 15,
+      "kind": "titlecard",
+      "seconds": 8.34,
+      "beat": "QUESTION 2 OF 3"
+    },
+    {
+      "index": 16,
+      "kind": "prose",
+      "seconds": 15.83,
+      "beat": "THE VIGNETTE 1/2"
+    },
+    {
+      "index": 17,
+      "kind": "prose",
+      "seconds": 20.43,
+      "beat": "THE VIGNETTE 2/2"
+    },
+    {
+      "index": 18,
+      "kind": "keyfind",
+      "seconds": 5.09,
+      "beat": "THE FINDING THAT DECIDES IT"
+    },
+    {
+      "index": 19,
+      "kind": "prose",
+      "seconds": 3.81,
+      "beat": "THE QUESTION"
+    },
+    {
+      "index": 20,
+      "kind": "options",
+      "seconds": 4.11,
+      "beat": "PICK YOUR ANSWER"
+    },
+    {
+      "index": 21,
+      "kind": "pause",
+      "seconds": 3.86,
+      "beat": ""
+    },
+    {
+      "index": 22,
+      "kind": "reveal",
+      "seconds": 7.43,
+      "beat": "THE ANSWER"
+    },
+    {
+      "index": 23,
+      "kind": "elim",
+      "seconds": 23.4,
+      "beat": "WHY A IS RIGHT"
+    },
+    {
+      "index": 24,
+      "kind": "elim",
+      "seconds": 28.23,
+      "beat": "WHY B IS WRONG"
+    },
+    {
+      "index": 25,
+      "kind": "elim",
+      "seconds": 31.27,
+      "beat": "WHY C IS WRONG"
+    },
+    {
+      "index": 26,
+      "kind": "elim",
+      "seconds": 27.37,
+      "beat": "WHY D IS WRONG"
+    },
+    {
+      "index": 27,
+      "kind": "elim",
+      "seconds": 27.67,
+      "beat": "WHY E IS WRONG"
+    },
+    {
+      "index": 28,
+      "kind": "prose",
+      "seconds": 8.18,
+      "beat": "THE RULE"
+    },
+    {
+      "index": 29,
+      "kind": "titlecard",
+      "seconds": 11.03,
+      "beat": "QUESTION 3 OF 3"
+    },
+    {
+      "index": 30,
+      "kind": "prose",
+      "seconds": 13.1,
+      "beat": "THE VIGNETTE 1/2"
+    },
+    {
+      "index": 31,
+      "kind": "prose",
+      "seconds": 19.83,
+      "beat": "THE VIGNETTE 2/2"
+    },
+    {
+      "index": 32,
+      "kind": "keyfind",
+      "seconds": 5.06,
+      "beat": "THE FINDING THAT DECIDES IT"
+    },
+    {
+      "index": 33,
+      "kind": "prose",
+      "seconds": 5.34,
+      "beat": "THE QUESTION"
+    },
+    {
+      "index": 34,
+      "kind": "options",
+      "seconds": 4.11,
+      "beat": "PICK YOUR ANSWER"
+    },
+    {
+      "index": 35,
+      "kind": "pause",
+      "seconds": 3.86,
+      "beat": ""
+    },
+    {
+      "index": 36,
+      "kind": "reveal",
+      "seconds": 7.22,
+      "beat": "THE ANSWER"
+    },
+    {
+      "index": 37,
+      "kind": "elim",
+      "seconds": 19.3,
+      "beat": "WHY C IS RIGHT"
+    },
+    {
+      "index": 38,
+      "kind": "elim",
+      "seconds": 30.13,
+      "beat": "WHY A IS WRONG"
+    },
+    {
+      "index": 39,
+      "kind": "elim",
+      "seconds": 30.3,
+      "beat": "WHY B IS WRONG"
+    },
+    {
+      "index": 40,
+      "kind": "elim",
+      "seconds": 28.97,
+      "beat": "WHY D IS WRONG"
+    },
+    {
+      "index": 41,
+      "kind": "elim",
+      "seconds": 31.9,
+      "beat": "WHY E IS WRONG"
+    },
+    {
+      "index": 42,
+      "kind": "prose",
+      "seconds": 7.97,
+      "beat": "THE RULE"
+    },
+    {
+      "index": 43,
+      "kind": "outro",
+      "seconds": 8.43,
+      "beat": "NEXT"
+    }
+  ],
+  "caption_cues": 240,
+  "questions": [
+    {
+      "id": "renal-membranous-nephropathy-this-patient-s-nep",
+      "system": "renal",
+      "topic": "Membranous Nephropathy",
+      "correct": "A"
+    },
+    {
+      "id": "neuro-horner-syndrome-he-has-miosis-so-i",
+      "system": "neuro",
+      "topic": "Horner Syndrome",
+      "correct": "A"
+    },
+    {
+      "id": "pharm-aminoglycoside-mechanism-this-patient-s-kid",
+      "system": "pharm",
+      "topic": "Aminoglycoside Mechanism",
+      "correct": "C"
+    }
+  ],
+  "privacy": "public"
+}

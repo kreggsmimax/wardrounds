@@ -25429,6 +25429,124 @@
         "date": "2027-01-01",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "pharm",
+      "topic": "Opioid Receptor Actions",
+      "difficulty": 3,
+      "hook": "He asks if naloxone reverses the symptom because opioids increase GABA in the brain?",
+      "key_finding": "Miotic pupils, respiratory depression",
+      "vignette": "A 32-year-old man is found unresponsive in a car. His friend states he took “some pain pills” after running out of prescriptions. Vitals: T 36.8°C, BP 128/74 mmHg, HR 86/min, RR 6/min, SpO2 86% on room air. Pupils are pinpoint. He withdraws to painful stimuli and has decreased bowel sounds. Labs show normal glucose (96 mg/dL) and normal creatinine (0.9 mg/dL). An IV bolus of naloxone produces rapid improvement in alertness and breathing within minutes.",
+      "short_vignette": "Unresponsive with RR 6/min, SpO2 86%, pinpoint pupils; naloxone rapidly improves breathing—what receptor effect is responsible?",
+      "stem": "Which mechanism best explains the rapid clinical improvement after naloxone administration?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Reversal of opioid agonism at μ receptors in the medulla",
+          "correct": true,
+          "why": "Naloxone is a competitive opioid antagonist at μ (and other opioid) receptors, rapidly reversing opioid-mediated respiratory depression. The vignette’s pinpoint pupils and hypoventilation are classic opioid toxicity findings.",
+          "would_make_right": "Include that naloxone is given IV and explicitly notes rapid reversal of respiratory depression with pinpoint pupils."
+        },
+        {
+          "letter": "B",
+          "text": "Enhancement of GABA-A receptor opening in the brainstem",
+          "correct": false,
+          "why": "Opioid overdose does not primarily involve increased GABA-A activity. If this were the mechanism, naloxone would not specifically and rapidly reverse breathing by blocking opioid receptors.",
+          "would_make_right": "Change the drug taken in the vignette to a benzodiazepine (eg, “took Xanax”) and add evidence of GABA-A-mediated sedation."
+        },
+        {
+          "letter": "C",
+          "text": "Increased catecholamine release from adrenal chromaffin cells",
+          "correct": false,
+          "why": "That mechanism would resemble sympathomimetic toxicity and would not explain pinpoint pupils with opioid-specific naloxone responsiveness. Opioid receptors mediate the hypoventilation, not catecholamine release.",
+          "would_make_right": "Replace “pain pills” with an adrenergic agent (eg, cocaine) and remove pinpoint pupils."
+        },
+        {
+          "letter": "D",
+          "text": "Blocking acetylcholine at the neuromuscular junction",
+          "correct": false,
+          "why": "Neuromuscular blockade causes weakness and inability to breathe, but pinpoint pupils and the characteristic naloxone reversal of opioid respiratory depression would not fit.",
+          "would_make_right": "Add prominent muscle weakness/paralysis with normal pupils and no naloxone response."
+        },
+        {
+          "letter": "E",
+          "text": "Inhibition of acetylcholinesterase leading to salivation and lacrimation",
+          "correct": false,
+          "why": "Organophosphate toxicity produces SLUDGE (salivation, lacrimation, etc) and miosis, not opioid-like respiratory depression with naloxone reversal. Naloxone would not rapidly correct cholinergic excess.",
+          "would_make_right": "State he took a pesticide/organophosphate and add salivation, bronchorrhea, and diarrhea."
+        }
+      ],
+      "rule": "When a patient with opioid toxicity improves after naloxone, the cause is opioid receptor blockade reversing medullary respiratory depression.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pharmacology: Opioids",
+        "USMLE/FA coverage of opioid toxicity and naloxone mechanism"
+      ],
+      "id": "pharm-opioid-receptor-actions-he-asks-if-naloxon",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2027-01-02",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "resp",
+      "topic": "Asthma Trigger Recognition and Treatment Escalation",
+      "difficulty": 3,
+      "hook": "Don't mistake GERD-like symptoms for asthma and delay bronchodilator therapy—what’s the most appropriate next step?",
+      "key_finding": "Expiratory wheeze with prolonged expiration",
+      "vignette": "A 28-year-old man with a history of asthma arrives with 2 days of worsening cough and shortness of breath, worse at night. He reports wheezing after cleaning with bleach. Vitals: T 37.0°C, HR 106/min, BP 128/74 mmHg, RR 26/min, SpO2 91% on room air. Exam shows diffuse expiratory wheezes and prolonged expiratory phase. Peak flow is 58% of predicted. He has no fever, and chest x-ray shows no focal consolidation. He used his albuterol inhaler once earlier today with minimal relief.",
+      "short_vignette": "Asthma with expiratory wheeze, SpO2 91%, peak flow 58% after trigger exposure and poor response to one albuterol use.",
+      "stem": "Which intervention best addresses his acute asthma exacerbation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Administer inhaled short-acting beta-agonist immediately, then reassess peak flow.",
+          "correct": true,
+          "why": "Acute asthma exacerbations are treated first with inhaled short-acting beta-agonists to rapidly reduce bronchoconstriction and improve airflow. His hypoxemia and reduced peak flow indicate an exacerbation needing prompt bronchodilation and reassessment.",
+          "would_make_right": "In the vignette, he arrives after more severe symptoms (eg, SpO2 88% and peak flow 45%), but still has diffuse expiratory wheeze and no infection on imaging; inhaled albuterol would remain the immediate best next step."
+        },
+        {
+          "letter": "B",
+          "text": "Start oral antibiotics for presumed bacterial bronchitis.",
+          "correct": false,
+          "why": "Bacterial bronchitis is not suggested by the lack of fever and absence of focal consolidation on chest x-ray. Treating asthma with antibiotics delays appropriate bronchodilator therapy.",
+          "would_make_right": "If he had high fever, elevated WBC, and chest x-ray showing a new focal infiltrate consistent with pneumonia, antibiotics could become appropriate; otherwise bronchodilation remains the priority."
+        },
+        {
+          "letter": "C",
+          "text": "Provide an inhaled corticosteroid alone as the only acute treatment.",
+          "correct": false,
+          "why": "Inhaled corticosteroids are important for long-term control but do not act quickly enough to relieve an immediate exacerbation. Acute worsening requires fast bronchodilation first.",
+          "would_make_right": "If the vignette described stable symptoms with peak flow near baseline (eg, 85–100% predicted) and no hypoxemia, initiating or adjusting inhaled corticosteroid as maintenance could be the best next step."
+        },
+        {
+          "letter": "D",
+          "text": "Give a proton pump inhibitor for suspected reflux-related bronchospasm.",
+          "correct": false,
+          "why": "Reflux can exacerbate asthma, but the current presentation is a classic acute asthma exacerbation with wheezing, low peak flow, and low oxygen saturation. Immediate rescue bronchodilation is still required.",
+          "would_make_right": "If the vignette included prominent heartburn/regurgitation as the primary complaint with minimal wheeze and normal SpO2/peak flow, reflux-directed therapy could be a better fit."
+        },
+        {
+          "letter": "E",
+          "text": "Administer IV morphine for cough suppression.",
+          "correct": false,
+          "why": "Opioids can depress respiratory drive and are not used to treat asthma exacerbations. Symptom relief does not address the underlying reversible airway obstruction.",
+          "would_make_right": "If the question instead involved opioid toxicity with respiratory depression and wheezing absent, naloxone or ventilatory support would be relevant; for asthma findings, opioids remain incorrect."
+        }
+      ],
+      "rule": "In acute asthma exacerbations, start with rapid inhaled bronchodilation and reassess airflow; don’t delay with therapies that act too slowly or target wrong causes.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Pulmonary Disorders (Asthma)",
+        "GINA (Global Initiative for Asthma) guidelines—acute management principles"
+      ],
+      "id": "resp-asthma-trigger-recognition-and-treatment-don-t-mistake-gerd",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2027-01-02",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }

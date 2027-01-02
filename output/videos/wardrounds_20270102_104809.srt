@@ -1,0 +1,959 @@
+1
+00:00:00,100 --> 00:00:01,434
+This is Ward Rounds.
+
+2
+00:00:01,668 --> 00:00:03,713
+Step 1, question by question.
+
+3
+00:00:03,945 --> 00:00:05,845
+Today's set has 3 questions.
+
+4
+00:00:06,076 --> 00:00:08,201
+Pause whenever you need to, and commit to
+
+5
+00:00:08,221 --> 00:00:10,161
+an answer before the explanation.
+
+6
+00:00:11,267 --> 00:00:13,734
+This patient’s nephrotic syndrome is not due to
+
+7
+00:00:13,754 --> 00:00:17,181
+anti-GBM disease—what antibody pattern fits
+
+8
+00:00:17,201 --> 00:00:20,235
+membranous nephropathy? This one is nephrology.
+
+9
+00:00:20,467 --> 00:00:21,696
+Question 1 of 3.
+
+10
+00:00:22,683 --> 00:00:25,453
+A 58-year-old man presents with 2 months of
+
+11
+00:00:25,473 --> 00:00:27,966
+progressive bilateral leg swelling and frothy
+
+12
+00:00:27,986 --> 00:00:35,504
+urine. Vitals: BP 138/86 mmHg, HR 78/min,
+
+13
+00:00:35,789 --> 00:00:40,913
+afebrile. Labs show serum creatinine 1.0 mg/dL,
+
+14
+00:00:40,933 --> 00:00:46,991
+albumin 2.2 g/dL, total cholesterol 310 mg/dL.
+
+15
+00:00:48,300 --> 00:00:52,175
+Urinalysis: protein 4+ with 24-hour urine
+
+16
+00:00:52,195 --> 00:00:56,359
+protein 8.5 g. Serum tests for hepatitis B
+
+17
+00:00:56,379 --> 00:00:58,016
+and HIV are negative.
+
+18
+00:00:58,250 --> 00:01:01,256
+Kidney biopsy is performed: immunofluorescence
+
+19
+00:01:01,276 --> 00:01:03,427
+demonstrates granular staining along the
+
+20
+00:01:03,447 --> 00:01:06,071
+glomerular basement membrane with complement
+
+21
+00:01:06,316 --> 00:01:08,755
+(C3) and immunoglobulin G.
+
+22
+00:01:09,833 --> 00:01:11,602
+Here is the finding that decides it.
+
+23
+00:01:11,836 --> 00:01:14,696
+Subepithelial immune complex deposits
+
+24
+00:01:15,407 --> 00:01:18,335
+Which antibody-mediated mechanism best explains
+
+25
+00:01:18,355 --> 00:01:20,373
+this patient’s membranous nephropathy?
+
+26
+00:01:21,074 --> 00:01:23,531
+Pause here. Commit to an answer before the
+
+27
+00:01:23,551 --> 00:01:24,477
+explanation.
+
+28
+00:01:29,041 --> 00:01:30,402
+The answer is A.
+
+29
+00:01:30,686 --> 00:01:34,021
+Circulating anti-PLA2R antibodies form
+
+30
+00:01:34,041 --> 00:01:36,507
+subepithelial immune complexes.
+
+31
+00:01:37,193 --> 00:01:41,726
+Option A. Circulating anti-PLA2R antibodies form
+
+32
+00:01:41,746 --> 00:01:44,939
+subepithelial immune complexes. Membranous
+
+33
+00:01:44,959 --> 00:01:47,097
+nephropathy is classically driven by
+
+34
+00:01:47,117 --> 00:01:51,413
+autoantibodies (often anti-PLA2R) that form
+
+35
+00:01:51,433 --> 00:01:53,939
+immune complexes on the epithelial side of the
+
+36
+00:01:53,959 --> 00:01:58,793
+GBM, producing granular IgG/C3 deposition.
+
+37
+00:02:00,093 --> 00:02:03,955
+Option B. Linear IgG deposition along the GBM
+
+38
+00:02:03,975 --> 00:02:07,931
+from anti-GBM antibodies. Anti-GBM disease
+
+39
+00:02:07,951 --> 00:02:11,286
+produces linear, smooth IgG staining rather than
+
+40
+00:02:11,306 --> 00:02:13,760
+granular subepithelial immune complex
+
+41
+00:02:13,780 --> 00:02:16,208
+deposition, and it typically presents with
+
+42
+00:02:16,228 --> 00:02:18,931
+rapidly progressive glomerulonephritis rather
+
+43
+00:02:18,951 --> 00:02:20,917
+than isolated nephrotic syndrome.
+
+44
+00:02:21,149 --> 00:02:22,800
+For B to be the answer, you would
+
+45
+00:02:22,820 --> 00:02:25,721
+need this: Change biopsy immunofluorescence to
+
+46
+00:02:25,741 --> 00:02:29,050
+linear IgG along the GBM and add rapidly
+
+47
+00:02:29,070 --> 00:02:31,878
+progressive hematuria with rising creatinine.
+
+48
+00:02:33,127 --> 00:02:36,949
+Option C. Granular IgA deposition in mesangium
+
+49
+00:02:36,969 --> 00:02:40,557
+after mucosal infection. IgA nephropathy shows
+
+50
+00:02:40,577 --> 00:02:43,188
+mesangial predominance with granular IgA
+
+51
+00:02:43,208 --> 00:02:45,425
+deposition and often follows an upper
+
+52
+00:02:45,445 --> 00:02:48,200
+respiratory infection with recurrent hematuria,
+
+53
+00:02:48,432 --> 00:02:52,438
+not classic nephrotic syndrome with IgG/C3 along
+
+54
+00:02:52,458 --> 00:02:54,977
+the GBM. For C to be the answer,
+
+55
+00:02:55,142 --> 00:02:58,912
+you would need this: Replace IgG/C3 along the
+
+56
+00:02:58,932 --> 00:03:01,675
+GBM with dominant mesangial IgA on
+
+57
+00:03:01,695 --> 00:03:04,622
+immunofluorescence and add gross hematuria after
+
+58
+00:03:04,642 --> 00:03:05,490
+an infection.
+
+59
+00:03:06,627 --> 00:03:10,317
+Option D. Anti–GBM antibodies causing
+
+60
+00:03:10,337 --> 00:03:13,106
+pauci-immune crescentic glomerulonephritis.
+
+61
+00:03:13,340 --> 00:03:16,280
+Pauci-immune crescentic GN is associated with
+
+62
+00:03:16,300 --> 00:03:19,622
+ANCA-associated vasculitis and shows little or
+
+63
+00:03:19,642 --> 00:03:23,057
+no immune complex staining; anti-GBM disease is
+
+64
+00:03:23,077 --> 00:03:26,201
+linear IgG and usually causes rapidly
+
+65
+00:03:26,221 --> 00:03:28,912
+progressive renal failure. For D to be the
+
+66
+00:03:28,932 --> 00:03:32,491
+answer, you would need this: Add ANCA positivity
+
+67
+00:03:32,511 --> 00:03:35,162
+and biopsy showing crescents with minimal immune
+
+68
+00:03:35,182 --> 00:03:35,766
+staining.
+
+69
+00:03:36,793 --> 00:03:39,721
+Option E. Complement-independent podocyte injury
+
+70
+00:03:39,741 --> 00:03:42,088
+producing minimal proteinuria response.
+
+71
+00:03:42,322 --> 00:03:44,908
+Minimal change disease is not characterized by
+
+72
+00:03:44,928 --> 00:03:48,829
+immune complex deposition with C3/IgG along the
+
+73
+00:03:48,849 --> 00:03:51,815
+GBM; it usually has nephrotic syndrome with
+
+74
+00:03:51,835 --> 00:03:54,486
+normal light microscopy and diffuse effacement
+
+75
+00:03:54,506 --> 00:03:56,749
+on EM. For E to be the answer,
+
+76
+00:03:56,914 --> 00:03:59,486
+you would need this: Change biopsy to normal
+
+77
+00:03:59,506 --> 00:04:02,026
+light microscopy with diffuse podocyte foot
+
+78
+00:04:02,046 --> 00:04:04,829
+process effacement on electron microscopy and
+
+79
+00:04:04,849 --> 00:04:08,604
+absence of C3/IgG immune complex staining.
+
+80
+00:04:09,827 --> 00:04:12,832
+Membranous nephropathy shows granular IgG/C3
+
+81
+00:04:13,787 --> 00:04:16,859
+along the GBM from immune complexes, often
+
+82
+00:04:16,879 --> 00:04:18,595
+targeting PLA2R.
+
+83
+00:04:19,302 --> 00:04:21,834
+“He has miosis—so it must be a complete
+
+84
+00:04:21,854 --> 00:04:24,561
+facial nerve problem, right?” This one is
+
+85
+00:04:24,581 --> 00:04:26,915
+neurology. Question 2 of 3.
+
+86
+00:04:27,589 --> 00:04:30,056
+A 34-year-old man presents with 1 day of
+
+87
+00:04:30,076 --> 00:04:30,376
+right-sided facial asymmetry after intense neck
+
+88
+00:04:30,076 --> 00:04:30,376
+pain. He reports worsening drooping of the right
+
+89
+00:04:30,076 --> 00:04:30,376
+eyelid and the pupil looks smaller.
+
+90
+00:04:30,076 --> 00:04:30,376
+Exam shows temperature difference on the right
+
+91
+00:04:30,076 --> 00:04:30,626
+face, and he cannot sweat there.
+
+92
+00:04:43,422 --> 00:04:46,388
+Vitals: T 36.7 C.
+
+93
+00:04:46,619 --> 00:04:49,415
+Right eye: ptosis, miosis, and mild
+
+94
+00:04:49,435 --> 00:04:51,427
+enophthalmos; left eye normal.
+
+95
+00:04:51,659 --> 00:04:54,915
+No limb weakness. Neurologic exam otherwise
+
+96
+00:04:54,935 --> 00:04:58,440
+normal. Brain MRI with contrast is unremarkable.
+
+97
+00:04:58,672 --> 00:05:01,047
+CT of the neck shows apical lung mass
+
+98
+00:05:01,067 --> 00:05:02,861
+compressing the sympathetic chain.
+
+99
+00:05:03,855 --> 00:05:05,624
+Here is the finding that decides it.
+
+100
+00:05:05,855 --> 00:05:08,295
+Anhidrosis and ptosis with miosis
+
+101
+00:05:08,942 --> 00:05:11,462
+Which lesion best explains his unilateral Horner
+
+102
+00:05:11,482 --> 00:05:12,092
+syndrome?
+
+103
+00:05:12,801 --> 00:05:15,258
+Pause here. Commit to an answer before the
+
+104
+00:05:15,278 --> 00:05:16,204
+explanation.
+
+105
+00:05:20,718 --> 00:05:22,014
+The answer is A.
+
+106
+00:05:22,034 --> 00:05:24,330
+Compression of the cervical sympathetic chain
+
+107
+00:05:24,350 --> 00:05:26,777
+causing decreased ipsilateral sympathetic
+
+108
+00:05:26,797 --> 00:05:27,500
+outflow.
+
+109
+00:05:28,200 --> 00:05:30,246
+Option A. Compression of the cervical
+
+110
+00:05:30,266 --> 00:05:33,075
+sympathetic chain causing decreased ipsilateral
+
+111
+00:05:33,095 --> 00:05:35,907
+sympathetic outflow. Horner syndrome results
+
+112
+00:05:35,927 --> 00:05:38,144
+from disruption of the sympathetic pathway to
+
+113
+00:05:38,164 --> 00:05:41,170
+the eye, producing ipsilateral ptosis (Müller
+
+114
+00:05:41,190 --> 00:05:43,998
+muscle), miosis, and anhidrosis.
+
+115
+00:05:44,229 --> 00:05:46,762
+Cervical sympathetic chain compression fits the
+
+116
+00:05:46,782 --> 00:05:49,828
+unilateral findings and the neck/apical lung
+
+117
+00:05:49,848 --> 00:05:50,471
+mass.
+
+118
+00:05:51,550 --> 00:05:54,886
+Option B. Injury to the oculomotor nerve causing
+
+119
+00:05:54,906 --> 00:05:57,044
+ipsilateral mydriasis and impaired eye
+
+120
+00:05:57,064 --> 00:05:59,886
+adduction. Oculomotor nerve dysfunction
+
+121
+00:05:59,906 --> 00:06:02,451
+typically causes mydriasis and impaired
+
+122
+00:06:02,471 --> 00:06:05,016
+extraocular movements, not miosis.
+
+123
+00:06:05,248 --> 00:06:07,767
+Horner syndrome instead features sympathetic
+
+124
+00:06:07,787 --> 00:06:09,687
+loss leading to small pupils.
+
+125
+00:06:09,919 --> 00:06:11,622
+For B to be the answer, you would
+
+126
+00:06:11,642 --> 00:06:14,253
+need this: Change the pupil to dilated
+
+127
+00:06:14,274 --> 00:06:17,228
+(mydriasis) and add defective eye adduction or
+
+128
+00:06:17,248 --> 00:06:18,792
+“down and out” position.
+
+129
+00:06:19,834 --> 00:06:22,958
+Option C. Damage to the facial nerve producing
+
+130
+00:06:22,978 --> 00:06:25,826
+loss of the corneal reflex and hyperacusis.
+
+131
+00:06:26,060 --> 00:06:28,435
+Facial nerve lesions cause facial muscle
+
+132
+00:06:28,455 --> 00:06:31,619
+weakness and altered taste/sensation, not the
+
+133
+00:06:31,639 --> 00:06:35,144
+triad of ptosis, miosis, and anhidrosis.
+
+134
+00:06:35,376 --> 00:06:38,093
+The vignette emphasizes autonomic and ocular
+
+135
+00:06:38,113 --> 00:06:41,131
+sympathetic findings. For C to be the answer,
+
+136
+00:06:41,231 --> 00:06:43,408
+you would need this: Add facial weakness
+
+137
+00:06:43,428 --> 00:06:45,764
+affecting eye closure with abnormal corneal
+
+138
+00:06:45,784 --> 00:06:48,539
+reflex, while removing the anhidrosis/pupil
+
+139
+00:06:49,257 --> 00:06:50,065
+findings.
+
+140
+00:06:51,100 --> 00:06:53,844
+Option D. Disruption of the parasympathetic
+
+141
+00:06:53,864 --> 00:06:56,475
+pathway causing loss of accommodation and
+
+142
+00:06:56,495 --> 00:07:00,213
+dilated pupils. Parasympathetic (oculomotor)
+
+143
+00:07:00,445 --> 00:07:02,925
+disruption leads to impaired accommodation and
+
+144
+00:07:02,945 --> 00:07:05,938
+typically mydriasis. Horner syndrome is due to
+
+145
+00:07:05,958 --> 00:07:09,292
+decreased sympathetic activity, causing miosis.
+
+146
+00:07:09,524 --> 00:07:11,254
+For D to be the answer, you would
+
+147
+00:07:11,274 --> 00:07:13,833
+need this: Change the complaint to blurred near
+
+148
+00:07:13,853 --> 00:07:16,136
+vision with a dilated pupil and preserved
+
+149
+00:07:16,156 --> 00:07:17,200
+anhidrosis.
+
+150
+00:07:18,467 --> 00:07:21,065
+Option E. Compression of the trigeminal nerve
+
+151
+00:07:21,085 --> 00:07:23,986
+causing unilateral corneal anesthesia and facial
+
+152
+00:07:24,006 --> 00:07:27,502
+pain. Trigeminal lesions affect facial sensation
+
+153
+00:07:27,522 --> 00:07:30,292
+and corneal reflex, not pupil size and
+
+154
+00:07:30,312 --> 00:07:32,476
+sympathetic sweating. Horner syndrome
+
+155
+00:07:32,496 --> 00:07:34,936
+specifically tracks with loss of sympathetic
+
+156
+00:07:34,956 --> 00:07:37,410
+outflow. For E to be the answer, you
+
+157
+00:07:37,430 --> 00:07:40,450
+would need this: Add decreased facial sensation
+
+158
+00:07:40,470 --> 00:07:43,015
+and corneal reflex changes while keeping pupils
+
+159
+00:07:43,035 --> 00:07:44,870
+symmetric and sweating intact.
+
+160
+00:07:46,134 --> 00:07:48,351
+Horner syndrome is ipsilateral loss of
+
+161
+00:07:48,371 --> 00:07:51,535
+sympathetic outflow to the eye, causing ptosis,
+
+162
+00:07:51,555 --> 00:07:53,613
+miosis, and anhidrosis.
+
+163
+00:07:54,309 --> 00:07:57,223
+This patient’s kidney injury after antibiotics
+
+164
+00:07:57,243 --> 00:07:59,947
+is not from allergy—what mechanism is most
+
+165
+00:07:59,967 --> 00:08:02,540
+affected? This one is pharmacology.
+
+166
+00:08:02,772 --> 00:08:04,132
+Question 3 of 3.
+
+167
+00:08:05,292 --> 00:08:08,048
+A 62-year-old man is hospitalized for
+
+168
+00:08:08,068 --> 00:08:10,693
+complicated gram-negative pneumonia. He is
+
+169
+00:08:10,713 --> 00:08:12,666
+started on an aminoglycoside.
+
+170
+00:08:12,897 --> 00:08:14,088
+After 5 days, he reports worsening fatigue and
+
+171
+00:08:14,108 --> 00:08:14,658
+reduced urine output.
+
+172
+00:08:18,392 --> 00:08:24,476
+Vitals show BP 118/76 mmHg and pulse 92/min.
+
+173
+00:08:24,774 --> 00:08:29,964
+Serum creatinine rises from 0.9 to 2.1 mg/dL.
+
+174
+00:08:29,984 --> 00:08:30,284
+Urinalysis shows granular casts.
+
+175
+00:08:29,984 --> 00:08:30,284
+Which medication mechanism explains the high
+
+176
+00:08:29,984 --> 00:08:30,534
+renal risk in this setting?
+
+177
+00:08:38,275 --> 00:08:40,044
+Here is the finding that decides it.
+
+178
+00:08:40,278 --> 00:08:42,625
+Proximal tubular nephrotoxicity
+
+179
+00:08:43,338 --> 00:08:46,147
+Which aminoglycoside mechanism best explains the
+
+180
+00:08:46,167 --> 00:08:47,975
+patient’s renal injury risk?
+
+181
+00:08:48,680 --> 00:08:51,137
+Pause here. Commit to an answer before the
+
+182
+00:08:51,157 --> 00:08:52,083
+explanation.
+
+183
+00:08:56,647 --> 00:08:58,034
+The answer is C.
+
+184
+00:08:58,134 --> 00:09:00,825
+Accumulation in proximal tubular cells leading
+
+185
+00:09:00,845 --> 00:09:03,166
+to phospholipidosis and cell injury.
+
+186
+00:09:03,870 --> 00:09:07,350
+Option C. Accumulation in proximal tubular cells
+
+187
+00:09:07,370 --> 00:09:09,994
+leading to phospholipidosis and cell injury.
+
+188
+00:09:10,228 --> 00:09:13,024
+Aminoglycosides are filtered and taken up by
+
+189
+00:09:13,044 --> 00:09:16,536
+proximal tubular cells, causing nephrotoxicity.
+
+190
+00:09:16,768 --> 00:09:19,642
+This matches the rise in creatinine and granular
+
+191
+00:09:19,662 --> 00:09:21,865
+casts indicating tubular injury.
+
+192
+00:09:23,120 --> 00:09:26,890
+Option A. Inhibition of bacterial 30S initiation
+
+193
+00:09:26,910 --> 00:09:29,153
+complex formation. This is one way
+
+194
+00:09:29,173 --> 00:09:32,561
+aminoglycosides inhibit protein synthesis, but
+
+195
+00:09:32,581 --> 00:09:35,271
+it does not directly explain proximal tubular
+
+196
+00:09:35,291 --> 00:09:38,337
+nephrotoxicity. The question targets the drug’s
+
+197
+00:09:38,357 --> 00:09:40,561
+mechanism of kidney injury, not its
+
+198
+00:09:40,581 --> 00:09:43,744
+antibacterial target. For A to be the answer,
+
+199
+00:09:43,857 --> 00:09:45,837
+you would need this: Change the vignette to
+
+200
+00:09:45,857 --> 00:09:48,535
+hearing loss, then ask about irreversible hair
+
+201
+00:09:48,555 --> 00:09:51,166
+cell damage from aminoglycosides to highlight
+
+202
+00:09:51,186 --> 00:09:52,244
+ototoxicity.
+
+203
+00:09:53,254 --> 00:09:56,905
+Option B. Selective binding to 16S rRNA causing
+
+204
+00:09:56,925 --> 00:09:59,628
+misreading of mRNA. This is the correct
+
+205
+00:09:59,648 --> 00:10:02,115
+antibacterial mechanism, but the vignette’s
+
+206
+00:10:02,135 --> 00:10:05,339
+decisive feature is renal toxicity (granular
+
+207
+00:10:05,359 --> 00:10:07,456
+casts from proximal tubules).
+
+208
+00:10:07,688 --> 00:10:10,839
+The concept tested is toxin accumulation, not
+
+209
+00:10:10,859 --> 00:10:13,260
+translational misreading. For B to be the
+
+210
+00:10:13,280 --> 00:10:15,813
+answer, you would need this: Change the stem
+
+211
+00:10:15,833 --> 00:10:18,365
+to ask what mechanism drives the antibacterial
+
+212
+00:10:18,385 --> 00:10:21,365
+effect, keeping creatinine stable and removing
+
+213
+00:10:21,385 --> 00:10:22,509
+kidney findings.
+
+214
+00:10:23,604 --> 00:10:26,597
+Option D. Immune complex deposition causing
+
+215
+00:10:26,617 --> 00:10:29,994
+glomerulonephritis. Immune complex GN would be
+
+216
+00:10:30,014 --> 00:10:32,955
+suggested by hematuria with RBC casts and
+
+217
+00:10:32,975 --> 00:10:35,639
+nephritic syndrome, not granular casts from
+
+218
+00:10:35,659 --> 00:10:38,428
+proximal tubular injury. The vignette points to
+
+219
+00:10:38,448 --> 00:10:41,296
+tubular damage. For D to be the answer,
+
+220
+00:10:41,488 --> 00:10:44,218
+you would need this: Replace granular casts with
+
+221
+00:10:44,238 --> 00:10:48,204
+dysmorphic RBCs and RBC casts, add hypertension,
+
+222
+00:10:48,462 --> 00:10:50,639
+and reduce complement to make immune GN
+
+223
+00:10:50,659 --> 00:10:51,375
+plausible.
+
+224
+00:10:52,520 --> 00:10:55,592
+Option E. Alteration of coagulation causing
+
+225
+00:10:55,612 --> 00:10:57,856
+intracapillary thrombosis in renal
+
+226
+00:10:57,876 --> 00:11:01,356
+microvasculature. Microvascular thrombosis would
+
+227
+00:11:01,376 --> 00:11:03,631
+produce systemic findings (e.g.,
+
+228
+00:11:03,823 --> 00:11:06,935
+thrombocytopenia, hemolysis) and is not the
+
+229
+00:11:06,955 --> 00:11:08,974
+typical renal toxicity pattern of
+
+230
+00:11:08,994 --> 00:11:12,224
+aminoglycosides. The vignette lacks hematologic
+
+231
+00:11:12,244 --> 00:11:14,645
+clues. For E to be the answer, you
+
+232
+00:11:14,665 --> 00:11:16,934
+would need this: Add low platelets,
+
+233
+00:11:17,020 --> 00:11:20,053
+schistocytes, and elevated LDH to shift the
+
+234
+00:11:20,073 --> 00:11:23,289
+mechanism toward microangiopathic thrombosis.
+
+235
+00:11:24,420 --> 00:11:27,177
+Aminoglycosides can be selectively toxic to
+
+236
+00:11:27,197 --> 00:11:30,400
+proximal tubules, causing granular casts and
+
+237
+00:11:30,420 --> 00:11:31,728
+rising creatinine.
+
+238
+00:11:32,436 --> 00:11:36,774
+Next: Aortic stenosis. Same format, same honesty
+
+239
+00:11:36,794 --> 00:11:38,128
+about the wrong answers.
+
+240
+00:11:38,360 --> 00:11:40,168
+Subscribe so you don't miss it.

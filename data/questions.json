@@ -25547,6 +25547,124 @@
         "date": "2027-01-02",
         "note": "drafted and passed the second-model review; spot-check recommended"
       }
+    },
+    {
+      "system": "resp",
+      "topic": "Asthma Inflammatory Pathogenesis",
+      "difficulty": 2,
+      "hook": "A patient with asthma asks whether steroids work only by relaxing bronchial smooth muscle—what’s the key effect?",
+      "key_finding": "Airway eosinophilic inflammation",
+      "vignette": "A 22-year-old woman with a 6-month history of seasonal wheezing and nighttime cough arrives with worsening shortness of breath. She reports using her albuterol inhaler multiple times daily. Vitals are T 37.0°C, HR 108/min, RR 24/min, BP 118/72 mmHg, SpO2 92% on room air. Exam shows diffuse expiratory wheezes. Chest radiograph shows no focal consolidation. Spirometry demonstrates reversible obstruction after bronchodilator. She is started on an inhaled corticosteroid. Which additional mechanism best explains the treatment’s benefit?",
+      "short_vignette": "Asthma with reversible obstruction and eosinophilic airway inflammation—corticosteroid benefit depends on anti-inflammatory effects, not immediate bronchodilation.",
+      "stem": "Which mechanism best explains how inhaled corticosteroids improve asthma control in this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Decreasing eosinophil recruitment and inflammatory cytokine transcription",
+          "correct": true,
+          "why": "Inhaled corticosteroids reduce airway inflammation by downregulating pro-inflammatory gene transcription and limiting eosinophilic infiltration. This improves airway hyperresponsiveness over time rather than providing immediate bronchodilation.",
+          "would_make_right": "Add sputum report showing eosinophils and increased inflammatory markers, and document symptoms improve after days of inhaled steroid therapy."
+        },
+        {
+          "letter": "B",
+          "text": "Directly stimulating beta-2 receptors to cause immediate bronchodilation",
+          "correct": false,
+          "why": "Beta-2 agonists provide rapid bronchodilation and symptom relief, but they do not address the chronic inflammatory process underlying asthma control. The vignette specifically asks about inhaled corticosteroid mechanism.",
+          "would_make_right": "Change the treatment to frequent albuterol with symptom improvement within minutes, and ask about the mechanism of albuterol."
+        },
+        {
+          "letter": "C",
+          "text": "Blocking acetylcholine release from vagal nerve terminals",
+          "correct": false,
+          "why": "Antimuscarinics reduce bronchoconstriction and mucus production, but they are not the primary mechanism of inhaled corticosteroids. This misunderstanding confuses controller therapy with reliever adjuncts.",
+          "would_make_right": "Replace the inhaled corticosteroid with an inhaled antimuscarinic and ask about preventing cholinergic bronchoconstriction."
+        },
+        {
+          "letter": "D",
+          "text": "Inhibiting leukotriene synthesis to prevent bronchoconstriction",
+          "correct": false,
+          "why": "Leukotriene modifiers act upstream of bronchoconstriction and inflammation but are not corticosteroids. The vignette asks for the corticosteroid-specific mechanism.",
+          "would_make_right": "Change the medication to a leukotriene receptor antagonist and state that symptoms correlate with allergen-triggered bronchospasm."
+        },
+        {
+          "letter": "E",
+          "text": "Inducing mast cell degranulation to release histamine and promote bronchodilation",
+          "correct": false,
+          "why": "Histamine release from mast cell degranulation worsens asthma by promoting bronchoconstriction and mucus secretion. The proposed mechanism is opposite to the therapeutic anti-inflammatory intent.",
+          "would_make_right": "Provide a vignette stating the clinician gave a mast-cell stabilizer and asks about preventing degranulation."
+        }
+      ],
+      "rule": "In asthma, controller therapy improves outcomes by reducing airway inflammation, while relievers provide rapid bronchodilation.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Respiratory Pathology (Asthma)",
+        "GINA (Global Initiative for Asthma) guidelines"
+      ],
+      "id": "resp-asthma-inflammatory-pathogenesis-a-patient-with-ast",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2027-01-02",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
+    },
+    {
+      "system": "pharm",
+      "topic": "SSRIs and Sexual Dysfunction",
+      "difficulty": 2,
+      "hook": "He’s on an SSRI—now he reports decreased libido, thinking it’s dopamine-related Parkinsonism; what’s happening?",
+      "key_finding": "SSRI use causing decreased libido",
+      "vignette": "A 28-year-old man started sertraline 6 weeks ago for major depressive disorder. He now reports progressively decreased libido and difficulty achieving orgasm. He denies new neurologic symptoms, abnormal movements, or changes in vision. Vitals are normal. Physical exam shows no tremor or rigidity. Labs include TSH 1.2 mIU/L and fasting glucose 92 mg/dL. Which medication-related adverse effect best explains his symptoms?",
+      "short_vignette": "6 weeks after starting sertraline, he has decreased libido and anorgasmia; normal exam and labs. What SSRI effect explains it?",
+      "stem": "Which medication-related adverse effect best explains his symptoms?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increased serotonin signaling leading to sexual dysfunction",
+          "correct": true,
+          "why": "SSRIs increase synaptic serotonin and can cause sexual side effects, including decreased libido and delayed orgasm. This adverse effect is common after initiating SSRIs.",
+          "would_make_right": "Change sertraline to any SSRI and specify onset within weeks with decreased libido/anorgasmia while keeping exam and labs normal."
+        },
+        {
+          "letter": "B",
+          "text": "Reduced dopamine causing Parkinsonism with tremor and rigidity",
+          "correct": false,
+          "why": "Parkinsonism from dopamine blockade presents with tremor, rigidity, bradykinesia, and masked facies, not isolated decreased libido. The vignette explicitly lacks tremor or rigidity.",
+          "would_make_right": "Add resting tremor and cogwheel rigidity and improve sexual symptoms to make a dopamine-related movement disorder the focus."
+        },
+        {
+          "letter": "C",
+          "text": "Inhibition of acetylcholinesterase causing bradycardia and salivation",
+          "correct": false,
+          "why": "Cholinesterase inhibition causes cholinergic excess (salivation, lacrimation, diarrhea, miosis), often with bradycardia. The vignette has none of these autonomic findings.",
+          "would_make_right": "Include new findings like miosis, salivation, diarrhea, and bradycardia temporally linked to the medication."
+        },
+        {
+          "letter": "D",
+          "text": "Elevation of cortisol causing weight gain, hypertension, and hyperglycemia",
+          "correct": false,
+          "why": "Hyperadrenocorticism symptoms include central weight gain, hypertension, and elevated glucose. His glucose is normal and symptoms are sexual rather than systemic.",
+          "would_make_right": "Add new vitals/labs such as hypertension and elevated fasting glucose along with centripetal weight gain."
+        },
+        {
+          "letter": "E",
+          "text": "Blockade of D2 receptors leading to gynecomastia from hyperprolactinemia",
+          "correct": false,
+          "why": "D2 blockade causes elevated prolactin with galactorrhea and gynecomastia. The vignette focuses on sexual dysfunction without breast changes or other prolactin features.",
+          "would_make_right": "Add breast tenderness or gynecomastia and include elevated prolactin to make D2 blockade plausible."
+        }
+      ],
+      "rule": "SSRIs increase synaptic serotonin and commonly cause sexual dysfunction, especially decreased libido and delayed orgasm, after initiation.",
+      "sources": [
+        "First Aid for the USMLE Step 1 - Behavioral Health and Psychopharmacology",
+        "USPSTF depressive disorder screening and treatment (context)"
+      ],
+      "id": "pharm-ssris-and-sexual-dysfunction-he-s-on-an-ssri-no",
+      "review": {
+        "status": "approved",
+        "by": "auto-reviewer",
+        "date": "2027-01-02",
+        "note": "drafted and passed the second-model review; spot-check recommended"
+      }
     }
   ]
 }
